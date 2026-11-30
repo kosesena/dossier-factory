@@ -1,0 +1,32 @@
+-- research from a share of 47
+shares budget= 240 spent= 225 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=5.23
+shares budget= 300 spent= 300 builds ok=6/6 correct known fields=40 of 47 with an expected value known but not the expected=0 units/correct=7.50
+shares budget= 330 spent= 318 builds ok=6/6 correct known fields=45 of 47 with an expected value known but not the expected=0 units/correct=7.07
+shares budget= 360 spent= 339 builds ok=6/6 correct known fields=47 of 47 with an expected value known but not the expected=0 units/correct=7.21
+shares budget= 390 spent= 375 builds ok=6/6 correct known fields=47 of 47 with an expected value known but not the expected=0 units/correct=7.98
+shares budget= 420 spent= 393 builds ok=6/6 correct known fields=47 of 47 with an expected value known but not the expected=0 units/correct=8.36
+shares budget= 450 spent= 426 builds ok=6/6 correct known fields=47 of 47 with an expected value known but not the expected=0 units/correct=9.06
+-- research from a share of 60
+shares budget= 240 spent= 225 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=5.23
+shares budget= 300 spent= 276 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.42
+shares budget= 330 spent= 297 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.91
+shares budget= 360 spent= 339 builds ok=6/6 correct known fields=47 of 47 with an expected value known but not the expected=0 units/correct=7.21
+shares budget= 390 spent= 375 builds ok=6/6 correct known fields=47 of 47 with an expected value known but not the expected=0 units/correct=7.98
+shares budget= 420 spent= 393 builds ok=6/6 correct known fields=47 of 47 with an expected value known but not the expected=0 units/correct=8.36
+shares budget= 450 spent= 426 builds ok=6/6 correct known fields=47 of 47 with an expected value known but not the expected=0 units/correct=9.06
+-- research from a share of 70
+shares budget= 240 spent= 225 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=5.23
+shares budget= 300 spent= 276 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.42
+shares budget= 330 spent= 297 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.91
+shares budget= 360 spent= 300 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.98
+shares budget= 390 spent= 300 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.98
+shares budget= 420 spent= 393 builds ok=6/6 correct known fields=47 of 47 with an expected value known but not the expected=0 units/correct=8.36
+shares budget= 450 spent= 426 builds ok=6/6 correct known fields=47 of 47 with an expected value known but not the expected=0 units/correct=9.06
+-- research from a share of 81
+shares budget= 240 spent= 225 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=5.23
+shares budget= 300 spent= 276 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.42
+shares budget= 330 spent= 297 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.91
+shares budget= 360 spent= 300 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.98
+shares budget= 390 spent= 300 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.98
+shares budget= 420 spent= 300 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.98
+shares budget= 450 spent= 300 builds ok=6/6 correct known fields=43 of 47 with an expected value known but not the expected=0 units/correct=6.98
