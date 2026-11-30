@@ -98,12 +98,37 @@ INVALID = {
     "no learned_at": lambda s: first_candidate(s).update(learned_at=None),
     "retrieved by another build": lambda s: first_candidate(s).update(retrieved_at=DAY.format(9)),
     "bad build time": lambda s: s["dossiers"][0]["builds"][1].update(time="soon"),
+    "feed from not the value before": lambda s: s["changes"][0].update({"from": "Bogus"}),
+    "feed out of field order": lambda s: (
+        s["changes"][0].update(seq=2), s["changes"][1].update(seq=1), s["changes"].reverse()),
+    "page dated unlike its candidates": lambda s: s["dossiers"][0]["builds"][2]["versions"][0]
+        .update(true_from="1900-01-01"),
+    "learned after the gathering build": lambda s: first_candidate(s).update(
+        learned_at="2099-01-01T00:00:00Z"),
+    "later build forgets when it learned": lambda s: s["dossiers"][0]["builds"][2]["fields"]
+        ["executives"]["candidates"][0].update(learned_at=DAY.format(3)),
+    "field learned at another build": lambda s: s["dossiers"][0]["builds"][2]["fields"]
+        ["executives"].update(learned_at=DAY.format(3)),
+    "history entry learned at another time": lambda s: s["dossiers"][0]["history"]["ceo"][1]
+        .update(learned_at=DAY.format(1)),
+    "history value the build did not select": lambda s: s["dossiers"][0]["history"]["ceo"][0]
+        .update(value="Someone Else"),
+    "selected value the rule does not give": lambda s: s["dossiers"][0]["builds"][0]["fields"]
+        ["ceo"].update(value="Someone Else"),
 }
 
 
 class SnapshotTest(unittest.TestCase):
     def test_own_export_imports_unchanged(self):
         exported = export_document(researched())
+        self.assertEqual(export_document(import_document(copy.deepcopy(exported))), exported)
+
+    def test_a_build_timed_before_an_earlier_one_still_round_trips(self):
+        # Possible after importing into a service whose clock is behind the export's.
+        state = researched()
+        record_ready(state, state.dossiers["a.test"], DAY.format(2), 1, [
+            version("https://a.test/team", "2026-02-01", ceo="Lee Park")])
+        exported = export_document(state)
         self.assertEqual(export_document(import_document(copy.deepcopy(exported))), exported)
 
     def test_states_outside_the_model_are_rejected(self):
@@ -145,6 +170,42 @@ class StorageTest(unittest.TestCase):
             again, _ = self.reopened(directory)
             dossier = again.state.dossiers["new.test"]
             self.assertEqual((dossier.state, dossier.spent_units), ("failed", 0))
+
+    def test_charges_of_a_killed_build_are_kept_once(self):
+        with tempfile.TemporaryDirectory() as directory:
+            store, _ = self.reopened(directory)
+            store.replace(researched())
+            dossier = store.state.dossiers["a.test"]
+            dossier.building = True
+            for units in (25, 10):
+                dossier.running_units += units
+                store.save_spending(store.state, dossier, DAY.format(5))
+            for _ in range(2):  # a second restart must not count it again
+                again, _ = self.reopened(directory)
+                found = again.state.dossiers["a.test"]
+                self.assertEqual((found.state, found.researched_at, found.spent_units),
+                                 ("ready", DAY.format(3), 68))
+            before = snapshot_at(found, parse_timestamp(DAY.format(4)))[1]
+            after = snapshot_at(found, parse_timestamp(DAY.format(5)))[1]
+            self.assertEqual((before, after), (33, 68))
+            exported = export_document(again.state)
+            self.assertEqual(export_document(import_document(exported)), exported)
+
+    def test_finished_or_replaced_builds_leave_no_charge_behind(self):
+        with tempfile.TemporaryDirectory() as directory:
+            store, _ = self.reopened(directory)
+            store.replace(researched())
+            dossier = store.state.dossiers["a.test"]
+            dossier.running_units = 9
+            store.save_spending(store.state, dossier, DAY.format(5))
+            dossier.running_units = 0
+            record_failure(dossier, DAY.format(5), 9)
+            store.commit(store.state, dossiers=[dossier], ended=[dossier])
+            self.assertEqual(self.reopened(directory)[0].state.dossiers["a.test"].spent_units, 42)
+            dossier.running_units = 4
+            store.save_spending(store.state, dossier, DAY.format(6))
+            store.replace(researched())
+            self.assertEqual(self.reopened(directory)[0].state.dossiers["a.test"].spent_units, 33)
 
     def test_replace_removes_the_previous_state(self):
         with tempfile.TemporaryDirectory() as directory:

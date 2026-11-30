@@ -36,9 +36,12 @@ A ready build's record, history entries and feed entries are added together.
 
 State is written to SQLite in `$DATA_DIR` (WAL, full sync) in one transaction before the
 request that changed it is answered, or before a finished build is visible to anyone. A
-killed process restarts with all of that and nothing of a build that was still running:
-its dossier shows its last completed build, or `failed` if none, and that build's
-spending is not recorded. The rows are export records, checked on load like an import.
+killed process restarts with all of that and none of the results of a build that was
+still running: its dossier shows its last completed build, or `failed` if none. Each
+charge is also written as it is made, and at the next start the interrupted build is
+recorded as a failed one with its time and what it had been charged, so `spent_units`
+(also with `as_of`) keeps it. A call still unanswered at the kill has not been charged
+yet and is not counted. The rows are export records, checked on load like an import.
 
 ## Screens (`app/web/`)
 
@@ -60,6 +63,11 @@ The grid has two columns from 600 to 1023 px and one below. To check every scree
 columns in a browser, run `tests/layout_check.py` (see its header).
 
 The contested screen reads the list and then each researched dossier, eight at a time.
+
+Import trusts nothing derived: from each build's time and page versions it makes the
+fields, `learned_at`s, history and feed again with the code a build uses, and requires
+the stored ones to be exactly those. A candidate's `learned_at` is therefore the time of
+the first build, in build order, that gathered it.
 
 ## Upgrades
 

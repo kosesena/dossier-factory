@@ -88,6 +88,12 @@ def add_candidate(state, name, **changes):
         [*candidates, {**candidates[0], **changes}])
 
 
+def publish(state, published_at):
+    """Date the one page every field of the document cites."""
+    for name in VALUES:
+        recandidate(state, name, published_at=published_at)
+
+
 def record(state):
     return state["idempotency"][0]
 
@@ -113,6 +119,8 @@ INVALID = {
         add_candidate(s, "ceo", value="Sam Ortiz"),
         field(s, "ceo")["candidates"][1].update(selected=True)),
     "no kind from a browser vendor": lambda s: recandidate(s, "ceo", kind=None, provider="kernel"),
+    "one page published at two times": lambda s: recandidate(
+        s, "ceo", published_at="2026-01-01T00:00:00+00:00"),
     "one page twice for a value": lambda s: add_candidate(s, "ceo"),
     "one page twice, other sentence": lambda s: add_candidate(s, "ceo", excerpt="another"),
     "retrieved by another build": lambda s: recandidate(
@@ -168,7 +176,7 @@ class ImportTest(unittest.TestCase):
 
     def test_publication_date_in_utc_gives_true_from(self):
         exported = document()
-        recandidate(exported["state"], "ceo", published_at="2026-01-02T01:00:00+02:00")
+        publish(exported["state"], "2026-01-02T01:00:00+02:00")
         record = dossier(upgrade(exported)["state"])
         self.assertEqual(record["history"]["ceo"][0]["true_from"], "2026-01-01")
         self.assertEqual(record["builds"][0]["fields"]["ceo"]["candidates"][0]["learned_at"],

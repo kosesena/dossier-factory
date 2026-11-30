@@ -1,23 +1,21 @@
-"""The fields, candidates and page versions found in an export.
+"""The values, candidates and page versions found in an export.
 
-A field must hold candidates a build could have gathered and equal what the
-selection rule makes of them. This covers the current shape; `upgrade.py` reads
-the shapes of earlier stages with the same value rules.
+Only candidates a build could have gathered are accepted. Import makes the fields
+of this stage's builds again from their page versions (`snapshot.py`);
+`upgrade.py` reads the fields of earlier stages with these value rules.
 """
 
 import json
 
 from app.checks import an_array, an_object, count, filled, require, text, timestamp
 from app.clock import is_date, parse_timestamp
-from app.history import VERSION_CANDIDATE_KEYS, selection_for
+from app.history import VERSION_CANDIDATE_KEYS
 from app.state import EXECUTIVE_TITLES, EXECUTIVES, HEADCOUNT_RANGES
 
 EXCERPT_LIMIT = 500
 PROVIDERS = ("nimble", "tavily", "kernel", "browserbase")
 STAGE1_PROVIDERS = ("nimble", "tavily")
 _KINDS = ("own", "filing", "news", "aggregator", None)
-_CANDIDATE_KEYS = ("value", "url", "excerpt", "provider", "kind", "published_at", "true_from",
-                   "retrieved_at", "learned_at", "selected")
 
 
 def as_json(value: object) -> str:
@@ -76,38 +74,6 @@ def check_page(name: str, item: dict) -> None:
 
 def _titled(name: str, keys: tuple[str, ...]) -> tuple[str, ...]:
     return (*keys, "title") if name == EXECUTIVES else keys
-
-
-def _candidate(name: str, value: object, build_time: str) -> dict:
-    item = an_object(value, _titled(name, _CANDIDATE_KEYS))
-    check_page(name, item)
-    check_date(item["true_from"])
-    require(item["retrieved_at"] == build_time)
-    timestamp(item["learned_at"])
-    require(type(item["selected"]) is bool)
-    return item
-
-
-def check_unique(candidates: list[dict]) -> None:
-    """One candidate per title, value and page."""
-    keys = {(c.get("title"), c["value"], c["url"]) for c in candidates}
-    require(len(keys) == len(candidates))
-
-
-def field_of_build(name: str, value: object, build_time: str) -> dict:
-    """A field as the ready build at `build_time` left it."""
-    result = an_object(value, ("value", "status", "citations", "true_from", "learned_at",
-                               "candidates"))
-    candidates = [_candidate(name, item, build_time)
-                  for item in an_array(result["candidates"])]
-    check_unique(candidates)
-    learned_at = result["learned_at"]
-    require((learned_at is None) == (result["value"] is None))
-    if learned_at is not None:
-        timestamp(learned_at)
-    expected = {**selection_for(name)(candidates), "learned_at": learned_at}
-    require(as_json(result) == as_json(expected))
-    return result
 
 
 def version(value: object) -> dict:

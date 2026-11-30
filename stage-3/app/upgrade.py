@@ -10,7 +10,7 @@ publication time.
 from app.checks import an_array, an_object, count, filled, require, timestamp
 from app.history import history_entry, selection_for
 from app.imported_fields import (STAGE1_PROVIDERS, as_json, check_page, check_source,
-                                 check_unique, check_value)
+                                 check_value)
 from app.research.versions import utc_date
 from app.state import (EXECUTIVES, FIELD_NAMES, ID_LIMIT, Build, Dossier, empty_history,
                        unknown_fields)
@@ -37,7 +37,6 @@ def _stage2_candidates(name: str, value: object, researched_at: str | None) -> l
         check_page(name, item)
         require(item["retrieved_at"] == researched_at)
         require(type(item["selected"]) is bool)
-    check_unique(candidates)
     upgraded = [_upgraded(item) for item in candidates]
     # The stored field must be what the selection rule makes of its candidates.
     selected = selection_for(name)(upgraded)

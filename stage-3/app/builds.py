@@ -31,6 +31,8 @@ class BuildRunner:
 
         def on_spend(units: int) -> None:
             dossier.running_units += units
+            if not replaced():
+                self._store.save_spending(state, dossier, build_time)
 
         versions = None
         try:
@@ -58,4 +60,4 @@ class BuildRunner:
             except Exception:
                 log.exception("build result could not be recorded for %s", dossier.domain)
                 record_failure(dossier, build_time, spent)
-        self._store.commit(state, dossiers=[dossier], changes=changes)
+        self._store.commit(state, dossiers=[dossier], changes=changes, ended=[dossier])
