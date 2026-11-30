@@ -23,7 +23,13 @@ Dependency: `webrouter[search,extract,research]>=0.12.0`.
   search is retried after one, once.
 - **Time:** no call starts after 180 s. Search and extract are waited on for 60 s, a
   research result for 90 s. The research result may be collected after the 180 s cutoff.
-- **Cancellation:** checked before every attempt and every 0.2 s while one is in flight.
+- **The 10 s bound:** while every answer has arrived within 1.1 s, no request or retry starts
+  that could not finish by 9.5 s at the slowest pace seen (a research run counts as three
+  requests). When refusals use up that time, the build ends on schedule with the evidence it
+  has, which can leave a field `unknown`. One slower answer lifts the limit. It never applies
+  to the live providers (`NIMBLE_BASE_URL` unset, or host `sdk.nimbleway.com`).
+- **Cancellation:** checked before every attempt, and every 0.2 s while one is in flight or
+  waiting to be retried.
 
 ## Why this strategy
 
