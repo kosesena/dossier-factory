@@ -1,0 +1,78 @@
+[
+  {
+    "refusals": 0,
+    "elapsed_seconds": 0.07300108298659325,
+    "expected": {
+      "ceo": "Dana Ruiz",
+      "funding_total": 12000000
+    },
+    "actual": {
+      "ceo": null,
+      "funding_total": 12000000
+    },
+    "complete": false,
+    "within_10_seconds": true,
+    "spent": 32,
+    "budget_ok": true,
+    "outcome_ok": true,
+    "calls": [
+      {
+        "method": "search",
+        "key": "evidence-lab.test",
+        "attempt": 1,
+        "status": 200,
+        "seconds": 0.011841667001135647
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test legal name registered name company register",
+        "attempt": 1,
+        "status": 200,
+        "seconds": 0.012406666995957494
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test headquarters head office based in",
+        "attempt": 1,
+        "status": 200,
+        "seconds": 0.012406958034262061
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test chief executive CEO leadership team",
+        "attempt": 1,
+        "status": 200,
+        "seconds": 0.012406541965901852
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test founded established incorporated",
+        "attempt": 1,
+        "status": 200,
+        "seconds": 0.012406624970026314
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test employees staff headcount people",
+        "attempt": 1,
+        "status": 200,
+        "seconds": 0.01240629202220589
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test total funding raised investment",
+        "attempt": 1,
+        "status": 200,
+        "seconds": 0.012405957910232246
+      },
+      {
+        "method": "research",
+        "key": "Research the company at the domain evidence-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+        "attempt": 1,
+        "status": 200,
+        "seconds": 0.010436250013299286
+      }
+    ],
+    "simulation": true
+  }
+]

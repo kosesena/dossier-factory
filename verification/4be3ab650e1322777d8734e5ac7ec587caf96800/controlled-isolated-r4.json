@@ -1,0 +1,294 @@
+{
+  "sha": "4be3ab650e1322777d8734e5ac7ec587caf96800",
+  "checks": [
+    {
+      "clause": "§5",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0412
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0356
+    },
+    {
+      "clause": "§5",
+      "check": "POST /configure status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /configure timeout",
+      "ok": true,
+      "actual": 0.0048
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "§4/§8/D10",
+      "check": "extract-refused expected CEO",
+      "ok": true,
+      "actual": "Dana Ruiz",
+      "expected": "Dana Ruiz"
+    },
+    {
+      "clause": "§4/AppA",
+      "check": "extract-refused valid served supporting citation",
+      "ok": true,
+      "actual": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://evidence-lab.test/team",
+            "excerpt": "Evidence Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ]
+      }
+    },
+    {
+      "clause": "§8",
+      "check": "extract-refused each actual reply<=1s",
+      "ok": true,
+      "actual": 0.9588360009947792
+    },
+    {
+      "clause": "§8",
+      "check": "extract-refused terminal<=10s",
+      "ok": true,
+      "actual": 6.3368050860008225
+    },
+    {
+      "clause": "§9",
+      "check": "extract-refused spend reconciled<=80",
+      "ok": true,
+      "actual": 32
+    }
+  ],
+  "artifacts": {
+    "extract-refused": {
+      "config": {
+        "refusals": 0,
+        "delay": 0.95,
+        "extract_refuse": true,
+        "snippet": "Evidence Lab CEO: Dana Ruiz.",
+        "extract_text": "Evidence Lab CEO: Dana Ruiz."
+      },
+      "expected_ceo": "Dana Ruiz",
+      "elapsed_seconds": 6.3368050860008225,
+      "dossier": {
+        "dossier_id": "d_9db4597993edddee5bed0729",
+        "domain": "evidence-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 32,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": []
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": []
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://evidence-lab.test/team",
+                "excerpt": "Evidence Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": []
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": []
+          },
+          "funding_total": {
+            "value": 12000000,
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://evidence-lab.test/funding",
+                "excerpt": "Evidence Lab raised $12M.",
+                "provider": "nimble"
+              }
+            ]
+          }
+        }
+      },
+      "calls": [
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.9550912510603666,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test legal name registered name company register",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.9565070840762928,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test chief executive CEO leadership team",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.9574587090173736,
+          "cost": 1,
+          "served": [
+            {
+              "url": "https://evidence-lab.test/team",
+              "text": "Evidence Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test employees staff headcount people",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.9576822920935228,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test headquarters head office based in",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.958414001041092,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test founded established incorporated",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.9587953750742599,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test total funding raised investment",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.9588360009947792,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/extract",
+          "query": null,
+          "attempt": 1,
+          "status": 429,
+          "seconds": 0.9526767919305712,
+          "cost": 0,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "query": "Research the company at the domain evidence-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.9575049181003124,
+          "cost": 25,
+          "served": [
+            {
+              "url": "https://evidence-lab.test/funding",
+              "text": "Evidence Lab raised $12M."
+            }
+          ]
+        },
+        {
+          "path": "/nimble/v2/extract",
+          "query": null,
+          "attempt": 2,
+          "status": 429,
+          "seconds": 0.9503914180677384,
+          "cost": 0,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/agents/agent-test/runs/run1",
+          "status": 200,
+          "seconds": 0.9560955420602113,
+          "cost": 0
+        },
+        {
+          "path": "/nimble/v2/extract",
+          "query": null,
+          "attempt": 3,
+          "status": 429,
+          "seconds": 0.9563864590600133,
+          "cost": 0,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/agents/agent-test/runs/run1/result",
+          "status": 200,
+          "seconds": 0.9517750419909135,
+          "cost": 0
+        },
+        {
+          "path": "/nimble/v2/extract",
+          "query": null,
+          "attempt": 4,
+          "status": 429,
+          "seconds": 0.9507916669826955,
+          "cost": 0,
+          "served": []
+        }
+      ]
+    }
+  }
+}
