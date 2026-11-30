@@ -61,6 +61,12 @@ def record_failure(dossier: Dossier, time: str, spent_units: int) -> None:
     dossier.outcome = "failed"
 
 
+def record_interrupted(dossier: Dossier, time: str, spent_units: int) -> None:
+    """Account for a build the process did not survive. Its spending counts from its
+    time on, but it never finished, so the dossier's state is left as it was."""
+    dossier.builds.append(Build(time, "failed", spent_units))
+
+
 def record_ready(state: State, dossier: Dossier, time: str, spent_units: int,
                  gathered: list) -> list[dict]:
     """Add a completed build and return the feed entries it adds."""

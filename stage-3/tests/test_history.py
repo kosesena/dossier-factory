@@ -146,6 +146,42 @@ class StorageTest(unittest.TestCase):
             dossier = again.state.dossiers["new.test"]
             self.assertEqual((dossier.state, dossier.spent_units), ("failed", 0))
 
+    def test_charges_of_a_killed_build_are_kept_once(self):
+        with tempfile.TemporaryDirectory() as directory:
+            store, _ = self.reopened(directory)
+            store.replace(researched())
+            dossier = store.state.dossiers["a.test"]
+            dossier.building = True
+            for units in (25, 10):
+                dossier.running_units += units
+                store.save_spending(store.state, dossier, DAY.format(5))
+            for _ in range(2):  # a second restart must not count it again
+                again, _ = self.reopened(directory)
+                found = again.state.dossiers["a.test"]
+                self.assertEqual((found.state, found.researched_at, found.spent_units),
+                                 ("ready", DAY.format(3), 68))
+            before = snapshot_at(found, parse_timestamp(DAY.format(4)))[1]
+            after = snapshot_at(found, parse_timestamp(DAY.format(5)))[1]
+            self.assertEqual((before, after), (33, 68))
+            exported = export_document(again.state)
+            self.assertEqual(export_document(import_document(exported)), exported)
+
+    def test_finished_or_replaced_builds_leave_no_charge_behind(self):
+        with tempfile.TemporaryDirectory() as directory:
+            store, _ = self.reopened(directory)
+            store.replace(researched())
+            dossier = store.state.dossiers["a.test"]
+            dossier.running_units = 9
+            store.save_spending(store.state, dossier, DAY.format(5))
+            dossier.running_units = 0
+            record_failure(dossier, DAY.format(5), 9)
+            store.commit(store.state, dossiers=[dossier], ended=[dossier])
+            self.assertEqual(self.reopened(directory)[0].state.dossiers["a.test"].spent_units, 42)
+            dossier.running_units = 4
+            store.save_spending(store.state, dossier, DAY.format(6))
+            store.replace(researched())
+            self.assertEqual(self.reopened(directory)[0].state.dossiers["a.test"].spent_units, 33)
+
     def test_replace_removes_the_previous_state(self):
         with tempfile.TemporaryDirectory() as directory:
             store, _ = self.reopened(directory)
