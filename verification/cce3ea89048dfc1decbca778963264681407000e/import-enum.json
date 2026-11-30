@@ -1,0 +1,1108 @@
+{
+  "candidate_sha": "cce3ea89048dfc1decbca778963264681407000e",
+  "invalid_model_cases": 69,
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.107
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0119
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0454
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/epoch status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/epoch timeout",
+      "ok": true,
+      "actual": 0.0035
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.006
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0081
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/epoch status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/epoch timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0035
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers/timeline-lab.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers/timeline-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0029
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0038
+    },
+    {
+      "clause": "\u00a710",
+      "check": "valid real export unchanged roundtrip",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "unknown candidate field rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "unknown candidate field atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "unknown executive title rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "unknown executive title atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "title on ordinary candidate rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "title on ordinary candidate atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "unknown history field rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "unknown history field atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "unknown history type rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "unknown history type atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "unknown feed field rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "unknown feed field atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "unknown feed type rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "unknown feed type atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "unknown build outcome rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "unknown build outcome atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "unknown provider rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "unknown provider atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "unknown kind rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "unknown kind atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate field wrong shape null rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate field wrong shape null atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate field wrong shape false rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate field wrong shape false atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate field wrong shape 17 rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate field wrong shape 17 atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate field wrong shape [] rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate field wrong shape [] atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate field wrong shape {} rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate field wrong shape {} atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate field wrong shape \"\" rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate field wrong shape \"\" atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate field missing rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate field missing atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate title wrong shape null rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate title wrong shape null atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate title wrong shape false rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate title wrong shape false atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate title wrong shape 17 rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate title wrong shape 17 atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate title wrong shape [] rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate title wrong shape [] atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate title wrong shape {} rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate title wrong shape {} atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate title wrong shape \"\" rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate title wrong shape \"\" atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "candidate title missing rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate title missing atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "provider wrong shape null rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "provider wrong shape null atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "provider wrong shape false rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "provider wrong shape false atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "provider wrong shape 17 rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "provider wrong shape 17 atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "provider wrong shape [] rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "provider wrong shape [] atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "provider wrong shape {} rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "provider wrong shape {} atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "provider wrong shape \"\" rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "provider wrong shape \"\" atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "provider missing rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "provider missing atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "kind wrong shape false rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "kind wrong shape false atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "kind wrong shape 17 rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "kind wrong shape 17 atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "kind wrong shape [] rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "kind wrong shape [] atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "kind wrong shape {} rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "kind wrong shape {} atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "kind wrong shape \"\" rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "kind wrong shape \"\" atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "kind missing rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "kind missing atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "history type wrong shape null rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "history type wrong shape null atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "history type wrong shape false rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "history type wrong shape false atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "history type wrong shape 17 rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "history type wrong shape 17 atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "history type wrong shape [] rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "history type wrong shape [] atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "history type wrong shape {} rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "history type wrong shape {} atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "history type wrong shape \"\" rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "history type wrong shape \"\" atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "history type missing rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "history type missing atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed field wrong shape null rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed field wrong shape null atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed field wrong shape false rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed field wrong shape false atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed field wrong shape 17 rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed field wrong shape 17 atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed field wrong shape [] rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed field wrong shape [] atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed field wrong shape {} rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed field wrong shape {} atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed field wrong shape \"\" rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed field wrong shape \"\" atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed field missing rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed field missing atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed type wrong shape null rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed type wrong shape null atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed type wrong shape false rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed type wrong shape false atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed type wrong shape 17 rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed type wrong shape 17 atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed type wrong shape [] rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed type wrong shape [] atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed type wrong shape {} rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed type wrong shape {} atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed type wrong shape \"\" rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed type wrong shape \"\" atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "feed type missing rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed type missing atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "build outcome wrong shape null rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "build outcome wrong shape null atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "build outcome wrong shape false rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "build outcome wrong shape false atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "build outcome wrong shape 17 rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "build outcome wrong shape 17 atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "build outcome wrong shape [] rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "build outcome wrong shape [] atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "build outcome wrong shape {} rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "build outcome wrong shape {} atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "build outcome wrong shape \"\" rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "build outcome wrong shape \"\" atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "build outcome missing rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "build outcome missing atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "missing state rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "missing state atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "unknown state part rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "unknown state part atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "wrong track rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "wrong track atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75/10",
+      "check": "wrong schema rejects422",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "wrong schema atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "malformed envelope {",
+      "ok": true,
+      "actual": {
+        "status": 400
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "malformed envelope atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "malformed envelope []",
+      "ok": true,
+      "actual": {
+        "status": 400
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "malformed envelope atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "malformed envelope null",
+      "ok": true,
+      "actual": {
+        "status": 400
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "malformed envelope atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0041
+    },
+    {
+      "clause": "\u00a710",
+      "check": "valid control still accepted after all malformed inputs",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK valid real export unchanged roundtrip
+OK unknown candidate field rejects422
+OK unknown candidate field atomic
+OK unknown executive title rejects422
+OK unknown executive title atomic
+OK title on ordinary candidate rejects422
+OK title on ordinary candidate atomic
+OK unknown history field rejects422
+OK unknown history field atomic
+OK unknown history type rejects422
+OK unknown history type atomic
+OK unknown feed field rejects422
+OK unknown feed field atomic
+OK unknown feed type rejects422
+OK unknown feed type atomic
+OK unknown build outcome rejects422
+OK unknown build outcome atomic
+OK unknown provider rejects422
+OK unknown provider atomic
+OK unknown kind rejects422
+OK unknown kind atomic
+OK candidate field wrong shape null rejects422
+OK candidate field wrong shape null atomic
+OK candidate field wrong shape false rejects422
+OK candidate field wrong shape false atomic
+OK candidate field wrong shape 17 rejects422
+OK candidate field wrong shape 17 atomic
+OK candidate field wrong shape [] rejects422
+OK candidate field wrong shape [] atomic
+OK candidate field wrong shape {} rejects422
+OK candidate field wrong shape {} atomic
+OK candidate field wrong shape "" rejects422
+OK candidate field wrong shape "" atomic
+OK candidate field missing rejects422
+OK candidate field missing atomic
+OK candidate title wrong shape null rejects422
+OK candidate title wrong shape null atomic
+OK candidate title wrong shape false rejects422
+OK candidate title wrong shape false atomic
+OK candidate title wrong shape 17 rejects422
+OK candidate title wrong shape 17 atomic
+OK candidate title wrong shape [] rejects422
+OK candidate title wrong shape [] atomic
+OK candidate title wrong shape {} rejects422
+OK candidate title wrong shape {} atomic
+OK candidate title wrong shape "" rejects422
+OK candidate title wrong shape "" atomic
+OK candidate title missing rejects422
+OK candidate title missing atomic
+OK provider wrong shape null rejects422
+OK provider wrong shape null atomic
+OK provider wrong shape false rejects422
+OK provider wrong shape false atomic
+OK provider wrong shape 17 rejects422
+OK provider wrong shape 17 atomic
+OK provider wrong shape [] rejects422
+OK provider wrong shape [] atomic
+OK provider wrong shape {} rejects422
+OK provider wrong shape {} atomic
+OK provider wrong shape "" rejects422
+OK provider wrong shape "" atomic
+OK provider missing rejects422
+OK provider missing atomic
+OK kind wrong shape false rejects422
+OK kind wrong shape false atomic
+OK kind wrong shape 17 rejects422
+OK kind wrong shape 17 atomic
+OK kind wrong shape [] rejects422
+OK kind wrong shape [] atomic
+OK kind wrong shape {} rejects422
+OK kind wrong shape {} atomic
+OK kind wrong shape "" rejects422
+OK kind wrong shape "" atomic
+OK kind missing rejects422
+OK kind missing atomic
+OK history type wrong shape null rejects422
+OK history type wrong shape null atomic
+OK history type wrong shape false rejects422
+OK history type wrong shape false atomic
+OK history type wrong shape 17 rejects422
+OK history type wrong shape 17 atomic
+OK history type wrong shape [] rejects422
+OK history type wrong shape [] atomic
+OK history type wrong shape {} rejects422
+OK history type wrong shape {} atomic
+OK history type wrong shape "" rejects422
+OK history type wrong shape "" atomic
+OK history type missing rejects422
+OK history type missing atomic
+OK feed field wrong shape null rejects422
+OK feed field wrong shape null atomic
+OK feed field wrong shape false rejects422
+OK feed field wrong shape false atomic
+OK feed field wrong shape 17 rejects422
+OK feed field wrong shape 17 atomic
+OK feed field wrong shape [] rejects422
+OK feed field wrong shape [] atomic
+OK feed field wrong shape {} rejects422
+OK feed field wrong shape {} atomic
+OK feed field wrong shape "" rejects422
+OK feed field wrong shape "" atomic
+OK feed field missing rejects422
+OK feed field missing atomic
+OK feed type wrong shape null rejects422
+OK feed type wrong shape null atomic
+OK feed type wrong shape false rejects422
+OK feed type wrong shape false atomic
+OK feed type wrong shape 17 rejects422
+OK feed type wrong shape 17 atomic
+OK feed type wrong shape [] rejects422
+OK feed type wrong shape [] atomic
+OK feed type wrong shape {} rejects422
+OK feed type wrong shape {} atomic
+OK feed type wrong shape "" rejects422
+OK feed type wrong shape "" atomic
+OK feed type missing rejects422
+OK feed type missing atomic
+OK build outcome wrong shape null rejects422
+OK build outcome wrong shape null atomic
+OK build outcome wrong shape false rejects422
+OK build outcome wrong shape false atomic
+OK build outcome wrong shape 17 rejects422
+OK build outcome wrong shape 17 atomic
+OK build outcome wrong shape [] rejects422
+OK build outcome wrong shape [] atomic
+OK build outcome wrong shape {} rejects422
+OK build outcome wrong shape {} atomic
+OK build outcome wrong shape "" rejects422
+OK build outcome wrong shape "" atomic
+OK build outcome missing rejects422
+OK build outcome missing atomic
+OK missing state rejects422
+OK missing state atomic
+OK unknown state part rejects422
+OK unknown state part atomic
+OK wrong track rejects422
+OK wrong track atomic
+OK wrong schema rejects422
+OK wrong schema atomic
+OK malformed envelope {
+OK malformed envelope atomic
+OK malformed envelope []
+OK malformed envelope atomic
+OK malformed envelope null
+OK malformed envelope atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK valid control still accepted after all malformed inputs
+{"cases": 69, "checks": 170, "failed": []}

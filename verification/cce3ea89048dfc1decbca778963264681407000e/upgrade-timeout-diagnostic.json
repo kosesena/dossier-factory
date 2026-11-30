@@ -1,0 +1,891 @@
+{
+  "dossier": {
+    "dossier_id": "d_580665d3df09ee393565ce48",
+    "domain": "tidemark-energy.test",
+    "state": "ready",
+    "researched_at": "2026-03-02T09:00:00+00:00",
+    "spent_units": 93,
+    "fields": {
+      "legal_name": {
+        "value": "Tidemark Energy GmbH",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://tidemark-energy.test/about",
+            "excerpt": "Tidemark Energy trades under the registered name Tidemark Energy GmbH in all of its markets.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Tidemark Energy GmbH",
+            "url": "https://tidemark-energy.test/about",
+            "excerpt": "Tidemark Energy trades under the registered name Tidemark Energy GmbH in all of its markets.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "true_from": null,
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": null,
+        "learned_at": "2026-03-01T09:00:00+00:00"
+      },
+      "hq_city": {
+        "value": "Freiburg",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://tidemark-energy.test/about",
+            "excerpt": "Tidemark Energy is headquartered in Freiburg.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Freiburg",
+            "url": "https://tidemark-energy.test/about",
+            "excerpt": "Tidemark Energy is headquartered in Freiburg.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "true_from": null,
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": null,
+        "learned_at": "2026-03-01T09:00:00+00:00"
+      },
+      "ceo": {
+        "value": "Priya Haddad",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://tidemark-energy.test/leadership",
+            "excerpt": "Priya Haddad is the chief executive of Tidemark Energy.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy",
+            "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://metroherald.test/2025/06/inside-the-rise-of-tidemark-energy",
+            "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy",
+            "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Priya Haddad",
+            "url": "https://tidemark-energy.test/leadership",
+            "excerpt": "Priya Haddad is the chief executive of Tidemark Energy.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "true_from": null,
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Priya Haddad",
+            "url": "https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy",
+            "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2025-06-22T20:00:00+00:00",
+            "true_from": "2025-06-22",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Priya Haddad",
+            "url": "https://metroherald.test/2025/06/inside-the-rise-of-tidemark-energy",
+            "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2025-06-22T01:00:00+00:00",
+            "true_from": "2025-06-22",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Priya Haddad",
+            "url": "https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy",
+            "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2025-06-21T20:00:00+00:00",
+            "true_from": "2025-06-21",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": false
+          }
+        ],
+        "true_from": null,
+        "learned_at": "2026-03-01T09:00:00+00:00"
+      },
+      "founded_year": {
+        "value": 2017,
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://startupindex.test/companies/tidemark-energy",
+            "excerpt": "Year established for Tidemark Energy is 2017.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": 2017,
+            "url": "https://startupindex.test/companies/tidemark-energy",
+            "excerpt": "Year established for Tidemark Energy is 2017.",
+            "provider": "nimble",
+            "kind": "aggregator",
+            "published_at": "2025-08-02T08:45:00+00:00",
+            "true_from": "2025-08-02",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-08-02",
+        "learned_at": "2026-03-02T09:00:00+00:00"
+      },
+      "headcount_range": {
+        "value": "501-1000",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://tidemark-energy.test/news/tidemark-energy-widens-its-reach",
+            "excerpt": "Tidemark Energy has a team of roughly 630 employees.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "501-1000",
+            "url": "https://tidemark-energy.test/news/tidemark-energy-widens-its-reach",
+            "excerpt": "Tidemark Energy has a team of roughly 630 employees.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "true_from": "2025-03-14",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "201-500",
+            "url": "https://companyfile.test/companies/tidemark-energy",
+            "excerpt": "Estimated staff at Tidemark Energy: 276 employees.",
+            "provider": "nimble",
+            "kind": "aggregator",
+            "published_at": "2024-04-03T06:00:00+00:00",
+            "true_from": "2024-04-03",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": false
+          }
+        ],
+        "true_from": "2025-03-14",
+        "learned_at": "2026-03-01T09:00:00+00:00"
+      },
+      "funding_total": {
+        "value": 11500000,
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://techcurrent.test/2025/12/tidemark-energy-eyes-new-markets",
+            "excerpt": "Total funding for Tidemark Energy now stands at $11.5M.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": 11500000,
+            "url": "https://techcurrent.test/2025/12/tidemark-energy-eyes-new-markets",
+            "excerpt": "Total funding for Tidemark Energy now stands at $11.5M.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2025-12-04T12:45:00+00:00",
+            "true_from": "2025-12-04",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-12-04",
+        "learned_at": "2026-03-01T09:00:00+00:00"
+      },
+      "executives": {
+        "value": [
+          {
+            "title": "cfo",
+            "name": "Anika Aldridge"
+          },
+          {
+            "title": "coo",
+            "name": "Mirela Beaumont"
+          },
+          {
+            "title": "cto",
+            "name": "Rowan Kerrigan"
+          }
+        ],
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://tidemark-energy.test/operations",
+            "excerpt": "Anika Aldridge serves as tidemark-energy.test chief financial officer.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://tidemark-energy.test/about/leadership",
+            "excerpt": "Operations at tidemark-energy.test are run by COO Mirela Beaumont.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://tidemark-energy.test/about/leadership",
+            "excerpt": "tidemark-energy.test CTO Rowan Kerrigan leads product engineering.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Anika Aldridge",
+            "url": "https://tidemark-energy.test/operations",
+            "excerpt": "Anika Aldridge serves as tidemark-energy.test chief financial officer.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "true_from": "2022-02-04",
+            "title": "cfo",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Mirela Beaumont",
+            "url": "https://tidemark-energy.test/about/leadership",
+            "excerpt": "Operations at tidemark-energy.test are run by COO Mirela Beaumont.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "true_from": "2023-02-23",
+            "title": "coo",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Rowan Kerrigan",
+            "url": "https://tidemark-energy.test/about/leadership",
+            "excerpt": "tidemark-energy.test CTO Rowan Kerrigan leads product engineering.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "true_from": "2023-02-23",
+            "title": "cto",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Mirela Drummond",
+            "url": "https://startupindex.test/companies/tidemark-energy/people",
+            "excerpt": "tidemark-energy.test CTO: Mirela Drummond.",
+            "provider": "nimble",
+            "kind": "aggregator",
+            "published_at": "2025-06-07T20:00:00+00:00",
+            "true_from": "2025-06-07",
+            "title": "cto",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": false
+          }
+        ],
+        "true_from": "2023-02-23",
+        "learned_at": "2026-03-02T09:00:00+00:00"
+      }
+    }
+  },
+  "last_wire": [
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://companies-register.test/entity/35771382/officers",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560413.945891823,
+      "answered": 560413.966375031,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://companies-register.test/entity/35771382/officers",
+          "text": "Kind: filing\nPublished: 2025-06-14T17:00:00Z\nRegistrant: companies-register.test\nFacts: {\"legal_name\": \"Quillmate Ltd\"}\n\nCurrent particulars held on file for Quillmate.\nQuillmate Ltd is the registered name entered under number 35771382.\nThe next confirmation statement for Quillmate is due within twelve months."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://startupindex.test/companies/quillmate",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560413.950857614,
+      "answered": 560413.966788531,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://startupindex.test/companies/quillmate",
+          "text": "Kind: aggregator\nPublished: 2026-01-18T16:45:00Z\nRegistrant: startupindex.test\nFacts: {\"founded_year\": \"2013\"}\n\nSummary listing for Quillmate (legal software).\nQuillmate was established in 2013.\nThis Quillmate profile was last reviewed by our research desk."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test headquarters head office based in",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560414.090338365,
+      "answered": 560414.096087323,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test said CEO",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560414.091340948,
+      "answered": 560414.09747774,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test total funding raised investment",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560414.091606365,
+      "answered": 560414.099389698,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test headquartered in",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560414.091928406,
+      "answered": 560414.100542281,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/agents/runs",
+      "method": "POST",
+      "body": {
+        "input": "Research the company at the domain tidemark-energy.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+        "agent_name": "web-router-research",
+        "output_schema": {
+          "type": "object",
+          "properties": {
+            "legal_name": {
+              "type": "string"
+            },
+            "hq_city": {
+              "type": "string"
+            },
+            "ceo": {
+              "type": "string"
+            },
+            "founded_year": {
+              "type": "integer"
+            },
+            "headcount_range": {
+              "type": "string"
+            },
+            "funding_total": {
+              "type": "integer"
+            }
+          }
+        },
+        "use_case": "research"
+      },
+      "started": 560414.091802615,
+      "answered": 560414.100951823,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test employees staff headcount people",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560414.092597948,
+      "answered": 560414.101833406,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test chief executive CEO leadership team",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560414.093367031,
+      "answered": 560414.104533615,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test people work at",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560414.092127531,
+      "answered": 560414.104602115,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test founded established incorporated",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560414.094016323,
+      "answered": 560414.10599874,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/agents/agent-web-router-research/runs/run-20",
+      "method": "GET",
+      "body": null,
+      "started": 560414.103612656,
+      "answered": 560414.106787865,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/agents/agent-web-router-research/runs/run-20/result",
+      "method": "GET",
+      "body": null,
+      "started": 560414.108471281,
+      "answered": 560414.110962115,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560474.143107643,
+      "answered": 560474.177948643,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://tidemark-energy.test/operations",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.297436434,
+      "answered": 560474.312300726,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://tidemark-energy.test/operations",
+          "text": "Kind: own\nEffective: 2022-02-04\nRegistrant: tidemark-energy.test\n\nAnika Aldridge serves as tidemark-energy.test chief financial officer."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://tidemark-energy.test/about/leadership",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.297841643,
+      "answered": 560474.313264184,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://tidemark-energy.test/about/leadership",
+          "text": "Kind: own\nEffective: 2023-02-23\nRegistrant: tidemark-energy.test\n\nThis is who leads tidemark-energy.test today.\nOperations at tidemark-energy.test are run by COO Mirela Beaumont. tidemark-energy.test CTO Rowan Kerrigan leads product engineering. Marlowe Equity is an investor in tidemark-energy.test."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://tidemark-energy.test/news/tidemark-energy-bets-on-home-battery-systems",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.295284184,
+      "answered": 560474.313838809,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://tidemark-energy.test/news/tidemark-energy-bets-on-home-battery-systems",
+          "text": "Kind: own\nEffective: 2026-04-08\nRegistrant: tidemark-energy.test\n\nNorthwind Ventures participated in a round for tidemark-energy.test."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://tidemark-energy.test/leadership",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.296081601,
+      "answered": 560474.314262518,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://tidemark-energy.test/leadership",
+          "text": "Kind: own\nRegistrant: tidemark-energy.test\n\nThe leadership of Tidemark Energy brings decades of energy storage experience.\nPriya Haddad is the chief executive of Tidemark Energy.\nTidemark Energy keeps a small management layer and flat teams."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.298670518,
+      "answered": 560474.314893268,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy",
+          "text": "Kind: news\nPublished: 2025-06-22T20:00:00Z\nRegistrant: harbourdaily.test\nFirst-Published-By: pressline.test\n\nTidemark Energy, which sells home battery systems, has had a busy year.\n\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.\nTidemark Energy said demand for home battery systems keeps rising. This report on Tidemark Energy first appeared on Pressline."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://tidemark-energy.test/news/tidemark-energy-widens-its-reach",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.299772018,
+      "answered": 560474.316072684,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://tidemark-energy.test/news/tidemark-energy-widens-its-reach",
+          "text": "Kind: own\nEffective: 2025-03-14\nRegistrant: tidemark-energy.test\nFacts: {\"headcount_range\": \"630\"}\n\nTidemark Energy has a team of roughly 630 employees."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://metroherald.test/2025/06/inside-the-rise-of-tidemark-energy",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.298355726,
+      "answered": 560474.316872434,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://metroherald.test/2025/06/inside-the-rise-of-tidemark-energy",
+          "text": "Kind: news\nPublished: 2025-06-22T01:00:00Z\nRegistrant: metroherald.test\nFirst-Published-By: pressline.test\n\nTidemark Energy, which sells home battery systems, has had a busy year.\n\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.\nTidemark Energy said demand for home battery systems keeps rising. Pressline distributed this story about Tidemark Energy."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://the-weekly-roundup.test/2025/08/a-closer-look-at-tidemark-energy",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.301927351,
+      "answered": 560474.317119434,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://the-weekly-roundup.test/2025/08/a-closer-look-at-tidemark-energy",
+          "text": "Kind: news\nPublished: 2025-08-28T11:45:00Z\nRegistrant: the-weekly-roundup.test\n\nVisitors to tidemark-energy.test can request a callback from the Tidemark Energy sales desk. Partners resell the home battery systems in neighbouring markets. Prices for the home battery systems are available on request."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://tidemark-energy.test/about",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.300831518,
+      "answered": 560474.318240893,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://tidemark-energy.test/about",
+          "text": "Kind: own\nRegistrant: tidemark-energy.test\n\nTidemark Energy makes home battery systems for rooftop solar installers.\nTidemark Energy trades under the registered name Tidemark Energy GmbH in all of its markets. Tidemark Energy is headquartered in Freiburg.\nThe Tidemark Energy support desk answers within one business day."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://startupindex.test/companies/tidemark-energy",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.300167684,
+      "answered": 560474.318390393,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://startupindex.test/companies/tidemark-energy",
+          "text": "Kind: aggregator\nPublished: 2025-08-02T08:45:00Z\nEffective: 2025-08-02\nRegistrant: startupindex.test\nFacts: {\"founded_year\": \"2017\"}\n\nKey data about Tidemark Energy at a glance.\nYear established for Tidemark Energy is 2017. The Tidemark Energy listing was revised in March after the company supplied new figures.\nThis Tidemark Energy profile was last reviewed by our research desk."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://companyfile.test/companies/tidemark-energy",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.300453434,
+      "answered": 560474.318846476,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://companyfile.test/companies/tidemark-energy",
+          "text": "Kind: aggregator\nPublished: 2024-04-03T06:00:00Z\nRegistrant: companyfile.test\nFacts: {\"headcount_range\": \"276\"}\n\nEstimated staff at Tidemark Energy: 276 employees."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.303399934,
+      "answered": 560474.319558059,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy",
+          "text": "Kind: news\nPublished: 2025-06-21T20:00:00Z\nRegistrant: pressline.test\n\nTidemark Energy, which sells home battery systems, has had a busy year.\n\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.\nTidemark Energy said demand for home battery systems keeps rising."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://startupindex.test/companies/tidemark-energy/people",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.306953268,
+      "answered": 560474.319986518,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://startupindex.test/companies/tidemark-energy/people",
+          "text": "Kind: aggregator\nPublished: 2025-06-07T20:00:00Z\nRegistrant: startupindex.test\n\ntidemark-energy.test CTO: Mirela Drummond."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://techcurrent.test/2025/12/tidemark-energy-eyes-new-markets",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 560474.309375018,
+      "answered": 560474.320560268,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://techcurrent.test/2025/12/tidemark-energy-eyes-new-markets",
+          "text": "Kind: news\nPublished: 2025-12-04T12:45:00Z\nRegistrant: techcurrent.test\nFacts: {\"funding_total\": \"$11.5M\"}\n\nTidemark Energy is one of the faster-growing names in energy storage.\nTotal funding for Tidemark Energy now stands at $11.5M.\nTidemark Energy plans to open two new markets before the end of the year."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560414.090087073,
+      "answered": 560479.158162269,
+      "status": 502,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "tidemark-energy.test legal name registered name company register",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 560414.091121573,
+      "answered": 560479.160776686,
+      "status": 502,
+      "retry_after": null
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "candidate_sha": "cce3ea89048dfc1decbca778963264681407000e",
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0635
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0024
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0435
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/epoch status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/epoch timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/epoch status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/epoch timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0027
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers/timeline-lab.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers/timeline-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0031
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0027
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0069
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "feed from rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed from atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "feed to rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed to atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "feed type rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed type atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "feed true_from rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed true_from atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "feed learned_at rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed learned_at atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "missing feed rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "missing feed atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "duplicate feed rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "duplicate feed atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "duplicate seq rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "duplicate seq atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "field value selection rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "field value selection atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "candidate first learned rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate first learned atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "candidate retrieval time rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate retrieval time atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "history learned time rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "history learned time atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "history selected value rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "history selected value atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "missing history rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "missing history atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "duplicate page rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "duplicate page atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "duplicate page candidate rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "duplicate page candidate atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "mixed page true_from rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "mixed page true_from atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3-F2",
+      "check": "page true_from rejects",
+      "ok": true,
+      "actual": {
+        "status": 422
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "page true_from atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0054
+    },
+    {
+      "clause": "D3-8",
+      "check": "first build order lineage valid despite reversed timestamps",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "D3-8",
+      "check": "candidate first learned later than current build time retained",
+      "ok": true
+    }
+  ],
+  "artifacts": {
+    "reversed_build_times": {
+      "times": [
+        "2026-04-01T00:00:00Z",
+        "2026-03-01T00:00:00Z"
+      ],
+      "field_learned": "2026-04-01T00:00:00Z",
+      "candidate_learned": "2026-04-01T00:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,1017 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK GET /dossiers/ashgrove-solar.test status 200
+OK GET /dossiers/ashgrove-solar.test timeout
+OK S1 import ashgrove-solar.test fields
+OK S1 preserve ashgrove-solar.test dossier_id
+OK S1 preserve ashgrove-solar.test researched_at
+OK S1 preserve ashgrove-solar.test spent_units
+OK GET /dossiers/ashgrove-solar.test/history status 200
+OK GET /dossiers/ashgrove-solar.test/history timeout
+OK S1 initial history ashgrove-solar.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/brightwater-labs.test status 200
+OK GET /dossiers/brightwater-labs.test timeout
+OK S1 import brightwater-labs.test fields
+OK S1 preserve brightwater-labs.test dossier_id
+OK S1 preserve brightwater-labs.test researched_at
+OK S1 preserve brightwater-labs.test spent_units
+OK GET /dossiers/brightwater-labs.test/history status 200
+OK GET /dossiers/brightwater-labs.test/history timeout
+OK S1 initial history brightwater-labs.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/corvid-security.test status 200
+OK GET /dossiers/corvid-security.test timeout
+OK S1 import corvid-security.test fields
+OK S1 preserve corvid-security.test dossier_id
+OK S1 preserve corvid-security.test researched_at
+OK S1 preserve corvid-security.test spent_units
+OK GET /dossiers/corvid-security.test/history status 200
+OK GET /dossiers/corvid-security.test/history timeout
+OK S1 initial history corvid-security.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry corvid-security.test
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields corvid-security.test
+OK GET /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/ferncliff-foods.test status 200
+OK GET /dossiers/ferncliff-foods.test timeout
+OK S1 import ferncliff-foods.test fields
+OK S1 preserve ferncliff-foods.test dossier_id
+OK S1 preserve ferncliff-foods.test researched_at
+OK S1 preserve ferncliff-foods.test spent_units
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S1 initial history ferncliff-foods.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/halvorsen-robotics.test status 200
+OK GET /dossiers/halvorsen-robotics.test timeout
+OK S1 import halvorsen-robotics.test fields
+OK S1 preserve halvorsen-robotics.test dossier_id
+OK S1 preserve halvorsen-robotics.test researched_at
+OK S1 preserve halvorsen-robotics.test spent_units
+OK GET /dossiers/halvorsen-robotics.test/history status 200
+OK GET /dossiers/halvorsen-robotics.test/history timeout
+OK S1 initial history halvorsen-robotics.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/larkspur-health.test status 200
+OK GET /dossiers/larkspur-health.test timeout
+OK S1 import larkspur-health.test fields
+OK S1 preserve larkspur-health.test dossier_id
+OK S1 preserve larkspur-health.test researched_at
+OK S1 preserve larkspur-health.test spent_units
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S1 initial history larkspur-health.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/mosaic-freight.test status 200
+OK GET /dossiers/mosaic-freight.test timeout
+OK S1 import mosaic-freight.test fields
+OK S1 preserve mosaic-freight.test dossier_id
+OK S1 preserve mosaic-freight.test researched_at
+OK S1 preserve mosaic-freight.test spent_units
+OK GET /dossiers/mosaic-freight.test/history status 200
+OK GET /dossiers/mosaic-freight.test/history timeout
+OK S1 initial history mosaic-freight.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/ostrava-mobility.test status 200
+OK GET /dossiers/ostrava-mobility.test timeout
+OK S1 import ostrava-mobility.test fields
+OK S1 preserve ostrava-mobility.test dossier_id
+OK S1 preserve ostrava-mobility.test researched_at
+OK S1 preserve ostrava-mobility.test spent_units
+OK GET /dossiers/ostrava-mobility.test/history status 200
+OK GET /dossiers/ostrava-mobility.test/history timeout
+OK S1 initial history ostrava-mobility.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/pemberton-analytics.test status 200
+OK GET /dossiers/pemberton-analytics.test timeout
+OK S1 import pemberton-analytics.test fields
+OK S1 preserve pemberton-analytics.test dossier_id
+OK S1 preserve pemberton-analytics.test researched_at
+OK S1 preserve pemberton-analytics.test spent_units
+OK GET /dossiers/pemberton-analytics.test/history status 200
+OK GET /dossiers/pemberton-analytics.test/history timeout
+OK S1 initial history pemberton-analytics.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/quillmate.test status 200
+OK GET /dossiers/quillmate.test timeout
+OK S1 import quillmate.test fields
+OK S1 preserve quillmate.test dossier_id
+OK S1 preserve quillmate.test researched_at
+OK S1 preserve quillmate.test spent_units
+OK GET /dossiers/quillmate.test/history status 200
+OK GET /dossiers/quillmate.test/history timeout
+OK S1 initial history quillmate.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry quillmate.test
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields quillmate.test
+OK GET /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/tidemark-energy.test status 200
+OK GET /dossiers/tidemark-energy.test timeout
+OK S1 import tidemark-energy.test fields
+OK S1 preserve tidemark-energy.test dossier_id
+OK S1 preserve tidemark-energy.test researched_at
+OK S1 preserve tidemark-energy.test spent_units
+OK GET /dossiers/tidemark-energy.test/history status 200
+OK GET /dossiers/tidemark-energy.test/history timeout
+OK S1 initial history tidemark-energy.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/windrush-bakery.test status 200
+OK GET /dossiers/windrush-bakery.test timeout
+OK S1 import windrush-bakery.test fields
+OK S1 preserve windrush-bakery.test dossier_id
+OK S1 preserve windrush-bakery.test researched_at
+OK S1 preserve windrush-bakery.test spent_units
+OK GET /dossiers/windrush-bakery.test/history status 200
+OK GET /dossiers/windrush-bakery.test/history timeout
+OK S1 initial history windrush-bakery.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /changes status 200
+OK GET /changes timeout
+OK S1 imported feed empty
+OK S1 import/read/replay no provider calls
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/ashgrove-solar.test/refresh status 202
+OK POST /dossiers/ashgrove-solar.test/refresh timeout
+OK S1 refresh fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test/history status 200
+OK GET /dossiers/ashgrove-solar.test/history timeout
+OK S1 refresh history ashgrove-solar.test
+OK POST /dossiers/brightwater-labs.test/refresh status 202
+OK POST /dossiers/brightwater-labs.test/refresh timeout
+OK S1 refresh fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test/history status 200
+OK GET /dossiers/brightwater-labs.test/history timeout
+OK S1 refresh history brightwater-labs.test
+OK POST /dossiers/corvid-security.test/refresh status 202
+OK POST /dossiers/corvid-security.test/refresh timeout
+OK S1 refresh fields corvid-security.test
+OK GET /dossiers/corvid-security.test/history status 200
+OK GET /dossiers/corvid-security.test/history timeout
+OK S1 refresh history corvid-security.test
+OK POST /dossiers/ferncliff-foods.test/refresh status 202
+OK POST /dossiers/ferncliff-foods.test/refresh timeout
+OK S1 refresh fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S1 refresh history ferncliff-foods.test
+OK POST /dossiers/halvorsen-robotics.test/refresh status 202
+OK POST /dossiers/halvorsen-robotics.test/refresh timeout
+OK S1 refresh fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test/history status 200
+OK GET /dossiers/halvorsen-robotics.test/history timeout
+OK S1 refresh history halvorsen-robotics.test
+OK POST /dossiers/larkspur-health.test/refresh status 202
+OK POST /dossiers/larkspur-health.test/refresh timeout
+OK S1 refresh fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S1 refresh history larkspur-health.test
+OK POST /dossiers/mosaic-freight.test/refresh status 202
+OK POST /dossiers/mosaic-freight.test/refresh timeout
+OK S1 refresh fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test/history status 200
+OK GET /dossiers/mosaic-freight.test/history timeout
+OK S1 refresh history mosaic-freight.test
+OK POST /dossiers/ostrava-mobility.test/refresh status 202
+OK POST /dossiers/ostrava-mobility.test/refresh timeout
+OK S1 refresh fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test/history status 200
+OK GET /dossiers/ostrava-mobility.test/history timeout
+OK S1 refresh history ostrava-mobility.test
+OK POST /dossiers/pemberton-analytics.test/refresh status 202
+OK POST /dossiers/pemberton-analytics.test/refresh timeout
+OK S1 refresh fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test/history status 200
+OK GET /dossiers/pemberton-analytics.test/history timeout
+OK S1 refresh history pemberton-analytics.test
+OK POST /dossiers/quillmate.test/refresh status 202
+OK POST /dossiers/quillmate.test/refresh timeout
+OK S1 refresh fields quillmate.test
+OK GET /dossiers/quillmate.test/history status 200
+OK GET /dossiers/quillmate.test/history timeout
+OK S1 refresh history quillmate.test
+OK POST /dossiers/tidemark-energy.test/refresh status 202
+OK POST /dossiers/tidemark-energy.test/refresh timeout
+OK S1 refresh fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test/history status 200
+OK GET /dossiers/tidemark-energy.test/history timeout
+OK S1 refresh history tidemark-energy.test
+OK POST /dossiers/windrush-bakery.test/refresh status 202
+OK POST /dossiers/windrush-bakery.test/refresh timeout
+OK S1 refresh fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test/history status 200
+OK GET /dossiers/windrush-bakery.test/history timeout
+OK S1 refresh history windrush-bakery.test
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S1 every selected change exactly once round0
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S3 export/import feed identical
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2020-01-01
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2025-06-01
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2027-01-01
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values brightwater-labs.test2020-01-01
+OK GET /dossiers/brightwater-labs.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values brightwater-labs.test2025-06-01
+OK GET /dossiers/brightwater-labs.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values brightwater-labs.test2027-01-01
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields corvid-security.test
+OK GET /dossiers/corvid-security.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values corvid-security.test2020-01-01
+OK GET /dossiers/corvid-security.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values corvid-security.test2025-06-01
+OK GET /dossiers/corvid-security.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values corvid-security.test2027-01-01
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2020-01-01
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2025-06-01
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2027-01-01
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2020-01-01
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2025-06-01
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2027-01-01
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2020-01-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values larkspur-health.test2025-06-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2027-01-01
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values mosaic-freight.test2020-01-01
+OK GET /dossiers/mosaic-freight.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values mosaic-freight.test2025-06-01
+OK GET /dossiers/mosaic-freight.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values mosaic-freight.test2027-01-01
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2020-01-01
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2025-06-01
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2027-01-01
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2020-01-01
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2025-06-01
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2027-01-01
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields quillmate.test
+OK GET /dossiers/quillmate.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values quillmate.test2020-01-01
+OK GET /dossiers/quillmate.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values quillmate.test2025-06-01
+OK GET /dossiers/quillmate.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values quillmate.test2027-01-01
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values tidemark-energy.test2020-01-01
+OK GET /dossiers/tidemark-energy.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values tidemark-energy.test2025-06-01
+OK GET /dossiers/tidemark-energy.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values tidemark-energy.test2027-01-01
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values windrush-bakery.test2020-01-01
+OK GET /dossiers/windrush-bakery.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values windrush-bakery.test2025-06-01
+OK GET /dossiers/windrush-bakery.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values windrush-bakery.test2027-01-01
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK GET /dossiers/ashgrove-solar.test status 200
+OK GET /dossiers/ashgrove-solar.test timeout
+OK S1 import ashgrove-solar.test fields
+OK S1 preserve ashgrove-solar.test dossier_id
+OK S1 preserve ashgrove-solar.test researched_at
+OK S1 preserve ashgrove-solar.test spent_units
+OK GET /dossiers/ashgrove-solar.test/history status 200
+OK GET /dossiers/ashgrove-solar.test/history timeout
+OK S1 initial history ashgrove-solar.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/brightwater-labs.test status 200
+OK GET /dossiers/brightwater-labs.test timeout
+OK S1 import brightwater-labs.test fields
+OK S1 preserve brightwater-labs.test dossier_id
+OK S1 preserve brightwater-labs.test researched_at
+OK S1 preserve brightwater-labs.test spent_units
+OK GET /dossiers/brightwater-labs.test/history status 200
+OK GET /dossiers/brightwater-labs.test/history timeout
+OK S1 initial history brightwater-labs.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/corvid-security.test status 200
+OK GET /dossiers/corvid-security.test timeout
+OK S1 import corvid-security.test fields
+OK S1 preserve corvid-security.test dossier_id
+OK S1 preserve corvid-security.test researched_at
+OK S1 preserve corvid-security.test spent_units
+OK GET /dossiers/corvid-security.test/history status 200
+OK GET /dossiers/corvid-security.test/history timeout
+OK S1 initial history corvid-security.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry corvid-security.test
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields corvid-security.test
+OK GET /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/ferncliff-foods.test status 200
+OK GET /dossiers/ferncliff-foods.test timeout
+OK S1 import ferncliff-foods.test fields
+OK S1 preserve ferncliff-foods.test dossier_id
+OK S1 preserve ferncliff-foods.test researched_at
+OK S1 preserve ferncliff-foods.test spent_units
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S1 initial history ferncliff-foods.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/halvorsen-robotics.test status 200
+OK GET /dossiers/halvorsen-robotics.test timeout
+OK S1 import halvorsen-robotics.test fields
+OK S1 preserve halvorsen-robotics.test dossier_id
+OK S1 preserve halvorsen-robotics.test researched_at
+OK S1 preserve halvorsen-robotics.test spent_units
+OK GET /dossiers/halvorsen-robotics.test/history status 200
+OK GET /dossiers/halvorsen-robotics.test/history timeout
+OK S1 initial history halvorsen-robotics.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/larkspur-health.test status 200
+OK GET /dossiers/larkspur-health.test timeout
+OK S1 import larkspur-health.test fields
+OK S1 preserve larkspur-health.test dossier_id
+OK S1 preserve larkspur-health.test researched_at
+OK S1 preserve larkspur-health.test spent_units
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S1 initial history larkspur-health.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/mosaic-freight.test status 200
+OK GET /dossiers/mosaic-freight.test timeout
+OK S1 import mosaic-freight.test fields
+OK S1 preserve mosaic-freight.test dossier_id
+OK S1 preserve mosaic-freight.test researched_at
+OK S1 preserve mosaic-freight.test spent_units
+OK GET /dossiers/mosaic-freight.test/history status 200
+OK GET /dossiers/mosaic-freight.test/history timeout
+OK S1 initial history mosaic-freight.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/ostrava-mobility.test status 200
+OK GET /dossiers/ostrava-mobility.test timeout
+OK S1 import ostrava-mobility.test fields
+OK S1 preserve ostrava-mobility.test dossier_id
+OK S1 preserve ostrava-mobility.test researched_at
+OK S1 preserve ostrava-mobility.test spent_units
+OK GET /dossiers/ostrava-mobility.test/history status 200
+OK GET /dossiers/ostrava-mobility.test/history timeout
+OK S1 initial history ostrava-mobility.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/pemberton-analytics.test status 200
+OK GET /dossiers/pemberton-analytics.test timeout
+OK S1 import pemberton-analytics.test fields
+OK S1 preserve pemberton-analytics.test dossier_id
+OK S1 preserve pemberton-analytics.test researched_at
+OK S1 preserve pemberton-analytics.test spent_units
+OK GET /dossiers/pemberton-analytics.test/history status 200
+OK GET /dossiers/pemberton-analytics.test/history timeout
+OK S1 initial history pemberton-analytics.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/quillmate.test status 200
+OK GET /dossiers/quillmate.test timeout
+OK S1 import quillmate.test fields
+OK S1 preserve quillmate.test dossier_id
+OK S1 preserve quillmate.test researched_at
+OK S1 preserve quillmate.test spent_units
+OK GET /dossiers/quillmate.test/history status 200
+OK GET /dossiers/quillmate.test/history timeout
+OK S1 initial history quillmate.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry quillmate.test
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields quillmate.test
+OK GET /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/tidemark-energy.test status 200
+OK GET /dossiers/tidemark-energy.test timeout
+OK S1 import tidemark-energy.test fields
+OK S1 preserve tidemark-energy.test dossier_id
+OK S1 preserve tidemark-energy.test researched_at
+OK S1 preserve tidemark-energy.test spent_units
+OK GET /dossiers/tidemark-energy.test/history status 200
+OK GET /dossiers/tidemark-energy.test/history timeout
+OK S1 initial history tidemark-energy.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/windrush-bakery.test status 200
+OK GET /dossiers/windrush-bakery.test timeout
+OK S1 import windrush-bakery.test fields
+OK S1 preserve windrush-bakery.test dossier_id
+OK S1 preserve windrush-bakery.test researched_at
+OK S1 preserve windrush-bakery.test spent_units
+OK GET /dossiers/windrush-bakery.test/history status 200
+OK GET /dossiers/windrush-bakery.test/history timeout
+OK S1 initial history windrush-bakery.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /changes status 200
+OK GET /changes timeout
+OK S1 imported feed empty
+OK S1 import/read/replay no provider calls
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/ashgrove-solar.test/refresh status 202
+OK POST /dossiers/ashgrove-solar.test/refresh timeout
+OK S1 refresh fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test/history status 200
+OK GET /dossiers/ashgrove-solar.test/history timeout
+OK S1 refresh history ashgrove-solar.test
+OK POST /dossiers/brightwater-labs.test/refresh status 202
+OK POST /dossiers/brightwater-labs.test/refresh timeout
+OK S1 refresh fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test/history status 200
+OK GET /dossiers/brightwater-labs.test/history timeout
+OK S1 refresh history brightwater-labs.test
+OK POST /dossiers/corvid-security.test/refresh status 202
+OK POST /dossiers/corvid-security.test/refresh timeout
+OK S1 refresh fields corvid-security.test
+OK GET /dossiers/corvid-security.test/history status 200
+OK GET /dossiers/corvid-security.test/history timeout
+OK S1 refresh history corvid-security.test
+OK POST /dossiers/ferncliff-foods.test/refresh status 202
+OK POST /dossiers/ferncliff-foods.test/refresh timeout
+OK S1 refresh fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S1 refresh history ferncliff-foods.test
+OK POST /dossiers/halvorsen-robotics.test/refresh status 202
+OK POST /dossiers/halvorsen-robotics.test/refresh timeout
+OK S1 refresh fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test/history status 200
+OK GET /dossiers/halvorsen-robotics.test/history timeout
+OK S1 refresh history halvorsen-robotics.test
+OK POST /dossiers/larkspur-health.test/refresh status 202
+OK POST /dossiers/larkspur-health.test/refresh timeout
+OK S1 refresh fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S1 refresh history larkspur-health.test
+OK POST /dossiers/mosaic-freight.test/refresh status 202
+OK POST /dossiers/mosaic-freight.test/refresh timeout
+OK S1 refresh fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test/history status 200
+OK GET /dossiers/mosaic-freight.test/history timeout
+OK S1 refresh history mosaic-freight.test
+OK POST /dossiers/ostrava-mobility.test/refresh status 202
+OK POST /dossiers/ostrava-mobility.test/refresh timeout
+OK S1 refresh fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test/history status 200
+OK GET /dossiers/ostrava-mobility.test/history timeout
+OK S1 refresh history ostrava-mobility.test
+OK POST /dossiers/pemberton-analytics.test/refresh status 202
+OK POST /dossiers/pemberton-analytics.test/refresh timeout
+OK S1 refresh fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test/history status 200
+OK GET /dossiers/pemberton-analytics.test/history timeout
+OK S1 refresh history pemberton-analytics.test
+OK POST /dossiers/quillmate.test/refresh status 202
+OK POST /dossiers/quillmate.test/refresh timeout
+OK S1 refresh fields quillmate.test
+OK GET /dossiers/quillmate.test/history status 200
+OK GET /dossiers/quillmate.test/history timeout
+OK S1 refresh history quillmate.test
+OK POST /dossiers/tidemark-energy.test/refresh status 202
+OK POST /dossiers/tidemark-energy.test/refresh timeout
+OK S1 refresh fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test/history status 200
+OK GET /dossiers/tidemark-energy.test/history timeout
+OK S1 refresh history tidemark-energy.test
+OK POST /dossiers/windrush-bakery.test/refresh status 202
+OK POST /dossiers/windrush-bakery.test/refresh timeout
+OK S1 refresh fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test/history status 200
+OK GET /dossiers/windrush-bakery.test/history timeout
+OK S1 refresh history windrush-bakery.test
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S1 every selected change exactly once round1
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S3 export/import feed identical
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2020-01-01
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2025-06-01
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2027-01-01
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values brightwater-labs.test2020-01-01
+OK GET /dossiers/brightwater-labs.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values brightwater-labs.test2025-06-01
+OK GET /dossiers/brightwater-labs.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values brightwater-labs.test2027-01-01
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields corvid-security.test
+OK GET /dossiers/corvid-security.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values corvid-security.test2020-01-01
+OK GET /dossiers/corvid-security.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values corvid-security.test2025-06-01
+OK GET /dossiers/corvid-security.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values corvid-security.test2027-01-01
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2020-01-01
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2025-06-01
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2027-01-01
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2020-01-01
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2025-06-01
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2027-01-01
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2020-01-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values larkspur-health.test2025-06-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2027-01-01
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values mosaic-freight.test2020-01-01
+OK GET /dossiers/mosaic-freight.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values mosaic-freight.test2025-06-01
+OK GET /dossiers/mosaic-freight.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values mosaic-freight.test2027-01-01
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2020-01-01
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2025-06-01
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2027-01-01
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2020-01-01
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2025-06-01
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2027-01-01
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields quillmate.test
+OK GET /dossiers/quillmate.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values quillmate.test2020-01-01
+OK GET /dossiers/quillmate.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values quillmate.test2025-06-01
+OK GET /dossiers/quillmate.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values quillmate.test2027-01-01
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values tidemark-energy.test2020-01-01
+OK GET /dossiers/tidemark-energy.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values tidemark-energy.test2025-06-01
+OK GET /dossiers/tidemark-energy.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values tidemark-energy.test2027-01-01
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values windrush-bakery.test2020-01-01
+OK GET /dossiers/windrush-bakery.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values windrush-bakery.test2025-06-01
+OK GET /dossiers/windrush-bakery.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values windrush-bakery.test2027-01-01
+OK fixed S1 source export served page sets repeat
+OK fixed S1 source export feed repeat
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK GET /dossiers/larkspur-health.test status 200
+OK GET /dossiers/larkspur-health.test timeout
+OK S2 import larkspur-health.test fields
+OK S2 preserve larkspur-health.test dossier_id
+OK S2 preserve larkspur-health.test researched_at
+OK S2 preserve larkspur-health.test spent_units
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S2 initial history larkspur-health.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S2 retry larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S2 snapshot fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /changes status 200
+OK GET /changes timeout
+OK S2 imported feed empty
+OK S2 import/read/replay no provider calls
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/larkspur-health.test/refresh status 202
+OK POST /dossiers/larkspur-health.test/refresh timeout
+OK S2 refresh fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S2 refresh history larkspur-health.test
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S2 every selected change exactly once round0
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S3 export/import feed identical
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2020-01-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values larkspur-health.test2025-06-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2027-01-01
+{"checks": 974, "failed": []}

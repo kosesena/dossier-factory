@@ -1,0 +1,61 @@
+{
+  "removed_at_closure": [
+    {
+      "name": "s3-verify-r3-web",
+      "id": "d53ef527ce367ff7d51f54734b67f6b9d2f4fe4cd0c98fbe61bc754bc637a22a",
+      "image": "sha256:3ba90e8cdbee3477e74fb84ee8078357859efb397e4c3384cf4b7200edc88165"
+    },
+    {
+      "name": "s3-verify-r3-sampleweb",
+      "id": "25d464e8488a39e75b781fafbf66b3244a4562497bafbf2102b632dfa128fc98",
+      "image": "sha256:3ba90e8cdbee3477e74fb84ee8078357859efb397e4c3384cf4b7200edc88165"
+    },
+    {
+      "name": "s3-verify-r3-audit",
+      "id": "ce33db536d10934fb7a2b5e7e5631d022e8ced792b105febb3bf6b07f1ef8700",
+      "image": "sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f"
+    },
+    {
+      "name": "s3-verify-r3-svc",
+      "id": "ac453960f8073729b52bb15760081fc5dd83f9c7e37cfbc6cd3a2c38250959d4",
+      "image": "sha256:f849bf719c13712175c3779484337a283fb53b2a8f546bd38291c305ae5d6283"
+    },
+    {
+      "name": "s3-verify-r3-sample",
+      "id": "f055b7165fd0516e81585118d7143f43db0b88843f332f6dee6ce979e9a51b23",
+      "image": "sha256:f849bf719c13712175c3779484337a283fb53b2a8f546bd38291c305ae5d6283"
+    },
+    {
+      "name": "s3-verify-r3-load",
+      "id": "03820308ce4cdf4f9903574274a9dd83d4d8effc7c92f9e4a65782a3108e60f4",
+      "image": "sha256:f849bf719c13712175c3779484337a283fb53b2a8f546bd38291c305ae5d6283"
+    },
+    {
+      "name": "s3-verify-r3-old1",
+      "id": "1148288447e322435e1fa4c06d754f0b8365a2ec0406853e1b529352056f4ece",
+      "image": "sha256:b765995995f6483eaa5d8661bb45e8b364aa556c4f7444801c409b78b50a86be"
+    },
+    {
+      "name": "s3-verify-r3-old2",
+      "id": "c2fe74a6c027d97986784197500e66ef4c02e3bdeec53f04f296c5e01f6f72af",
+      "image": "sha256:6627ec6b99d3d8789faa1daa5d3f05fb7cfa5e8733a138bc3ff9376c52a94b77"
+    },
+    {
+      "name": "s3-verify-r3-unanswered-provider",
+      "id": "1869c39b80cb19765684a878b9eadb1d962f5838ddc13cd395acc645e57b0449",
+      "image": "sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f"
+    },
+    {
+      "name": "s3-verify-r3-unanswered",
+      "id": "e3c575a295d5bceb3926bcf6605bd02f3b4356ced5a719ea7be7a36ca3fc9e59",
+      "image": "sha256:f849bf719c13712175c3779484337a283fb53b2a8f546bd38291c305ae5d6283"
+    },
+    {
+      "name": "s3-verify-r3-import-fault",
+      "id": "9b89fe5295b3a88a72fd013a96248dc8bd95ace05d5bb7da309ab985e6530182",
+      "image": "sha256:f849bf719c13712175c3779484337a283fb53b2a8f546bd38291c305ae5d6283"
+    }
+  ],
+  "network": "s3-verify-r3-net",
+  "earlier_cleanup": "Original audit proxy removed before replacement; unit container auto-removed on completion."
+}

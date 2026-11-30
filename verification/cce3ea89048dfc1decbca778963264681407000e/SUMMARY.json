@@ -1,0 +1,32 @@
+{
+  "candidate_sha": "cce3ea89048dfc1decbca778963264681407000e",
+  "current_results": [
+    {
+      "file": "import-unknown-field",
+      "checks": 17,
+      "failed": 0
+    },
+    {
+      "file": "import-temporal",
+      "checks": 31,
+      "failed": 0
+    },
+    {
+      "file": "import-model",
+      "checks": 64,
+      "failed": 0
+    },
+    {
+      "file": "import-enum",
+      "checks": 170,
+      "failed": 0
+    },
+    {
+      "file": "upgrade-temporal",
+      "checks": 974,
+      "failed": 0
+    }
+  ],
+  "total": 1256,
+  "failed": 0
+}

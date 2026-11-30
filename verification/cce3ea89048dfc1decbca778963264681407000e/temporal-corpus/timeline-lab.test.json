@@ -1,0 +1,155 @@
+{
+  "domain": "timeline-lab.test",
+  "names": [
+    "Timeline Lab"
+  ],
+  "pages": [
+    {
+      "url": "https://timeline-lab.test/facts",
+      "title": "Timeline Lab company facts",
+      "text": "Timeline Lab registered as Timeline Lab, Inc.\nTimeline Lab headquartered in Oslo.\nTimeline Lab founded in 2014.\nTimeline Lab employs 120 people.\nTimeline Lab raised $12M.\nTimeline Lab CEO: Dana Ruiz.\nTimeline Lab CFO: Ana Silva.\nTimeline Lab CTO: Ben Okafor.",
+      "true_from": "2025-01-01",
+      "published_at": "2026-01-01T00:00:00Z",
+      "kind": "own",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "timeline-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://timeline-lab.test/facts",
+      "title": "Timeline Lab company facts",
+      "text": "Timeline Lab registered as Timeline Lab, Inc.\nTimeline Lab headquartered in Paris.\nTimeline Lab founded in 2015.\nTimeline Lab employs 300 people.\nTimeline Lab raised $20M.\nTimeline Lab CEO: Lee Park.\nTimeline Lab CFO: Eva Stone.\nTimeline Lab COO: Mia Chen.\nTimeline Lab CTO: Ben Okafor.",
+      "true_from": "2025-03-01",
+      "published_at": "2026-01-01T00:00:00Z",
+      "kind": "own",
+      "epochs": [
+        1
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "timeline-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://timeline-lab.test/facts",
+      "title": "Timeline Lab company facts",
+      "text": "Timeline Lab registered as Timeline Lab, Inc.\nTimeline Lab headquartered in Oslo.\nTimeline Lab founded in 2014.\nTimeline Lab employs 120 people.\nTimeline Lab raised $12M.\nTimeline Lab CEO: Sam Ortiz.\nTimeline Lab CFO: Ana Silva.\nTimeline Lab COO: Mia Chen.\nTimeline Lab CTO: Ben Okafor.",
+      "true_from": "2025-02-01",
+      "published_at": "2026-01-01T00:00:00Z",
+      "kind": "own",
+      "epochs": [
+        2
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "timeline-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://timeline-lab.test/facts",
+      "title": "Timeline Lab company facts",
+      "text": "Company information is unavailable.",
+      "true_from": "2025-04-01",
+      "published_at": "2026-01-01T00:00:00Z",
+      "kind": "own",
+      "epochs": [
+        3
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "timeline-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://timeline-lab.test/facts",
+      "title": "Timeline Lab company facts",
+      "text": "Timeline Lab CEO: Dana Ruiz.\nTimeline Lab CFO: Ana Silva.",
+      "true_from": null,
+      "published_at": null,
+      "kind": "own",
+      "epochs": [
+        4
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "timeline-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://timeline-lab.test/facts",
+      "title": "Timeline Lab company facts",
+      "text": "Timeline Lab CEO: Lee Park.\nTimeline Lab CFO: Eva Stone.",
+      "true_from": "2025-01-15",
+      "published_at": "2026-01-01T00:00:00Z",
+      "kind": "own",
+      "epochs": [
+        5
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "timeline-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://timeline-lab.test/facts",
+      "title": "Timeline Lab company facts",
+      "text": "Timeline Lab CEO: Lee Park.\nTimeline Lab CFO: Eva Stone.",
+      "true_from": "2024-12-01",
+      "published_at": "2026-01-01T00:00:00Z",
+      "kind": "own",
+      "epochs": [
+        6
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "timeline-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://timeline-lab.test/other",
+      "title": "Timeline Lab company facts",
+      "text": "Timeline Lab COO: Mia Chen.",
+      "true_from": "2025-05-01",
+      "published_at": "2026-01-01T00:00:00Z",
+      "kind": "own",
+      "epochs": [
+        7
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "timeline-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    }
+  ],
+  "research": {
+    "nimble": {}
+  }
+}

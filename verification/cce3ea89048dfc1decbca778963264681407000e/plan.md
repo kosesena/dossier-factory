@@ -1,0 +1,12 @@
+# S3-R3 finite follow-up plan
+
+Candidate cce3ea89048dfc1decbca778963264681407000e, complete lead handoff and builder case definitions received. Recorded before inspecting this implementation or builder tests. All inherited clauses/decisions and T01–T14 remain applicable.
+
+1. §10 F3: valid real export imports204 unchanged; mutate one page candidate field ceo->bogus, require422 validation_failed and no destination change.
+2. §5/10 keyed/enumerated model: unknown field; invalid executive title; title on ordinary candidate; unknown history field/type; feed field/type; build outcome; provider; kind. Each invalid422/atomic. These are regression controls; only F3 is claimed to fail previously. Bounded additional malformed shapes at those slots (null, numeric, boolean, list, object), missing required keys, malformed top-level JSON/envelope. Every held invalid input rejects4xx as the specified path requires, never5xx. Unknown model inputs specifically422. Positive valid fields/titles and unchanged full export must still work.
+3. F2 temporal31 and expanded64 (incl. D3-8 reversed-time synthetic import), valid real engine export/roundtrip, real acceptedS1/S2 and S3 upgrades974. Failed-old/in-flight export controls reusable if import unchanged shape checks covered by table; run if needed.
+4. Risk sensitivity: first pass F3 candidate; then one disposable behavioral fault silently normalizes unknown field bogus to ceo before validation. The same malformed input must be detected as incorrectly accepted204. This single mutation tests semantic rejection despite the new exception mapping; the prior500 reproduction remains in R2 evidence. Candidate untouched. This fault definition is fixed before executing it.
+5. Current stage3 harness (import/upgrade behavior affected). Serialize with workload; inspect stage1–3 only. Focused changed-code checklist plus Q1 NOTES correction. Confirm accepted stage1/2 unchanged.
+6. Reuse R2 provider/spending/storage/load/concurrency and R1/R2 web/visual/efficiency evidence only after empty diffs for those paths; do not claim reruns.
+
+Stop after these finite checks, one exact-SHA verdict, offline check and cleanup, or immediately on withdrawal. Extend only for named finding/gap. No product edits; no stage4 reads. No exhaustive fuzzing claim. Normal requests5s, control10s, service startup60s; max80/build inherited. Private exports/tokens remain in memory.

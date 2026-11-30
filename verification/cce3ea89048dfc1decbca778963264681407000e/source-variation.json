@@ -1,0 +1,32 @@
+{
+  "R2_source_sha": "9748b478e0868bbd1af12879e1fcb261f79378c2f430cc4ae48573ddcd9ca36b",
+  "R3_source_sha": "33983d04d1d33b4b430826a32df3196e9d514b7f0fcf3d4b9074122ecd6b8409",
+  "selected_value_differences": [
+    {
+      "domain": "ferncliff-foods.test",
+      "field": "founded_year",
+      "R2_source_value": 2013,
+      "R3_source_value": 2015
+    }
+  ],
+  "R2_feed_counts": [
+    27,
+    27
+  ],
+  "R3_feed_counts": [
+    26,
+    26
+  ],
+  "only_R2_entries": [
+    {
+      "domain": "ferncliff-foods.test",
+      "field": "founded_year",
+      "type": "change",
+      "from": 2013,
+      "to": 2015,
+      "true_from": "2026-01-13",
+      "learned_at": "2026-03-02T09:00:00+00:00"
+    }
+  ],
+  "only_R3_entries": []
+}
