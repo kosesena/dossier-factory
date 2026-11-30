@@ -30,10 +30,18 @@ def _is_url_host(text: str) -> bool:
         except ValueError:
             return False
         return True
-    return bool(text) and text == text.lower() and not any(
+    return bool(text) and text == text.lower() and not text.endswith(".") and not any(
         character.isspace() or character in _NOT_IN_A_HOST for character in text)
 
 
 def is_origin(origin: str, page_url: str) -> bool:
     """Whether a candidate of the page at `page_url` may have this origin."""
     return origin == host_origin(page_url) or is_host_name(origin) or _is_url_host(origin)
+
+
+def recorded_origin(origin: str, page_url: str) -> str:
+    """The origin a build records for the engine's. Page text chooses what a host looks
+    like, and the service must be able to load whatever it saved: stray trailing dots
+    are dropped, and what is still no origin gives way to the page's own host."""
+    trimmed = origin.rstrip(".")
+    return trimmed if is_origin(trimmed, page_url) else host_origin(page_url)

@@ -94,11 +94,25 @@ class ImportDerivedTest(unittest.TestCase):
                 self.assertEqual(caught.exception.status, 422)
 
 
+class RecordedOriginTest(unittest.TestCase):
+    def test_whatever_page_text_leads_to_the_saved_state_still_loads(self):
+        # Hosts a hostile or broken Canonical line could give, and an empty one.
+        for engine_origin in ("a.test..", "bad\\host", "[v1.a:b]", "x:y", "..", ""):
+            with self.subTest(engine_origin):
+                state = researched()
+                record_ready(state, state.dossiers["a.test"], DAY.format(4), 1, [
+                    version("https://a.test/p", None, origin=engine_origin or ".",
+                            ceo="Lee Park")])
+                exported = export_document(state)
+                self.assertEqual(
+                    export_document(import_document(copy.deepcopy(exported))), exported)
+
+
 class ImportOriginTest(unittest.TestCase):
     def test_an_origin_that_is_no_host_is_rejected_everywhere_it_is_written(self):
         exported = export_document(researched())
         for bad in ("not/a/domain", "http://a.test", "a.test/path", "two words", "A.test",
-                    "user@a.test", "a.test:80", ""):
+                    "user@a.test", "a.test:80", "other.test.", ""):
             with self.subTest(bad):
                 broken = copy.deepcopy(exported)
                 # Consistently, so that only the origin's shape can reject it.
