@@ -1,4 +1,5 @@
-"""Import accepts what the service exports and rejects states outside the model (§10).
+"""Import accepts what the service exports, upgrades a stage-1 export, and rejects
+states outside the model.
 
 Run from the stage folder with the requirements installed:
     python -m unittest discover -s tests
@@ -9,24 +10,31 @@ import unittest
 
 from app.errors import ApiError
 from app.passwords import DECOY_HASH
+from app.research.selection import select
 from app.snapshot import export_document, import_document
 
+RESEARCHED = "2026-03-01T09:00:00+00:00"
 CITATION = {"url": "https://a.test/about", "excerpt": "e", "provider": "nimble"}
 VALUES = {"legal_name": "A, Inc.", "hq_city": "Lisbon", "ceo": "Dana Ruiz",
           "founded_year": 2014, "headcount_range": "51-200", "funding_total": 0}
+
+
+def candidate(value) -> dict:
+    return {**CITATION, "value": value, "kind": "own", "published_at": None,
+            "retrieved_at": RESEARCHED, "selected": True}
 
 
 def document(domain="a.test") -> dict:
     """A state with one researched dossier and both kinds of idempotency record."""
     response = {"dossier_id": "d_1", "domain": domain, "state": "building"}
     return {"track": "dossier", "format_version": 1, "state": {
+        "schema": 2,
         "users": [{"user_id": "u_1", "email": "a@x.com", "display_name": "A",
                    "password_hash": DECOY_HASH}],
         "tokens": {"token": "u_1"},
         "dossiers": [{"dossier_id": "d_1", "domain": domain, "outcome": "ready",
-                      "researched_at": "2026-03-01T09:00:00+00:00", "spent_units": 7,
-                      "fields": {name: {"value": value, "status": "known",
-                                        "citations": [dict(CITATION)]}
+                      "researched_at": RESEARCHED, "spent_units": 7,
+                      "fields": {name: select([candidate(value)])
                                  for name, value in VALUES.items()}}],
         "idempotency": [
             {"user_id": "u_1", "method": "POST", "path": "/dossiers", "key": "k",
@@ -37,6 +45,18 @@ def document(domain="a.test") -> dict:
     }}
 
 
+def stage1_document() -> dict:
+    """The same state as stage 1 exported it: no schema and no candidates."""
+    exported = document()
+    del exported["state"]["schema"]
+    pages = [dict(CITATION), {**CITATION, "excerpt": "another sentence of that page"},
+             {**CITATION, "url": "https://b.test/profile"}]
+    exported["state"]["dossiers"][0]["fields"] = {
+        name: {"value": value, "status": "known", "citations": pages}
+        for name, value in VALUES.items()}
+    return exported
+
+
 def dossier(state):
     return state["dossiers"][0]
 
@@ -45,23 +65,40 @@ def field(state, name):
     return dossier(state)["fields"][name]
 
 
+def recandidate(state, name, **changes):
+    """Change a field's only candidate, keeping the field consistent with it."""
+    changed = field(state, name)
+    entry = changed["candidates"][0]
+    entry.update(changes)
+    changed["value"] = entry["value"]
+    changed["citations"] = [{key: entry[key] for key in ("url", "excerpt", "provider")}]
+
+
 def record(state):
     return state["idempotency"][0]
 
 
 INVALID = {
-    "headcount outside enum": lambda s: field(s, "headcount_range").update(value="invalid-range"),
-    "year below 1800": lambda s: field(s, "founded_year").update(value=1700),
-    "year above 2099": lambda s: field(s, "founded_year").update(value=2100),
-    "negative funding": lambda s: field(s, "funding_total").update(value=-1),
-    "boolean funding": lambda s: field(s, "funding_total").update(value=True),
-    "empty string value": lambda s: field(s, "ceo").update(value=""),
-    "padded string value": lambda s: field(s, "hq_city").update(value=" Lisbon"),
-    "empty excerpt": lambda s: field(s, "legal_name")["citations"][0].update(excerpt=""),
-    "long excerpt": lambda s: field(s, "legal_name")["citations"][0].update(excerpt="e" * 501),
-    "empty url": lambda s: field(s, "legal_name")["citations"][0].update(url=""),
-    "unknown provider": lambda s: field(s, "ceo")["citations"][0].update(provider="other"),
+    "headcount outside enum": lambda s: recandidate(s, "headcount_range", value="invalid-range"),
+    "year below 1800": lambda s: recandidate(s, "founded_year", value=1700),
+    "year above 2099": lambda s: recandidate(s, "founded_year", value=2100),
+    "negative funding": lambda s: recandidate(s, "funding_total", value=-1),
+    "boolean funding": lambda s: recandidate(s, "funding_total", value=True),
+    "empty string value": lambda s: recandidate(s, "ceo", value=""),
+    "padded string value": lambda s: recandidate(s, "hq_city", value=" Lisbon"),
+    "empty excerpt": lambda s: recandidate(s, "legal_name", excerpt=""),
+    "long excerpt": lambda s: recandidate(s, "legal_name", excerpt="e" * 501),
+    "empty url": lambda s: recandidate(s, "legal_name", url=""),
+    "unknown provider": lambda s: recandidate(s, "ceo", provider="other"),
+    "unknown kind": lambda s: recandidate(s, "ceo", kind="blog"),
+    "bad publication time": lambda s: recandidate(s, "ceo", published_at="yesterday"),
+    "publication time the rule cannot read": lambda s: recandidate(
+        s, "ceo", published_at="2026-01-01T00:00:00z"),
+    "missing retrieval time": lambda s: recandidate(s, "ceo", retrieved_at=None),
+    "value the rule did not select": lambda s: field(s, "ceo").update(value="Sam Ortiz"),
+    "status the rule does not give": lambda s: field(s, "ceo").update(status="contested"),
     "known without citation": lambda s: field(s, "ceo").update(citations=[]),
+    "other schema": lambda s: s.update(schema=3),
     "long dossier id": lambda s: dossier(s).update(dossier_id="d" * 65),
     "empty dossier id": lambda s: dossier(s).update(dossier_id=""),
     "long user id": lambda s: s["users"][0].update(user_id="u" * 65),
@@ -92,6 +129,20 @@ class ImportTest(unittest.TestCase):
         # A request for `www.www.a.test` is stored as `www.a.test`.
         exported = document("www.a.test")
         self.assertEqual(export_document(import_document(exported)), exported)
+
+    def test_stage1_export_gains_one_candidate_per_cited_page(self):
+        upgraded = export_document(import_document(stage1_document()))
+        self.assertEqual(upgraded["state"]["schema"], 2)
+        ceo = field(upgraded["state"], "ceo")
+        self.assertEqual((ceo["value"], ceo["status"]), ("Dana Ruiz", "known"))
+        self.assertEqual(
+            [(c["url"], c["excerpt"], c["kind"], c["published_at"], c["retrieved_at"])
+             for c in ceo["candidates"]],
+            [(CITATION["url"], "e", None, None, RESEARCHED),
+             ("https://b.test/profile", "e", None, None, RESEARCHED)])
+        self.assertEqual([c["selected"] for c in ceo["candidates"]], [True, False])
+        self.assertEqual(len(ceo["citations"]), 2)
+        self.assertEqual(export_document(import_document(upgraded)), upgraded)
 
     def test_states_outside_the_model_are_rejected(self):
         import_document(document())  # control: only the mutation may cause a rejection

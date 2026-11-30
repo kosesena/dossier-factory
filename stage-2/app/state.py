@@ -21,7 +21,8 @@ def new_id(prefix: str) -> str:
 
 
 def unknown_fields() -> dict:
-    return {name: {"value": None, "status": "unknown", "citations": []} for name in FIELD_NAMES}
+    return {name: {"value": None, "status": "unknown", "citations": [], "candidates": []}
+            for name in FIELD_NAMES}
 
 
 @dataclass(frozen=True)
