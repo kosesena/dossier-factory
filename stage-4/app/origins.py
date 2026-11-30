@@ -12,7 +12,7 @@ from app.domains import is_host_name
 from app.research.pages import normalised_host
 
 # Characters that end or delimit a URL's host, so no host holds one.
-_NOT_IN_A_HOST = frozenset("/\\?#@[]")
+_NOT_IN_A_HOST = frozenset("/?#@[]")
 
 
 def host_origin(url: str) -> str:
