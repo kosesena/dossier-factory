@@ -12,10 +12,14 @@ import { retryableWrite, writeFeedback } from "../writes.js";
 // While building, a read is issued this often, whether or not the last one has answered.
 const POLL_MS = 1500;
 
+// A stage-1 service, which a browser may still be reading while it is upgraded, sends none.
+const candidatesOf = (field) => field.candidates ?? [];
+
 function supportLine(fields) {
   const all = Object.values(fields);
   const supported = all.filter((field) => field.status !== "unknown").length;
-  const sources = new Set(all.flatMap((field) => field.candidates.map((c) => c.url))).size;
+  const sources = new Set(all.flatMap((field) =>
+    [...candidatesOf(field), ...field.citations].map((entry) => entry.url))).size;
   const contested = all.filter((field) => field.status === "contested").length;
   if (!supported) return "No field is supported by evidence yet.";
   return `${supported} of 6 fields supported by ${plural(sources, "source page")}`
@@ -75,7 +79,7 @@ function citation(field, entry, number, candidates) {
 }
 
 function fieldCard(name, field) {
-  const others = [...new Set(field.candidates.filter((c) => c.value !== field.value)
+  const others = [...new Set(candidatesOf(field).filter((c) => c.value !== field.value)
     .map((c) => formatValue(name, c.value)))];
   const prominent = name === "legal_name" || name === "hq_city";
   return testid(`field-${name}`, "section",
@@ -94,7 +98,7 @@ function fieldCard(name, field) {
       : null,
     testid(`field-citations-${name}`, "div", { class: "citations" },
       ...field.citations.map((entry, index) =>
-        citation(name, entry, index + 1, field.candidates))));
+        citation(name, entry, index + 1, candidatesOf(field)))));
 }
 
 export function dossierScreen(screen, requested) {
