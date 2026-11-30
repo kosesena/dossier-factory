@@ -50,7 +50,9 @@ are export records, checked on load like an import.
 A batch's builds reserve from one budget. The first call that would take the batch past
 `budget_units` is refused before it is sent and closes the batch: none of its builds
 makes another provider call, even a cheaper one or after a release, and each completes
-with what it has. (A build's own 80-unit limit affects that build only.)
+with what it has. (A build's own 80-unit limit affects that build only.) The engine is
+also told to plan each build around an even share of the budget (at most 80), so that the
+research runs of a large batch do not take what is needed to read pages.
 All reservations happen on the event loop, so concurrent builds cannot overrun it. A
 domain that already has a dossier is listed but not researched.
 

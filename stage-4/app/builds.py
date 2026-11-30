@@ -17,21 +17,22 @@ class BuildRunner:
         self._tasks: set[asyncio.Task] = set()
 
     def start(self, state: State, dossier: Dossier, build_time: str,
-              batch: Batch | None = None) -> list[tuple[str, str]]:
+              batch: Batch | None = None, **limits: int) -> list[tuple[str, str]]:
         """Start a build unless one is already running for this dossier. Returns the
-        `(domain, time)` of a build started, for the caller to commit as running."""
+        `(domain, time)` of a build started, for the caller to commit as running.
+        `limits` may give the engine a `budget` below its own."""
         if dossier.building:
             return []
         dossier.building = True
         if batch is not None:
             batch.running[dossier.domain] = dossier
-        task = asyncio.create_task(self._run(state, dossier, build_time, batch))
+        task = asyncio.create_task(self._run(state, dossier, build_time, batch, limits))
         self._tasks.add(task)
         task.add_done_callback(self._tasks.discard)
         return [(dossier.domain, build_time)]
 
     async def _run(self, state: State, dossier: Dossier, build_time: str,
-                   batch: Batch | None) -> None:
+                   batch: Batch | None, limits: dict[str, int]) -> None:
         def replaced() -> bool:
             return self._store.state is not state
 
@@ -53,7 +54,7 @@ class BuildRunner:
             # The task may first run after a reset already replaced the state.
             if not replaced():
                 outcome = await run_build(dossier.domain, on_spend=on_spend, cancelled=replaced,
-                                          may_spend=may_spend)
+                                          may_spend=may_spend, **limits)
                 if outcome.ok:
                     versions = outcome.versions
         except Exception:

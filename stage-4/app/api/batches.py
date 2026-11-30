@@ -7,7 +7,8 @@ from app.api.session import authenticate
 from app.domains import normalise_domain
 from app.errors import JsonResponse, invalid, malformed, not_found
 from app.requests import read_json_object
-from app.state import (BATCH_BUDGET_LIMIT, BATCH_DOMAIN_LIMIT, Batch, Dossier, State, new_id)
+from app.state import (BATCH_BUDGET_LIMIT, BATCH_DOMAIN_LIMIT, BUILD_BUDGET_LIMIT, Batch,
+                       Dossier, State, new_id)
 
 
 def _view(state: State, batch: Batch) -> dict:
@@ -50,12 +51,14 @@ async def create(request: Request) -> JsonResponse:
         batch = Batch(new_id("b"), user.user_id, budget, domains)
         state.batches[batch.batch_id] = batch
         build_time = request.app.state.clock.timestamp()
-        dossiers, started = [], []
-        for domain in domains:
-            if domain not in state.dossiers:  # an existing dossier costs the batch nothing
-                dossier = state.dossiers[domain] = Dossier(new_id("d"), domain)
-                dossiers.append(dossier)
-                started += request.app.state.builds.start(state, dossier, build_time, batch)
+        # An existing dossier is not researched and costs the batch nothing.
+        dossiers = [Dossier(new_id("d"), d) for d in domains if d not in state.dossiers]
+        started = []
+        for number, dossier in enumerate(dossiers):
+            state.dossiers[dossier.domain] = dossier
+            started += request.app.state.builds.start(
+                state, dossier, build_time, batch,
+                budget=min(BUILD_BUDGET_LIMIT, batch.share(number, len(dossiers))))
         return 202, _view(state, batch), {
             "batches": [batch], "dossiers": dossiers, "started": started}
 

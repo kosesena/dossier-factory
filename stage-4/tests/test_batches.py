@@ -34,7 +34,7 @@ class BatchTest(unittest.IsolatedAsyncioTestCase):
         self.release = asyncio.Event()
         self.sent = []
 
-    async def engine(self, domain, *, on_spend, cancelled, may_spend):
+    async def engine(self, domain, *, on_spend, cancelled, may_spend, budget=80):
         """Reserves four calls of 3 units, has the second refused by the provider, and
         waits before ending."""
         for number in range(4):
@@ -71,6 +71,10 @@ class BatchTest(unittest.IsolatedAsyncioTestCase):
             await self.settle()
         self.assertEqual((batch.state, batch.spent_units), ("done", 12))
         self.assertEqual({d.state for d in self.store.state.dossiers.values()}, {"ready"})
+
+    def test_shares_add_up_to_the_budget(self):
+        batch = Batch("b_3", "u_1", 200, DOMAINS)
+        self.assertEqual([batch.share(number, 3) for number in range(3)], [67, 67, 66])
 
     async def test_the_first_call_that_does_not_fit_closes_the_batch(self):
         batch = Batch("b_2", "u_1", 20, ("a.test",))

@@ -18,6 +18,8 @@ INVESTORS = "investors"
 # Every field of a dossier, in the order the change feed numbers them.
 ALL_FIELDS = (*FIELD_NAMES, EXECUTIVES, INVESTORS)
 BATCH_DOMAIN_LIMIT = 50
+# No build spends more (stage-1 spec §9).
+BUILD_BUDGET_LIMIT = 80
 BATCH_BUDGET_LIMIT = 100_000
 ID_LIMIT = 64
 IDEMPOTENCY_KEY_LIMIT = 255
@@ -118,6 +120,11 @@ class Batch:
     @property
     def state(self) -> str:
         return "running" if self.running else "done"
+
+    def share(self, number: int, builds: int) -> int:
+        """The part of the budget the engine plans build `number` of `builds` around, so
+        that the first calls of some do not take what the others need to read pages."""
+        return self.budget_units // builds + (number < self.budget_units % builds)
 
     def admits(self, units: int) -> bool:
         """Whether the batch may make a call costing `units`. The first that would
