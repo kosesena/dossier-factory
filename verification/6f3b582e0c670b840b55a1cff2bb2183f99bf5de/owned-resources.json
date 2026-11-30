@@ -1,0 +1,110 @@
+{
+  "network": "s4-verify-r4-net",
+  "containers": [
+    {
+      "name": "s4-verify-r4-standingweb",
+      "id": "6b5095ee2a05070a820f76f9af4ff0093442dff013d79db2c2323b550604d3ff",
+      "port": 19022
+    },
+    {
+      "name": "s4-verify-r4-lineageweb",
+      "id": "cc7702e0f0c39a230bea3889122dea8468723a0dbb0ca896776a1fe563704f1d",
+      "port": 19052
+    },
+    {
+      "name": "s4-verify-r4-scopeweb",
+      "id": "de6cece885d4efd1058a7fcb52251d739ba14369c0fba94fd1d573979fb1dde3",
+      "port": 19062
+    },
+    {
+      "name": "s4-verify-r4-sampleweb",
+      "id": "5ddda5e55a2ef04e789eb7e89eecc39ba0dff5165d0f1eafd37562837bf288b3",
+      "port": 19032
+    },
+    {
+      "name": "s4-verify-r4-audit",
+      "id": "6972dc34b0230861249d1393ed83a9c063282e86ede819656dc1ba17cc48f7ee",
+      "port": 19033
+    },
+    {
+      "name": "s4-verify-r4-standing",
+      "id": "0f8e68e49a56b0e68ef1501e6518e31b36e0fc501e84417586c5f5c8a3d5b9c5",
+      "port": 19021
+    },
+    {
+      "name": "s4-verify-r4-lineage",
+      "id": "681ead8f799c589f88ddc634c5068c6410af1fcd19dc37be310a958f3ca6a582",
+      "port": 19051
+    },
+    {
+      "name": "s4-verify-r4-scope",
+      "id": "e7ea9cf48aeba514d749135c99b798d229ebd220a9b1c412880a40e542aedd16",
+      "port": 19061
+    },
+    {
+      "name": "s4-verify-r4-sample",
+      "id": "b9cc614a05643a0ec4f2bd7cf82e8cf40e75509bb8305a33bdd6f340c69686e1",
+      "port": 19031
+    },
+    {
+      "name": "s4-verify-r4-load",
+      "id": "fe000d57b0a8cd6143f9c4ba526db1a5d321cb07c1e2f69da95418c9be4c3a47",
+      "port": 19041
+    },
+    {
+      "name": "s4-verify-r4-hostweb",
+      "id": "ee53fc58a6d3ee1d6a719894fef30bde07d2a2f3c8d4a218e8c736b6b915c0fd",
+      "port": 19082
+    },
+    {
+      "name": "s4-verify-r4-hosts",
+      "id": "392cfa3b4a493764ed6763bd207978c8bf19ad13993547ba5ee8fdd7d0f41fa4",
+      "port": 19081
+    },
+    {
+      "name": "s4-verify-r4-hostold3",
+      "id": "6cf5c0758242330e29b04843f983efdc0d6c7dc50e5d932d4cc723f39e6faf39",
+      "port": 19083
+    },
+    {
+      "name": "s4-verify-r4-barrier",
+      "id": "71ac5e20ba0a9f28d1bbb25808afd4cd10922728020e9819d75b1c11091e84b3",
+      "port": 19044
+    },
+    {
+      "name": "s4-verify-r4-reserved",
+      "id": "edc0dd213cceef885749477f6b0b0b81607825aa4b056e6e673f2f92f543807a",
+      "port": 19045
+    },
+    {
+      "name": "s4-verify-r4-old1",
+      "id": "0760a5776e72e9524eaa564f2f6b75a23459ad3834a1431118a80b68c8a9dca8",
+      "port": 19034
+    },
+    {
+      "name": "s4-verify-r4-old2",
+      "id": "104f00f88ce2a6a088efcfe88c79f59b22ed3840c73a6c87bc5fd5cf6e1c85da",
+      "port": 19035
+    },
+    {
+      "name": "s4-verify-r4-old3",
+      "id": "628b89deea442b52d18a3e266254bafabcce39e50cc283b88a4d31aaccc8c5bc",
+      "port": 19036
+    },
+    {
+      "name": "s4-verify-r4-holdbackweb",
+      "id": "71d2db79e30fc098e6344fd70ab8599aa61b7954266f2ae06ab29c78f2e2c6cc",
+      "port": 19072
+    },
+    {
+      "name": "s4-verify-r4-holdbackaudit",
+      "id": "03e6d4324757ae2d94c7db3ef8953290678483d0c957806e7d0284292ce6694c",
+      "port": 19073
+    },
+    {
+      "name": "s4-verify-r4-holdback",
+      "id": "e1f55c7b88c7e81841e13c29610a9d5f50b3d32552911554f5870c27dbeaac76",
+      "port": 19071
+    }
+  ]
+}

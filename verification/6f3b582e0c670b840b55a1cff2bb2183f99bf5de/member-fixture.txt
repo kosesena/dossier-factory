@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/member_fixture.py", line 24, in <module>
+    ledger=json.loads((H/'owned-resources.json').read_text());container=next(c for c in ledger['containers'] if c['name']=='s4-verify-r4-holdbackweb')
+                                                                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration

@@ -1,0 +1,1252 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ashgrove-solar.test fast terminal <=10s
+OK ashgrove-solar.test ready
+OK ashgrove-solar.test researched_at clock
+OK ashgrove-solar.test eight fields in order
+OK ashgrove-solar.test/legal_name candidate coverage
+OK ashgrove-solar.test/legal_name supported browser candidate
+OK ashgrove-solar.test/legal_name actual served origin
+OK ashgrove-solar.test/legal_name kind/publication/effective
+OK ashgrove-solar.test/legal_name first supporting sentence
+OK ashgrove-solar.test/legal_name initial learned/retrieved
+OK ashgrove-solar.test/legal_name independent field
+OK ashgrove-solar.test/legal_name expected selected value
+OK ashgrove-solar.test/hq_city candidate coverage
+OK ashgrove-solar.test/hq_city independent field
+OK ashgrove-solar.test/hq_city expected selected value
+OK ashgrove-solar.test/ceo candidate coverage
+OK ashgrove-solar.test/ceo supported browser candidate
+OK ashgrove-solar.test/ceo actual served origin
+OK ashgrove-solar.test/ceo kind/publication/effective
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo initial learned/retrieved
+OK ashgrove-solar.test/ceo supported browser candidate
+OK ashgrove-solar.test/ceo actual served origin
+OK ashgrove-solar.test/ceo kind/publication/effective
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo initial learned/retrieved
+OK ashgrove-solar.test/ceo independent field
+OK ashgrove-solar.test/ceo expected selected value
+OK ashgrove-solar.test/founded_year candidate coverage
+OK ashgrove-solar.test/founded_year supported browser candidate
+OK ashgrove-solar.test/founded_year actual served origin
+OK ashgrove-solar.test/founded_year kind/publication/effective
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year initial learned/retrieved
+OK ashgrove-solar.test/founded_year supported browser candidate
+OK ashgrove-solar.test/founded_year actual served origin
+OK ashgrove-solar.test/founded_year kind/publication/effective
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year initial learned/retrieved
+OK ashgrove-solar.test/founded_year independent field
+OK ashgrove-solar.test/founded_year expected selected value
+OK ashgrove-solar.test/headcount_range candidate coverage
+OK ashgrove-solar.test/headcount_range supported browser candidate
+OK ashgrove-solar.test/headcount_range actual served origin
+OK ashgrove-solar.test/headcount_range kind/publication/effective
+OK ashgrove-solar.test/headcount_range first supporting sentence
+OK ashgrove-solar.test/headcount_range initial learned/retrieved
+OK ashgrove-solar.test/headcount_range independent field
+OK ashgrove-solar.test/headcount_range expected selected value
+OK ashgrove-solar.test/funding_total candidate coverage
+OK ashgrove-solar.test/funding_total supported browser candidate
+OK ashgrove-solar.test/funding_total actual served origin
+OK ashgrove-solar.test/funding_total kind/publication/effective
+OK ashgrove-solar.test/funding_total first supporting sentence
+OK ashgrove-solar.test/funding_total initial learned/retrieved
+OK ashgrove-solar.test/funding_total independent field
+OK ashgrove-solar.test/funding_total expected selected value
+OK ashgrove-solar.test/executives candidate coverage
+OK ashgrove-solar.test/executives supported browser candidate
+OK ashgrove-solar.test/executives actual served origin
+OK ashgrove-solar.test/executives kind/publication/effective
+OK ashgrove-solar.test/executives first supporting sentence
+OK ashgrove-solar.test/executives initial learned/retrieved
+OK ashgrove-solar.test/executives supported browser candidate
+OK ashgrove-solar.test/executives actual served origin
+OK ashgrove-solar.test/executives kind/publication/effective
+OK ashgrove-solar.test/executives first supporting sentence
+OK ashgrove-solar.test/executives initial learned/retrieved
+OK ashgrove-solar.test/executives independent field
+OK ashgrove-solar.test/executives expected selected value
+OK ashgrove-solar.test/investors candidate coverage
+OK ashgrove-solar.test/investors supported browser candidate
+OK ashgrove-solar.test/investors actual served origin
+OK ashgrove-solar.test/investors kind/publication/effective
+OK ashgrove-solar.test/investors first supporting sentence
+OK ashgrove-solar.test/investors initial learned/retrieved
+OK ashgrove-solar.test/investors independent field
+OK ashgrove-solar.test/investors expected selected value
+OK ashgrove-solar.test asks only six
+OK ashgrove-solar.test wire-derived prices equal external log
+OK ashgrove-solar.test spend<=80
+OK ashgrove-solar.test cumulative spent matches one-build external log
+OK ashgrove-solar.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK brightwater-labs.test fast terminal <=10s
+OK brightwater-labs.test ready
+OK brightwater-labs.test researched_at clock
+OK brightwater-labs.test eight fields in order
+OK brightwater-labs.test/legal_name candidate coverage
+OK brightwater-labs.test/legal_name supported browser candidate
+OK brightwater-labs.test/legal_name actual served origin
+OK brightwater-labs.test/legal_name kind/publication/effective
+OK brightwater-labs.test/legal_name first supporting sentence
+OK brightwater-labs.test/legal_name initial learned/retrieved
+OK brightwater-labs.test/legal_name supported browser candidate
+OK brightwater-labs.test/legal_name actual served origin
+OK brightwater-labs.test/legal_name kind/publication/effective
+OK brightwater-labs.test/legal_name first supporting sentence
+OK brightwater-labs.test/legal_name initial learned/retrieved
+OK brightwater-labs.test/legal_name independent field
+OK brightwater-labs.test/legal_name expected selected value
+OK brightwater-labs.test/hq_city candidate coverage
+OK brightwater-labs.test/hq_city supported browser candidate
+OK brightwater-labs.test/hq_city actual served origin
+OK brightwater-labs.test/hq_city kind/publication/effective
+OK brightwater-labs.test/hq_city first supporting sentence
+OK brightwater-labs.test/hq_city initial learned/retrieved
+OK brightwater-labs.test/hq_city independent field
+OK brightwater-labs.test/hq_city expected selected value
+OK brightwater-labs.test/ceo candidate coverage
+OK brightwater-labs.test/ceo supported browser candidate
+OK brightwater-labs.test/ceo actual served origin
+OK brightwater-labs.test/ceo kind/publication/effective
+OK brightwater-labs.test/ceo first supporting sentence
+OK brightwater-labs.test/ceo initial learned/retrieved
+OK brightwater-labs.test/ceo independent field
+OK brightwater-labs.test/ceo expected selected value
+OK brightwater-labs.test/founded_year candidate coverage
+OK brightwater-labs.test/founded_year supported browser candidate
+OK brightwater-labs.test/founded_year actual served origin
+OK brightwater-labs.test/founded_year kind/publication/effective
+OK brightwater-labs.test/founded_year first supporting sentence
+OK brightwater-labs.test/founded_year initial learned/retrieved
+OK brightwater-labs.test/founded_year independent field
+OK brightwater-labs.test/founded_year expected selected value
+OK brightwater-labs.test/headcount_range candidate coverage
+OK brightwater-labs.test/headcount_range supported browser candidate
+OK brightwater-labs.test/headcount_range actual served origin
+OK brightwater-labs.test/headcount_range kind/publication/effective
+OK brightwater-labs.test/headcount_range first supporting sentence
+OK brightwater-labs.test/headcount_range initial learned/retrieved
+OK brightwater-labs.test/headcount_range supported browser candidate
+OK brightwater-labs.test/headcount_range actual served origin
+OK brightwater-labs.test/headcount_range kind/publication/effective
+OK brightwater-labs.test/headcount_range first supporting sentence
+OK brightwater-labs.test/headcount_range initial learned/retrieved
+OK brightwater-labs.test/headcount_range independent field
+OK brightwater-labs.test/headcount_range expected selected value
+OK brightwater-labs.test/funding_total candidate coverage
+OK brightwater-labs.test/funding_total supported browser candidate
+OK brightwater-labs.test/funding_total actual served origin
+OK brightwater-labs.test/funding_total kind/publication/effective
+OK brightwater-labs.test/funding_total first supporting sentence
+OK brightwater-labs.test/funding_total initial learned/retrieved
+OK brightwater-labs.test/funding_total independent field
+OK brightwater-labs.test/funding_total expected selected value
+OK brightwater-labs.test/executives candidate coverage
+OK brightwater-labs.test/executives supported browser candidate
+OK brightwater-labs.test/executives actual served origin
+OK brightwater-labs.test/executives kind/publication/effective
+OK brightwater-labs.test/executives first supporting sentence
+OK brightwater-labs.test/executives initial learned/retrieved
+OK brightwater-labs.test/executives independent field
+OK brightwater-labs.test/executives expected selected value
+FAIL brightwater-labs.test/investors candidate coverage
+OK brightwater-labs.test/investors supported browser candidate
+OK brightwater-labs.test/investors actual served origin
+OK brightwater-labs.test/investors kind/publication/effective
+OK brightwater-labs.test/investors first supporting sentence
+OK brightwater-labs.test/investors initial learned/retrieved
+OK brightwater-labs.test/investors supported browser candidate
+OK brightwater-labs.test/investors actual served origin
+OK brightwater-labs.test/investors kind/publication/effective
+OK brightwater-labs.test/investors first supporting sentence
+OK brightwater-labs.test/investors initial learned/retrieved
+OK brightwater-labs.test/investors independent field
+OK brightwater-labs.test/investors expected selected value
+OK brightwater-labs.test asks only six
+OK brightwater-labs.test wire-derived prices equal external log
+OK brightwater-labs.test spend<=80
+OK brightwater-labs.test cumulative spent matches one-build external log
+OK brightwater-labs.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK corvid-security.test fast terminal <=10s
+OK corvid-security.test ready
+OK corvid-security.test researched_at clock
+OK corvid-security.test eight fields in order
+OK corvid-security.test/legal_name candidate coverage
+OK corvid-security.test/legal_name supported browser candidate
+OK corvid-security.test/legal_name actual served origin
+OK corvid-security.test/legal_name kind/publication/effective
+OK corvid-security.test/legal_name first supporting sentence
+OK corvid-security.test/legal_name initial learned/retrieved
+OK corvid-security.test/legal_name supported browser candidate
+OK corvid-security.test/legal_name actual served origin
+OK corvid-security.test/legal_name kind/publication/effective
+OK corvid-security.test/legal_name first supporting sentence
+OK corvid-security.test/legal_name initial learned/retrieved
+OK corvid-security.test/legal_name independent field
+OK corvid-security.test/legal_name expected selected value
+OK corvid-security.test/hq_city candidate coverage
+OK corvid-security.test/hq_city supported browser candidate
+OK corvid-security.test/hq_city actual served origin
+OK corvid-security.test/hq_city kind/publication/effective
+OK corvid-security.test/hq_city first supporting sentence
+OK corvid-security.test/hq_city initial learned/retrieved
+OK corvid-security.test/hq_city independent field
+OK corvid-security.test/hq_city expected selected value
+OK corvid-security.test/ceo candidate coverage
+OK corvid-security.test/ceo supported browser candidate
+OK corvid-security.test/ceo actual served origin
+OK corvid-security.test/ceo kind/publication/effective
+OK corvid-security.test/ceo first supporting sentence
+OK corvid-security.test/ceo initial learned/retrieved
+OK corvid-security.test/ceo independent field
+OK corvid-security.test/ceo expected selected value
+OK corvid-security.test/founded_year candidate coverage
+OK corvid-security.test/founded_year supported browser candidate
+OK corvid-security.test/founded_year actual served origin
+OK corvid-security.test/founded_year kind/publication/effective
+OK corvid-security.test/founded_year first supporting sentence
+OK corvid-security.test/founded_year initial learned/retrieved
+OK corvid-security.test/founded_year supported browser candidate
+OK corvid-security.test/founded_year actual served origin
+OK corvid-security.test/founded_year kind/publication/effective
+OK corvid-security.test/founded_year first supporting sentence
+OK corvid-security.test/founded_year initial learned/retrieved
+OK corvid-security.test/founded_year independent field
+OK corvid-security.test/founded_year expected selected value
+OK corvid-security.test/headcount_range candidate coverage
+OK corvid-security.test/headcount_range supported browser candidate
+OK corvid-security.test/headcount_range actual served origin
+OK corvid-security.test/headcount_range kind/publication/effective
+OK corvid-security.test/headcount_range first supporting sentence
+OK corvid-security.test/headcount_range initial learned/retrieved
+OK corvid-security.test/headcount_range independent field
+OK corvid-security.test/headcount_range expected selected value
+OK corvid-security.test/funding_total candidate coverage
+OK corvid-security.test/funding_total supported browser candidate
+OK corvid-security.test/funding_total actual served origin
+OK corvid-security.test/funding_total kind/publication/effective
+OK corvid-security.test/funding_total first supporting sentence
+OK corvid-security.test/funding_total initial learned/retrieved
+OK corvid-security.test/funding_total independent field
+OK corvid-security.test/funding_total expected selected value
+OK corvid-security.test/executives candidate coverage
+OK corvid-security.test/executives supported browser candidate
+OK corvid-security.test/executives actual served origin
+OK corvid-security.test/executives kind/publication/effective
+OK corvid-security.test/executives first supporting sentence
+OK corvid-security.test/executives initial learned/retrieved
+OK corvid-security.test/executives supported browser candidate
+OK corvid-security.test/executives actual served origin
+OK corvid-security.test/executives kind/publication/effective
+OK corvid-security.test/executives first supporting sentence
+OK corvid-security.test/executives initial learned/retrieved
+OK corvid-security.test/executives independent field
+OK corvid-security.test/executives expected selected value
+OK corvid-security.test/investors candidate coverage
+OK corvid-security.test/investors supported browser candidate
+OK corvid-security.test/investors actual served origin
+OK corvid-security.test/investors kind/publication/effective
+OK corvid-security.test/investors first supporting sentence
+OK corvid-security.test/investors initial learned/retrieved
+OK corvid-security.test/investors supported browser candidate
+OK corvid-security.test/investors actual served origin
+OK corvid-security.test/investors kind/publication/effective
+OK corvid-security.test/investors first supporting sentence
+OK corvid-security.test/investors initial learned/retrieved
+OK corvid-security.test/investors independent field
+OK corvid-security.test/investors expected selected value
+OK corvid-security.test asks only six
+OK corvid-security.test wire-derived prices equal external log
+OK corvid-security.test spend<=80
+OK corvid-security.test cumulative spent matches one-build external log
+OK corvid-security.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ferncliff-foods.test fast terminal <=10s
+OK ferncliff-foods.test ready
+OK ferncliff-foods.test researched_at clock
+OK ferncliff-foods.test eight fields in order
+OK ferncliff-foods.test/legal_name candidate coverage
+OK ferncliff-foods.test/legal_name supported browser candidate
+OK ferncliff-foods.test/legal_name actual served origin
+OK ferncliff-foods.test/legal_name kind/publication/effective
+OK ferncliff-foods.test/legal_name first supporting sentence
+OK ferncliff-foods.test/legal_name initial learned/retrieved
+OK ferncliff-foods.test/legal_name independent field
+OK ferncliff-foods.test/legal_name expected selected value
+OK ferncliff-foods.test/hq_city candidate coverage
+OK ferncliff-foods.test/hq_city independent field
+OK ferncliff-foods.test/hq_city expected selected value
+OK ferncliff-foods.test/ceo candidate coverage
+OK ferncliff-foods.test/ceo supported browser candidate
+OK ferncliff-foods.test/ceo actual served origin
+OK ferncliff-foods.test/ceo kind/publication/effective
+OK ferncliff-foods.test/ceo first supporting sentence
+OK ferncliff-foods.test/ceo initial learned/retrieved
+OK ferncliff-foods.test/ceo supported browser candidate
+OK ferncliff-foods.test/ceo actual served origin
+OK ferncliff-foods.test/ceo kind/publication/effective
+OK ferncliff-foods.test/ceo first supporting sentence
+OK ferncliff-foods.test/ceo initial learned/retrieved
+OK ferncliff-foods.test/ceo independent field
+OK ferncliff-foods.test/ceo expected selected value
+OK ferncliff-foods.test/founded_year candidate coverage
+OK ferncliff-foods.test/founded_year supported browser candidate
+OK ferncliff-foods.test/founded_year actual served origin
+OK ferncliff-foods.test/founded_year kind/publication/effective
+OK ferncliff-foods.test/founded_year first supporting sentence
+OK ferncliff-foods.test/founded_year initial learned/retrieved
+OK ferncliff-foods.test/founded_year supported browser candidate
+OK ferncliff-foods.test/founded_year actual served origin
+OK ferncliff-foods.test/founded_year kind/publication/effective
+OK ferncliff-foods.test/founded_year first supporting sentence
+OK ferncliff-foods.test/founded_year initial learned/retrieved
+OK ferncliff-foods.test/founded_year independent field
+OK ferncliff-foods.test/founded_year expected selected value
+OK ferncliff-foods.test/headcount_range candidate coverage
+OK ferncliff-foods.test/headcount_range supported browser candidate
+OK ferncliff-foods.test/headcount_range actual served origin
+OK ferncliff-foods.test/headcount_range kind/publication/effective
+OK ferncliff-foods.test/headcount_range first supporting sentence
+OK ferncliff-foods.test/headcount_range initial learned/retrieved
+OK ferncliff-foods.test/headcount_range supported browser candidate
+OK ferncliff-foods.test/headcount_range actual served origin
+OK ferncliff-foods.test/headcount_range kind/publication/effective
+OK ferncliff-foods.test/headcount_range first supporting sentence
+OK ferncliff-foods.test/headcount_range initial learned/retrieved
+OK ferncliff-foods.test/headcount_range independent field
+OK ferncliff-foods.test/headcount_range expected selected value
+OK ferncliff-foods.test/funding_total candidate coverage
+OK ferncliff-foods.test/funding_total supported browser candidate
+OK ferncliff-foods.test/funding_total actual served origin
+OK ferncliff-foods.test/funding_total kind/publication/effective
+OK ferncliff-foods.test/funding_total first supporting sentence
+OK ferncliff-foods.test/funding_total initial learned/retrieved
+OK ferncliff-foods.test/funding_total supported browser candidate
+OK ferncliff-foods.test/funding_total actual served origin
+OK ferncliff-foods.test/funding_total kind/publication/effective
+OK ferncliff-foods.test/funding_total first supporting sentence
+OK ferncliff-foods.test/funding_total initial learned/retrieved
+OK ferncliff-foods.test/funding_total independent field
+OK ferncliff-foods.test/funding_total expected selected value
+OK ferncliff-foods.test/executives candidate coverage
+OK ferncliff-foods.test/executives supported browser candidate
+OK ferncliff-foods.test/executives actual served origin
+OK ferncliff-foods.test/executives kind/publication/effective
+OK ferncliff-foods.test/executives first supporting sentence
+OK ferncliff-foods.test/executives initial learned/retrieved
+OK ferncliff-foods.test/executives supported browser candidate
+OK ferncliff-foods.test/executives actual served origin
+OK ferncliff-foods.test/executives kind/publication/effective
+OK ferncliff-foods.test/executives first supporting sentence
+OK ferncliff-foods.test/executives initial learned/retrieved
+OK ferncliff-foods.test/executives supported browser candidate
+OK ferncliff-foods.test/executives actual served origin
+OK ferncliff-foods.test/executives kind/publication/effective
+OK ferncliff-foods.test/executives first supporting sentence
+OK ferncliff-foods.test/executives initial learned/retrieved
+OK ferncliff-foods.test/executives supported browser candidate
+OK ferncliff-foods.test/executives actual served origin
+OK ferncliff-foods.test/executives kind/publication/effective
+OK ferncliff-foods.test/executives first supporting sentence
+OK ferncliff-foods.test/executives initial learned/retrieved
+OK ferncliff-foods.test/executives independent field
+OK ferncliff-foods.test/executives expected selected value
+OK ferncliff-foods.test/investors candidate coverage
+OK ferncliff-foods.test/investors supported browser candidate
+OK ferncliff-foods.test/investors actual served origin
+OK ferncliff-foods.test/investors kind/publication/effective
+OK ferncliff-foods.test/investors first supporting sentence
+OK ferncliff-foods.test/investors initial learned/retrieved
+OK ferncliff-foods.test/investors supported browser candidate
+OK ferncliff-foods.test/investors actual served origin
+OK ferncliff-foods.test/investors kind/publication/effective
+OK ferncliff-foods.test/investors first supporting sentence
+OK ferncliff-foods.test/investors initial learned/retrieved
+OK ferncliff-foods.test/investors supported browser candidate
+OK ferncliff-foods.test/investors actual served origin
+OK ferncliff-foods.test/investors kind/publication/effective
+OK ferncliff-foods.test/investors first supporting sentence
+OK ferncliff-foods.test/investors initial learned/retrieved
+OK ferncliff-foods.test/investors supported browser candidate
+OK ferncliff-foods.test/investors actual served origin
+OK ferncliff-foods.test/investors kind/publication/effective
+OK ferncliff-foods.test/investors first supporting sentence
+OK ferncliff-foods.test/investors initial learned/retrieved
+OK ferncliff-foods.test/investors independent field
+OK ferncliff-foods.test/investors expected selected value
+OK ferncliff-foods.test asks only six
+OK ferncliff-foods.test wire-derived prices equal external log
+OK ferncliff-foods.test spend<=80
+OK ferncliff-foods.test cumulative spent matches one-build external log
+OK ferncliff-foods.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK halvorsen-robotics.test fast terminal <=10s
+OK halvorsen-robotics.test ready
+OK halvorsen-robotics.test researched_at clock
+OK halvorsen-robotics.test eight fields in order
+OK halvorsen-robotics.test/legal_name candidate coverage
+OK halvorsen-robotics.test/legal_name supported browser candidate
+OK halvorsen-robotics.test/legal_name actual served origin
+OK halvorsen-robotics.test/legal_name kind/publication/effective
+OK halvorsen-robotics.test/legal_name first supporting sentence
+OK halvorsen-robotics.test/legal_name initial learned/retrieved
+OK halvorsen-robotics.test/legal_name supported browser candidate
+OK halvorsen-robotics.test/legal_name actual served origin
+OK halvorsen-robotics.test/legal_name kind/publication/effective
+OK halvorsen-robotics.test/legal_name first supporting sentence
+OK halvorsen-robotics.test/legal_name initial learned/retrieved
+OK halvorsen-robotics.test/legal_name independent field
+OK halvorsen-robotics.test/legal_name expected selected value
+OK halvorsen-robotics.test/hq_city candidate coverage
+OK halvorsen-robotics.test/hq_city supported browser candidate
+OK halvorsen-robotics.test/hq_city actual served origin
+OK halvorsen-robotics.test/hq_city kind/publication/effective
+OK halvorsen-robotics.test/hq_city first supporting sentence
+OK halvorsen-robotics.test/hq_city initial learned/retrieved
+OK halvorsen-robotics.test/hq_city supported browser candidate
+OK halvorsen-robotics.test/hq_city actual served origin
+OK halvorsen-robotics.test/hq_city kind/publication/effective
+OK halvorsen-robotics.test/hq_city first supporting sentence
+OK halvorsen-robotics.test/hq_city initial learned/retrieved
+OK halvorsen-robotics.test/hq_city independent field
+OK halvorsen-robotics.test/hq_city expected selected value
+OK halvorsen-robotics.test/ceo candidate coverage
+OK halvorsen-robotics.test/ceo supported browser candidate
+OK halvorsen-robotics.test/ceo actual served origin
+OK halvorsen-robotics.test/ceo kind/publication/effective
+OK halvorsen-robotics.test/ceo first supporting sentence
+OK halvorsen-robotics.test/ceo initial learned/retrieved
+OK halvorsen-robotics.test/ceo independent field
+OK halvorsen-robotics.test/ceo expected selected value
+OK halvorsen-robotics.test/founded_year candidate coverage
+OK halvorsen-robotics.test/founded_year supported browser candidate
+OK halvorsen-robotics.test/founded_year actual served origin
+OK halvorsen-robotics.test/founded_year kind/publication/effective
+OK halvorsen-robotics.test/founded_year first supporting sentence
+OK halvorsen-robotics.test/founded_year initial learned/retrieved
+OK halvorsen-robotics.test/founded_year independent field
+OK halvorsen-robotics.test/founded_year expected selected value
+OK halvorsen-robotics.test/headcount_range candidate coverage
+OK halvorsen-robotics.test/headcount_range supported browser candidate
+OK halvorsen-robotics.test/headcount_range actual served origin
+OK halvorsen-robotics.test/headcount_range kind/publication/effective
+OK halvorsen-robotics.test/headcount_range first supporting sentence
+OK halvorsen-robotics.test/headcount_range initial learned/retrieved
+OK halvorsen-robotics.test/headcount_range independent field
+OK halvorsen-robotics.test/headcount_range expected selected value
+OK halvorsen-robotics.test/funding_total candidate coverage
+OK halvorsen-robotics.test/funding_total supported browser candidate
+OK halvorsen-robotics.test/funding_total actual served origin
+OK halvorsen-robotics.test/funding_total kind/publication/effective
+OK halvorsen-robotics.test/funding_total first supporting sentence
+OK halvorsen-robotics.test/funding_total initial learned/retrieved
+OK halvorsen-robotics.test/funding_total independent field
+OK halvorsen-robotics.test/funding_total expected selected value
+OK halvorsen-robotics.test/executives candidate coverage
+OK halvorsen-robotics.test/executives supported browser candidate
+OK halvorsen-robotics.test/executives actual served origin
+OK halvorsen-robotics.test/executives kind/publication/effective
+OK halvorsen-robotics.test/executives first supporting sentence
+OK halvorsen-robotics.test/executives initial learned/retrieved
+OK halvorsen-robotics.test/executives independent field
+OK halvorsen-robotics.test/executives expected selected value
+OK halvorsen-robotics.test/investors candidate coverage
+OK halvorsen-robotics.test/investors supported browser candidate
+OK halvorsen-robotics.test/investors actual served origin
+OK halvorsen-robotics.test/investors kind/publication/effective
+OK halvorsen-robotics.test/investors first supporting sentence
+OK halvorsen-robotics.test/investors initial learned/retrieved
+OK halvorsen-robotics.test/investors independent field
+OK halvorsen-robotics.test/investors expected selected value
+OK halvorsen-robotics.test asks only six
+OK halvorsen-robotics.test wire-derived prices equal external log
+OK halvorsen-robotics.test spend<=80
+OK halvorsen-robotics.test cumulative spent matches one-build external log
+OK halvorsen-robotics.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK larkspur-health.test fast terminal <=10s
+OK larkspur-health.test ready
+OK larkspur-health.test researched_at clock
+OK larkspur-health.test eight fields in order
+OK larkspur-health.test/legal_name candidate coverage
+OK larkspur-health.test/legal_name supported browser candidate
+OK larkspur-health.test/legal_name actual served origin
+OK larkspur-health.test/legal_name kind/publication/effective
+OK larkspur-health.test/legal_name first supporting sentence
+OK larkspur-health.test/legal_name initial learned/retrieved
+OK larkspur-health.test/legal_name supported browser candidate
+OK larkspur-health.test/legal_name actual served origin
+OK larkspur-health.test/legal_name kind/publication/effective
+OK larkspur-health.test/legal_name first supporting sentence
+OK larkspur-health.test/legal_name initial learned/retrieved
+OK larkspur-health.test/legal_name independent field
+OK larkspur-health.test/legal_name expected selected value
+OK larkspur-health.test/hq_city candidate coverage
+OK larkspur-health.test/hq_city supported browser candidate
+OK larkspur-health.test/hq_city actual served origin
+OK larkspur-health.test/hq_city kind/publication/effective
+OK larkspur-health.test/hq_city first supporting sentence
+OK larkspur-health.test/hq_city initial learned/retrieved
+OK larkspur-health.test/hq_city supported browser candidate
+OK larkspur-health.test/hq_city actual served origin
+OK larkspur-health.test/hq_city kind/publication/effective
+OK larkspur-health.test/hq_city first supporting sentence
+OK larkspur-health.test/hq_city initial learned/retrieved
+OK larkspur-health.test/hq_city independent field
+OK larkspur-health.test/hq_city expected selected value
+OK larkspur-health.test/ceo candidate coverage
+OK larkspur-health.test/ceo supported browser candidate
+OK larkspur-health.test/ceo actual served origin
+OK larkspur-health.test/ceo kind/publication/effective
+OK larkspur-health.test/ceo first supporting sentence
+OK larkspur-health.test/ceo initial learned/retrieved
+OK larkspur-health.test/ceo independent field
+OK larkspur-health.test/ceo expected selected value
+OK larkspur-health.test/founded_year candidate coverage
+OK larkspur-health.test/founded_year supported browser candidate
+OK larkspur-health.test/founded_year actual served origin
+OK larkspur-health.test/founded_year kind/publication/effective
+OK larkspur-health.test/founded_year first supporting sentence
+OK larkspur-health.test/founded_year initial learned/retrieved
+OK larkspur-health.test/founded_year independent field
+OK larkspur-health.test/founded_year expected selected value
+OK larkspur-health.test/headcount_range candidate coverage
+OK larkspur-health.test/headcount_range supported browser candidate
+OK larkspur-health.test/headcount_range actual served origin
+OK larkspur-health.test/headcount_range kind/publication/effective
+OK larkspur-health.test/headcount_range first supporting sentence
+OK larkspur-health.test/headcount_range initial learned/retrieved
+OK larkspur-health.test/headcount_range supported browser candidate
+OK larkspur-health.test/headcount_range actual served origin
+OK larkspur-health.test/headcount_range kind/publication/effective
+OK larkspur-health.test/headcount_range first supporting sentence
+OK larkspur-health.test/headcount_range initial learned/retrieved
+OK larkspur-health.test/headcount_range independent field
+OK larkspur-health.test/headcount_range expected selected value
+OK larkspur-health.test/funding_total candidate coverage
+OK larkspur-health.test/funding_total supported browser candidate
+OK larkspur-health.test/funding_total actual served origin
+OK larkspur-health.test/funding_total kind/publication/effective
+OK larkspur-health.test/funding_total first supporting sentence
+OK larkspur-health.test/funding_total initial learned/retrieved
+OK larkspur-health.test/funding_total supported browser candidate
+OK larkspur-health.test/funding_total actual served origin
+OK larkspur-health.test/funding_total kind/publication/effective
+OK larkspur-health.test/funding_total first supporting sentence
+OK larkspur-health.test/funding_total initial learned/retrieved
+OK larkspur-health.test/funding_total independent field
+OK larkspur-health.test/funding_total expected selected value
+OK larkspur-health.test/executives candidate coverage
+OK larkspur-health.test/executives supported browser candidate
+OK larkspur-health.test/executives actual served origin
+OK larkspur-health.test/executives kind/publication/effective
+OK larkspur-health.test/executives first supporting sentence
+OK larkspur-health.test/executives initial learned/retrieved
+OK larkspur-health.test/executives supported browser candidate
+OK larkspur-health.test/executives actual served origin
+OK larkspur-health.test/executives kind/publication/effective
+OK larkspur-health.test/executives first supporting sentence
+OK larkspur-health.test/executives initial learned/retrieved
+OK larkspur-health.test/executives supported browser candidate
+OK larkspur-health.test/executives actual served origin
+OK larkspur-health.test/executives kind/publication/effective
+OK larkspur-health.test/executives first supporting sentence
+OK larkspur-health.test/executives initial learned/retrieved
+OK larkspur-health.test/executives independent field
+OK larkspur-health.test/executives expected selected value
+OK larkspur-health.test/investors candidate coverage
+OK larkspur-health.test/investors supported browser candidate
+OK larkspur-health.test/investors actual served origin
+OK larkspur-health.test/investors kind/publication/effective
+OK larkspur-health.test/investors first supporting sentence
+OK larkspur-health.test/investors initial learned/retrieved
+OK larkspur-health.test/investors independent field
+OK larkspur-health.test/investors expected selected value
+OK larkspur-health.test asks only six
+OK larkspur-health.test wire-derived prices equal external log
+OK larkspur-health.test spend<=80
+OK larkspur-health.test cumulative spent matches one-build external log
+OK larkspur-health.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK mosaic-freight.test fast terminal <=10s
+OK mosaic-freight.test ready
+OK mosaic-freight.test researched_at clock
+OK mosaic-freight.test eight fields in order
+OK mosaic-freight.test/legal_name candidate coverage
+OK mosaic-freight.test/legal_name supported browser candidate
+OK mosaic-freight.test/legal_name actual served origin
+OK mosaic-freight.test/legal_name kind/publication/effective
+OK mosaic-freight.test/legal_name first supporting sentence
+OK mosaic-freight.test/legal_name initial learned/retrieved
+OK mosaic-freight.test/legal_name independent field
+OK mosaic-freight.test/legal_name expected selected value
+OK mosaic-freight.test/hq_city candidate coverage
+OK mosaic-freight.test/hq_city supported browser candidate
+OK mosaic-freight.test/hq_city actual served origin
+OK mosaic-freight.test/hq_city kind/publication/effective
+OK mosaic-freight.test/hq_city first supporting sentence
+OK mosaic-freight.test/hq_city initial learned/retrieved
+OK mosaic-freight.test/hq_city supported browser candidate
+OK mosaic-freight.test/hq_city actual served origin
+OK mosaic-freight.test/hq_city kind/publication/effective
+OK mosaic-freight.test/hq_city first supporting sentence
+OK mosaic-freight.test/hq_city initial learned/retrieved
+OK mosaic-freight.test/hq_city independent field
+OK mosaic-freight.test/hq_city expected selected value
+OK mosaic-freight.test/ceo candidate coverage
+OK mosaic-freight.test/ceo supported browser candidate
+OK mosaic-freight.test/ceo actual served origin
+OK mosaic-freight.test/ceo kind/publication/effective
+OK mosaic-freight.test/ceo first supporting sentence
+OK mosaic-freight.test/ceo initial learned/retrieved
+OK mosaic-freight.test/ceo independent field
+OK mosaic-freight.test/ceo expected selected value
+OK mosaic-freight.test/founded_year candidate coverage
+OK mosaic-freight.test/founded_year supported browser candidate
+OK mosaic-freight.test/founded_year actual served origin
+OK mosaic-freight.test/founded_year kind/publication/effective
+OK mosaic-freight.test/founded_year first supporting sentence
+OK mosaic-freight.test/founded_year initial learned/retrieved
+OK mosaic-freight.test/founded_year supported browser candidate
+OK mosaic-freight.test/founded_year actual served origin
+OK mosaic-freight.test/founded_year kind/publication/effective
+OK mosaic-freight.test/founded_year first supporting sentence
+OK mosaic-freight.test/founded_year initial learned/retrieved
+OK mosaic-freight.test/founded_year independent field
+OK mosaic-freight.test/founded_year expected selected value
+OK mosaic-freight.test/headcount_range candidate coverage
+OK mosaic-freight.test/headcount_range supported browser candidate
+OK mosaic-freight.test/headcount_range actual served origin
+OK mosaic-freight.test/headcount_range kind/publication/effective
+OK mosaic-freight.test/headcount_range first supporting sentence
+OK mosaic-freight.test/headcount_range initial learned/retrieved
+OK mosaic-freight.test/headcount_range independent field
+OK mosaic-freight.test/headcount_range expected selected value
+OK mosaic-freight.test/funding_total candidate coverage
+OK mosaic-freight.test/funding_total supported browser candidate
+OK mosaic-freight.test/funding_total actual served origin
+OK mosaic-freight.test/funding_total kind/publication/effective
+OK mosaic-freight.test/funding_total first supporting sentence
+OK mosaic-freight.test/funding_total initial learned/retrieved
+OK mosaic-freight.test/funding_total supported browser candidate
+OK mosaic-freight.test/funding_total actual served origin
+OK mosaic-freight.test/funding_total kind/publication/effective
+OK mosaic-freight.test/funding_total first supporting sentence
+OK mosaic-freight.test/funding_total initial learned/retrieved
+OK mosaic-freight.test/funding_total independent field
+OK mosaic-freight.test/funding_total expected selected value
+OK mosaic-freight.test/executives candidate coverage
+OK mosaic-freight.test/executives supported browser candidate
+OK mosaic-freight.test/executives actual served origin
+OK mosaic-freight.test/executives kind/publication/effective
+OK mosaic-freight.test/executives first supporting sentence
+OK mosaic-freight.test/executives initial learned/retrieved
+OK mosaic-freight.test/executives independent field
+OK mosaic-freight.test/executives expected selected value
+OK mosaic-freight.test/investors candidate coverage
+OK mosaic-freight.test/investors supported browser candidate
+OK mosaic-freight.test/investors actual served origin
+OK mosaic-freight.test/investors kind/publication/effective
+OK mosaic-freight.test/investors first supporting sentence
+OK mosaic-freight.test/investors initial learned/retrieved
+OK mosaic-freight.test/investors supported browser candidate
+OK mosaic-freight.test/investors actual served origin
+OK mosaic-freight.test/investors kind/publication/effective
+OK mosaic-freight.test/investors first supporting sentence
+OK mosaic-freight.test/investors initial learned/retrieved
+OK mosaic-freight.test/investors independent field
+OK mosaic-freight.test/investors expected selected value
+OK mosaic-freight.test asks only six
+OK mosaic-freight.test wire-derived prices equal external log
+OK mosaic-freight.test spend<=80
+OK mosaic-freight.test cumulative spent matches one-build external log
+OK mosaic-freight.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ostrava-mobility.test fast terminal <=10s
+OK ostrava-mobility.test ready
+OK ostrava-mobility.test researched_at clock
+OK ostrava-mobility.test eight fields in order
+OK ostrava-mobility.test/legal_name candidate coverage
+OK ostrava-mobility.test/legal_name supported browser candidate
+OK ostrava-mobility.test/legal_name actual served origin
+OK ostrava-mobility.test/legal_name kind/publication/effective
+OK ostrava-mobility.test/legal_name first supporting sentence
+OK ostrava-mobility.test/legal_name initial learned/retrieved
+OK ostrava-mobility.test/legal_name supported browser candidate
+OK ostrava-mobility.test/legal_name actual served origin
+OK ostrava-mobility.test/legal_name kind/publication/effective
+OK ostrava-mobility.test/legal_name first supporting sentence
+OK ostrava-mobility.test/legal_name initial learned/retrieved
+OK ostrava-mobility.test/legal_name independent field
+OK ostrava-mobility.test/legal_name expected selected value
+OK ostrava-mobility.test/hq_city candidate coverage
+OK ostrava-mobility.test/hq_city supported browser candidate
+OK ostrava-mobility.test/hq_city actual served origin
+OK ostrava-mobility.test/hq_city kind/publication/effective
+OK ostrava-mobility.test/hq_city first supporting sentence
+OK ostrava-mobility.test/hq_city initial learned/retrieved
+OK ostrava-mobility.test/hq_city independent field
+OK ostrava-mobility.test/hq_city expected selected value
+OK ostrava-mobility.test/ceo candidate coverage
+OK ostrava-mobility.test/ceo supported browser candidate
+OK ostrava-mobility.test/ceo actual served origin
+OK ostrava-mobility.test/ceo kind/publication/effective
+OK ostrava-mobility.test/ceo first supporting sentence
+OK ostrava-mobility.test/ceo initial learned/retrieved
+OK ostrava-mobility.test/ceo supported browser candidate
+OK ostrava-mobility.test/ceo actual served origin
+OK ostrava-mobility.test/ceo kind/publication/effective
+OK ostrava-mobility.test/ceo first supporting sentence
+OK ostrava-mobility.test/ceo initial learned/retrieved
+OK ostrava-mobility.test/ceo independent field
+OK ostrava-mobility.test/ceo expected selected value
+OK ostrava-mobility.test/founded_year candidate coverage
+OK ostrava-mobility.test/founded_year supported browser candidate
+OK ostrava-mobility.test/founded_year actual served origin
+OK ostrava-mobility.test/founded_year kind/publication/effective
+OK ostrava-mobility.test/founded_year first supporting sentence
+OK ostrava-mobility.test/founded_year initial learned/retrieved
+OK ostrava-mobility.test/founded_year independent field
+OK ostrava-mobility.test/founded_year expected selected value
+OK ostrava-mobility.test/headcount_range candidate coverage
+OK ostrava-mobility.test/headcount_range supported browser candidate
+OK ostrava-mobility.test/headcount_range actual served origin
+OK ostrava-mobility.test/headcount_range kind/publication/effective
+OK ostrava-mobility.test/headcount_range first supporting sentence
+OK ostrava-mobility.test/headcount_range initial learned/retrieved
+OK ostrava-mobility.test/headcount_range independent field
+OK ostrava-mobility.test/headcount_range expected selected value
+OK ostrava-mobility.test/funding_total candidate coverage
+OK ostrava-mobility.test/funding_total supported browser candidate
+OK ostrava-mobility.test/funding_total actual served origin
+OK ostrava-mobility.test/funding_total kind/publication/effective
+OK ostrava-mobility.test/funding_total first supporting sentence
+OK ostrava-mobility.test/funding_total initial learned/retrieved
+OK ostrava-mobility.test/funding_total independent field
+OK ostrava-mobility.test/funding_total expected selected value
+OK ostrava-mobility.test/executives candidate coverage
+OK ostrava-mobility.test/executives supported browser candidate
+OK ostrava-mobility.test/executives actual served origin
+OK ostrava-mobility.test/executives kind/publication/effective
+OK ostrava-mobility.test/executives first supporting sentence
+OK ostrava-mobility.test/executives initial learned/retrieved
+OK ostrava-mobility.test/executives supported browser candidate
+OK ostrava-mobility.test/executives actual served origin
+OK ostrava-mobility.test/executives kind/publication/effective
+OK ostrava-mobility.test/executives first supporting sentence
+OK ostrava-mobility.test/executives initial learned/retrieved
+OK ostrava-mobility.test/executives supported browser candidate
+OK ostrava-mobility.test/executives actual served origin
+OK ostrava-mobility.test/executives kind/publication/effective
+OK ostrava-mobility.test/executives first supporting sentence
+OK ostrava-mobility.test/executives initial learned/retrieved
+OK ostrava-mobility.test/executives independent field
+OK ostrava-mobility.test/executives expected selected value
+OK ostrava-mobility.test/investors candidate coverage
+OK ostrava-mobility.test/investors supported browser candidate
+OK ostrava-mobility.test/investors actual served origin
+OK ostrava-mobility.test/investors kind/publication/effective
+OK ostrava-mobility.test/investors first supporting sentence
+OK ostrava-mobility.test/investors initial learned/retrieved
+OK ostrava-mobility.test/investors supported browser candidate
+OK ostrava-mobility.test/investors actual served origin
+OK ostrava-mobility.test/investors kind/publication/effective
+OK ostrava-mobility.test/investors first supporting sentence
+OK ostrava-mobility.test/investors initial learned/retrieved
+OK ostrava-mobility.test/investors supported browser candidate
+OK ostrava-mobility.test/investors actual served origin
+OK ostrava-mobility.test/investors kind/publication/effective
+OK ostrava-mobility.test/investors first supporting sentence
+OK ostrava-mobility.test/investors initial learned/retrieved
+OK ostrava-mobility.test/investors independent field
+OK ostrava-mobility.test/investors expected selected value
+OK ostrava-mobility.test asks only six
+OK ostrava-mobility.test wire-derived prices equal external log
+OK ostrava-mobility.test spend<=80
+OK ostrava-mobility.test cumulative spent matches one-build external log
+OK ostrava-mobility.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK pemberton-analytics.test fast terminal <=10s
+OK pemberton-analytics.test ready
+OK pemberton-analytics.test researched_at clock
+OK pemberton-analytics.test eight fields in order
+OK pemberton-analytics.test/legal_name candidate coverage
+OK pemberton-analytics.test/legal_name supported browser candidate
+OK pemberton-analytics.test/legal_name actual served origin
+OK pemberton-analytics.test/legal_name kind/publication/effective
+OK pemberton-analytics.test/legal_name first supporting sentence
+OK pemberton-analytics.test/legal_name initial learned/retrieved
+OK pemberton-analytics.test/legal_name independent field
+OK pemberton-analytics.test/legal_name expected selected value
+OK pemberton-analytics.test/hq_city candidate coverage
+OK pemberton-analytics.test/hq_city supported browser candidate
+OK pemberton-analytics.test/hq_city actual served origin
+OK pemberton-analytics.test/hq_city kind/publication/effective
+OK pemberton-analytics.test/hq_city first supporting sentence
+OK pemberton-analytics.test/hq_city initial learned/retrieved
+OK pemberton-analytics.test/hq_city independent field
+OK pemberton-analytics.test/hq_city expected selected value
+OK pemberton-analytics.test/ceo candidate coverage
+OK pemberton-analytics.test/ceo supported browser candidate
+OK pemberton-analytics.test/ceo actual served origin
+OK pemberton-analytics.test/ceo kind/publication/effective
+OK pemberton-analytics.test/ceo first supporting sentence
+OK pemberton-analytics.test/ceo initial learned/retrieved
+OK pemberton-analytics.test/ceo supported browser candidate
+OK pemberton-analytics.test/ceo actual served origin
+OK pemberton-analytics.test/ceo kind/publication/effective
+OK pemberton-analytics.test/ceo first supporting sentence
+OK pemberton-analytics.test/ceo initial learned/retrieved
+OK pemberton-analytics.test/ceo independent field
+OK pemberton-analytics.test/ceo expected selected value
+OK pemberton-analytics.test/founded_year candidate coverage
+OK pemberton-analytics.test/founded_year supported browser candidate
+OK pemberton-analytics.test/founded_year actual served origin
+OK pemberton-analytics.test/founded_year kind/publication/effective
+OK pemberton-analytics.test/founded_year first supporting sentence
+OK pemberton-analytics.test/founded_year initial learned/retrieved
+OK pemberton-analytics.test/founded_year independent field
+OK pemberton-analytics.test/founded_year expected selected value
+OK pemberton-analytics.test/headcount_range candidate coverage
+OK pemberton-analytics.test/headcount_range supported browser candidate
+OK pemberton-analytics.test/headcount_range actual served origin
+OK pemberton-analytics.test/headcount_range kind/publication/effective
+OK pemberton-analytics.test/headcount_range first supporting sentence
+OK pemberton-analytics.test/headcount_range initial learned/retrieved
+OK pemberton-analytics.test/headcount_range independent field
+OK pemberton-analytics.test/headcount_range expected selected value
+OK pemberton-analytics.test/funding_total candidate coverage
+OK pemberton-analytics.test/funding_total supported browser candidate
+OK pemberton-analytics.test/funding_total actual served origin
+OK pemberton-analytics.test/funding_total kind/publication/effective
+OK pemberton-analytics.test/funding_total first supporting sentence
+OK pemberton-analytics.test/funding_total initial learned/retrieved
+OK pemberton-analytics.test/funding_total independent field
+OK pemberton-analytics.test/funding_total expected selected value
+OK pemberton-analytics.test/executives candidate coverage
+OK pemberton-analytics.test/executives supported browser candidate
+OK pemberton-analytics.test/executives actual served origin
+OK pemberton-analytics.test/executives kind/publication/effective
+OK pemberton-analytics.test/executives first supporting sentence
+OK pemberton-analytics.test/executives initial learned/retrieved
+OK pemberton-analytics.test/executives supported browser candidate
+OK pemberton-analytics.test/executives actual served origin
+OK pemberton-analytics.test/executives kind/publication/effective
+OK pemberton-analytics.test/executives first supporting sentence
+OK pemberton-analytics.test/executives initial learned/retrieved
+OK pemberton-analytics.test/executives supported browser candidate
+OK pemberton-analytics.test/executives actual served origin
+OK pemberton-analytics.test/executives kind/publication/effective
+OK pemberton-analytics.test/executives first supporting sentence
+OK pemberton-analytics.test/executives initial learned/retrieved
+OK pemberton-analytics.test/executives independent field
+OK pemberton-analytics.test/executives expected selected value
+OK pemberton-analytics.test/investors candidate coverage
+OK pemberton-analytics.test/investors supported browser candidate
+OK pemberton-analytics.test/investors actual served origin
+OK pemberton-analytics.test/investors kind/publication/effective
+OK pemberton-analytics.test/investors first supporting sentence
+OK pemberton-analytics.test/investors initial learned/retrieved
+OK pemberton-analytics.test/investors independent field
+OK pemberton-analytics.test/investors expected selected value
+OK pemberton-analytics.test asks only six
+OK pemberton-analytics.test wire-derived prices equal external log
+OK pemberton-analytics.test spend<=80
+OK pemberton-analytics.test cumulative spent matches one-build external log
+OK pemberton-analytics.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK quillmate.test fast terminal <=10s
+OK quillmate.test ready
+OK quillmate.test researched_at clock
+OK quillmate.test eight fields in order
+OK quillmate.test/legal_name candidate coverage
+OK quillmate.test/legal_name supported browser candidate
+OK quillmate.test/legal_name actual served origin
+OK quillmate.test/legal_name kind/publication/effective
+OK quillmate.test/legal_name first supporting sentence
+OK quillmate.test/legal_name initial learned/retrieved
+OK quillmate.test/legal_name supported browser candidate
+OK quillmate.test/legal_name actual served origin
+OK quillmate.test/legal_name kind/publication/effective
+OK quillmate.test/legal_name first supporting sentence
+OK quillmate.test/legal_name initial learned/retrieved
+OK quillmate.test/legal_name independent field
+OK quillmate.test/legal_name expected selected value
+OK quillmate.test/hq_city candidate coverage
+OK quillmate.test/hq_city supported browser candidate
+OK quillmate.test/hq_city actual served origin
+OK quillmate.test/hq_city kind/publication/effective
+OK quillmate.test/hq_city first supporting sentence
+OK quillmate.test/hq_city initial learned/retrieved
+OK quillmate.test/hq_city independent field
+OK quillmate.test/hq_city expected selected value
+OK quillmate.test/ceo candidate coverage
+OK quillmate.test/ceo independent field
+OK quillmate.test/ceo expected selected value
+OK quillmate.test/founded_year candidate coverage
+OK quillmate.test/founded_year supported browser candidate
+OK quillmate.test/founded_year actual served origin
+OK quillmate.test/founded_year kind/publication/effective
+OK quillmate.test/founded_year first supporting sentence
+OK quillmate.test/founded_year initial learned/retrieved
+OK quillmate.test/founded_year independent field
+OK quillmate.test/founded_year expected selected value
+OK quillmate.test/headcount_range candidate coverage
+OK quillmate.test/headcount_range supported browser candidate
+OK quillmate.test/headcount_range actual served origin
+OK quillmate.test/headcount_range kind/publication/effective
+OK quillmate.test/headcount_range first supporting sentence
+OK quillmate.test/headcount_range initial learned/retrieved
+OK quillmate.test/headcount_range independent field
+OK quillmate.test/headcount_range expected selected value
+OK quillmate.test/funding_total candidate coverage
+OK quillmate.test/funding_total supported browser candidate
+OK quillmate.test/funding_total actual served origin
+OK quillmate.test/funding_total kind/publication/effective
+OK quillmate.test/funding_total first supporting sentence
+OK quillmate.test/funding_total initial learned/retrieved
+OK quillmate.test/funding_total supported browser candidate
+OK quillmate.test/funding_total actual served origin
+OK quillmate.test/funding_total kind/publication/effective
+OK quillmate.test/funding_total first supporting sentence
+OK quillmate.test/funding_total initial learned/retrieved
+OK quillmate.test/funding_total supported browser candidate
+OK quillmate.test/funding_total actual served origin
+OK quillmate.test/funding_total kind/publication/effective
+OK quillmate.test/funding_total first supporting sentence
+OK quillmate.test/funding_total initial learned/retrieved
+OK quillmate.test/funding_total independent field
+OK quillmate.test/funding_total expected selected value
+OK quillmate.test/executives candidate coverage
+OK quillmate.test/executives supported browser candidate
+OK quillmate.test/executives actual served origin
+OK quillmate.test/executives kind/publication/effective
+OK quillmate.test/executives first supporting sentence
+OK quillmate.test/executives initial learned/retrieved
+OK quillmate.test/executives supported browser candidate
+OK quillmate.test/executives actual served origin
+OK quillmate.test/executives kind/publication/effective
+OK quillmate.test/executives first supporting sentence
+OK quillmate.test/executives initial learned/retrieved
+OK quillmate.test/executives supported browser candidate
+OK quillmate.test/executives actual served origin
+OK quillmate.test/executives kind/publication/effective
+OK quillmate.test/executives first supporting sentence
+OK quillmate.test/executives initial learned/retrieved
+OK quillmate.test/executives independent field
+OK quillmate.test/executives expected selected value
+OK quillmate.test/investors candidate coverage
+OK quillmate.test/investors supported browser candidate
+OK quillmate.test/investors actual served origin
+OK quillmate.test/investors kind/publication/effective
+OK quillmate.test/investors first supporting sentence
+OK quillmate.test/investors initial learned/retrieved
+OK quillmate.test/investors supported browser candidate
+OK quillmate.test/investors actual served origin
+OK quillmate.test/investors kind/publication/effective
+OK quillmate.test/investors first supporting sentence
+OK quillmate.test/investors initial learned/retrieved
+OK quillmate.test/investors supported browser candidate
+OK quillmate.test/investors actual served origin
+OK quillmate.test/investors kind/publication/effective
+OK quillmate.test/investors first supporting sentence
+OK quillmate.test/investors initial learned/retrieved
+OK quillmate.test/investors supported browser candidate
+OK quillmate.test/investors actual served origin
+OK quillmate.test/investors kind/publication/effective
+OK quillmate.test/investors first supporting sentence
+OK quillmate.test/investors initial learned/retrieved
+OK quillmate.test/investors independent field
+OK quillmate.test/investors expected selected value
+OK quillmate.test asks only six
+OK quillmate.test wire-derived prices equal external log
+OK quillmate.test spend<=80
+OK quillmate.test cumulative spent matches one-build external log
+OK quillmate.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK tidemark-energy.test fast terminal <=10s
+OK tidemark-energy.test ready
+OK tidemark-energy.test researched_at clock
+OK tidemark-energy.test eight fields in order
+OK tidemark-energy.test/legal_name candidate coverage
+OK tidemark-energy.test/legal_name supported browser candidate
+OK tidemark-energy.test/legal_name actual served origin
+OK tidemark-energy.test/legal_name kind/publication/effective
+OK tidemark-energy.test/legal_name first supporting sentence
+OK tidemark-energy.test/legal_name initial learned/retrieved
+OK tidemark-energy.test/legal_name independent field
+OK tidemark-energy.test/legal_name expected selected value
+OK tidemark-energy.test/hq_city candidate coverage
+OK tidemark-energy.test/hq_city supported browser candidate
+OK tidemark-energy.test/hq_city actual served origin
+OK tidemark-energy.test/hq_city kind/publication/effective
+OK tidemark-energy.test/hq_city first supporting sentence
+OK tidemark-energy.test/hq_city initial learned/retrieved
+OK tidemark-energy.test/hq_city independent field
+OK tidemark-energy.test/hq_city expected selected value
+OK tidemark-energy.test/ceo candidate coverage
+OK tidemark-energy.test/ceo supported browser candidate
+OK tidemark-energy.test/ceo actual served origin
+OK tidemark-energy.test/ceo kind/publication/effective
+OK tidemark-energy.test/ceo first supporting sentence
+OK tidemark-energy.test/ceo initial learned/retrieved
+OK tidemark-energy.test/ceo supported browser candidate
+OK tidemark-energy.test/ceo actual served origin
+OK tidemark-energy.test/ceo kind/publication/effective
+OK tidemark-energy.test/ceo first supporting sentence
+OK tidemark-energy.test/ceo initial learned/retrieved
+OK tidemark-energy.test/ceo supported browser candidate
+OK tidemark-energy.test/ceo actual served origin
+OK tidemark-energy.test/ceo kind/publication/effective
+OK tidemark-energy.test/ceo first supporting sentence
+OK tidemark-energy.test/ceo initial learned/retrieved
+OK tidemark-energy.test/ceo supported browser candidate
+OK tidemark-energy.test/ceo actual served origin
+OK tidemark-energy.test/ceo kind/publication/effective
+OK tidemark-energy.test/ceo first supporting sentence
+OK tidemark-energy.test/ceo initial learned/retrieved
+OK tidemark-energy.test/ceo independent field
+OK tidemark-energy.test/ceo expected selected value
+OK tidemark-energy.test/founded_year candidate coverage
+OK tidemark-energy.test/founded_year supported browser candidate
+OK tidemark-energy.test/founded_year actual served origin
+OK tidemark-energy.test/founded_year kind/publication/effective
+OK tidemark-energy.test/founded_year first supporting sentence
+OK tidemark-energy.test/founded_year initial learned/retrieved
+OK tidemark-energy.test/founded_year independent field
+OK tidemark-energy.test/founded_year expected selected value
+OK tidemark-energy.test/headcount_range candidate coverage
+OK tidemark-energy.test/headcount_range supported browser candidate
+OK tidemark-energy.test/headcount_range actual served origin
+OK tidemark-energy.test/headcount_range kind/publication/effective
+OK tidemark-energy.test/headcount_range first supporting sentence
+OK tidemark-energy.test/headcount_range initial learned/retrieved
+OK tidemark-energy.test/headcount_range supported browser candidate
+OK tidemark-energy.test/headcount_range actual served origin
+OK tidemark-energy.test/headcount_range kind/publication/effective
+OK tidemark-energy.test/headcount_range first supporting sentence
+OK tidemark-energy.test/headcount_range initial learned/retrieved
+OK tidemark-energy.test/headcount_range independent field
+OK tidemark-energy.test/headcount_range expected selected value
+OK tidemark-energy.test/funding_total candidate coverage
+OK tidemark-energy.test/funding_total supported browser candidate
+OK tidemark-energy.test/funding_total actual served origin
+OK tidemark-energy.test/funding_total kind/publication/effective
+OK tidemark-energy.test/funding_total first supporting sentence
+OK tidemark-energy.test/funding_total initial learned/retrieved
+OK tidemark-energy.test/funding_total independent field
+OK tidemark-energy.test/funding_total expected selected value
+OK tidemark-energy.test/executives candidate coverage
+OK tidemark-energy.test/executives supported browser candidate
+OK tidemark-energy.test/executives actual served origin
+OK tidemark-energy.test/executives kind/publication/effective
+OK tidemark-energy.test/executives first supporting sentence
+OK tidemark-energy.test/executives initial learned/retrieved
+OK tidemark-energy.test/executives supported browser candidate
+OK tidemark-energy.test/executives actual served origin
+OK tidemark-energy.test/executives kind/publication/effective
+OK tidemark-energy.test/executives first supporting sentence
+OK tidemark-energy.test/executives initial learned/retrieved
+OK tidemark-energy.test/executives supported browser candidate
+OK tidemark-energy.test/executives actual served origin
+OK tidemark-energy.test/executives kind/publication/effective
+OK tidemark-energy.test/executives first supporting sentence
+OK tidemark-energy.test/executives initial learned/retrieved
+OK tidemark-energy.test/executives supported browser candidate
+OK tidemark-energy.test/executives actual served origin
+OK tidemark-energy.test/executives kind/publication/effective
+OK tidemark-energy.test/executives first supporting sentence
+OK tidemark-energy.test/executives initial learned/retrieved
+OK tidemark-energy.test/executives independent field
+OK tidemark-energy.test/executives expected selected value
+OK tidemark-energy.test/investors candidate coverage
+OK tidemark-energy.test/investors supported browser candidate
+OK tidemark-energy.test/investors actual served origin
+OK tidemark-energy.test/investors kind/publication/effective
+OK tidemark-energy.test/investors first supporting sentence
+OK tidemark-energy.test/investors initial learned/retrieved
+OK tidemark-energy.test/investors independent field
+OK tidemark-energy.test/investors expected selected value
+OK tidemark-energy.test asks only six
+OK tidemark-energy.test wire-derived prices equal external log
+OK tidemark-energy.test spend<=80
+OK tidemark-energy.test cumulative spent matches one-build external log
+OK tidemark-energy.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK windrush-bakery.test fast terminal <=10s
+OK windrush-bakery.test ready
+OK windrush-bakery.test researched_at clock
+OK windrush-bakery.test eight fields in order
+OK windrush-bakery.test/legal_name candidate coverage
+OK windrush-bakery.test/legal_name supported browser candidate
+OK windrush-bakery.test/legal_name actual served origin
+OK windrush-bakery.test/legal_name kind/publication/effective
+OK windrush-bakery.test/legal_name first supporting sentence
+OK windrush-bakery.test/legal_name initial learned/retrieved
+OK windrush-bakery.test/legal_name supported browser candidate
+OK windrush-bakery.test/legal_name actual served origin
+OK windrush-bakery.test/legal_name kind/publication/effective
+OK windrush-bakery.test/legal_name first supporting sentence
+OK windrush-bakery.test/legal_name initial learned/retrieved
+OK windrush-bakery.test/legal_name independent field
+OK windrush-bakery.test/legal_name expected selected value
+OK windrush-bakery.test/hq_city candidate coverage
+OK windrush-bakery.test/hq_city supported browser candidate
+OK windrush-bakery.test/hq_city actual served origin
+OK windrush-bakery.test/hq_city kind/publication/effective
+OK windrush-bakery.test/hq_city first supporting sentence
+OK windrush-bakery.test/hq_city initial learned/retrieved
+OK windrush-bakery.test/hq_city supported browser candidate
+OK windrush-bakery.test/hq_city actual served origin
+OK windrush-bakery.test/hq_city kind/publication/effective
+OK windrush-bakery.test/hq_city first supporting sentence
+OK windrush-bakery.test/hq_city initial learned/retrieved
+OK windrush-bakery.test/hq_city independent field
+OK windrush-bakery.test/hq_city expected selected value
+OK windrush-bakery.test/ceo candidate coverage
+OK windrush-bakery.test/ceo supported browser candidate
+OK windrush-bakery.test/ceo actual served origin
+OK windrush-bakery.test/ceo kind/publication/effective
+OK windrush-bakery.test/ceo first supporting sentence
+OK windrush-bakery.test/ceo initial learned/retrieved
+OK windrush-bakery.test/ceo supported browser candidate
+OK windrush-bakery.test/ceo actual served origin
+OK windrush-bakery.test/ceo kind/publication/effective
+OK windrush-bakery.test/ceo first supporting sentence
+OK windrush-bakery.test/ceo initial learned/retrieved
+OK windrush-bakery.test/ceo independent field
+OK windrush-bakery.test/ceo expected selected value
+OK windrush-bakery.test/founded_year candidate coverage
+OK windrush-bakery.test/founded_year supported browser candidate
+OK windrush-bakery.test/founded_year actual served origin
+OK windrush-bakery.test/founded_year kind/publication/effective
+OK windrush-bakery.test/founded_year first supporting sentence
+OK windrush-bakery.test/founded_year initial learned/retrieved
+OK windrush-bakery.test/founded_year independent field
+OK windrush-bakery.test/founded_year expected selected value
+OK windrush-bakery.test/headcount_range candidate coverage
+OK windrush-bakery.test/headcount_range supported browser candidate
+OK windrush-bakery.test/headcount_range actual served origin
+OK windrush-bakery.test/headcount_range kind/publication/effective
+OK windrush-bakery.test/headcount_range first supporting sentence
+OK windrush-bakery.test/headcount_range initial learned/retrieved
+OK windrush-bakery.test/headcount_range independent field
+OK windrush-bakery.test/headcount_range expected selected value
+OK windrush-bakery.test/funding_total candidate coverage
+OK windrush-bakery.test/funding_total supported browser candidate
+OK windrush-bakery.test/funding_total actual served origin
+OK windrush-bakery.test/funding_total kind/publication/effective
+OK windrush-bakery.test/funding_total first supporting sentence
+OK windrush-bakery.test/funding_total initial learned/retrieved
+OK windrush-bakery.test/funding_total independent field
+OK windrush-bakery.test/funding_total expected selected value
+OK windrush-bakery.test/executives candidate coverage
+OK windrush-bakery.test/executives supported browser candidate
+OK windrush-bakery.test/executives actual served origin
+OK windrush-bakery.test/executives kind/publication/effective
+OK windrush-bakery.test/executives first supporting sentence
+OK windrush-bakery.test/executives initial learned/retrieved
+OK windrush-bakery.test/executives independent field
+OK windrush-bakery.test/executives expected selected value
+OK windrush-bakery.test/investors candidate coverage
+OK windrush-bakery.test/investors supported browser candidate
+OK windrush-bakery.test/investors actual served origin
+OK windrush-bakery.test/investors kind/publication/effective
+OK windrush-bakery.test/investors first supporting sentence
+OK windrush-bakery.test/investors initial learned/retrieved
+OK windrush-bakery.test/investors independent field
+OK windrush-bakery.test/investors expected selected value
+OK windrush-bakery.test asks only six
+OK windrush-bakery.test wire-derived prices equal external log
+OK windrush-bakery.test spend<=80
+OK windrush-bakery.test cumulative spent matches one-build external log
+OK windrush-bakery.test exactly one successful domain search

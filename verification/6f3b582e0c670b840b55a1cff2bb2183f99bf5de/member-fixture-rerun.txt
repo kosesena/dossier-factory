@@ -1,0 +1,1 @@
+Member fixture hand-computed thresholds match independent model; provider restarted.

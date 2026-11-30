@@ -1,0 +1,190 @@
+{
+  "decision": "D4-13 supersedes prior shape rules; ordinary origins only, own-URL upgrade exception separate",
+  "execution": "not run; next complete integrated candidate only",
+  "cases": [
+    {
+      "origin": "example.test",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "bogus",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "localhost",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "under_score.test",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "127.0.0.1",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "2001:db8::1",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "::1",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "not/a/domain",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "bad host",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "bad\thost",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "user@host",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "host:80",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "2001:db8::g",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "Example.test",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "www.example.test",
+      "expected_status": 204,
+      "basis": "One-prefix stripping can emit this; D4-13 build prefixes www. to preserve it"
+    },
+    {
+      "origin": "example.test.",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "https://example.test",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "a\\b.test",
+      "expected_status": 204,
+      "basis": "D4-11 exact engine-derived backslash hostname; never substitute another origin"
+    },
+    {
+      "origin": "x.test..",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-11 strips trailing dots; stored value must already match"
+    },
+    {
+      "origin": "2001:DB8::1",
+      "expected_status": 422,
+      "basis": "D4-13 exact emittability; lowercase preserved spelling; IPv6 zones unusable",
+      "expected_error": "validation_failed",
+      "unchanged": true
+    },
+    {
+      "origin": "2001:0db8::1",
+      "expected_status": 204,
+      "basis": "D4-13 exact emittability; lowercase preserved spelling; IPv6 zones unusable"
+    },
+    {
+      "origin": "fe80::1%25en0",
+      "expected_status": 422,
+      "basis": "D4-13 exact emittability; lowercase preserved spelling; IPv6 zones unusable",
+      "expected_error": "validation_failed",
+      "unchanged": true
+    },
+    {
+      "origin": "fe80::1%en0",
+      "expected_status": 422,
+      "basis": "D4-13 exact emittability; lowercase preserved spelling; IPv6 zones unusable",
+      "expected_error": "validation_failed",
+      "unchanged": true
+    },
+    {
+      "origin": "::1%zone",
+      "expected_status": 422,
+      "basis": "D4-13 exact emittability; lowercase preserved spelling; IPv6 zones unusable",
+      "expected_error": "validation_failed",
+      "unchanged": true
+    },
+    {
+      "origin": "o%2etest",
+      "expected_status": 204,
+      "basis": "D4-13 exact emittability; lowercase preserved spelling; IPv6 zones unusable"
+    },
+    {
+      "origin": "o%2ETest",
+      "expected_status": 422,
+      "basis": "D4-13 exact emittability; lowercase preserved spelling; IPv6 zones unusable",
+      "expected_error": "validation_failed",
+      "unchanged": true
+    },
+    {
+      "origin": "bücher.test",
+      "expected_status": 204,
+      "basis": "D4-13 exact emittability; lowercase preserved spelling; IPv6 zones unusable"
+    },
+    {
+      "origin": "BÜCHER.test",
+      "expected_status": 422,
+      "basis": "D4-13 exact emittability; lowercase preserved spelling; IPv6 zones unusable",
+      "expected_error": "validation_failed",
+      "unchanged": true
+    },
+    {
+      "origin": "xn--bcher-kva.test",
+      "expected_status": 204,
+      "basis": "D4-13 exact emittability; lowercase preserved spelling; IPv6 zones unusable"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK fallback-host-lab.test fast terminal <=10s
+OK real S3 zoned URL gathered
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/fallback-host-lab.test status 200
+OK GET /dossiers/fallback-host-lab.test timeout
+OK upgrade preserves own URL fallback
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK fallback exact roundtrip
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/fallback-host-lab.test
+OK idle restart identical /dossiers/fallback-host-lab.test/history
+OK idle restart identical /changes?limit=200
+OK idle restart identical /dossiers/fallback-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z
+OK idle restart identical /dossiers/fallback-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01
+OK fallback exact disk reload
+OK POST /_test/import status 422
+OK /_test/import error validation_failed
+OK POST /_test/import timeout
+OK wrong fallback atomic fe80::2%25other
+OK POST /_test/import status 422
+OK /_test/import error validation_failed
+OK POST /_test/import timeout
+OK wrong fallback atomic 2001:DB8::1
+OK POST /_test/import status 422
+OK /_test/import error validation_failed
+OK POST /_test/import timeout
+OK wrong fallback atomic not/a/domain
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK ordinary emittable still valid on unusable URL
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+{"checks": 47, "failed": []}

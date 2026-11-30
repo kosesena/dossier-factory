@@ -1,0 +1,21 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "harness",
+    "check",
+    "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/result",
+    "--track",
+    "dossier"
+  ],
+  "cwd": "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026",
+  "exit_code": 1,
+  "problems": [
+    "README.md is missing; it is where the factory is described",
+    "FACTORY.md is missing; it is where the factory is described",
+    "dossier-runway.com.json is missing; it is the GET /dossiers/runway.com response from your highest completed stage, built against the live web",
+    "room.json is missing; download the full Band session unchanged"
+  ],
+  "count": 4,
+  "classification": "Only pending human artifacts; no evidence-caused findings"
+}

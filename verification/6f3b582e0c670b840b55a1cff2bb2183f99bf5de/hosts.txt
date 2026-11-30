@@ -1,0 +1,189 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK backslash-host-lab.test fast terminal <=10s
+OK two copies gathered backslash
+OK exact derived origins backslash
+OK one-source versus independent source backslash
+OK expected supporting value backslash
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK host exact roundtrip backslash
+OK public origins after import backslash
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/backslash-host-lab.test
+OK idle restart identical /dossiers/backslash-host-lab.test/history
+OK idle restart identical /changes?limit=200
+OK idle restart identical /dossiers/backslash-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z
+OK idle restart identical /dossiers/backslash-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01
+OK whole host export after disk reload backslash
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK host replay backslash
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK dots-host-lab.test fast terminal <=10s
+OK two copies gathered dots
+OK exact derived origins dots
+OK one-source versus independent source dots
+OK expected supporting value dots
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK host exact roundtrip dots
+OK public origins after import dots
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/dots-host-lab.test
+OK idle restart identical /dossiers/dots-host-lab.test/history
+OK idle restart identical /changes?limit=200
+OK idle restart identical /dossiers/dots-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z
+OK idle restart identical /dossiers/dots-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01
+OK whole host export after disk reload dots
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK host replay dots
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK dot-host-lab.test fast terminal <=10s
+OK two copies gathered dot
+OK exact derived origins dot
+OK one-source versus independent source dot
+OK expected supporting value dot
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK host exact roundtrip dot
+OK public origins after import dot
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/dot-host-lab.test
+OK idle restart identical /dossiers/dot-host-lab.test/history
+OK idle restart identical /changes?limit=200
+OK idle restart identical /dossiers/dot-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z
+OK idle restart identical /dossiers/dot-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01
+OK whole host export after disk reload dot
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK host replay dot
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK emptydots-host-lab.test fast terminal <=10s
+OK two copies gathered emptydots
+OK exact derived origins emptydots
+OK one-source versus independent source emptydots
+OK expected supporting value emptydots
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK host exact roundtrip emptydots
+OK public origins after import emptydots
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/emptydots-host-lab.test
+OK idle restart identical /dossiers/emptydots-host-lab.test/history
+OK idle restart identical /changes?limit=200
+OK idle restart identical /dossiers/emptydots-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z
+OK idle restart identical /dossiers/emptydots-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01
+OK whole host export after disk reload emptydots
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK host replay emptydots
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK unbalanced-host-lab.test fast terminal <=10s
+OK two copies gathered unbalanced
+OK exact derived origins unbalanced
+OK one-source versus independent source unbalanced
+OK expected supporting value unbalanced
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK host exact roundtrip unbalanced
+OK public origins after import unbalanced
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/unbalanced-host-lab.test
+OK idle restart identical /dossiers/unbalanced-host-lab.test/history
+OK idle restart identical /changes?limit=200
+OK idle restart identical /dossiers/unbalanced-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z
+OK idle restart identical /dossiers/unbalanced-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01
+OK whole host export after disk reload unbalanced
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK host replay unbalanced
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK upgrade-host-lab.test fast terminal <=10s
+OK real S3 URL spelling control
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/upgrade-host-lab.test status 200
+OK GET /dossiers/upgrade-host-lab.test timeout
+OK imported URL-host origin
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/upgrade-host-lab.test/refresh status 202
+OK POST /dossiers/upgrade-host-lab.test/refresh timeout
+OK new URL same single origin
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/upgrade-host-lab.test
+OK idle restart identical /dossiers/upgrade-host-lab.test/history
+OK idle restart identical /changes?limit=200
+OK idle restart identical /dossiers/upgrade-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z
+OK idle restart identical /dossiers/upgrade-host-lab.test?as_of=2026-03-02T09%3A00%3A00Z
+OK idle restart identical /dossiers/upgrade-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01
+OK idle restart identical /dossiers/upgrade-host-lab.test/values?as_of=2026-03-02T09%3A00%3A00Z&true_at=2025-01-01
+OK upgrade then build exact reload
+{"checks": 188, "failed": []}

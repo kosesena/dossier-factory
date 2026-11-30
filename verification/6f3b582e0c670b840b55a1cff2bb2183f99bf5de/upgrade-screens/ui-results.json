@@ -1,0 +1,101 @@
+{
+  "sha": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de",
+  "checks": [
+    {
+      "check": "login/current-user Ada",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "real acceptedS3 import204",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "upgrade retry original body",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "same open browser remains signed in",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "same key/body/token across upgrade",
+      "ok": true,
+      "detail": [
+        {
+          "key": "364247ef098ea9fcc2222f6f79a4785d",
+          "body": "{\"domain\":\"brightwater-labs.test\"}",
+          "same_token": true
+        },
+        {
+          "key": "364247ef098ea9fcc2222f6f79a4785d",
+          "body": "{\"domain\":\"brightwater-labs.test\"}",
+          "same_token": true
+        }
+      ]
+    },
+    {
+      "check": "uncertainty cleared",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "executives upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "investors upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "no provider work after import/retry",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "one old build only",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "next build replaces imported candidates",
+      "ok": true,
+      "detail": null
+    }
+  ]
+}

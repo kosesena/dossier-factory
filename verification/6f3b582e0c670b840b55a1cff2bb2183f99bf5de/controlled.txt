@@ -1,0 +1,64 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK lineage epoch0 legal_name complete
+OK lineage epoch0 hq_city complete
+OK lineage epoch0 ceo complete
+OK lineage epoch0 founded_year complete
+OK lineage epoch0 headcount_range complete
+OK lineage epoch0 funding_total complete
+OK lineage epoch0 executives complete
+OK lineage epoch0 investors complete
+OK lineage epoch0 bound
+OK lineage epoch0 spend
+OK lineage epoch0 page versions only evidence
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK scope epoch0 legal_name complete
+OK scope epoch0 hq_city complete
+OK scope epoch0 ceo complete
+OK scope epoch0 founded_year complete
+OK scope epoch0 headcount_range complete
+OK scope epoch0 funding_total complete
+OK scope epoch0 executives complete
+OK scope epoch0 investors complete
+OK scope epoch0 bound
+OK scope epoch0 spend
+OK scope epoch0 page versions only evidence
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/origin-scope-lab.test/refresh status 202
+OK POST /dossiers/origin-scope-lab.test/refresh timeout
+OK scope epoch1 legal_name complete
+OK scope epoch1 hq_city complete
+OK scope epoch1 ceo complete
+OK scope epoch1 founded_year complete
+OK scope epoch1 headcount_range complete
+OK scope epoch1 funding_total complete
+OK scope epoch1 executives complete
+OK scope epoch1 investors complete
+OK scope epoch1 bound
+OK scope epoch1 spend
+OK scope epoch1 page versions only evidence
+{"checks": 63, "failed": []}

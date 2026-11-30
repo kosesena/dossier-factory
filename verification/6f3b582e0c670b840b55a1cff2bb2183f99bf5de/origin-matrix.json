@@ -1,0 +1,1020 @@
+{
+  "sha": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0964
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0237
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0759
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0054
+    },
+    {
+      "clause": "§8",
+      "check": "origin-scope-lab.test fast terminal <=10s",
+      "ok": true,
+      "actual": 1.4368
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0062
+    },
+    {
+      "clause": "§10",
+      "check": "valid exact roundtrip",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0063
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape '2001:db8::1'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip '2001:db8::1'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0075
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape '2001:DB8::1'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip '2001:DB8::1'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0049
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'example.test'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'example.test'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0042
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'bogus'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'bogus'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0072
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'localhost'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'localhost'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0073
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'under_score.test'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'under_score.test'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0041
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape '127.0.0.1'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip '127.0.0.1'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0071
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape '::1'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip '::1'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.004
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'not/a/domain'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'not/a/domain'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0061
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape ''",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip ''",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0034
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'bad host'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'bad host'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.005
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'bad\\thost'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'bad\\thost'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0077
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'user@host'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'user@host'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0046
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'host:80'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'host:80'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0045
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape '2001:db8::g'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip '2001:db8::g'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0045
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'Example.test'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'Example.test'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.006
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'www.example.test'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'www.example.test'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0076
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'example.test.'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'example.test.'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'https://example.test'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'https://example.test'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0045
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'a\\\\b.test'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'a\\\\b.test'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0078
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'x.test..'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'x.test..'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0058
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape '2001:0db8::1'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip '2001:0db8::1'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0042
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'fe80::1%25en0'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'fe80::1%25en0'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0056
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'fe80::1%en0'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'fe80::1%en0'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0045
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape '::1%zone'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip '::1%zone'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.004
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'o%2etest'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'o%2etest'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0054
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'o%2ETest'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'o%2ETest'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0057
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'bücher.test'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'bücher.test'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0098
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'BÜCHER.test'",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "body": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      },
+      "expected": 422
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'BÜCHER.test'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.004
+    },
+    {
+      "clause": "D4-13",
+      "check": "origin shape 'xn--bcher-kva.test'",
+      "ok": true,
+      "actual": {
+        "status": 204,
+        "body": null
+      },
+      "expected": 204
+    },
+    {
+      "clause": "§10",
+      "check": "shape atomic/roundtrip 'xn--bcher-kva.test'",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0062
+    }
+  ],
+  "artifacts": {}
+}

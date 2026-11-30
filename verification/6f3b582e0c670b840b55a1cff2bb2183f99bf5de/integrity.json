@@ -1,0 +1,9 @@
+{
+  "candidate": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de",
+  "candidate_clean": true,
+  "frozen_stages_equal": true,
+  "source_hashes": {
+    "stage-4/app/origins.py": "a66bb76777288d76e852178e0f0da8873e143a09edab5013c0dd83662ea2d36d",
+    "stage-4/app/research/lineage.py": "fc9f505134a0df601f7c2d808c5aa42579f9290b243bed9f6c6830cbe7cfd992"
+  }
+}

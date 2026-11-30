@@ -1,0 +1,47 @@
+{
+  "domain": "dot-host-lab.test",
+  "names": [
+    "Host Lab"
+  ],
+  "pages": [
+    {
+      "url": "https://news.test/dot/a",
+      "title": "Host Lab CEO",
+      "text": "dot-host-lab.test CEO: Dana Ruiz.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": null,
+        "canonical": "https://./x",
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://wire.test/dot/b",
+      "title": "Host Lab CEO",
+      "text": "dot-host-lab.test CEO: Dana Ruiz.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": null,
+        "canonical": "https://./x",
+        "first_published_by": null
+      }
+    }
+  ],
+  "research": {
+    "nimble": {}
+  }
+}

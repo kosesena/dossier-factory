@@ -1,0 +1,247 @@
+{
+  "0": {
+    "targets": {
+      "https://getbrightwater-labs.test/about-us": false
+    },
+    "comparison": {
+      "metric": "local proxy: units per independently correct field",
+      "companies": [
+        {
+          "domain": "ashgrove-solar.test",
+          "units": 77,
+          "correct_fields": 7,
+          "expected_fields": 7,
+          "correct_candidates": 10,
+          "expected_candidates": 10,
+          "elapsed_seconds": 2.1136739999055862
+        },
+        {
+          "domain": "brightwater-labs.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 11,
+          "expected_candidates": 12,
+          "elapsed_seconds": 0.17535325000062585
+        },
+        {
+          "domain": "corvid-security.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 12,
+          "expected_candidates": 12,
+          "elapsed_seconds": 0.15410933399107307
+        },
+        {
+          "domain": "ferncliff-foods.test",
+          "units": 77,
+          "correct_fields": 7,
+          "expected_fields": 7,
+          "correct_candidates": 17,
+          "expected_candidates": 17,
+          "elapsed_seconds": 0.159307291964069
+        },
+        {
+          "domain": "halvorsen-robotics.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 10,
+          "expected_candidates": 10,
+          "elapsed_seconds": 0.15283500007353723
+        },
+        {
+          "domain": "larkspur-health.test",
+          "units": 78,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 14,
+          "expected_candidates": 14,
+          "elapsed_seconds": 0.1802163339452818
+        },
+        {
+          "domain": "mosaic-freight.test",
+          "units": 71,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 12,
+          "expected_candidates": 12,
+          "elapsed_seconds": 0.15924312500283122
+        },
+        {
+          "domain": "ostrava-mobility.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 14,
+          "expected_candidates": 14,
+          "elapsed_seconds": 0.16093058395199478
+        },
+        {
+          "domain": "pemberton-analytics.test",
+          "units": 74,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 11,
+          "expected_candidates": 11,
+          "elapsed_seconds": 0.1488005000865087
+        },
+        {
+          "domain": "quillmate.test",
+          "units": 77,
+          "correct_fields": 7,
+          "expected_fields": 7,
+          "correct_candidates": 15,
+          "expected_candidates": 15,
+          "elapsed_seconds": 0.15810641692951322
+        },
+        {
+          "domain": "tidemark-energy.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 15,
+          "expected_candidates": 15,
+          "elapsed_seconds": 0.27440462494269013
+        },
+        {
+          "domain": "windrush-bakery.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 11,
+          "expected_candidates": 11,
+          "elapsed_seconds": 0.14455904194619507
+        }
+      ],
+      "total_units": 916,
+      "correct_fields": 93,
+      "correct_candidates": 152
+    },
+    "classification": "same bounded provider-discovery notes as R3; not reached evidence loss"
+  },
+  "1": {
+    "targets": {
+      "https://getbrightwater-labs.test/about-us": false,
+      "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units": false
+    },
+    "comparison": {
+      "metric": "local proxy: units per independently correct field",
+      "companies": [
+        {
+          "domain": "ashgrove-solar.test",
+          "units": 77,
+          "correct_fields": 7,
+          "expected_fields": 7,
+          "correct_candidates": 10,
+          "expected_candidates": 10,
+          "elapsed_seconds": 0.13263133307918906
+        },
+        {
+          "domain": "brightwater-labs.test",
+          "units": 77,
+          "correct_fields": 7,
+          "expected_fields": 8,
+          "correct_candidates": 11,
+          "expected_candidates": 13,
+          "elapsed_seconds": 0.12937062501441687
+        },
+        {
+          "domain": "corvid-security.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 12,
+          "expected_candidates": 12,
+          "elapsed_seconds": 0.12382058298680931
+        },
+        {
+          "domain": "ferncliff-foods.test",
+          "units": 77,
+          "correct_fields": 7,
+          "expected_fields": 7,
+          "correct_candidates": 16,
+          "expected_candidates": 16,
+          "elapsed_seconds": 0.0701585829956457
+        },
+        {
+          "domain": "halvorsen-robotics.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 11,
+          "expected_candidates": 11,
+          "elapsed_seconds": 0.11948883393779397
+        },
+        {
+          "domain": "larkspur-health.test",
+          "units": 78,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 15,
+          "expected_candidates": 15,
+          "elapsed_seconds": 0.12055095797404647
+        },
+        {
+          "domain": "mosaic-freight.test",
+          "units": 71,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 12,
+          "expected_candidates": 12,
+          "elapsed_seconds": 0.12624779192265123
+        },
+        {
+          "domain": "ostrava-mobility.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 15,
+          "expected_candidates": 15,
+          "elapsed_seconds": 0.11798833403736353
+        },
+        {
+          "domain": "pemberton-analytics.test",
+          "units": 74,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 11,
+          "expected_candidates": 11,
+          "elapsed_seconds": 0.12371812504716218
+        },
+        {
+          "domain": "quillmate.test",
+          "units": 77,
+          "correct_fields": 7,
+          "expected_fields": 7,
+          "correct_candidates": 16,
+          "expected_candidates": 16,
+          "elapsed_seconds": 0.1215374160092324
+        },
+        {
+          "domain": "tidemark-energy.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 16,
+          "expected_candidates": 16,
+          "elapsed_seconds": 0.1251429159892723
+        },
+        {
+          "domain": "windrush-bakery.test",
+          "units": 77,
+          "correct_fields": 8,
+          "expected_fields": 8,
+          "correct_candidates": 11,
+          "expected_candidates": 11,
+          "elapsed_seconds": 0.2247280840529129
+        }
+      ],
+      "total_units": 916,
+      "correct_fields": 92,
+      "correct_candidates": 156
+    },
+    "classification": "same bounded provider-discovery notes as R3; not reached evidence loss"
+  }
+}

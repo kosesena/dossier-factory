@@ -1,0 +1,75 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK valid first-build membership
+OK batch spend delta -1 422
+OK batch spend delta -1 atomic
+OK batch spend delta 1 422
+OK batch spend delta 1 atomic
+OK duplicate researched domain 422
+OK duplicate researched domain atomic
+OK unlisted researched domain 422
+OK unlisted researched domain atomic
+OK missing researched with billed spend 422
+OK missing researched with billed spend atomic
+OK researched wrong shape 422
+OK researched wrong shape atomic
+OK batch nonexistent owner 422
+OK batch nonexistent owner atomic
+OK first build claimed twice 422
+OK first build claimed twice atomic
+OK GET /batches/b_a2a2a385a0a4f98b6deade75 status 200
+OK GET /batches/b_a2a2a385a0a4f98b6deade75 timeout
+OK POST /dossiers/origin-scope-lab.test/refresh status 202
+OK POST /dossiers/origin-scope-lab.test/refresh timeout
+OK GET /batches/b_a2a2a385a0a4f98b6deade75 status 200
+OK GET /batches/b_a2a2a385a0a4f98b6deade75 timeout
+OK later refresh excluded from batch
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK later-refresh batch roundtrip exact
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK held batch reservations arrived
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK running snapshot excludes unsettled batch
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /dossiers/standing-lab.test/refresh status 202
+OK POST /dossiers/standing-lab.test/refresh timeout
+OK GET /batches/b_c062878909859e99f1db1d79 status 200
+OK GET /batches/b_c062878909859e99f1db1d79 timeout
+OK fresh post-import build excluded from old batch
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/standing-lab.test
+OK idle restart identical /dossiers/standing-lab.test/history
+OK idle restart identical /changes?limit=200
+OK mid-batch import refresh reload exact
+{"checks": 74, "failed": []}

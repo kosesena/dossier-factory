@@ -1,0 +1,47 @@
+[
+  {
+    "mode": "stage4",
+    "command": [
+      "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/bin/python",
+      "-m",
+      "harness",
+      "run",
+      "--track",
+      "dossier",
+      "--repo",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/candidate-s4-r4",
+      "--stage",
+      "4",
+      "--mode",
+      "isolated",
+      "--out",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/checks/s4-verify-r4"
+    ],
+    "started_at": "2026-11-30T22:16:44.151422+00:00",
+    "ended_at": "2026-11-30T22:18:09.420759+00:00",
+    "seconds": 85.26908816606738,
+    "exit_code": 0
+  },
+  {
+    "mode": "all",
+    "command": [
+      "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/bin/python",
+      "-m",
+      "harness",
+      "run",
+      "--track",
+      "dossier",
+      "--repo",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/candidate-s4-r4",
+      "--all",
+      "--mode",
+      "isolated",
+      "--out",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/checks/s4-verify-all-r4"
+    ],
+    "started_at": "2026-11-30T22:18:09.423696+00:00",
+    "ended_at": "2026-11-30T22:22:55.625579+00:00",
+    "seconds": 286.1179872909561,
+    "exit_code": 0
+  }
+]

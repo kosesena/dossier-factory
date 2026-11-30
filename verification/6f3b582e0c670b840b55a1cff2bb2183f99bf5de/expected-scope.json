@@ -1,0 +1,327 @@
+{
+  "domain": "origin-scope-lab.test",
+  "epochs": {
+    "0": {
+      "pages": [
+        {
+          "url": "https://origin-scope-lab.test/copy",
+          "true_from": "2025-01-01",
+          "candidates": [
+            {
+              "field": "ceo",
+              "value": "Dana Ruiz",
+              "url": "https://origin-scope-lab.test/copy",
+              "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "origin": "original.test"
+            }
+          ]
+        }
+      ],
+      "original_urls": [
+        "https://original.test/scope"
+      ],
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://origin-scope-lab.test/copy",
+              "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "origin": "original.test",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "original.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "executives": {
+          "value": null,
+          "status": "unknown",
+          "true_from": null,
+          "citations": [],
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "investors": {
+          "value": null,
+          "status": "unknown",
+          "candidates": [],
+          "citations": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        }
+      }
+    },
+    "1": {
+      "pages": [
+        {
+          "url": "https://origin-scope-lab.test/copy",
+          "true_from": "2025-01-01",
+          "candidates": [
+            {
+              "field": "ceo",
+              "value": "Dana Ruiz",
+              "url": "https://origin-scope-lab.test/copy",
+              "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "origin": "original.test"
+            }
+          ]
+        },
+        {
+          "url": "https://original.test/scope",
+          "true_from": "2025-01-01",
+          "candidates": [
+            {
+              "field": "funding_total",
+              "value": 40000000,
+              "url": "https://original.test/scope",
+              "excerpt": "Origin Scope Lab raised $40M.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "origin": "original.test"
+            },
+            {
+              "field": "investors",
+              "value": "Bluebird Capital",
+              "url": "https://original.test/scope",
+              "excerpt": "Origin Scope Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "origin": "original.test"
+            }
+          ]
+        }
+      ],
+      "original_urls": [
+        "https://original.test/scope"
+      ],
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://origin-scope-lab.test/copy",
+              "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "origin": "original.test",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "original.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "funding_total": {
+          "value": 40000000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://original.test/scope",
+              "excerpt": "Origin Scope Lab raised $40M.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 40000000,
+              "url": "https://original.test/scope",
+              "excerpt": "Origin Scope Lab raised $40M.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "origin": "original.test",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "original.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "executives": {
+          "value": null,
+          "status": "unknown",
+          "true_from": null,
+          "citations": [],
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "investors": {
+          "value": [
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://original.test/scope",
+              "excerpt": "Origin Scope Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "origin": "original.test",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://original.test/scope",
+              "excerpt": "Origin Scope Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "original.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null
+        }
+      }
+    }
+  }
+}

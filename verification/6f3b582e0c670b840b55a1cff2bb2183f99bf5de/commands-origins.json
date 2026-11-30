@@ -1,0 +1,52 @@
+[
+  {
+    "label": "host-property",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/host_property.py"
+    ],
+    "external_timeout": 90,
+    "elapsed_seconds": 3.429608416976407,
+    "exit_code": 0
+  },
+  {
+    "label": "controlled",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/controlled_review.py"
+    ],
+    "external_timeout": 90,
+    "elapsed_seconds": 2.042939291917719,
+    "exit_code": 0
+  },
+  {
+    "label": "standing",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/standing_review.py",
+      "--service",
+      "http://127.0.0.1:19021",
+      "--mock",
+      "http://127.0.0.1:19022",
+      "--expected",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/expected-standing.json",
+      "--out",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/standing.json",
+      "--sha",
+      "6f3b582e0c670b840b55a1cff2bb2183f99bf5de"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 3.3356230419594795,
+    "exit_code": 0
+  },
+  {
+    "label": "member-fixture",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/member_fixture.py"
+    ],
+    "external_timeout": 30,
+    "elapsed_seconds": 0.13452874997165054,
+    "exit_code": 1
+  }
+]

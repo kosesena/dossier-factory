@@ -1,0 +1,12 @@
+
+s4-verify-r4-standingweb
+s4-verify-r4-lineageweb
+s4-verify-r4-scopeweb
+s4-verify-r4-sampleweb
+s4-verify-r4-audit
+s4-verify-r4-standing
+s4-verify-r4-lineage
+s4-verify-r4-scope
+s4-verify-r4-sample
+s4-verify-r4-load
+All reviewer services healthy.

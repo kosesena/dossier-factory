@@ -1,0 +1,144 @@
+{
+  "revision": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de",
+  "track": "dossier",
+  "stages": {
+    "1": "pass",
+    "2": "pass",
+    "3": "pass",
+    "4": "pass"
+  },
+  "highest_contiguous": 4,
+  "started_at": "2026-11-30T22:16:44.272643+00:00",
+  "finished_at": "2026-11-30T22:18:06.985403+00:00",
+  "schema_version": 2,
+  "run_id": "8c18965b228e489e9673c66a73ba0a7d",
+  "mode": "isolated",
+  "provenance": "working-tree",
+  "state": "completed",
+  "pytest_args": [],
+  "suite_digest": "99858ee68ff54d84305d72a4592252b5a03c87632ff8907230c5deb00b339b8d",
+  "suite_digests": {
+    "1": "df1eb07cee2eadbe87cc314e6ad0770012e62be7821b2fea4ce2e06d591d83f9",
+    "2": "b03edeab309ee7c3e135c74da0f3927f134b00bba060fd4faf75375a0d7ef4b8",
+    "3": "9c50c1548039eff43998be6648cee88ffdced6cd52b57f4ea16d78a1b1c9bc04",
+    "4": "352086a46d3915ec807fcbd6756445be7605b271e880ee6f88aa7e505574bc9a"
+  },
+  "checks": {
+    "1": {
+      "collected": 122,
+      "passed": 122,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "xfailed": 0,
+      "leaks": 0,
+      "fabrications": 0,
+      "economy": null,
+      "files": {
+        "stage_1/test_auth.py": {
+          "passed": 51,
+          "total": 51
+        },
+        "stage_1/test_dossiers.py": {
+          "passed": 60,
+          "total": 60
+        },
+        "stage_1/test_sample.py": {
+          "passed": 11,
+          "total": 11
+        }
+      }
+    },
+    "2": {
+      "collected": 12,
+      "passed": 12,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "xfailed": 0,
+      "leaks": 0,
+      "fabrications": 0,
+      "economy": null,
+      "files": {
+        "stage_2/test_sample.py": {
+          "passed": 12,
+          "total": 12
+        }
+      }
+    },
+    "3": {
+      "collected": 9,
+      "passed": 9,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "xfailed": 0,
+      "leaks": 0,
+      "fabrications": 0,
+      "economy": null,
+      "files": {
+        "stage_3/test_sample.py": {
+          "passed": 9,
+          "total": 9
+        }
+      }
+    },
+    "4": {
+      "collected": 10,
+      "passed": 10,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "deselected": 0,
+      "xfailed": 0,
+      "leaks": 0,
+      "fabrications": 0,
+      "economy": null,
+      "files": {
+        "stage_4/test_sample.py": {
+          "passed": 10,
+          "total": 10
+        }
+      }
+    }
+  },
+  "implementation_stage": "4",
+  "overshoot": null,
+  "claimed_stage": "4",
+  "share": 1.0,
+  "upgrade_sources": {
+    "2": {
+      "folder": "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/candidate-s4-r4/stage-1",
+      "revision": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de"
+    },
+    "3": {
+      "folder": "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/candidate-s4-r4/stage-2",
+      "revision": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de"
+    },
+    "4": {
+      "folder": "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/candidate-s4-r4/stage-3",
+      "revision": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de"
+    }
+  },
+  "web": {
+    "1": {
+      "fabrications": 0,
+      "economy": null
+    },
+    "2": {
+      "fabrications": 0,
+      "economy": null
+    },
+    "3": {
+      "fabrications": 0,
+      "economy": null
+    },
+    "4": {
+      "fabrications": 0,
+      "economy": null
+    }
+  }
+}

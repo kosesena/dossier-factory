@@ -1,0 +1,698 @@
+{
+  "sha": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.2396
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0541
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0544
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0105
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0051
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "valid first-build membership",
+      "ok": true
+    },
+    {
+      "clause": "§10/S4 Batches",
+      "check": "batch spend delta -1 422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "batch spend delta -1 atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10/S4 Batches",
+      "check": "batch spend delta 1 422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "batch spend delta 1 atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10/S4 Batches",
+      "check": "duplicate researched domain 422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "duplicate researched domain atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10/S4 Batches",
+      "check": "unlisted researched domain 422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "unlisted researched domain atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10/S4 Batches",
+      "check": "missing researched with billed spend 422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "missing researched with billed spend atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10/S4 Batches",
+      "check": "researched wrong shape 422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "researched wrong shape atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10/S4 Batches",
+      "check": "batch nonexistent owner 422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "batch nonexistent owner atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10/S4 Batches",
+      "check": "first build claimed twice 422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "first build claimed twice atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "GET /batches/b_a2a2a385a0a4f98b6deade75 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /batches/b_a2a2a385a0a4f98b6deade75 timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers/origin-scope-lab.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers/origin-scope-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0114
+    },
+    {
+      "clause": "§5",
+      "check": "GET /batches/b_a2a2a385a0a4f98b6deade75 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /batches/b_a2a2a385a0a4f98b6deade75 timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "later refresh excluded from batch",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.004
+    },
+    {
+      "clause": "§10",
+      "check": "later-refresh batch roundtrip exact",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1008
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.026
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0427
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0051
+    },
+    {
+      "clause": "S15 positive",
+      "check": "held batch reservations arrived",
+      "ok": true,
+      "actual": {
+        "batch_id": "b_c062878909859e99f1db1d79",
+        "state": "running",
+        "budget_units": 80,
+        "spent_units": 35,
+        "dossiers": [
+          {
+            "domain": "standing-lab.test",
+            "state": "building"
+          }
+        ]
+      }
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0391
+    },
+    {
+      "clause": "§10",
+      "check": "running snapshot excludes unsettled batch",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0052
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.1398
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.1149
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers/standing-lab.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers/standing-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0174
+    },
+    {
+      "clause": "§5",
+      "check": "GET /batches/b_c062878909859e99f1db1d79 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /batches/b_c062878909859e99f1db1d79 timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "fresh post-import build excluded from old batch",
+      "ok": true,
+      "actual": {
+        "batch_id": "b_c062878909859e99f1db1d79",
+        "state": "done",
+        "budget_units": 80,
+        "spent_units": 0,
+        "dossiers": [
+          {
+            "domain": "standing-lab.test",
+            "state": "ready"
+          }
+        ]
+      }
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0061
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "restart healthy within60s",
+      "ok": true,
+      "actual": 1.393225000007078
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/standing-lab.test",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/standing-lab.test/history",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /changes?limit=200",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "mid-batch import refresh reload exact",
+      "ok": true
+    }
+  ],
+  "artifacts": {
+    "initial_dossier": {
+      "dossier_id": "d_aa3a54e64cf87efdbb2eeca0",
+      "domain": "origin-scope-lab.test",
+      "state": "ready",
+      "researched_at": "2026-03-01T09:00:00+00:00",
+      "spent_units": 39,
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "learned_at": null,
+          "corroborated_since": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "learned_at": null,
+          "corroborated_since": null
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://origin-scope-lab.test/copy",
+              "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "origin": "original.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "original.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "learned_at": null,
+          "corroborated_since": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "learned_at": null,
+          "corroborated_since": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "learned_at": null,
+          "corroborated_since": null
+        },
+        "executives": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "learned_at": null,
+          "corroborated_since": null
+        },
+        "investors": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "learned_at": null,
+          "corroborated_since": null
+        }
+      }
+    },
+    "original_batch": {
+      "batch_id": "b_a2a2a385a0a4f98b6deade75",
+      "state": "done",
+      "budget_units": 80,
+      "spent_units": 39,
+      "dossiers": [
+        {
+          "domain": "origin-scope-lab.test",
+          "state": "ready"
+        }
+      ]
+    },
+    "after_later_refresh": {
+      "batch_id": "b_a2a2a385a0a4f98b6deade75",
+      "state": "done",
+      "budget_units": 80,
+      "spent_units": 39,
+      "dossiers": [
+        {
+          "domain": "origin-scope-lab.test",
+          "state": "ready"
+        }
+      ]
+    },
+    "snapshot_public_batch": {
+      "batch_id": "b_c062878909859e99f1db1d79",
+      "state": "done",
+      "budget_units": 80,
+      "spent_units": 0,
+      "dossiers": [
+        {
+          "domain": "standing-lab.test",
+          "state": "ready"
+        }
+      ]
+    }
+  }
+}

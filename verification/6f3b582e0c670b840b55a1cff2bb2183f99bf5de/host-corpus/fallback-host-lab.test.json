@@ -1,0 +1,29 @@
+{
+  "domain": "fallback-host-lab.test",
+  "names": [
+    "Fallback Host Lab"
+  ],
+  "pages": [
+    {
+      "url": "https://[fe80::1%25en0]/old",
+      "title": "Fallback Host Lab CEO",
+      "text": "Fallback Host Lab CEO: Dana Ruiz.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": null,
+        "canonical": null,
+        "first_published_by": null
+      }
+    }
+  ],
+  "research": {
+    "nimble": {}
+  }
+}

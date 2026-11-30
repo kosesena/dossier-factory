@@ -1,0 +1,5059 @@
+{
+  "sha": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1205
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0311
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0478
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0065
+    },
+    {
+      "clause": "§8",
+      "check": "backslash-host-lab.test fast terminal <=10s",
+      "ok": true,
+      "actual": 1.4688
+    },
+    {
+      "clause": "D4-11",
+      "check": "two copies gathered backslash",
+      "ok": true,
+      "actual": 2
+    },
+    {
+      "clause": "D4-11",
+      "check": "exact derived origins backslash",
+      "ok": true,
+      "actual": [
+        "a\\b.test"
+      ],
+      "expected": [
+        "a\\b.test"
+      ]
+    },
+    {
+      "clause": "D4-11",
+      "check": "one-source versus independent source backslash",
+      "ok": true,
+      "actual": false
+    },
+    {
+      "clause": "D4-11",
+      "check": "expected supporting value backslash",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.003
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0083
+    },
+    {
+      "clause": "§10",
+      "check": "host exact roundtrip backslash",
+      "ok": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "public origins after import backslash",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "restart healthy within60s",
+      "ok": true,
+      "actual": 1.234417665982619
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/backslash-host-lab.test",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/backslash-host-lab.test/history",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /changes?limit=200",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/backslash-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/backslash-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "whole host export after disk reload backslash",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0032
+    },
+    {
+      "clause": "§7",
+      "check": "host replay backslash",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0658
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0034
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0408
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0083
+    },
+    {
+      "clause": "§8",
+      "check": "dots-host-lab.test fast terminal <=10s",
+      "ok": true,
+      "actual": 1.3295
+    },
+    {
+      "clause": "D4-11",
+      "check": "two copies gathered dots",
+      "ok": true,
+      "actual": 2
+    },
+    {
+      "clause": "D4-11",
+      "check": "exact derived origins dots",
+      "ok": true,
+      "actual": [
+        "o.test"
+      ],
+      "expected": [
+        "o.test"
+      ]
+    },
+    {
+      "clause": "D4-11",
+      "check": "one-source versus independent source dots",
+      "ok": true,
+      "actual": false
+    },
+    {
+      "clause": "D4-11",
+      "check": "expected supporting value dots",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.004
+    },
+    {
+      "clause": "§10",
+      "check": "host exact roundtrip dots",
+      "ok": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "public origins after import dots",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "restart healthy within60s",
+      "ok": true,
+      "actual": 1.216948208049871
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/dots-host-lab.test",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/dots-host-lab.test/history",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /changes?limit=200",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/dots-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/dots-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "whole host export after disk reload dots",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0014
+    },
+    {
+      "clause": "§7",
+      "check": "host replay dots",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0495
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0435
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0042
+    },
+    {
+      "clause": "§8",
+      "check": "dot-host-lab.test fast terminal <=10s",
+      "ok": true,
+      "actual": 2.199
+    },
+    {
+      "clause": "D4-11",
+      "check": "two copies gathered dot",
+      "ok": true,
+      "actual": 2
+    },
+    {
+      "clause": "D4-11",
+      "check": "exact derived origins dot",
+      "ok": true,
+      "actual": [
+        "news.test",
+        "wire.test"
+      ],
+      "expected": [
+        "news.test",
+        "wire.test"
+      ]
+    },
+    {
+      "clause": "D4-11",
+      "check": "one-source versus independent source dot",
+      "ok": true,
+      "actual": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "expected supporting value dot",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0023
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0058
+    },
+    {
+      "clause": "§10",
+      "check": "host exact roundtrip dot",
+      "ok": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "public origins after import dot",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "restart healthy within60s",
+      "ok": true,
+      "actual": 1.0445099590579048
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/dot-host-lab.test",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/dot-host-lab.test/history",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /changes?limit=200",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/dot-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/dot-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "whole host export after disk reload dot",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0026
+    },
+    {
+      "clause": "§7",
+      "check": "host replay dot",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0479
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0458
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0041
+    },
+    {
+      "clause": "§8",
+      "check": "emptydots-host-lab.test fast terminal <=10s",
+      "ok": true,
+      "actual": 0.8052
+    },
+    {
+      "clause": "D4-11",
+      "check": "two copies gathered emptydots",
+      "ok": true,
+      "actual": 2
+    },
+    {
+      "clause": "D4-11",
+      "check": "exact derived origins emptydots",
+      "ok": true,
+      "actual": [
+        "news.test",
+        "wire.test"
+      ],
+      "expected": [
+        "news.test",
+        "wire.test"
+      ]
+    },
+    {
+      "clause": "D4-11",
+      "check": "one-source versus independent source emptydots",
+      "ok": true,
+      "actual": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "expected supporting value emptydots",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0053
+    },
+    {
+      "clause": "§10",
+      "check": "host exact roundtrip emptydots",
+      "ok": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "public origins after import emptydots",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "restart healthy within60s",
+      "ok": true,
+      "actual": 1.208377541974187
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/emptydots-host-lab.test",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/emptydots-host-lab.test/history",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /changes?limit=200",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/emptydots-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/emptydots-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "whole host export after disk reload emptydots",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0028
+    },
+    {
+      "clause": "§7",
+      "check": "host replay emptydots",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0761
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0034
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0422
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0038
+    },
+    {
+      "clause": "§8",
+      "check": "unbalanced-host-lab.test fast terminal <=10s",
+      "ok": true,
+      "actual": 1.056
+    },
+    {
+      "clause": "D4-11",
+      "check": "two copies gathered unbalanced",
+      "ok": true,
+      "actual": 2
+    },
+    {
+      "clause": "D4-11",
+      "check": "exact derived origins unbalanced",
+      "ok": true,
+      "actual": [
+        "news.test",
+        "wire.test"
+      ],
+      "expected": [
+        "news.test",
+        "wire.test"
+      ]
+    },
+    {
+      "clause": "D4-11",
+      "check": "one-source versus independent source unbalanced",
+      "ok": true,
+      "actual": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "expected supporting value unbalanced",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0043
+    },
+    {
+      "clause": "§10",
+      "check": "host exact roundtrip unbalanced",
+      "ok": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "public origins after import unbalanced",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "restart healthy within60s",
+      "ok": true,
+      "actual": 1.3243037080392241
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/unbalanced-host-lab.test",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/unbalanced-host-lab.test/history",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /changes?limit=200",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/unbalanced-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/unbalanced-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "D4-11",
+      "check": "whole host export after disk reload unbalanced",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§7",
+      "check": "host replay unbalanced",
+      "ok": true
+    },
+    {
+      "clause": "D4-12",
+      "check": "real S3 URL spelling control",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0103
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/upgrade-host-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/upgrade-host-lab.test timeout",
+      "ok": true,
+      "actual": 0.0031
+    },
+    {
+      "clause": "D4-12",
+      "check": "imported URL-host origin",
+      "ok": true,
+      "actual": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://X.test./old",
+            "excerpt": "Upgrade Host Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://X.test./old",
+            "excerpt": "Upgrade Host Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "x.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "x.test"
+        ],
+        "corroborated": false,
+        "learned_at": "2026-03-01T09:00:00+00:00",
+        "corroborated_since": null
+      }
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/epoch status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/epoch timeout",
+      "ok": true,
+      "actual": 0.0026
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0041
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers/upgrade-host-lab.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers/upgrade-host-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0033
+    },
+    {
+      "clause": "D4-12",
+      "check": "new URL same single origin",
+      "ok": true,
+      "actual": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://x.test/new",
+            "excerpt": "Upgrade Host Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://x.test/new",
+            "excerpt": "Upgrade Host Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "x.test",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "x.test"
+        ],
+        "corroborated": false,
+        "learned_at": "2026-03-01T09:00:00+00:00",
+        "corroborated_since": null
+      }
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.006
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0066
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "restart healthy within60s",
+      "ok": true,
+      "actual": 1.517886915942654
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/upgrade-host-lab.test",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/upgrade-host-lab.test/history",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /changes?limit=200",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/upgrade-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/upgrade-host-lab.test?as_of=2026-03-02T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/upgrade-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/upgrade-host-lab.test/values?as_of=2026-03-02T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "D4-12",
+      "check": "upgrade then build exact reload",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0641
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0034
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0443
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0045
+    },
+    {
+      "clause": "§8",
+      "check": "upgrade-host-lab.test fast terminal <=10s",
+      "ok": true,
+      "actual": 0.7827
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0022
+    }
+  ],
+  "artifacts": {
+    "backslash": {
+      "dossier": {
+        "dossier_id": "d_f973a39c239fe6f774795ef8",
+        "domain": "backslash-host-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 67,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://news.test/a",
+                "excerpt": "backslash-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/b",
+                "excerpt": "backslash-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://news.test/a",
+                "excerpt": "backslash-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "a\\b.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              },
+              {
+                "value": "Dana Ruiz",
+                "url": "https://wire.test/b",
+                "excerpt": "backslash-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "a\\b.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": false
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "a\\b.test"
+            ],
+            "corroborated": false,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": null
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "investors": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          }
+        }
+      },
+      "calls": [
+        {
+          "seq": 1,
+          "provider": "nimble",
+          "method": "research",
+          "depth": null,
+          "query": "Research the company at the domain backslash-host-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "max_results": null,
+          "fields": [
+            "ceo",
+            "founded_year",
+            "funding_total",
+            "headcount_range",
+            "hq_city",
+            "legal_name"
+          ],
+          "urls": [],
+          "session": null,
+          "cost": 25,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 2,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "backslash-host-lab.test chief executive CEO leadership team",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/b",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://X.test./old",
+              "text": "Upgrade Host Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 3,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "backslash-host-lab.test headquarters head office based in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/b",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 4,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "backslash-host-lab.test founded established incorporated",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/b",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 5,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "backslash-host-lab.test legal name registered name company register",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/b",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 6,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "backslash-host-lab.test employees staff headcount people",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/b",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 7,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "backslash-host-lab.test",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/b",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 8,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "backslash-host-lab.test headquartered in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/b",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 9,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "backslash-host-lab.test total funding raised investment",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/b",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 10,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "backslash-host-lab.test people work at",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/b",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 11,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "backslash-host-lab.test said CEO",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/b",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://X.test./old",
+              "text": "Upgrade Host Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 12,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://a\\b.test/x\n\nbackslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 13,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/emptydots/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://../x\n\nemptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 14,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/dots/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://o.test../x\n\ndots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 15,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/dot/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://./x\n\ndot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 16,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/emptydots/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://../x\n\nemptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 17,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/unbalanced/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://[/p\n\nunbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 18,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://a\\b.test/x\n\nbackslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 19,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/dot/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://./x\n\ndot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 20,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/unbalanced/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://[/p\n\nunbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 21,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://X.test./old"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://X.test./old",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\n\nUpgrade Host Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 22,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://o.test../x"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 23,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://a\\b.test/x"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": []
+        }
+      ],
+      "restart": {
+        "container_id": "392cfa3b4a493764ed6763bd207978c8bf19ad13993547ba5ee8fdd7d0f41fa4",
+        "healthy_seconds": 1.234417665982619,
+        "answer_count": 6
+      }
+    },
+    "dots": {
+      "dossier": {
+        "dossier_id": "d_dfb0dfad12bd073f59338404",
+        "domain": "dots-host-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 67,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://news.test/dots/a",
+                "excerpt": "dots-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/dots/b",
+                "excerpt": "dots-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://news.test/dots/a",
+                "excerpt": "dots-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "o.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              },
+              {
+                "value": "Dana Ruiz",
+                "url": "https://wire.test/dots/b",
+                "excerpt": "dots-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "o.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": false
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "o.test"
+            ],
+            "corroborated": false,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": null
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "investors": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          }
+        }
+      },
+      "calls": [
+        {
+          "seq": 1,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dots-host-lab.test founded established incorporated",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 2,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dots-host-lab.test people work at",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 3,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dots-host-lab.test headquartered in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 4,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dots-host-lab.test said CEO",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://X.test./old",
+              "text": "Upgrade Host Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 5,
+          "provider": "nimble",
+          "method": "research",
+          "depth": null,
+          "query": "Research the company at the domain dots-host-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "max_results": null,
+          "fields": [
+            "ceo",
+            "founded_year",
+            "funding_total",
+            "headcount_range",
+            "hq_city",
+            "legal_name"
+          ],
+          "urls": [],
+          "session": null,
+          "cost": 25,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 6,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dots-host-lab.test headquarters head office based in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 7,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dots-host-lab.test legal name registered name company register",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 8,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dots-host-lab.test employees staff headcount people",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 9,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dots-host-lab.test",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 10,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dots-host-lab.test chief executive CEO leadership team",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://X.test./old",
+              "text": "Upgrade Host Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 11,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dots-host-lab.test total funding raised investment",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 12,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://X.test./old"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://X.test./old",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\n\nUpgrade Host Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 13,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/dot/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://./x\n\ndot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 14,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/unbalanced/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://[/p\n\nunbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 15,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/unbalanced/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://[/p\n\nunbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 16,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://a\\b.test/x\n\nbackslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 17,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/dots/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://o.test../x\n\ndots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 18,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/dot/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://./x\n\ndot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 19,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/dots/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://o.test../x\n\ndots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 20,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/emptydots/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://../x\n\nemptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 21,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/emptydots/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://../x\n\nemptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 22,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://o.test../x"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 23,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://a\\b.test/x"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": []
+        }
+      ],
+      "restart": {
+        "container_id": "392cfa3b4a493764ed6763bd207978c8bf19ad13993547ba5ee8fdd7d0f41fa4",
+        "healthy_seconds": 1.216948208049871,
+        "answer_count": 6
+      }
+    },
+    "dot": {
+      "dossier": {
+        "dossier_id": "d_8c731213868b423236fab660",
+        "domain": "dot-host-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 67,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://news.test/dot/a",
+                "excerpt": "dot-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/dot/b",
+                "excerpt": "dot-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://news.test/dot/a",
+                "excerpt": "dot-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "news.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              },
+              {
+                "value": "Dana Ruiz",
+                "url": "https://wire.test/dot/b",
+                "excerpt": "dot-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "wire.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": false
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "news.test",
+              "wire.test"
+            ],
+            "corroborated": true,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": "2026-03-01T09:00:00+00:00"
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "investors": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          }
+        }
+      },
+      "calls": [
+        {
+          "seq": 1,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dot-host-lab.test said CEO",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://X.test./old",
+              "text": "Upgrade Host Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 2,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dot-host-lab.test",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 3,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dot-host-lab.test people work at",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 4,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dot-host-lab.test founded established incorporated",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 5,
+          "provider": "nimble",
+          "method": "research",
+          "depth": null,
+          "query": "Research the company at the domain dot-host-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "max_results": null,
+          "fields": [
+            "ceo",
+            "founded_year",
+            "funding_total",
+            "headcount_range",
+            "hq_city",
+            "legal_name"
+          ],
+          "urls": [],
+          "session": null,
+          "cost": 25,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 6,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dot-host-lab.test legal name registered name company register",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 7,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dot-host-lab.test employees staff headcount people",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 8,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dot-host-lab.test headquartered in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 9,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dot-host-lab.test headquarters head office based in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 10,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dot-host-lab.test total funding raised investment",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 11,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "dot-host-lab.test chief executive CEO leadership team",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://X.test./old",
+              "text": "Upgrade Host Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 12,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/dot/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://./x\n\ndot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 13,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/emptydots/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://../x\n\nemptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 14,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://X.test./old"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://X.test./old",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\n\nUpgrade Host Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 15,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/dots/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://o.test../x\n\ndots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 16,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/dot/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://./x\n\ndot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 17,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/unbalanced/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://[/p\n\nunbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 18,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/unbalanced/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://[/p\n\nunbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 19,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/dots/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://o.test../x\n\ndots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 20,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/emptydots/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://../x\n\nemptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 21,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://a\\b.test/x\n\nbackslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 22,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://o.test../x"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 23,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://a\\b.test/x"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": []
+        }
+      ],
+      "restart": {
+        "container_id": "392cfa3b4a493764ed6763bd207978c8bf19ad13993547ba5ee8fdd7d0f41fa4",
+        "healthy_seconds": 1.0445099590579048,
+        "answer_count": 6
+      }
+    },
+    "emptydots": {
+      "dossier": {
+        "dossier_id": "d_910e404f20f0a1e594f7256d",
+        "domain": "emptydots-host-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 67,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://news.test/emptydots/a",
+                "excerpt": "emptydots-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/emptydots/b",
+                "excerpt": "emptydots-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://news.test/emptydots/a",
+                "excerpt": "emptydots-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "news.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              },
+              {
+                "value": "Dana Ruiz",
+                "url": "https://wire.test/emptydots/b",
+                "excerpt": "emptydots-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "wire.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": false
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "news.test",
+              "wire.test"
+            ],
+            "corroborated": true,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": "2026-03-01T09:00:00+00:00"
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "investors": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          }
+        }
+      },
+      "calls": [
+        {
+          "seq": 1,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "emptydots-host-lab.test said CEO",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://X.test./old",
+              "text": "Upgrade Host Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 2,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "emptydots-host-lab.test",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 3,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "emptydots-host-lab.test people work at",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 4,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "emptydots-host-lab.test legal name registered name company register",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 5,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "emptydots-host-lab.test total funding raised investment",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 6,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "emptydots-host-lab.test chief executive CEO leadership team",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://X.test./old",
+              "text": "Upgrade Host Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 7,
+          "provider": "nimble",
+          "method": "research",
+          "depth": null,
+          "query": "Research the company at the domain emptydots-host-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "max_results": null,
+          "fields": [
+            "ceo",
+            "founded_year",
+            "funding_total",
+            "headcount_range",
+            "hq_city",
+            "legal_name"
+          ],
+          "urls": [],
+          "session": null,
+          "cost": 25,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 8,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "emptydots-host-lab.test headquarters head office based in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 9,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "emptydots-host-lab.test founded established incorporated",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 10,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "emptydots-host-lab.test headquartered in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 11,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "emptydots-host-lab.test employees staff headcount people",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 12,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/emptydots/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://../x\n\nemptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 13,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/emptydots/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://../x\n\nemptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 14,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/dot/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://./x\n\ndot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 15,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://X.test./old"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://X.test./old",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\n\nUpgrade Host Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 16,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/dot/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://./x\n\ndot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 17,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/unbalanced/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://[/p\n\nunbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 18,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/unbalanced/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://[/p\n\nunbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 19,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/dots/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://o.test../x\n\ndots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 20,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://a\\b.test/x\n\nbackslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 21,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/dots/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://o.test../x\n\ndots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 22,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://a\\b.test/x"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 23,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://o.test../x"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": []
+        }
+      ],
+      "restart": {
+        "container_id": "392cfa3b4a493764ed6763bd207978c8bf19ad13993547ba5ee8fdd7d0f41fa4",
+        "healthy_seconds": 1.208377541974187,
+        "answer_count": 6
+      }
+    },
+    "unbalanced": {
+      "dossier": {
+        "dossier_id": "d_5f119fd52fbb152c5e8e9581",
+        "domain": "unbalanced-host-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 67,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://news.test/unbalanced/a",
+                "excerpt": "unbalanced-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/unbalanced/b",
+                "excerpt": "unbalanced-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://news.test/unbalanced/a",
+                "excerpt": "unbalanced-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "news.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              },
+              {
+                "value": "Dana Ruiz",
+                "url": "https://wire.test/unbalanced/b",
+                "excerpt": "unbalanced-host-lab.test CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "wire.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": false
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "news.test",
+              "wire.test"
+            ],
+            "corroborated": true,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": "2026-03-01T09:00:00+00:00"
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "investors": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          }
+        }
+      },
+      "calls": [
+        {
+          "seq": 1,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "unbalanced-host-lab.test total funding raised investment",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 2,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "unbalanced-host-lab.test employees staff headcount people",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 3,
+          "provider": "nimble",
+          "method": "research",
+          "depth": null,
+          "query": "Research the company at the domain unbalanced-host-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "max_results": null,
+          "fields": [
+            "ceo",
+            "founded_year",
+            "funding_total",
+            "headcount_range",
+            "hq_city",
+            "legal_name"
+          ],
+          "urls": [],
+          "session": null,
+          "cost": 25,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 4,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "unbalanced-host-lab.test headquarters head office based in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 5,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "unbalanced-host-lab.test said CEO",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://X.test./old",
+              "text": "Upgrade Host Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 6,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "unbalanced-host-lab.test people work at",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 7,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "unbalanced-host-lab.test",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 8,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "unbalanced-host-lab.test headquartered in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 9,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "unbalanced-host-lab.test chief executive CEO leadership team",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://X.test./old",
+              "text": "Upgrade Host Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dot/a",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "dot-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "emptydots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/dots/a",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "dots-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://news.test/a",
+              "text": "backslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 10,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "unbalanced-host-lab.test legal name registered name company register",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 11,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "unbalanced-host-lab.test founded established incorporated",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "unbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 12,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/unbalanced/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/unbalanced/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://[/p\n\nunbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 13,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/emptydots/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/emptydots/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://../x\n\nemptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 14,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://X.test./old"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://X.test./old",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\n\nUpgrade Host Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 15,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/dot/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dot/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://./x\n\ndot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 16,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/unbalanced/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/unbalanced/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://[/p\n\nunbalanced-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 17,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/emptydots/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/emptydots/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://../x\n\nemptydots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 18,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/dot/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/dot/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://./x\n\ndot-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 19,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://wire.test/dots/b"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://wire.test/dots/b",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://o.test../x\n\ndots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 20,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://a\\b.test/x\n\nbackslash-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 21,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://news.test/dots/a"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://news.test/dots/a",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nCanonical: https://o.test../x\n\ndots-host-lab.test CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 22,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://a\\b.test/x"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 23,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://o.test../x"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": []
+        }
+      ],
+      "restart": {
+        "container_id": "392cfa3b4a493764ed6763bd207978c8bf19ad13993547ba5ee8fdd7d0f41fa4",
+        "healthy_seconds": 1.3243037080392241,
+        "answer_count": 6
+      }
+    },
+    "upgrade": {
+      "old_dossier": {
+        "dossier_id": "d_94009dd781e3e161ed739dd2",
+        "domain": "upgrade-host-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 65,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "learned_at": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "learned_at": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://X.test./old",
+                "excerpt": "Upgrade Host Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://X.test./old",
+                "excerpt": "Upgrade Host Lab CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              }
+            ],
+            "true_from": "2025-01-01",
+            "learned_at": "2026-03-01T09:00:00+00:00"
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "learned_at": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "learned_at": null
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "learned_at": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "learned_at": null
+          }
+        }
+      },
+      "upgraded": {
+        "dossier_id": "d_94009dd781e3e161ed739dd2",
+        "domain": "upgrade-host-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 65,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://X.test./old",
+                "excerpt": "Upgrade Host Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://X.test./old",
+                "excerpt": "Upgrade Host Lab CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "x.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "x.test"
+            ],
+            "corroborated": false,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": null
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "investors": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          }
+        }
+      },
+      "refreshed": {
+        "dossier_id": "d_94009dd781e3e161ed739dd2",
+        "domain": "upgrade-host-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-02T09:00:00+00:00",
+        "spent_units": 103,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://x.test/new",
+                "excerpt": "Upgrade Host Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://x.test/new",
+                "excerpt": "Upgrade Host Lab CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "x.test",
+                "retrieved_at": "2026-03-02T09:00:00+00:00",
+                "learned_at": "2026-03-02T09:00:00+00:00",
+                "selected": true
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "x.test"
+            ],
+            "corroborated": false,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": null
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "investors": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          }
+        }
+      }
+    }
+  }
+}

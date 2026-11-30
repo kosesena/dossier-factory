@@ -1,0 +1,14 @@
+{
+  "candidate": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de",
+  "previous": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "changed": [
+    "stage-4/NOTES.md",
+    "stage-4/RUN.md",
+    "stage-4/app/origins.py",
+    "stage-4/app/research/README.md",
+    "stage-4/app/research/lineage.py",
+    "stage-4/tests/test_origins.py"
+  ],
+  "frozen_stages_equal": true,
+  "clean_clone": "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/candidate-s4-r4"
+}

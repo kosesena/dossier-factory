@@ -1,0 +1,91 @@
+{
+  "containers": [
+    {
+      "name": "s4-verify-r4-standingweb",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-lineageweb",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-scopeweb",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-sampleweb",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-audit",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-standing",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-lineage",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-scope",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-sample",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-load",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-hostweb",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-hosts",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-hostold3",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-barrier",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-reserved",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-old1",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-old2",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-old3",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-holdbackweb",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-holdbackaudit",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r4-holdback",
+      "removed": true
+    }
+  ],
+  "network": "s4-verify-r4-net",
+  "network_removed": true,
+  "scope": "exact owned IDs only; no other containers touched"
+}

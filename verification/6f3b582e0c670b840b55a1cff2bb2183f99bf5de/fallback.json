@@ -1,0 +1,309 @@
+{
+  "sha": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de",
+  "checks": [
+    {
+      "clause": "D4-13",
+      "check": "real S3 zoned URL gathered",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0559
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/fallback-host-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/fallback-host-lab.test timeout",
+      "ok": true,
+      "actual": 0.0023
+    },
+    {
+      "clause": "D4-13",
+      "check": "upgrade preserves own URL fallback",
+      "ok": true,
+      "actual": [
+        "fe80::1%25en0"
+      ],
+      "expected": [
+        "fe80::1%25en0"
+      ]
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0065
+    },
+    {
+      "clause": "§10",
+      "check": "fallback exact roundtrip",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "restart healthy within60s",
+      "ok": true,
+      "actual": 1.8009132500737906
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/fallback-host-lab.test",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/fallback-host-lab.test/history",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /changes?limit=200",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/fallback-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/fallback-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "D4-13",
+      "check": "fallback exact disk reload",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/_test/import error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "The state to import is not valid."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0028
+    },
+    {
+      "clause": "§10",
+      "check": "wrong fallback atomic fe80::2%25other",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/_test/import error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "The state to import is not valid."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0028
+    },
+    {
+      "clause": "§10",
+      "check": "wrong fallback atomic 2001:DB8::1",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/_test/import error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "The state to import is not valid."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "§10",
+      "check": "wrong fallback atomic not/a/domain",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0111
+    },
+    {
+      "clause": "D4-13",
+      "check": "ordinary emittable still valid on unusable URL",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0044
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0408
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0074
+    },
+    {
+      "clause": "§8",
+      "check": "fallback-host-lab.test fast terminal <=10s",
+      "ok": true,
+      "actual": 0.3369
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0033
+    }
+  ],
+  "artifacts": {}
+}

@@ -1,0 +1,24 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK property-host-lab.test fast terminal <=10s
+OK all eight emitted origins equal independent expectations
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK all eight exact roundtrip
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/property-host-lab.test
+OK idle restart identical /dossiers/property-host-lab.test/history
+OK idle restart identical /changes?limit=200
+OK idle restart identical /dossiers/property-host-lab.test?as_of=2026-03-01T09%3A00%3A00Z
+OK idle restart identical /dossiers/property-host-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01
+OK all eight exact disk reload
+{"checks": 23, "failed": []}

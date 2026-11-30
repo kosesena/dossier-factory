@@ -1,0 +1,59 @@
+[
+  {
+    "label": "batch-model",
+    "command": [
+      "python3",
+      "-B",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/batch_model.py"
+    ],
+    "bound": 120,
+    "seconds": 5.825551167014055,
+    "exit_code": 0
+  },
+  {
+    "label": "upgrades",
+    "command": [
+      "python3",
+      "-B",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/upgrade_review.py"
+    ],
+    "bound": 180,
+    "seconds": 6.080269249971025,
+    "exit_code": 0
+  },
+  {
+    "label": "export-controls",
+    "command": [
+      "python3",
+      "-B",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/export_controls.py"
+    ],
+    "bound": 120,
+    "seconds": 6.2605007499223575,
+    "exit_code": 0
+  },
+  {
+    "label": "sample",
+    "command": [
+      "python3",
+      "-B",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/run_regressions.py",
+      "sample"
+    ],
+    "bound": 360,
+    "seconds": 15.641516042058356,
+    "exit_code": 0
+  },
+  {
+    "label": "ui",
+    "command": [
+      "python3",
+      "-B",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r4/run_regressions.py",
+      "ui"
+    ],
+    "bound": 360,
+    "seconds": 23.52187670802232,
+    "exit_code": 0
+  }
+]

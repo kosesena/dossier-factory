@@ -1,0 +1,34 @@
+[
+  {
+    "name": "s4-verify-r4-standing",
+    "matches": []
+  },
+  {
+    "name": "s4-verify-r4-lineage",
+    "matches": []
+  },
+  {
+    "name": "s4-verify-r4-scope",
+    "matches": []
+  },
+  {
+    "name": "s4-verify-r4-sample",
+    "matches": []
+  },
+  {
+    "name": "s4-verify-r4-load",
+    "matches": []
+  },
+  {
+    "name": "s4-verify-r4-hosts",
+    "matches": []
+  },
+  {
+    "name": "s4-verify-r4-reserved",
+    "matches": []
+  },
+  {
+    "name": "s4-verify-r4-holdback",
+    "matches": []
+  }
+]

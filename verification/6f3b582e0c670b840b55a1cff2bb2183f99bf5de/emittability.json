@@ -1,0 +1,57 @@
+{
+  "candidate_sha": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de",
+  "seed": 41313,
+  "generated_strings": 4096,
+  "distinct_emitted": 844,
+  "checks": [
+    {
+      "check": "URL host agrees with independent model",
+      "ok": true,
+      "cases": 4096,
+      "failures": []
+    },
+    {
+      "check": "header domain agrees with independent model",
+      "ok": true,
+      "cases": 4096,
+      "failures": []
+    },
+    {
+      "check": "ordinary import predicate iff independent emittable",
+      "ok": true,
+      "cases": 4096,
+      "failures": []
+    },
+    {
+      "check": "whole document agrees and rejects with422",
+      "ok": true,
+      "cases": 4096,
+      "failures": []
+    },
+    {
+      "check": "every emitted origin independently emittable",
+      "ok": true,
+      "cases": 844,
+      "failures": []
+    },
+    {
+      "check": "every emitted origin whole-document roundtrip",
+      "ok": true,
+      "cases": 844,
+      "failures": []
+    },
+    {
+      "check": "own-URL fallback exception exact",
+      "ok": true,
+      "cases": 12,
+      "failures": []
+    },
+    {
+      "check": "emitted disk reload exact",
+      "ok": true,
+      "cases": 6,
+      "failures": []
+    }
+  ],
+  "kind": "bounded sampled property; independent model plus actual import and selected SQLite reloads; not proof"
+}

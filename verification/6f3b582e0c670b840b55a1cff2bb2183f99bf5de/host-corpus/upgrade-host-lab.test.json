@@ -1,0 +1,47 @@
+{
+  "domain": "upgrade-host-lab.test",
+  "names": [
+    "Upgrade Host Lab"
+  ],
+  "pages": [
+    {
+      "url": "https://X.test./old",
+      "title": "Host Lab CEO",
+      "text": "Upgrade Host Lab CEO: Dana Ruiz.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": null,
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://x.test/new",
+      "title": "Host Lab CEO",
+      "text": "Upgrade Host Lab CEO: Dana Ruiz.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        1
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": null,
+        "canonical": null,
+        "first_published_by": null
+      }
+    }
+  ],
+  "research": {
+    "nimble": {}
+  }
+}

@@ -1,0 +1,35 @@
+PASS url_host(any URL): every output passes the exact test 27606 outputs, 0 fail []
+PASS url_host(any URL): every output has an origin's form 0 do not []
+PASS _domain(any header): every output passes the exact test 7088 outputs, 0 fail []
+PASS _domain(any header): every output has an origin's form 0 do not []
+PASS accepted: 'www.o.test' 
+PASS accepted: '2001:db8::1' 
+PASS accepted: 'a\\b.test' 
+PASS accepted: 'localhost' 
+PASS accepted: 'a_b.test' 
+PASS accepted: '127.0.0.1' 
+PASS accepted: '::ffff:1.2.3.4' 
+PASS refused: '2001:DB8::1' 
+PASS refused: 'O.test' 
+PASS refused: 'o.test.' 
+PASS refused: 'o..' 
+PASS refused: 'a/b' 
+PASS refused: 'u@h' 
+PASS refused: 'a b' 
+PASS refused: 'a\tb' 
+PASS refused: 'a?b' 
+PASS refused: 'a#b' 
+PASS refused: '[::1]' 
+PASS refused: 'x:y' 
+PASS refused: 'v1.a:b' 
+PASS refused: 'fe80::1%en0' 
+PASS refused: 'fe80::1%EN0' 
+PASS refused: '::1%' 
+PASS refused: 'o.test:80' 
+PASS refused: '' 
+PASS refused: '.' 
+PASS refused: '..' 
+PASS a zoned host is no usable host: [fe80::1%EN0] 
+PASS a zoned host is no usable host: [fe80::1%en0] 
+PASS a zoned host is no usable host: [::1%.] 
+PASS is_emittable is the engine's own function, equal to the exact test 

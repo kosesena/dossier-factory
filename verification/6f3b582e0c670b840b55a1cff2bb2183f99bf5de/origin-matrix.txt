@@ -1,0 +1,134 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK origin-scope-lab.test fast terminal <=10s
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK valid exact roundtrip
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape '2001:db8::1'
+OK shape atomic/roundtrip '2001:db8::1'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape '2001:DB8::1'
+OK shape atomic/roundtrip '2001:DB8::1'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'example.test'
+OK shape atomic/roundtrip 'example.test'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'bogus'
+OK shape atomic/roundtrip 'bogus'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'localhost'
+OK shape atomic/roundtrip 'localhost'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'under_score.test'
+OK shape atomic/roundtrip 'under_score.test'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape '127.0.0.1'
+OK shape atomic/roundtrip '127.0.0.1'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape '::1'
+OK shape atomic/roundtrip '::1'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'not/a/domain'
+OK shape atomic/roundtrip 'not/a/domain'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape ''
+OK shape atomic/roundtrip ''
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'bad host'
+OK shape atomic/roundtrip 'bad host'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'bad\thost'
+OK shape atomic/roundtrip 'bad\thost'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'user@host'
+OK shape atomic/roundtrip 'user@host'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'host:80'
+OK shape atomic/roundtrip 'host:80'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape '2001:db8::g'
+OK shape atomic/roundtrip '2001:db8::g'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'Example.test'
+OK shape atomic/roundtrip 'Example.test'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'www.example.test'
+OK shape atomic/roundtrip 'www.example.test'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'example.test.'
+OK shape atomic/roundtrip 'example.test.'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'https://example.test'
+OK shape atomic/roundtrip 'https://example.test'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'a\\b.test'
+OK shape atomic/roundtrip 'a\\b.test'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'x.test..'
+OK shape atomic/roundtrip 'x.test..'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape '2001:0db8::1'
+OK shape atomic/roundtrip '2001:0db8::1'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'fe80::1%25en0'
+OK shape atomic/roundtrip 'fe80::1%25en0'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'fe80::1%en0'
+OK shape atomic/roundtrip 'fe80::1%en0'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape '::1%zone'
+OK shape atomic/roundtrip '::1%zone'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'o%2etest'
+OK shape atomic/roundtrip 'o%2etest'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'o%2ETest'
+OK shape atomic/roundtrip 'o%2ETest'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'bücher.test'
+OK shape atomic/roundtrip 'bücher.test'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'BÜCHER.test'
+OK shape atomic/roundtrip 'BÜCHER.test'
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK origin shape 'xn--bcher-kva.test'
+OK shape atomic/roundtrip 'xn--bcher-kva.test'
+OK POST /_test/import status 204
+OK POST /_test/import timeout

@@ -1,0 +1,865 @@
+{
+  "sha": "6f3b582e0c670b840b55a1cff2bb2183f99bf5de",
+  "checks": [],
+  "artifacts": {
+    "old_dossier": {
+      "dossier_id": "d_241c7bdc68d54359990a89c9",
+      "domain": "brightwater-labs.test",
+      "state": "ready",
+      "researched_at": "2026-03-01T09:00:00+00:00",
+      "spent_units": 80,
+      "fields": {
+        "legal_name": {
+          "value": "Brightwater Labs Inc.",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companies-register.test/entity/70797957/officers",
+              "excerpt": "The register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://brightwater-labs.test/company",
+              "excerpt": "Brightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Brightwater Labs Inc.",
+              "url": "https://companies-register.test/entity/70797957/officers",
+              "excerpt": "The register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-06-09T13:15:00+00:00",
+              "true_from": "2025-06-09",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Brightwater Labs Inc.",
+              "url": "https://brightwater-labs.test/company",
+              "excerpt": "Brightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": "2025-06-09",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "hq_city": {
+          "value": "Columbus",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companies-register.test/entity/70797957",
+              "excerpt": "Brightwater Labs has its registered office in Columbus.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Columbus",
+              "url": "https://companies-register.test/entity/70797957",
+              "excerpt": "Brightwater Labs has its registered office in Columbus.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-11-01T08:00:00+00:00",
+              "true_from": "2025-11-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-11-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "ceo": {
+          "value": "Felix Kowalski",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://brightwater-labs.test/leadership",
+              "excerpt": "Felix Kowalski is the chief executive of Brightwater Labs.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Felix Kowalski",
+              "url": "https://brightwater-labs.test/leadership",
+              "excerpt": "Felix Kowalski is the chief executive of Brightwater Labs.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "founded_year": {
+          "value": 2010,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Year established for Brightwater Labs is 2010.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 2010,
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Year established for Brightwater Labs is 2010.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-06-28T17:15:00+00:00",
+              "true_from": "2025-06-28",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-06-28",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "headcount_range": {
+          "value": "1001-5000",
+          "status": "contested",
+          "citations": [
+            {
+              "url": "https://firmographics.test/companies/brightwater-labs",
+              "excerpt": "Brightwater Labs reports a headcount of 3,722.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "1001-5000",
+              "url": "https://firmographics.test/companies/brightwater-labs",
+              "excerpt": "Brightwater Labs reports a headcount of 3,722.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2026-01-03T09:30:00+00:00",
+              "true_from": "2026-01-03",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "51-200",
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Estimated staff at Brightwater Labs: 130 employees.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-06-28T17:15:00+00:00",
+              "true_from": "2025-06-28",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": "2026-01-03",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "funding_total": {
+          "value": 48500000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+              "excerpt": "Brightwater Labs has raised US$48.5 million in total equity funding.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 48500000,
+              "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+              "excerpt": "Brightwater Labs has raised US$48.5 million in total equity funding.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2025-10-16T14:15:00+00:00",
+              "true_from": "2025-10-16",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-10-16",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cto",
+              "name": "Dmitri Drummond"
+            }
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://brightwater-labs.test/about/leadership",
+              "excerpt": "Engineering at brightwater-labs.test answers to CTO Dmitri Drummond.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dmitri Drummond",
+              "url": "https://brightwater-labs.test/about/leadership",
+              "excerpt": "Engineering at brightwater-labs.test answers to CTO Dmitri Drummond.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": "2022-10-03",
+              "title": "cto",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2022-10-03",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        }
+      }
+    },
+    "imported_dossier": {
+      "dossier_id": "d_241c7bdc68d54359990a89c9",
+      "domain": "brightwater-labs.test",
+      "state": "ready",
+      "researched_at": "2026-03-01T09:00:00+00:00",
+      "spent_units": 80,
+      "fields": {
+        "legal_name": {
+          "value": "Brightwater Labs Inc.",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companies-register.test/entity/70797957/officers",
+              "excerpt": "The register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://brightwater-labs.test/company",
+              "excerpt": "Brightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Brightwater Labs Inc.",
+              "url": "https://companies-register.test/entity/70797957/officers",
+              "excerpt": "The register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-06-09T13:15:00+00:00",
+              "true_from": "2025-06-09",
+              "origin": "companies-register.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Brightwater Labs Inc.",
+              "url": "https://brightwater-labs.test/company",
+              "excerpt": "Brightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "origin": "brightwater-labs.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": "2025-06-09",
+          "origins": [
+            "brightwater-labs.test",
+            "companies-register.test"
+          ],
+          "corroborated": true,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": "2026-03-01T09:00:00+00:00"
+        },
+        "hq_city": {
+          "value": "Columbus",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companies-register.test/entity/70797957",
+              "excerpt": "Brightwater Labs has its registered office in Columbus.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Columbus",
+              "url": "https://companies-register.test/entity/70797957",
+              "excerpt": "Brightwater Labs has its registered office in Columbus.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-11-01T08:00:00+00:00",
+              "true_from": "2025-11-01",
+              "origin": "companies-register.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-11-01",
+          "origins": [
+            "companies-register.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "ceo": {
+          "value": "Felix Kowalski",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://brightwater-labs.test/leadership",
+              "excerpt": "Felix Kowalski is the chief executive of Brightwater Labs.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Felix Kowalski",
+              "url": "https://brightwater-labs.test/leadership",
+              "excerpt": "Felix Kowalski is the chief executive of Brightwater Labs.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "origin": "brightwater-labs.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": null,
+          "origins": [
+            "brightwater-labs.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "founded_year": {
+          "value": 2010,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Year established for Brightwater Labs is 2010.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 2010,
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Year established for Brightwater Labs is 2010.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-06-28T17:15:00+00:00",
+              "true_from": "2025-06-28",
+              "origin": "companyfile.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-06-28",
+          "origins": [
+            "companyfile.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "headcount_range": {
+          "value": "1001-5000",
+          "status": "contested",
+          "citations": [
+            {
+              "url": "https://firmographics.test/companies/brightwater-labs",
+              "excerpt": "Brightwater Labs reports a headcount of 3,722.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "1001-5000",
+              "url": "https://firmographics.test/companies/brightwater-labs",
+              "excerpt": "Brightwater Labs reports a headcount of 3,722.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2026-01-03T09:30:00+00:00",
+              "true_from": "2026-01-03",
+              "origin": "firmographics.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "51-200",
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Estimated staff at Brightwater Labs: 130 employees.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-06-28T17:15:00+00:00",
+              "true_from": "2025-06-28",
+              "origin": "companyfile.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": "2026-01-03",
+          "origins": [
+            "firmographics.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "funding_total": {
+          "value": 48500000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+              "excerpt": "Brightwater Labs has raised US$48.5 million in total equity funding.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 48500000,
+              "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+              "excerpt": "Brightwater Labs has raised US$48.5 million in total equity funding.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2025-10-16T14:15:00+00:00",
+              "true_from": "2025-10-16",
+              "origin": "harbourdaily.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-10-16",
+          "origins": [
+            "harbourdaily.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cto",
+              "name": "Dmitri Drummond"
+            }
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://brightwater-labs.test/about/leadership",
+              "excerpt": "Engineering at brightwater-labs.test answers to CTO Dmitri Drummond.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dmitri Drummond",
+              "url": "https://brightwater-labs.test/about/leadership",
+              "excerpt": "Engineering at brightwater-labs.test answers to CTO Dmitri Drummond.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": "2022-10-03",
+              "title": "cto",
+              "origin": "brightwater-labs.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2022-10-03",
+          "origins": [
+            "brightwater-labs.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "investors": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "learned_at": null,
+          "corroborated_since": null
+        }
+      }
+    },
+    "new_dossier": {
+      "dossier_id": "d_241c7bdc68d54359990a89c9",
+      "domain": "brightwater-labs.test",
+      "state": "ready",
+      "researched_at": "2026-03-01T09:00:00+00:00",
+      "spent_units": 157,
+      "fields": {
+        "legal_name": {
+          "value": "Brightwater Labs Inc.",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companies-register.test/entity/70797957/officers",
+              "excerpt": "The register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://brightwater-labs.test/company",
+              "excerpt": "Brightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Brightwater Labs Inc.",
+              "url": "https://companies-register.test/entity/70797957/officers",
+              "excerpt": "The register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-06-09T13:15:00+00:00",
+              "true_from": "2025-06-09",
+              "origin": "companies-register.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Brightwater Labs Inc.",
+              "url": "https://brightwater-labs.test/company",
+              "excerpt": "Brightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "origin": "brightwater-labs.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": "2025-06-09",
+          "origins": [
+            "brightwater-labs.test",
+            "companies-register.test"
+          ],
+          "corroborated": true,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": "2026-03-01T09:00:00+00:00"
+        },
+        "hq_city": {
+          "value": "Columbus",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companies-register.test/entity/70797957",
+              "excerpt": "Brightwater Labs has its registered office in Columbus.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Columbus",
+              "url": "https://companies-register.test/entity/70797957",
+              "excerpt": "Brightwater Labs has its registered office in Columbus.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-11-01T08:00:00+00:00",
+              "true_from": "2025-11-01",
+              "origin": "companies-register.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-11-01",
+          "origins": [
+            "companies-register.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "ceo": {
+          "value": "Felix Kowalski",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://brightwater-labs.test/leadership",
+              "excerpt": "Felix Kowalski is the chief executive of Brightwater Labs.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Felix Kowalski",
+              "url": "https://brightwater-labs.test/leadership",
+              "excerpt": "Felix Kowalski is the chief executive of Brightwater Labs.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "origin": "brightwater-labs.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": null,
+          "origins": [
+            "brightwater-labs.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "founded_year": {
+          "value": 2010,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Year established for Brightwater Labs is 2010.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 2010,
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Year established for Brightwater Labs is 2010.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-06-28T17:15:00+00:00",
+              "true_from": "2025-06-28",
+              "origin": "companyfile.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-06-28",
+          "origins": [
+            "companyfile.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "headcount_range": {
+          "value": "1001-5000",
+          "status": "contested",
+          "citations": [
+            {
+              "url": "https://firmographics.test/companies/brightwater-labs",
+              "excerpt": "Brightwater Labs reports a headcount of 3,722.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "1001-5000",
+              "url": "https://firmographics.test/companies/brightwater-labs",
+              "excerpt": "Brightwater Labs reports a headcount of 3,722.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2026-01-03T09:30:00+00:00",
+              "true_from": "2026-01-03",
+              "origin": "firmographics.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "51-200",
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Estimated staff at Brightwater Labs: 130 employees.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-06-28T17:15:00+00:00",
+              "true_from": "2025-06-28",
+              "origin": "companyfile.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": "2026-01-03",
+          "origins": [
+            "firmographics.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "funding_total": {
+          "value": 48500000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+              "excerpt": "Brightwater Labs has raised US$48.5 million in total equity funding.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 48500000,
+              "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+              "excerpt": "Brightwater Labs has raised US$48.5 million in total equity funding.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2025-10-16T14:15:00+00:00",
+              "true_from": "2025-10-16",
+              "origin": "harbourdaily.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-10-16",
+          "origins": [
+            "harbourdaily.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cto",
+              "name": "Dmitri Drummond"
+            }
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://brightwater-labs.test/about/leadership",
+              "excerpt": "Engineering at brightwater-labs.test answers to CTO Dmitri Drummond.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dmitri Drummond",
+              "url": "https://brightwater-labs.test/about/leadership",
+              "excerpt": "Engineering at brightwater-labs.test answers to CTO Dmitri Drummond.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": "2022-10-03",
+              "origin": "brightwater-labs.test",
+              "title": "cto",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2022-10-03",
+          "origins": [
+            "brightwater-labs.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "investors": {
+          "value": [
+            "Fallowfield Holdings",
+            "Thornbury Ventures"
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companies-register.test/entity/70797957/shareholders",
+              "excerpt": "The register lists Fallowfield Holdings as an investor in brightwater-labs.test.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://companies-register.test/entity/70797957/shareholders",
+              "excerpt": "Thornbury Ventures is recorded as an investor in brightwater-labs.test.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Fallowfield Holdings",
+              "url": "https://companies-register.test/entity/70797957/shareholders",
+              "excerpt": "The register lists Fallowfield Holdings as an investor in brightwater-labs.test.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-12-22T10:15:00+00:00",
+              "true_from": "2025-12-22",
+              "origin": "companies-register.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Thornbury Ventures",
+              "url": "https://companies-register.test/entity/70797957/shareholders",
+              "excerpt": "Thornbury Ventures is recorded as an investor in brightwater-labs.test.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-12-22T10:15:00+00:00",
+              "true_from": "2025-12-22",
+              "origin": "companies-register.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-12-22",
+          "origins": [
+            "companies-register.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        }
+      }
+    },
+    "original_response": {
+      "dossier_id": "d_241c7bdc68d54359990a89c9",
+      "domain": "brightwater-labs.test",
+      "state": "building"
+    }
+  }
+}

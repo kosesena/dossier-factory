@@ -1,0 +1,7 @@
+................................Executing <Task finished name='Task-96' coro=<EmittedOriginsLoadTest.test_every_fuzzed_url_host_and_header_domain_survives_the_service() done, defined at /candidate/tests/test_origins.py:242> result=None created at /usr/local/lib/python3.12/asyncio/runners.py:100> took 5.179 seconds
+...Executing <Task finished name='Task-137' coro=<EngineOriginsTest.test_every_host_shape_the_engine_emits_is_stored_unchanged() done, defined at /candidate/tests/test_origins.py:95> result=None created at /usr/local/lib/python3.12/asyncio/runners.py:100> took 0.468 seconds
+.............
+----------------------------------------------------------------------
+Ran 48 tests in 15.576s
+
+OK

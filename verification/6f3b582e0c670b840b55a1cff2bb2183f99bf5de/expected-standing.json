@@ -1,0 +1,4057 @@
+{
+  "domain": "standing-lab.test",
+  "sequence": [
+    {
+      "epoch": 0,
+      "time": "2026-03-01T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-01T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-01T09:00:00Z"
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-01-01",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-01T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-01T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-01-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-01T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-01T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [
+          {
+            "value": "Dana Ruiz",
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 1,
+      "time": "2026-03-02T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-02-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Dana Ruiz",
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-02-01",
+              "origin": "wire.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": false
+            }
+          ],
+          "true_from": "2025-02-01",
+          "origins": [
+            "standing-lab.test",
+            "wire.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-02T09:00:00Z",
+          "learned_at": "2026-03-01T09:00:00Z"
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-02-01",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-02-01",
+              "title": "cfo",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ana Silva",
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-02-01",
+              "title": "cfo",
+              "origin": "wire.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": false
+            }
+          ],
+          "origins": [
+            "standing-lab.test",
+            "wire.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-02T09:00:00Z",
+          "learned_at": "2026-03-01T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-02-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Bluebird Capital",
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-02-01",
+              "origin": "wire.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-02-01",
+          "origins": [
+            "standing-lab.test",
+            "wire.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-02T09:00:00Z",
+          "learned_at": "2026-03-01T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [
+          {
+            "value": "Dana Ruiz",
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-02-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-02-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "time": "2026-03-03T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-03-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-03T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-03-01",
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": "2026-03-02T09:00:00Z",
+          "learned_at": "2026-03-01T09:00:00Z"
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-03-01",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-03-01",
+              "title": "cfo",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-03T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": "2026-03-02T09:00:00Z",
+          "learned_at": "2026-03-01T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-03-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-03T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-03-01",
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": "2026-03-02T09:00:00Z",
+          "learned_at": "2026-03-01T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [
+          {
+            "value": "Dana Ruiz",
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-03-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-03-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-03-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-03-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "time": "2026-03-04T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": "Lee Park",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Lee Park.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Lee Park",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Lee Park.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-04-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-04T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-04-01",
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-04-01",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-04-01",
+              "title": "cfo",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": "2026-03-02T09:00:00Z",
+          "learned_at": "2026-03-01T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Atlas Ventures"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Atlas Ventures",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Atlas Ventures.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-04-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-04T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Atlas Ventures.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-04-01",
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-04T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [
+          {
+            "value": "Dana Ruiz",
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": "Lee Park",
+            "true_from": "2025-04-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Lee Park.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          }
+        ],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures"
+            ],
+            "true_from": "2025-04-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [
+        {
+          "seq": 1,
+          "domain": "standing-lab.test",
+          "field": "ceo",
+          "type": "change",
+          "from": "Dana Ruiz",
+          "to": "Lee Park",
+          "true_from": "2025-04-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 2,
+          "domain": "standing-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures"
+          ],
+          "true_from": "2025-04-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        }
+      ],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-03-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-03-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Lee Park",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Lee Park.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-04-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-04-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-04-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "time": "2026-03-05T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": null,
+          "status": "unknown",
+          "true_from": null,
+          "citations": [],
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "investors": {
+          "value": null,
+          "status": "unknown",
+          "candidates": [],
+          "citations": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [
+          {
+            "value": "Dana Ruiz",
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": "Lee Park",
+            "true_from": "2025-04-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Lee Park.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": null,
+            "true_from": null,
+            "citations": [],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          }
+        ],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": null,
+            "true_from": null,
+            "citations": [],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures"
+            ],
+            "true_from": "2025-04-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": null,
+            "true_from": null,
+            "citations": [],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [
+        {
+          "seq": 1,
+          "domain": "standing-lab.test",
+          "field": "ceo",
+          "type": "change",
+          "from": "Dana Ruiz",
+          "to": "Lee Park",
+          "true_from": "2025-04-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 2,
+          "domain": "standing-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures"
+          ],
+          "true_from": "2025-04-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 3,
+          "domain": "standing-lab.test",
+          "field": "ceo",
+          "type": "change",
+          "from": "Lee Park",
+          "to": null,
+          "true_from": null,
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 4,
+          "domain": "standing-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": null,
+          "true_from": null,
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 5,
+          "domain": "standing-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures"
+          ],
+          "to": null,
+          "true_from": null,
+          "learned_at": "2026-03-05T09:00:00Z"
+        }
+      ],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-03-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-03-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-02-01",
+            "citations": [
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "time": "2026-03-06T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-06-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-06T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-06-01",
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-06-01",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-06-01",
+              "title": "cfo",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-06T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-06-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-06T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-06-01",
+          "origins": [
+            "standing-lab.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-06T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [
+          {
+            "value": "Dana Ruiz",
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": "Lee Park",
+            "true_from": "2025-04-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Lee Park.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": null,
+            "true_from": null,
+            "citations": [],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          },
+          {
+            "value": "Dana Ruiz",
+            "true_from": "2025-06-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-06T09:00:00Z"
+          }
+        ],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": null,
+            "true_from": null,
+            "citations": [],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-06-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-06T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures"
+            ],
+            "true_from": "2025-04-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": null,
+            "true_from": null,
+            "citations": [],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          },
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-06-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-06T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [
+        {
+          "seq": 1,
+          "domain": "standing-lab.test",
+          "field": "ceo",
+          "type": "change",
+          "from": "Dana Ruiz",
+          "to": "Lee Park",
+          "true_from": "2025-04-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 2,
+          "domain": "standing-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures"
+          ],
+          "true_from": "2025-04-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 3,
+          "domain": "standing-lab.test",
+          "field": "ceo",
+          "type": "change",
+          "from": "Lee Park",
+          "to": null,
+          "true_from": null,
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 4,
+          "domain": "standing-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": null,
+          "true_from": null,
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 5,
+          "domain": "standing-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures"
+          ],
+          "to": null,
+          "true_from": null,
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 6,
+          "domain": "standing-lab.test",
+          "field": "ceo",
+          "type": "change",
+          "from": null,
+          "to": "Dana Ruiz",
+          "true_from": "2025-06-01",
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        {
+          "seq": 7,
+          "domain": "standing-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": null,
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "true_from": "2025-06-01",
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        {
+          "seq": 8,
+          "domain": "standing-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": null,
+          "to": [
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-06-01",
+          "learned_at": "2026-03-06T09:00:00Z"
+        }
+      ],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-03-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-03-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-06-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-06-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "time": "2026-03-07T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-07-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Dana Ruiz",
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-07-01",
+              "origin": "wire.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": false
+            }
+          ],
+          "true_from": "2025-07-01",
+          "origins": [
+            "standing-lab.test",
+            "wire.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-07T09:00:00Z",
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-07-01",
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-07-01",
+              "title": "cfo",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ana Silva",
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-07-01",
+              "title": "cfo",
+              "origin": "wire.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": false
+            }
+          ],
+          "origins": [
+            "standing-lab.test",
+            "wire.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-07T09:00:00Z",
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-07-01",
+              "origin": "standing-lab.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Bluebird Capital",
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2026-01-01T00:00:00Z",
+              "true_from": "2025-07-01",
+              "origin": "wire.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://standing-lab.test/facts",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://wire.test/standing",
+              "excerpt": "Standing Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-07-01",
+          "origins": [
+            "standing-lab.test",
+            "wire.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-07T09:00:00Z",
+          "learned_at": "2026-03-06T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [
+          {
+            "value": "Dana Ruiz",
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": "Lee Park",
+            "true_from": "2025-04-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Lee Park.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": null,
+            "true_from": null,
+            "citations": [],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          },
+          {
+            "value": "Dana Ruiz",
+            "true_from": "2025-06-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-06T09:00:00Z"
+          }
+        ],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": null,
+            "true_from": null,
+            "citations": [],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-06-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-06T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures"
+            ],
+            "true_from": "2025-04-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": null,
+            "true_from": null,
+            "citations": [],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          },
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-06-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-06T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [
+        {
+          "seq": 1,
+          "domain": "standing-lab.test",
+          "field": "ceo",
+          "type": "change",
+          "from": "Dana Ruiz",
+          "to": "Lee Park",
+          "true_from": "2025-04-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 2,
+          "domain": "standing-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures"
+          ],
+          "true_from": "2025-04-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 3,
+          "domain": "standing-lab.test",
+          "field": "ceo",
+          "type": "change",
+          "from": "Lee Park",
+          "to": null,
+          "true_from": null,
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 4,
+          "domain": "standing-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": null,
+          "true_from": null,
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 5,
+          "domain": "standing-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures"
+          ],
+          "to": null,
+          "true_from": null,
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 6,
+          "domain": "standing-lab.test",
+          "field": "ceo",
+          "type": "change",
+          "from": null,
+          "to": "Dana Ruiz",
+          "true_from": "2025-06-01",
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        {
+          "seq": 7,
+          "domain": "standing-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": null,
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "true_from": "2025-06-01",
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        {
+          "seq": 8,
+          "domain": "standing-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": null,
+          "to": [
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-06-01",
+          "learned_at": "2026-03-06T09:00:00Z"
+        }
+      ],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-03-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-03-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-02-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-07-01"
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-07-01",
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://standing-lab.test/facts",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://wire.test/standing",
+                "excerpt": "Standing Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-07-01"
+          }
+        }
+      }
+    }
+  ]
+}
