@@ -40,7 +40,8 @@ def kind_of(text, url, domain):
 
 
 def _canonical(text, url):
-    """The URL of the original this page says it copies, or None."""
+    """The URL of the original this page says it copies, or None. A line from which no host
+    can be read is ignored."""
     canonical = headers_of(text).get("Canonical", "")
     if canonical == url or not URL.fullmatch(canonical):
         return None

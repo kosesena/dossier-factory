@@ -47,6 +47,8 @@ supporting sentence. Search snippets only decide which pages to read. A research
 a candidate only when its citation supports the claimed value and the rendered page shows
 it. Every page a research answer cites is read, whether or not its citation supports.
 A research claim is never a candidate of `investors`.
+A URL that cannot be parsed (unbalanced brackets), or is not `http` or `https`, is never
+read; a `Canonical` line from which no host can be read is ignored.
 
 ## One build
 
