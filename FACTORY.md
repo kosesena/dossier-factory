@@ -237,6 +237,21 @@ No official formula was supplied for the judges' economy score; these are our ow
 5. **The verifier corrects itself.** Stage 3, 21:25: `@verify` passed C3; at 21:29 it withdrew its
    own verdict ("reproduce ceiling-loop nontermination"), the fix became C4, and C4 passed.
 
+**Checks written before the code, provable from the room.** In every stage `@verify` posted its
+check plan to the room *before* the lead named the first candidate, and said it had not read the
+implementation. Band timestamps every message and `room.json` is the unedited export, so the order
+cannot be rearranged afterwards; the plan's check list is in the message itself, not only a hash.
+
+| Stage | `@verify` posts its plan | First candidate handed to `@verify` | Message |
+|---|---|---|---|
+| 1 | 19:06 | 19:15 | "S1 verification plan frozen before implementation review. Finite checks: C01 … " plus an independent oracle of 69 expected supported fields |
+| 2 | 21:25 | 21:30 | "… no implementation read or candidate execution" |
+| 3 | 22:08 | 22:14 | "S3 independent preparation complete; no implementation read or candidate executed" |
+| 4 | 00:08 | 00:16 | plan and oracle thresholds recorded in `run-4/verify/s4/plan.md` |
+
+The plan files themselves (`run-4/verify/*/plan.md`, outside this repository) were extended in
+later review rounds, so the room messages, not the files, are the record of what was fixed first.
+
 ## 8. Known limits
 
 - **Every wait needs an end — only partly solved.** Run-2 stalled on a handoff stuck in Band's
