@@ -100,6 +100,11 @@ INVALID = {
     "bad publication time": lambda s: recandidate(s, "ceo", published_at="yesterday"),
     "publication time the rule cannot read": lambda s: recandidate(
         s, "ceo", published_at="2026-01-01T00:00:00z"),
+    "field value of another JSON type": lambda s: field(s, "founded_year").update(value=2014.0),
+    "two selected candidates": lambda s: (
+        add_candidate(s, "ceo", value="Sam Ortiz"),
+        field(s, "ceo")["candidates"][1].update(selected=True)),
+    "no kind from a browser vendor": lambda s: recandidate(s, "ceo", kind=None, provider="kernel"),
     "one page twice for a value": lambda s: add_candidate(s, "ceo"),
     "one page twice, other sentence": lambda s: add_candidate(s, "ceo", excerpt="another"),
     "retrieved by another build": lambda s: recandidate(
