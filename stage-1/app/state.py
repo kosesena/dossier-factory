@@ -10,6 +10,10 @@ import secrets
 from dataclasses import dataclass, field
 
 FIELD_NAMES = ("legal_name", "hq_city", "ceo", "founded_year", "headcount_range", "funding_total")
+HEADCOUNT_RANGES = ("1-10", "11-50", "51-200", "201-500", "501-1000", "1001-5000", "5001-10000",
+                    "10001+")
+ID_LIMIT = 64
+IDEMPOTENCY_KEY_LIMIT = 255
 
 
 def new_id(prefix: str) -> str:

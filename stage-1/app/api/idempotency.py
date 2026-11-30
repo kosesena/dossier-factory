@@ -11,7 +11,7 @@ from collections.abc import Callable
 from starlette.requests import Request
 
 from app.errors import ApiError, JsonResponse, invalid
-from app.state import IdempotencyKey, IdempotencyRecord, State, User
+from app.state import IDEMPOTENCY_KEY_LIMIT, IdempotencyKey, IdempotencyRecord, State, User
 
 
 def idempotency_key(request: Request) -> str:
@@ -22,8 +22,8 @@ def idempotency_key(request: Request) -> str:
         key = raw.decode("latin-1")
     if not key:
         raise ApiError(400, "missing_idempotency_key", "The Idempotency-Key header is required.")
-    if len(key) > 255:
-        raise invalid("Idempotency-Key must be 1 to 255 characters.")
+    if len(key) > IDEMPOTENCY_KEY_LIMIT:
+        raise invalid(f"Idempotency-Key must be 1 to {IDEMPOTENCY_KEY_LIMIT} characters.")
     return key
 
 

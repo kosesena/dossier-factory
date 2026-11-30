@@ -22,6 +22,10 @@ Docker: `pip install -r requirements.txt && PORT=8080 python -m app`.
 - **Research** is reached only through `app.research.run_build(domain, on_spend=,
   cancelled=)`.
 
+## Tests
+
+`python -m unittest discover -s tests` checks which exported states import accepts.
+
 ## Input limits
 
 Bodies: 1 MiB, or 64 MiB for reset and import (exports grow with the number of dossiers),
