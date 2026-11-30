@@ -1,0 +1,109 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ashgrove-solar.test fast terminal <=10s
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK brightwater-labs.test fast terminal <=10s
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK mosaic-freight.test fast terminal <=10s
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers/brightwater-labs.test/refresh status 202
+OK POST /dossiers/brightwater-labs.test/refresh timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+Error occurred in event listener
+Traceback (most recent call last):
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_page.py", line 310, in _on_route
+    handled = await route_handler.handle(route)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_helper.py", line 455, in handle
+    raise e
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_helper.py", line 442, in handle
+    return await self._handle_internal(route)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_helper.py", line 483, in _handle_internal
+    await asyncio.ensure_future(coro_or_future)
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s2/r5/ui_review.py", line 30, in capture
+    await route.fulfill(response=response)
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/async_api/_generated.py", line 782, in fulfill
+    await self._impl_obj.fulfill(
+    ...<7 lines>...
+    )
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_network.py", line 407, in fulfill
+    await self._handle_route(
+    ...<3 lines>...
+    )
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_network.py", line 484, in _handle_route
+    raise e
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_network.py", line 480, in _handle_route
+    await callback()
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_network.py", line 475, in _inner_fulfill
+    await self._race_with_page_close(self._channel.send("fulfill", None, params))
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_network.py", line 580, in _race_with_page_close
+    raise cast(BaseException, fut.exception())
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Route.fulfill: Route is already handled!
+Traceback (most recent call last):
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s2/r5/layout_review.py", line 46, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s2/r5/layout_review.py", line 43, in main
+    await screen('empty-list','/','research-submit');await screen('empty-contested','/contested','empty-contested')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s2/r5/layout_review.py", line 26, in screen
+    await page.set_viewport_size({'width':width,'height':900});await page.goto(BASE+path);await page.get_by_test_id(ready).first.wait_for();await page.wait_for_timeout(150)
+                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/async_api/_generated.py", line 20672, in wait_for
+    await self._impl_obj.wait_for(timeout=to_milliseconds(timeout), state=state)
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_locator.py", line 752, in wait_for
+    await self._frame.wait_for_selector(
+        self._selector, strict=True, timeout=timeout, state=state
+    )
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_frame.py", line 395, in wait_for_selector
+    await self._channel.send(
+        "waitForSelector", self._timeout, locals_to_params(locals())
+    )
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.wait_for: Timeout 10000ms exceeded.
+Call log:
+  - waiting for get_by_test_id("research-submit").first to be visible
+    - waiting for navigation to finish...
+    - navigated to "http://127.0.0.1:18821/login?next=%2F"
+

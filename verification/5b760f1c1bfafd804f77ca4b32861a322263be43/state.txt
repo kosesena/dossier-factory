@@ -1,0 +1,93 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK quillmate.test fast terminal <=10s
+OK authority valid independently-ranked import
+OK authority persisted exact independent selection
+OK recency-offset valid independently-ranked import
+OK recency-offset persisted exact independent selection
+OK missing-publication valid independently-ranked import
+OK missing-publication persisted exact independent selection
+OK equal-instant-url valid independently-ranked import
+OK equal-instant-url persisted exact independent selection
+OK provider valid independently-ranked import
+OK provider persisted exact independent selection
+OK string-value valid independently-ranked import
+OK string-value persisted exact independent selection
+OK equal-values valid independently-ranked import
+OK equal-values persisted exact independent selection
+OK imported-null-kind valid independently-ranked import
+OK imported-null-kind persisted exact independent selection
+OK none valid independently-ranked import
+OK none persisted exact independent selection
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK provider invalid rejected
+OK provider rejection atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK kind invalid rejected
+OK kind rejection atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK empty-excerpt invalid rejected
+OK empty-excerpt rejection atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK 501-excerpt invalid rejected
+OK 501-excerpt rejection atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK bad-publication invalid rejected
+OK bad-publication rejection atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK bad-retrieval invalid rejected
+OK bad-retrieval rejection atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK other-build-retrieval invalid rejected
+OK other-build-retrieval rejection atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK status-inconsistent invalid rejected
+OK status-inconsistent rejection atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK value-inconsistent invalid rejected
+OK value-inconsistent rejection atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK rank-inconsistent invalid rejected
+OK rank-inconsistent rejection atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK duplicate field/value/page rejected
+OK duplicate import atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK kernel null-kind rejected
+OK kernel null-kind atomic
+OK browserbase null-kind rejected
+OK browserbase null-kind atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK founded_year wrong JSON type rejected
+OK founded_year wrong JSON type atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK funding_total wrong JSON type rejected
+OK funding_total wrong JSON type atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK J3 float candidate rejected422
+OK J3 atomic rejection
