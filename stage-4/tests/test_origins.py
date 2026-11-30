@@ -1,10 +1,11 @@
-"""Import accepts every origin a build can record and nothing that is no host.
+"""Import accepts every origin a build or an upgrade can record, and no other.
 
 Run from the stage folder with the requirements installed:
     python -m unittest discover -s tests
 """
 
 import copy
+import random
 import tempfile
 import unittest
 from pathlib import Path
@@ -17,7 +18,8 @@ from app.history import record_ready
 from app.passwords import DECOY_HASH
 from app.origins import host_origin, is_origin
 from app.research import providers, run_build
-from app.research.lineage import origin_of, url_host
+from app.requests import is_text
+from app.research.lineage import is_emittable, origin_of, url_host
 from app.snapshot import export_document, import_document
 from app.state import Dossier, State, User
 from app.storage import Store
@@ -139,6 +141,21 @@ class EngineOriginsTest(unittest.IsolatedAsyncioTestCase):
                 self.assertTrue(is_origin(origin, url), origin)
 
 
+def rewrite_origin(node, old, new):
+    """Replace an origin wherever it stands as one."""
+    if isinstance(node, dict):
+        for key, child in node.items():
+            if key == "origin" and child == old:
+                node[key] = new
+            elif key == "origins":
+                node[key] = sorted(new if o == old else o for o in child)
+            else:
+                rewrite_origin(child, old, new)
+    elif isinstance(node, list):
+        for child in node:
+            rewrite_origin(child, old, new)
+
+
 def with_investors() -> dict:
     """An export with a batch, one confirmed investor and one named by a single source."""
     state = with_a_batch()
@@ -203,6 +220,116 @@ class UpgradedOriginTest(unittest.IsolatedAsyncioTestCase):
                 self.assertTrue(is_origin(expected, url))
 
 
+# What fuzzed hosts and origins are made of: pieces, not rules about them.
+PIECES = ("a", "B", "o", "1", ".", "..", "www.", "-", "_", ":", "::", "[", "]", "@", "/",
+          "?", "#", "\\", "%", "%25en0", "%EN0", " ", "\t", "\n", "\x00", "|", "<", '"',
+          "ü", "İ", "ß", "。", "．", "：", "／", "\u00a0", "test", "fe80", "2001", "db8",
+          "DB8", "xn--bcher-kva")
+
+
+def fuzzed(seed, count):
+    pick = random.Random(seed)
+    return ["".join(pick.choice(PIECES) for _ in range(pick.randint(1, 7)))
+            for _ in range(count)]
+
+
+def mutations(origin):
+    return (origin, origin.upper(), origin + ".", "." + origin, "www." + origin,
+            f"[{origin}]", origin + "%en0", origin + "/x", " " + origin, origin + ":80")
+
+
+class EmittedOriginsLoadTest(unittest.IsolatedAsyncioTestCase):
+    async def test_every_fuzzed_url_host_and_header_domain_survives_the_service(self):
+        emitted = {}  # one for each origin, with a page that gives it
+        for number, written in enumerate(fuzzed(1, 20000)):
+            url = f"https://p{number}.test/a"
+            for origin in (await origin_for(f"Canonical: https://{written}/x", url),
+                           await origin_for(f"First-Published-By: {written}.test", url),
+                           await origin_for(f"Registrant: {written}.test", url)):
+                emitted.setdefault(origin, url)
+            own_page = f"https://{written}/p"
+            if url_host(own_page):
+                emitted.setdefault(url_host(own_page), own_page)
+        self.assertGreater(len(emitted), 1000)
+        versions = {}
+        for number, (origin, url) in enumerate(emitted.items()):
+            # A page has one origin, so each gets a page of its own.
+            page = f"{url}?{number}" if url_host(url) == origin else (
+                f"https://copy{number}.test/a")
+            versions[page] = version(page, None, origin=origin, ceo="Lee Park")
+        state = researched()
+        record_ready(state, state.dossiers["a.test"], DAY.format(4), 1,
+                     list(versions.values()))
+        exported = export_document(state)
+        imported = import_document(copy.deepcopy(exported))
+        self.assertEqual(export_document(imported), exported)
+        self.assertEqual(export_document(restarted(imported)), exported)
+
+
+# Pages research has no host for; an upgrade keeps for each what it can read.
+NO_HOST_PAGES = ("https://[fe80::1%25en0]/team", "https://A b.test/team")
+
+
+def upgraded_from(url):
+    """A stage-4 state upgraded from a stage-3 export with one candidate of this page."""
+    old = State()
+    old.add_user(User("u_1", "a@x.com", "A", DECOY_HASH))
+    dossier = old.dossiers["a.test"] = Dossier("d_1", "a.test")
+    record_ready(old, dossier, DAY.format(1), 1,
+                 [version(url, None, origin="stand-in.test", ceo="Dana Ruiz")])
+    return import_document(as_stage3(export_document(old)))
+
+
+class AcceptedOriginsTest(unittest.TestCase):
+    """Each export is rewritten consistently, so that only the origin's form decides."""
+
+    def assert_accepts_only(self, exported, written, strings, allowed):
+        for origin in strings:
+            changed = copy.deepcopy(exported)
+            rewrite_origin(changed, written, origin)
+            try:
+                import_document(copy.deepcopy(changed))
+                status = 204
+            except ApiError as error:
+                status = error.status
+            self.assertEqual(status, 204 if allowed(origin) else 422, repr(origin))
+
+    def test_of_any_string_only_an_emittable_one_is_accepted(self):
+        exported = export_document(researched())
+        strings = [s for base in ["2001:db8::1", "fe80::1", "o.test", "a\\b.test",
+                                  *fuzzed(2, 300)] for s in mutations(base)]
+        strings += fuzzed(3, 3000) + ["", "\ud800.test"]
+        self.assert_accepts_only(exported, "a.test", strings,
+                                 lambda s: is_text(s) and is_emittable(s))
+        self.assertTrue(any(map(is_emittable, filter(is_text, strings))))
+
+    def test_a_page_without_a_host_may_also_have_its_own_upgrade_fallback(self):
+        for url in NO_HOST_PAGES:
+            with self.subTest(url):
+                fallback = host_origin(url)
+                self.assertFalse(url_host(url) or is_emittable(fallback))
+                exported = export_document(upgraded_from(url))
+                others = [host_origin(u) for u in NO_HOST_PAGES]
+                strings = [*others, *mutations(fallback), *fuzzed(4, 500)]
+                self.assert_accepts_only(
+                    exported, fallback, strings,
+                    lambda s: is_emittable(s) or s == fallback)
+
+    def test_second_spellings_and_other_pages_fallbacks_are_rejected(self):
+        exported = export_document(researched())
+        self.assert_accepts_only(exported, "a.test", ["2001:db8::1"], lambda s: True)
+        self.assert_accepts_only(
+            exported, "a.test",
+            ["2001:DB8::1", "fe80::1%en0", "fe80::1%EN0", "::1%", "O.test", "o.test.",
+             "o.test/x", *map(host_origin, NO_HOST_PAGES)], lambda s: False)
+
+    def test_a_zoned_address_upgrades_to_its_fallback_and_loads_after_a_restart(self):
+        url = NO_HOST_PAGES[0]
+        state = upgraded_from(url)
+        self.assertEqual(origins_by_url(state), [(url, "fe80::1%25en0")])
+        self.assertEqual(export_document(restarted(state)), export_document(state))
+
+
 class ImportDerivedTest(unittest.TestCase):
     def test_what_follows_from_the_export_must_be_what_it_says(self):
         exported = with_investors()
@@ -224,7 +351,7 @@ class ImportOriginTest(unittest.TestCase):
             with self.subTest(bad):
                 broken = copy.deepcopy(exported)
                 # Consistently, so that only the origin's shape can reject it.
-                self._rewrite(broken, "a.test", bad)
+                rewrite_origin(broken, "a.test", bad)
                 with self.assertRaises(ApiError) as caught:
                     import_document(broken)
                 self.assertEqual((caught.exception.status, caught.exception.code),
@@ -232,22 +359,8 @@ class ImportOriginTest(unittest.TestCase):
 
     def test_control_a_consistent_rewrite_to_another_domain_is_accepted(self):
         changed = export_document(researched())
-        self._rewrite(changed, "a.test", "owner.test")
+        rewrite_origin(changed, "a.test", "owner.test")
         self.assertEqual(export_document(import_document(copy.deepcopy(changed))), changed)
-
-    def _rewrite(self, node, old, new):
-        """Replace an origin wherever it stands as one."""
-        if isinstance(node, dict):
-            for key, child in node.items():
-                if key == "origin" and child == old:
-                    node[key] = new
-                elif key == "origins":
-                    node[key] = sorted(new if o == old else o for o in child)
-                else:
-                    self._rewrite(child, old, new)
-        elif isinstance(node, list):
-            for child in node:
-                self._rewrite(child, old, new)
 
 
 if __name__ == "__main__":
