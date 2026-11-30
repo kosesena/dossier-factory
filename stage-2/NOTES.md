@@ -40,6 +40,9 @@ is only ever inserted as text. `GET /dossiers/{domain}` returns the shell for
 | `reads.js` | Latest read wins |
 | `dom.js`, `format.js`, `identity.js`, `icons.js` | Elements, wording, monograms, field icons |
 
+The grid has two columns from 600 to 1023 px and one below. To check every screen's
+columns in a browser, run `tests/layout_check.py` (see its header).
+
 The contested screen reads the list and then each researched dossier, eight at a time.
 
 ## Upgrade from stage 1

@@ -1,7 +1,7 @@
 // Every candidate of every field of one dossier, in the order the selection rule ranks them.
 
 import { call } from "../api.js";
-import { el, loading, notice, sourceLink, testid } from "../dom.js";
+import { dossierNotFound, el, loading, notice, sourceLink, testid } from "../dom.js";
 import { FIELDS, FIELD_LABELS, STATUS_LABELS, domainPath, formatTime, formatValue, kindLabel,
          normaliseDomain, plural, providerLabel } from "../format.js";
 import { fieldIcon } from "../icons.js";
@@ -53,10 +53,7 @@ export async function evidenceScreen(screen, requested) {
   if (result.outcome !== "ok") {
     const missing = result.status === 404 || result.status === 422;
     screen.replaceChildren(missing
-      ? testid("dossier-not-found", "div", { class: "card empty" },
-        el("strong", {}, "No dossier for this domain"),
-        el("span", { class: "muted" }, normaliseDomain(requested)),
-        el("a", { class: "button primary", href: "/" }, "Back to the list"))
+      ? dossierNotFound(normaliseDomain(requested), "Back to the list")
       : notice("error", "The evidence could not be loaded", null,
         el("button", { type: "button", class: "button",
                        onclick: () => evidenceScreen(screen, requested) }, "Try again")));

@@ -1,7 +1,7 @@
 // The dossier list, its search, and the form that researches a domain.
 
 import { call, listDossiers } from "../api.js";
-import { el, loading, notice, testid } from "../dom.js";
+import { el, emptyState, loading, notice, testid } from "../dom.js";
 import { domainPath, formatTime, formatUnits } from "../format.js";
 import { monogram } from "../identity.js";
 import { latestReads } from "../reads.js";
@@ -76,10 +76,12 @@ export function listScreen(screen) {
         results.replaceChildren(testid("dossier-list", "div", { class: "list" },
           ...result.data.map(item)));
       } else {
-        results.replaceChildren(testid("empty-dossiers", "div", { class: "card empty" },
-          el("strong", {}, result.q ? "No dossier matches that search" : "No dossiers yet"),
-          el("span", { class: "muted" }, result.q ? "Try part of a domain or legal name."
-            : "Research a domain above to create the first one.")));
+        results.replaceChildren(emptyState("empty-dossiers",
+          result.q ? "No dossier matches that search" : "No dossiers yet",
+          result.q ? "Try part of a domain or legal name."
+            : "Research a domain above to create the first one.",
+          el("strong", {}, "What a dossier holds"),
+          el("span", {}, "Six facts about a company, each with the sentences that support it and where they came from.")));
       }
     },
     () => problem.replaceChildren(notice("error", "The list could not be loaded", null,

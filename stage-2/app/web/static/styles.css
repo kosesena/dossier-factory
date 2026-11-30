@@ -137,7 +137,9 @@ a.row:hover { box-shadow: 0 0 0 2px var(--dark); }
 .field-name { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 600; }
 .field-name code { font-size: 0.75rem; color: var(--muted); }
 .values { display: flex; flex-wrap: wrap; gap: 6px; }
-.empty { display: grid; gap: 8px; justify-items: center; text-align: center; padding: 40px 24px; }
+.empty { display: grid; gap: 8px; place-content: center; justify-items: center; text-align: center;
+  padding: 40px 24px; }
+.aside { background: var(--info-bg); color: var(--info-ink); }
 .loading { display: flex; align-items: center; gap: 12px; color: var(--muted); }
 .spinner { flex: none; width: 18px; height: 18px; border-radius: 50%; border: 3px solid currentColor;
   border-right-color: transparent; animation: spin 0.9s linear infinite; }
@@ -145,7 +147,7 @@ a.row:hover { box-shadow: 0 0 0 2px var(--dark); }
 @media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
 
 /* Tablet: two columns. The dossier's most important fields keep a whole row. */
-@media (max-width: 960px) {
+@media (max-width: 1023px) {
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .half, .quarter { grid-column: span 1; }
   .full, .prominent { grid-column: 1 / -1; }
@@ -154,7 +156,7 @@ a.row:hover { box-shadow: 0 0 0 2px var(--dark); }
   .row > .chips, .candidate .chips { width: 100%; justify-content: flex-start; flex-basis: auto; }
 }
 /* Phone: one column. */
-@media (max-width: 600px) {
+@media (max-width: 599px) {
   .page { padding: 12px 12px 40px; }
   .topbar { padding: 12px 12px 0; }
   .account { margin-left: 0; width: 100%; }

@@ -1,7 +1,7 @@
 // One dossier: its state and six fields, with refresh and reload.
 
 import { call } from "../api.js";
-import { el, loading, notice, sourceLink, testid } from "../dom.js";
+import { dossierNotFound, el, loading, notice, sourceLink, testid } from "../dom.js";
 import { FIELDS, FIELD_LABELS, STATUS_LABELS, domainPath, formatTime, formatUnits, formatValue,
          kindLabel, normaliseDomain, plural, providerLabel } from "../format.js";
 import { fieldIcon } from "../icons.js";
@@ -135,10 +135,8 @@ export function dossierScreen(screen, requested) {
       shown = null;
       poll(false);
       evidenceLink.hidden = refreshButton.hidden = true;
-      content.replaceChildren(testid("dossier-not-found", "div", { class: "card full empty" },
-        el("strong", {}, "No dossier for this domain"),
-        el("span", { class: "muted" }, normaliseDomain(requested)),
-        el("a", { class: "button primary", href: "/" }, "Research it from the list")));
+      content.replaceChildren(
+        dossierNotFound(normaliseDomain(requested), "Research it from the list"));
       return;
     }
     const dossier = result.data;
