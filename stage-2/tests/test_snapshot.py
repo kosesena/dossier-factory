@@ -67,8 +67,11 @@ def field(state, name):
 
 def recandidate(state, name, **changes):
     """Change a field's only candidate, keeping the field consistent with it."""
-    dossier(state)["fields"][name] = select(
-        [{**field(state, name)["candidates"][0], **changes}])
+    changed = field(state, name)
+    entry = changed["candidates"][0]
+    entry.update(changes)
+    changed["value"] = entry["value"]
+    changed["citations"] = [{key: entry[key] for key in ("url", "excerpt", "provider")}]
 
 
 def record(state):
@@ -89,6 +92,8 @@ INVALID = {
     "unknown provider": lambda s: recandidate(s, "ceo", provider="other"),
     "unknown kind": lambda s: recandidate(s, "ceo", kind="blog"),
     "bad publication time": lambda s: recandidate(s, "ceo", published_at="yesterday"),
+    "publication time the rule cannot read": lambda s: recandidate(
+        s, "ceo", published_at="2026-01-01T00:00:00z"),
     "missing retrieval time": lambda s: recandidate(s, "ceo", retrieved_at=None),
     "value the rule did not select": lambda s: field(s, "ceo").update(value="Sam Ortiz"),
     "status the rule does not give": lambda s: field(s, "ceo").update(status="contested"),

@@ -6,6 +6,7 @@ page becomes one candidate of unrecorded kind and publication time.
 """
 
 from app.checks import an_array, an_object, count, filled, require, timestamp
+from app.clock import parse_timestamp
 from app.research.selection import select
 from app.state import HEADCOUNT_RANGES
 
@@ -35,13 +36,18 @@ def _source(item: dict, providers: tuple[str, ...]) -> None:
     require(item["provider"] in providers)
 
 
+def _published(value: object) -> None:
+    """As a build writes it; the selection rule reads no other spelling."""
+    require(parse_timestamp(timestamp(value)).isoformat() == value)
+
+
 def _candidate(name: str, value: object) -> dict:
     item = an_object(value, _CANDIDATE_KEYS)
     _value(name, item["value"])
     _source(item, _PROVIDERS)
     require(item["kind"] in _KINDS)
     if item["published_at"] is not None:
-        timestamp(item["published_at"])
+        _published(item["published_at"])
     timestamp(item["retrieved_at"])
     require(type(item["selected"]) is bool)
     return item
