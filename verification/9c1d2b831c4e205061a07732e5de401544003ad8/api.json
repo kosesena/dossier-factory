@@ -1,0 +1,2806 @@
+{
+  "sha": "9c1d2b831c4e205061a07732e5de401544003ad8",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0783
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0024
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0394
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers status 401",
+      "ok": true,
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error unauthenticated",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "unauthenticated",
+          "message": "A valid credential is required."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers timeout",
+      "ok": true,
+      "actual": 0.0026
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/missing.test status 401",
+      "ok": true,
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers/missing.test error unauthenticated",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "unauthenticated",
+          "message": "A valid credential is required."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/missing.test timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers/missing.test/refresh status 401",
+      "ok": true,
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers/missing.test/refresh error unauthenticated",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "unauthenticated",
+          "message": "A valid credential is required."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers/missing.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error missing_idempotency_key",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "missing_idempotency_key",
+          "message": "The Idempotency-Key header is required."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error missing_idempotency_key",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "missing_idempotency_key",
+          "message": "The Idempotency-Key header is required."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "Idempotency-Key must be 1 to 255 characters."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error malformed_request",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "malformed_request",
+          "message": "The request body is not valid JSON."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0014
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error malformed_request",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "malformed_request",
+          "message": "The request body must be a JSON object."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error malformed_request",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "malformed_request",
+          "message": "The request body must be a JSON object."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error malformed_request",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "malformed_request",
+          "message": "domain must be a string."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error malformed_request",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "malformed_request",
+          "message": "domain must be a string."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error malformed_request",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "malformed_request",
+          "message": "domain must be a string."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error malformed_request",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "malformed_request",
+          "message": "domain must be a string."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error malformed_request",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "malformed_request",
+          "message": "domain must be a string."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domain is required."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domain is not a valid host name."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domain is not a valid host name."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domain is not a valid host name."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domain is not a valid host name."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domain is not a valid host name."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domain is not a valid host name."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domain is not a valid host name."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domain is not a valid host name."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "G4",
+      "check": "body >1MiB rejected 4xx",
+      "ok": true,
+      "actual": 413
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?limit=0 status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers?limit=0 error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "limit must be 1 to 200."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?limit=0 timeout",
+      "ok": true,
+      "actual": 0.0064
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?limit=201 status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers?limit=201 error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "limit must be 1 to 200."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?limit=201 timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?limit=1e9 status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers?limit=1e9 error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "limit must be written in decimal digits."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?limit=1e9 timeout",
+      "ok": true,
+      "actual": 0.0007
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?limit=4.0 status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers?limit=4.0 error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "limit must be written in decimal digits."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?limit=4.0 timeout",
+      "ok": true,
+      "actual": 0.0007
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?limit=%2B4 status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers?limit=%2B4 error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "limit must be written in decimal digits."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?limit=%2B4 timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?offset=-1 status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers?offset=-1 error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "offset must be written in decimal digits."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?offset=-1 timeout",
+      "ok": true,
+      "actual": 0.0007
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?offset=2.0 status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers?offset=2.0 error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "offset must be written in decimal digits."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?offset=2.0 timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?limit=1 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?limit=1 timeout",
+      "ok": true,
+      "actual": 0.0007
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?limit=200 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?limit=200 timeout",
+      "ok": true,
+      "actual": 0.0007
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?offset=0 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?offset=0 timeout",
+      "ok": true,
+      "actual": 0.0007
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers?unknown=yes status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers?unknown=yes timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/clock status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/_test/clock error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "now is earlier than the current time."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/clock status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/_test/clock error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "now must be an RFC 3339 timestamp with an offset."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0066
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0096
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/%20www.X.TEST.%20 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/%20www.X.TEST.%20 timeout",
+      "ok": true,
+      "actual": 0.0121
+    },
+    {
+      "clause": "§4",
+      "check": "path normalization",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 409",
+      "ok": true,
+      "actual": 409,
+      "expected": 409
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error idempotency_key_reuse",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "idempotency_key_reuse",
+          "message": "This key was already used with a different body."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/signup status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/signup timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/signup status 201",
+      "ok": true,
+      "actual": 201,
+      "expected": 201
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/signup timeout",
+      "ok": true,
+      "actual": 0.0389
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/signup status 409",
+      "ok": true,
+      "actual": 409,
+      "expected": 409
+    },
+    {
+      "clause": "§5",
+      "check": "/auth/signup error email_taken",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "email_taken",
+          "message": "That email is already registered."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/signup timeout",
+      "ok": true,
+      "actual": 0.0029
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/signup status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/signup timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/signup status 201",
+      "ok": true,
+      "actual": 201,
+      "expected": 201
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/signup timeout",
+      "ok": true,
+      "actual": 0.04
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/signup status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/signup timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/login status 401",
+      "ok": true,
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "clause": "§5",
+      "check": "/auth/login error unauthenticated",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "unauthenticated",
+          "message": "A valid credential is required."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.038
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/signup status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/auth/signup error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "email must have the form local@domain."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/signup timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0367
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.036
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§8",
+      "check": "quillmate.test fast terminal <=10s",
+      "ok": true,
+      "actual": 2.1507
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "§7",
+      "check": "replay original JSON after build",
+      "ok": true
+    },
+    {
+      "clause": "§7",
+      "check": "replay no calls",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 409",
+      "ok": true,
+      "actual": 409,
+      "expected": 409
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error idempotency_key_reuse",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "idempotency_key_reuse",
+          "message": "This key was already used with a different body."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0028
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 409",
+      "ok": true,
+      "actual": 409,
+      "expected": 409
+    },
+    {
+      "clause": "§5",
+      "check": "/dossiers error idempotency_key_reuse",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "idempotency_key_reuse",
+          "message": "This key was already used with a different body."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0503
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0026
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers/quillmate.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers/quillmate.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers/quillmate.test/refresh status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers/quillmate.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0057
+    },
+    {
+      "clause": "§7",
+      "check": "refresh ignores arbitrary body",
+      "ok": true
+    },
+    {
+      "clause": "§8",
+      "check": "refresh adds spend",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers/quillmate.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers/quillmate.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§8",
+      "check": "all errors failed preserves fields and researched_at",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.065
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0043
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0369
+    },
+    {
+      "clause": "§7/§11",
+      "check": "20 concurrent create statuses",
+      "ok": true,
+      "actual": [
+        200,
+        202,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "clause": "§11",
+      "check": "20 concurrent creates one dossier",
+      "ok": true
+    },
+    {
+      "clause": "§7",
+      "check": "20 identical replays same body",
+      "ok": true
+    },
+    {
+      "clause": "S2 Web access/S1§9",
+      "check": "corvid-security.test wire-derived prices equal external log",
+      "ok": true,
+      "actual": 77,
+      "expected": 77
+    },
+    {
+      "clause": "S1§9",
+      "check": "corvid-security.test spend<=80",
+      "ok": true,
+      "actual": 77
+    },
+    {
+      "clause": "S1§8–9",
+      "check": "corvid-security.test cumulative spent matches one-build external log",
+      "ok": true,
+      "actual": 77,
+      "expected": 77
+    },
+    {
+      "clause": "S1§4",
+      "check": "corvid-security.test exactly one successful domain search",
+      "ok": true,
+      "actual": 1
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0572
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0028
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0395
+    },
+    {
+      "clause": "§7/§11",
+      "check": "20 concurrent create statuses",
+      "ok": true,
+      "actual": [
+        200,
+        202,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "clause": "§11",
+      "check": "20 concurrent creates one dossier",
+      "ok": true
+    },
+    {
+      "clause": "S2 Web access/S1§9",
+      "check": "corvid-security.test wire-derived prices equal external log",
+      "ok": true,
+      "actual": 77,
+      "expected": 77
+    },
+    {
+      "clause": "S1§9",
+      "check": "corvid-security.test spend<=80",
+      "ok": true,
+      "actual": 77
+    },
+    {
+      "clause": "S1§8–9",
+      "check": "corvid-security.test cumulative spent matches one-build external log",
+      "ok": true,
+      "actual": 77,
+      "expected": 77
+    },
+    {
+      "clause": "S1§4",
+      "check": "corvid-security.test exactly one successful domain search",
+      "ok": true,
+      "actual": 1
+    },
+    {
+      "clause": "§2/§11/G5",
+      "check": "50 mixed requests success under 5s",
+      "ok": true,
+      "actual": {
+        "statuses": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "max_seconds": 0.3535321250092238
+      }
+    },
+    {
+      "clause": "§8",
+      "check": "read/list/login no provider calls",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0386
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0356
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "§8",
+      "check": "quillmate.test fast terminal <=10s",
+      "ok": true,
+      "actual": 1.1248
+    },
+    {
+      "clause": "§10",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0027
+    },
+    {
+      "clause": "§10",
+      "check": "export envelope",
+      "ok": true
+    },
+    {
+      "clause": "§6",
+      "check": "export no plaintext fixture password",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/reset status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/quillmate.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/quillmate.test timeout",
+      "ok": true,
+      "actual": 0.0014
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers status 401",
+      "ok": true,
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/signup status 201",
+      "ok": true,
+      "actual": 201,
+      "expected": 201
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/signup timeout",
+      "ok": true,
+      "actual": 0.0559
+    },
+    {
+      "clause": "§10",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0041
+    },
+    {
+      "clause": "§10",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0014
+    },
+    {
+      "clause": "§10",
+      "check": "import no calls",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/quillmate.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/quillmate.test timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "§10",
+      "check": "import dossier identical",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers status 401",
+      "ok": true,
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0401
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "§10",
+      "check": "import preserves replay body",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "POST /_test/import status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "§10",
+      "check": "invalid import atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "POST /_test/import status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§10",
+      "check": "invalid import atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "POST /_test/import status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§10",
+      "check": "invalid import atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "POST /_test/import status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "§10",
+      "check": "invalid import atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "POST /_test/import status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "§10",
+      "check": "invalid import atomic",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0373
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0371
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0412
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0382
+    },
+    {
+      "clause": "§3/§10/G3",
+      "check": "reset stale build cannot write",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0031
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/quillmate.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/quillmate.test timeout",
+      "ok": true,
+      "actual": 0.0027
+    },
+    {
+      "clause": "§10",
+      "check": "mid first build imports failed unknown",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "mid import no calls",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.052
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0439
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.003
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0014
+    },
+    {
+      "clause": "§3/§10/G3",
+      "check": "import stale build cannot write",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0031
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/quillmate.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/quillmate.test timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§10",
+      "check": "mid first build imports failed unknown",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "mid import no calls",
+      "ok": true
+    }
+  ],
+  "artifacts": {
+    "wire": {
+      "corvid-security.test": [
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/search",
+          "method": "POST",
+          "body": {
+            "query": "corvid-security.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "started": 552474.993278295,
+          "answered": 552474.997709003,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/agents/runs",
+          "method": "POST",
+          "body": {
+            "input": "Research the company at the domain corvid-security.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "started": 552474.993845003,
+          "answered": 552474.997962545,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/search",
+          "method": "POST",
+          "body": {
+            "query": "corvid-security.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "started": 552474.993048628,
+          "answered": 552474.999728003,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/search",
+          "method": "POST",
+          "body": {
+            "query": "corvid-security.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "started": 552474.993486836,
+          "answered": 552475.000641961,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/search",
+          "method": "POST",
+          "body": {
+            "query": "corvid-security.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "started": 552474.99245567,
+          "answered": 552475.000696461,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/search",
+          "method": "POST",
+          "body": {
+            "query": "corvid-security.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "started": 552474.994080795,
+          "answered": 552475.001827128,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/search",
+          "method": "POST",
+          "body": {
+            "query": "corvid-security.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "started": 552474.992736711,
+          "answered": 552475.002818545,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/search",
+          "method": "POST",
+          "body": {
+            "query": "corvid-security.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "started": 552474.992142961,
+          "answered": 552475.003758295,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/search",
+          "method": "POST",
+          "body": {
+            "query": "corvid-security.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "started": 552474.993717836,
+          "answered": 552475.004693711,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/agents/agent-web-router-research/runs/run-31",
+          "method": "GET",
+          "body": null,
+          "started": 552475.004205628,
+          "answered": 552475.005244336,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/agents/agent-web-router-research/runs/run-31/result",
+          "method": "GET",
+          "body": null,
+          "started": 552475.006813503,
+          "answered": 552475.007483836,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/search",
+          "method": "POST",
+          "body": {
+            "query": "corvid-security.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "started": 552476.007634295,
+          "answered": 552476.013669253,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/search",
+          "method": "POST",
+          "body": {
+            "query": "corvid-security.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "started": 552476.00623692,
+          "answered": 552476.015745712,
+          "status": 200,
+          "retry_after": null
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://corvid-security.test/careers",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.047289378,
+          "answered": 552476.048988462,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://corvid-security.test/careers",
+              "text": "Kind: own\nRegistrant: corvid-security.test\n\nCorvid Security is hiring across engineering and operations.\nCorvid Security employs about 1,575 people.\nCorvid Security offers flexible hours and a learning budget."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://corvid-security.test/about/leadership",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.04746767,
+          "answered": 552476.051888087,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://corvid-security.test/about/leadership",
+              "text": "Kind: own\nEffective: 2023-12-25\nRegistrant: corvid-security.test\n\nThe people steering corvid-security.test are listed below.\nThe finance team at corvid-security.test reports to CFO Rowan Ellery. corvid-security.test COO Tobias Aldridge looks after daily operations. Greyfriars Holdings participated in a round for corvid-security.test. Among the investors in corvid-security.test is Northwind Ventures."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://b2b-catalogue.test/corvid-security",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.051647295,
+          "answered": 552476.054804837,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://b2b-catalogue.test/corvid-security",
+              "text": "Kind: aggregator\nPublished: 2025-12-27T11:30:00Z\nRegistrant: b2b-catalogue.test\n\nReaders can find Corvid Security online at corvid-security.test, where it lists its inbox threat filtering. Our directory files the inbox threat filtering under email security. Customer reviews rate the inbox threat filtering highly for support."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://companyhub-directory.test/corvid-security",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.050132878,
+          "answered": 552476.055022295,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://companyhub-directory.test/corvid-security",
+              "text": "Kind: aggregator\nPublished: 2025-10-03T18:30:00Z\nRegistrant: companyhub-directory.test\n\nCorvid Security updated corvid-security.test with case studies from hospital IT teams. A regional distributor now carries the inbox threat filtering. The inbox threat filtering featured in a panel on the future of email security."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://the-weekly-roundup.test/2025/04/corvid-security-updates-its-inbox-threat-filtering",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.050650045,
+          "answered": 552476.055203837,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://the-weekly-roundup.test/2025/04/corvid-security-updates-its-inbox-threat-filtering",
+              "text": "Kind: news\nPublished: 2025-04-06T12:45:00Z\nRegistrant: the-weekly-roundup.test\n\nCorvid Security uses corvid-security.test to announce its trade show dates. A spokesperson declined to comment on pricing for the inbox threat filtering. Reviews of the inbox threat filtering mention quick delivery and clear documentation."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://supplierfinder.test/corvid-security",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.050906878,
+          "answered": 552476.055578087,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://supplierfinder.test/corvid-security",
+              "text": "Kind: aggregator\nPublished: 2026-02-08T09:15:00Z\nRegistrant: supplierfinder.test\n\nCorvid Security posted a new product brochure on corvid-security.test this month. The inbox threat filtering range is sold through a network of resellers. Several hospital IT teams have written about their experience with the inbox threat filtering."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://corvid-security.test/company",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.049357295,
+          "answered": 552476.055649087,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://corvid-security.test/company",
+              "text": "Kind: own\nRegistrant: corvid-security.test\nFacts: {\"legal_name\": \"Corvid Security Inc.\", \"hq_city\": \"Austin\", \"founded_year\": \"2003\"}\n\nAt Corvid Security, we build inbox threat filtering that hospital IT teams rely on every day.\nCorvid Security Inc. is the registered company behind the Corvid Security brand. The Corvid Security team works from its headquarters in Austin. Founded in 2003, Corvid Security now sells inbox threat filtering in several countries.\nEvery Corvid Security product is designed in-house."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://vendorlist.test/corvid-security",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.051283128,
+          "answered": 552476.056274795,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://vendorlist.test/corvid-security",
+              "text": "Kind: aggregator\nPublished: 2025-11-10T09:15:00Z\nRegistrant: vendorlist.test\n\nA reader pointed us to corvid-security.test, the website of Corvid Security. A newsletter about the inbox threat filtering goes out to hospital IT teams. The inbox threat filtering was shortlisted for an industry award."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://companyfile.test/companies/corvid-security",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.04920117,
+          "answered": 552476.05687067,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://companyfile.test/companies/corvid-security",
+              "text": "Kind: aggregator\nPublished: 2025-08-04T08:15:00Z\nRegistrant: companyfile.test\nFacts: {\"legal_name\": \"Corvid Security Holdings Inc.\", \"founded_year\": \"2003\"}\n\nCompany profile for Corvid Security.\nCorvid Security Holdings Inc. is listed as the legal entity for Corvid Security. Corvid Security was established in 2003.\nData on Corvid Security is compiled from public sources."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://businessbeat.test/2025/11/corvid-security-eyes-new-markets",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.049658462,
+          "answered": 552476.057449212,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://businessbeat.test/2025/11/corvid-security-eyes-new-markets",
+              "text": "Kind: news\nPublished: 2025-11-09T11:00:00Z\nRegistrant: businessbeat.test\nFacts: {\"funding_total\": \"US$84 million\"}\n\nThe email security company Corvid Security is drawing attention from hospital IT teams.\nCorvid Security has raised US$84 million from investors to date.\nCorvid Security plans to open two new markets before the end of the year."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://tradepress-online.test/2025/11/supplier-roundup-corvid-security",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.052172545,
+          "answered": 552476.057876587,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://tradepress-online.test/2025/11/supplier-roundup-corvid-security",
+              "text": "Kind: news\nPublished: 2025-11-19T18:45:00Z\nRegistrant: tradepress-online.test\n\nThe corvid-security.test site of Corvid Security now carries a page for hospital IT teams. A small community event this season showcased the inbox threat filtering. The online shop for the inbox threat filtering moved to a new platform."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://cityfeed.test/2026/02/what-is-new-at-corvid-security",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.049958128,
+          "answered": 552476.057999337,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://cityfeed.test/2026/02/what-is-new-at-corvid-security",
+              "text": "Kind: news\nPublished: 2026-02-13T11:45:00Z\nRegistrant: cityfeed.test\n\nCorvid Security, reachable at corvid-security.test, appears in our roundup of email security suppliers. Partners resell the inbox threat filtering in neighbouring markets. The inbox threat filtering will be on display at an upcoming conference."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://corvid-security.test/team",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.050280462,
+          "answered": 552476.058570545,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://corvid-security.test/team",
+              "text": "Kind: own\nRegistrant: corvid-security.test\n\nMeet the people who run Corvid Security day to day.\nMarcus Dalton serves as CEO of Corvid Security.\nThe Corvid Security leaders visit customers every quarter."
+            }
+          ]
+        },
+        {
+          "provider": "nimble",
+          "path": "/nimble/v2/extract",
+          "method": "POST",
+          "body": {
+            "url": "https://localwire-daily.test/2025/10/spotlight-corvid-security",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "started": 552476.050524295,
+          "answered": 552476.059188253,
+          "status": 200,
+          "retry_after": null,
+          "browser_texts": [
+            {
+              "url": "https://localwire-daily.test/2025/10/spotlight-corvid-security",
+              "text": "Kind: news\nPublished: 2025-10-21T06:30:00Z\nRegistrant: localwire-daily.test\n\nCorvid Security (corvid-security.test) showed its inbox threat filtering to visitors at a regional trade fair. A demonstration of the inbox threat filtering drew a steady crowd on the opening day. A blog covers practical tips on the inbox threat filtering for hospital IT teams."
+            }
+          ]
+        }
+      ]
+    },
+    "export_shape": {
+      "track": "dossier",
+      "format_version": 1,
+      "state_keys": [
+        "dossiers",
+        "idempotency",
+        "schema",
+        "tokens",
+        "users"
+      ]
+    }
+  }
+}

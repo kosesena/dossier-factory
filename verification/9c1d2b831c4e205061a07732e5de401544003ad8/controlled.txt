@@ -1,0 +1,964 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-0.test fast terminal <=10s
+OK boundary-0.test ready
+OK boundary-0.test researched_at clock
+OK boundary-0.test exactly six fields
+OK boundary-0.test/legal_name complete unique candidates
+OK boundary-0.test/legal_name independent selected rank/status/citations
+OK boundary-0.test/hq_city complete unique candidates
+OK boundary-0.test/hq_city independent selected rank/status/citations
+OK boundary-0.test/ceo complete unique candidates
+OK boundary-0.test/ceo browser-served supporting excerpt
+OK boundary-0.test/ceo first supporting sentence
+OK boundary-0.test/ceo kind/publication
+OK boundary-0.test/ceo retrieved at build time
+OK boundary-0.test/ceo independent selected rank/status/citations
+OK boundary-0.test/founded_year complete unique candidates
+OK boundary-0.test/founded_year independent selected rank/status/citations
+OK boundary-0.test/headcount_range complete unique candidates
+OK boundary-0.test/headcount_range independent selected rank/status/citations
+OK boundary-0.test/funding_total complete unique candidates
+OK boundary-0.test/funding_total independent selected rank/status/citations
+OK boundary-0.test wire-derived prices equal external log
+OK boundary-0.test spend<=80
+OK boundary-0.test cumulative spent matches one-build external log
+OK boundary-0.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-1.test fast terminal <=10s
+OK boundary-1.test ready
+OK boundary-1.test researched_at clock
+OK boundary-1.test exactly six fields
+OK boundary-1.test/legal_name complete unique candidates
+OK boundary-1.test/legal_name independent selected rank/status/citations
+OK boundary-1.test/hq_city complete unique candidates
+OK boundary-1.test/hq_city independent selected rank/status/citations
+OK boundary-1.test/ceo complete unique candidates
+OK boundary-1.test/ceo browser-served supporting excerpt
+OK boundary-1.test/ceo first supporting sentence
+OK boundary-1.test/ceo kind/publication
+OK boundary-1.test/ceo retrieved at build time
+OK boundary-1.test/ceo independent selected rank/status/citations
+OK boundary-1.test/founded_year complete unique candidates
+OK boundary-1.test/founded_year independent selected rank/status/citations
+OK boundary-1.test/headcount_range complete unique candidates
+OK boundary-1.test/headcount_range independent selected rank/status/citations
+OK boundary-1.test/funding_total complete unique candidates
+OK boundary-1.test/funding_total independent selected rank/status/citations
+OK boundary-1.test wire-derived prices equal external log
+OK boundary-1.test spend<=80
+OK boundary-1.test cumulative spent matches one-build external log
+OK boundary-1.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-10.test fast terminal <=10s
+OK boundary-10.test ready
+OK boundary-10.test researched_at clock
+OK boundary-10.test exactly six fields
+OK boundary-10.test/legal_name complete unique candidates
+OK boundary-10.test/legal_name independent selected rank/status/citations
+OK boundary-10.test/hq_city complete unique candidates
+OK boundary-10.test/hq_city independent selected rank/status/citations
+OK boundary-10.test/ceo complete unique candidates
+OK boundary-10.test/ceo browser-served supporting excerpt
+OK boundary-10.test/ceo first supporting sentence
+OK boundary-10.test/ceo kind/publication
+OK boundary-10.test/ceo retrieved at build time
+OK boundary-10.test/ceo independent selected rank/status/citations
+OK boundary-10.test/founded_year complete unique candidates
+OK boundary-10.test/founded_year independent selected rank/status/citations
+OK boundary-10.test/headcount_range complete unique candidates
+OK boundary-10.test/headcount_range independent selected rank/status/citations
+OK boundary-10.test/funding_total complete unique candidates
+OK boundary-10.test/funding_total independent selected rank/status/citations
+OK boundary-10.test wire-derived prices equal external log
+OK boundary-10.test spend<=80
+OK boundary-10.test cumulative spent matches one-build external log
+OK boundary-10.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-11.test fast terminal <=10s
+OK boundary-11.test ready
+OK boundary-11.test researched_at clock
+OK boundary-11.test exactly six fields
+OK boundary-11.test/legal_name complete unique candidates
+OK boundary-11.test/legal_name independent selected rank/status/citations
+OK boundary-11.test/hq_city complete unique candidates
+OK boundary-11.test/hq_city independent selected rank/status/citations
+OK boundary-11.test/ceo complete unique candidates
+OK boundary-11.test/ceo browser-served supporting excerpt
+OK boundary-11.test/ceo first supporting sentence
+OK boundary-11.test/ceo kind/publication
+OK boundary-11.test/ceo retrieved at build time
+OK boundary-11.test/ceo independent selected rank/status/citations
+OK boundary-11.test/founded_year complete unique candidates
+OK boundary-11.test/founded_year independent selected rank/status/citations
+OK boundary-11.test/headcount_range complete unique candidates
+OK boundary-11.test/headcount_range independent selected rank/status/citations
+OK boundary-11.test/funding_total complete unique candidates
+OK boundary-11.test/funding_total independent selected rank/status/citations
+OK boundary-11.test wire-derived prices equal external log
+OK boundary-11.test spend<=80
+OK boundary-11.test cumulative spent matches one-build external log
+OK boundary-11.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-12.test fast terminal <=10s
+OK boundary-12.test ready
+OK boundary-12.test researched_at clock
+OK boundary-12.test exactly six fields
+OK boundary-12.test/legal_name complete unique candidates
+OK boundary-12.test/legal_name independent selected rank/status/citations
+OK boundary-12.test/hq_city complete unique candidates
+OK boundary-12.test/hq_city independent selected rank/status/citations
+OK boundary-12.test/ceo complete unique candidates
+OK boundary-12.test/ceo browser-served supporting excerpt
+OK boundary-12.test/ceo first supporting sentence
+OK boundary-12.test/ceo kind/publication
+OK boundary-12.test/ceo retrieved at build time
+OK boundary-12.test/ceo independent selected rank/status/citations
+OK boundary-12.test/founded_year complete unique candidates
+OK boundary-12.test/founded_year independent selected rank/status/citations
+OK boundary-12.test/headcount_range complete unique candidates
+OK boundary-12.test/headcount_range independent selected rank/status/citations
+OK boundary-12.test/funding_total complete unique candidates
+OK boundary-12.test/funding_total independent selected rank/status/citations
+OK boundary-12.test wire-derived prices equal external log
+OK boundary-12.test spend<=80
+OK boundary-12.test cumulative spent matches one-build external log
+OK boundary-12.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-13.test fast terminal <=10s
+OK boundary-13.test ready
+OK boundary-13.test researched_at clock
+OK boundary-13.test exactly six fields
+OK boundary-13.test/legal_name complete unique candidates
+OK boundary-13.test/legal_name independent selected rank/status/citations
+OK boundary-13.test/hq_city complete unique candidates
+OK boundary-13.test/hq_city independent selected rank/status/citations
+OK boundary-13.test/ceo complete unique candidates
+OK boundary-13.test/ceo browser-served supporting excerpt
+OK boundary-13.test/ceo first supporting sentence
+OK boundary-13.test/ceo kind/publication
+OK boundary-13.test/ceo retrieved at build time
+OK boundary-13.test/ceo independent selected rank/status/citations
+OK boundary-13.test/founded_year complete unique candidates
+OK boundary-13.test/founded_year independent selected rank/status/citations
+OK boundary-13.test/headcount_range complete unique candidates
+OK boundary-13.test/headcount_range independent selected rank/status/citations
+OK boundary-13.test/funding_total complete unique candidates
+OK boundary-13.test/funding_total independent selected rank/status/citations
+OK boundary-13.test wire-derived prices equal external log
+OK boundary-13.test spend<=80
+OK boundary-13.test cumulative spent matches one-build external log
+OK boundary-13.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-14.test fast terminal <=10s
+OK boundary-14.test ready
+OK boundary-14.test researched_at clock
+OK boundary-14.test exactly six fields
+OK boundary-14.test/legal_name complete unique candidates
+OK boundary-14.test/legal_name independent selected rank/status/citations
+OK boundary-14.test/hq_city complete unique candidates
+OK boundary-14.test/hq_city independent selected rank/status/citations
+OK boundary-14.test/ceo complete unique candidates
+OK boundary-14.test/ceo browser-served supporting excerpt
+OK boundary-14.test/ceo first supporting sentence
+OK boundary-14.test/ceo kind/publication
+OK boundary-14.test/ceo retrieved at build time
+OK boundary-14.test/ceo independent selected rank/status/citations
+OK boundary-14.test/founded_year complete unique candidates
+OK boundary-14.test/founded_year independent selected rank/status/citations
+OK boundary-14.test/headcount_range complete unique candidates
+OK boundary-14.test/headcount_range independent selected rank/status/citations
+OK boundary-14.test/funding_total complete unique candidates
+OK boundary-14.test/funding_total independent selected rank/status/citations
+OK boundary-14.test wire-derived prices equal external log
+OK boundary-14.test spend<=80
+OK boundary-14.test cumulative spent matches one-build external log
+OK boundary-14.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-15.test fast terminal <=10s
+OK boundary-15.test ready
+OK boundary-15.test researched_at clock
+OK boundary-15.test exactly six fields
+OK boundary-15.test/legal_name complete unique candidates
+OK boundary-15.test/legal_name independent selected rank/status/citations
+OK boundary-15.test/hq_city complete unique candidates
+OK boundary-15.test/hq_city independent selected rank/status/citations
+OK boundary-15.test/ceo complete unique candidates
+OK boundary-15.test/ceo independent selected rank/status/citations
+OK boundary-15.test/founded_year complete unique candidates
+OK boundary-15.test/founded_year independent selected rank/status/citations
+OK boundary-15.test/headcount_range complete unique candidates
+OK boundary-15.test/headcount_range independent selected rank/status/citations
+OK boundary-15.test/funding_total complete unique candidates
+OK boundary-15.test/funding_total independent selected rank/status/citations
+OK boundary-15.test wire-derived prices equal external log
+OK boundary-15.test spend<=80
+OK boundary-15.test cumulative spent matches one-build external log
+OK boundary-15.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-16.test fast terminal <=10s
+OK boundary-16.test ready
+OK boundary-16.test researched_at clock
+OK boundary-16.test exactly six fields
+OK boundary-16.test/legal_name complete unique candidates
+OK boundary-16.test/legal_name independent selected rank/status/citations
+OK boundary-16.test/hq_city complete unique candidates
+OK boundary-16.test/hq_city independent selected rank/status/citations
+OK boundary-16.test/ceo complete unique candidates
+OK boundary-16.test/ceo independent selected rank/status/citations
+OK boundary-16.test/founded_year complete unique candidates
+OK boundary-16.test/founded_year independent selected rank/status/citations
+OK boundary-16.test/headcount_range complete unique candidates
+OK boundary-16.test/headcount_range independent selected rank/status/citations
+OK boundary-16.test/funding_total complete unique candidates
+OK boundary-16.test/funding_total independent selected rank/status/citations
+OK boundary-16.test wire-derived prices equal external log
+OK boundary-16.test spend<=80
+OK boundary-16.test cumulative spent matches one-build external log
+OK boundary-16.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-17.test fast terminal <=10s
+OK boundary-17.test ready
+OK boundary-17.test researched_at clock
+OK boundary-17.test exactly six fields
+OK boundary-17.test/legal_name complete unique candidates
+OK boundary-17.test/legal_name independent selected rank/status/citations
+OK boundary-17.test/hq_city complete unique candidates
+OK boundary-17.test/hq_city independent selected rank/status/citations
+OK boundary-17.test/ceo complete unique candidates
+OK boundary-17.test/ceo independent selected rank/status/citations
+OK boundary-17.test/founded_year complete unique candidates
+OK boundary-17.test/founded_year independent selected rank/status/citations
+OK boundary-17.test/headcount_range complete unique candidates
+OK boundary-17.test/headcount_range independent selected rank/status/citations
+OK boundary-17.test/funding_total complete unique candidates
+OK boundary-17.test/funding_total independent selected rank/status/citations
+OK boundary-17.test wire-derived prices equal external log
+OK boundary-17.test spend<=80
+OK boundary-17.test cumulative spent matches one-build external log
+OK boundary-17.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-18.test fast terminal <=10s
+OK boundary-18.test ready
+OK boundary-18.test researched_at clock
+OK boundary-18.test exactly six fields
+OK boundary-18.test/legal_name complete unique candidates
+OK boundary-18.test/legal_name independent selected rank/status/citations
+OK boundary-18.test/hq_city complete unique candidates
+OK boundary-18.test/hq_city independent selected rank/status/citations
+OK boundary-18.test/ceo complete unique candidates
+OK boundary-18.test/ceo independent selected rank/status/citations
+OK boundary-18.test/founded_year complete unique candidates
+OK boundary-18.test/founded_year independent selected rank/status/citations
+OK boundary-18.test/headcount_range complete unique candidates
+OK boundary-18.test/headcount_range independent selected rank/status/citations
+OK boundary-18.test/funding_total complete unique candidates
+OK boundary-18.test/funding_total independent selected rank/status/citations
+OK boundary-18.test wire-derived prices equal external log
+OK boundary-18.test spend<=80
+OK boundary-18.test cumulative spent matches one-build external log
+OK boundary-18.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-19.test fast terminal <=10s
+OK boundary-19.test ready
+OK boundary-19.test researched_at clock
+OK boundary-19.test exactly six fields
+OK boundary-19.test/legal_name complete unique candidates
+OK boundary-19.test/legal_name independent selected rank/status/citations
+OK boundary-19.test/hq_city complete unique candidates
+OK boundary-19.test/hq_city independent selected rank/status/citations
+OK boundary-19.test/ceo complete unique candidates
+OK boundary-19.test/ceo independent selected rank/status/citations
+OK boundary-19.test/founded_year complete unique candidates
+OK boundary-19.test/founded_year independent selected rank/status/citations
+OK boundary-19.test/headcount_range complete unique candidates
+OK boundary-19.test/headcount_range independent selected rank/status/citations
+OK boundary-19.test/funding_total complete unique candidates
+OK boundary-19.test/funding_total independent selected rank/status/citations
+OK boundary-19.test wire-derived prices equal external log
+OK boundary-19.test spend<=80
+OK boundary-19.test cumulative spent matches one-build external log
+OK boundary-19.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-2.test fast terminal <=10s
+OK boundary-2.test ready
+OK boundary-2.test researched_at clock
+OK boundary-2.test exactly six fields
+OK boundary-2.test/legal_name complete unique candidates
+OK boundary-2.test/legal_name independent selected rank/status/citations
+OK boundary-2.test/hq_city complete unique candidates
+OK boundary-2.test/hq_city independent selected rank/status/citations
+OK boundary-2.test/ceo complete unique candidates
+OK boundary-2.test/ceo browser-served supporting excerpt
+OK boundary-2.test/ceo first supporting sentence
+OK boundary-2.test/ceo kind/publication
+OK boundary-2.test/ceo retrieved at build time
+OK boundary-2.test/ceo independent selected rank/status/citations
+OK boundary-2.test/founded_year complete unique candidates
+OK boundary-2.test/founded_year independent selected rank/status/citations
+OK boundary-2.test/headcount_range complete unique candidates
+OK boundary-2.test/headcount_range independent selected rank/status/citations
+OK boundary-2.test/funding_total complete unique candidates
+OK boundary-2.test/funding_total independent selected rank/status/citations
+OK boundary-2.test wire-derived prices equal external log
+OK boundary-2.test spend<=80
+OK boundary-2.test cumulative spent matches one-build external log
+OK boundary-2.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-20.test fast terminal <=10s
+OK boundary-20.test ready
+OK boundary-20.test researched_at clock
+OK boundary-20.test exactly six fields
+OK boundary-20.test/legal_name complete unique candidates
+OK boundary-20.test/legal_name independent selected rank/status/citations
+OK boundary-20.test/hq_city complete unique candidates
+OK boundary-20.test/hq_city independent selected rank/status/citations
+OK boundary-20.test/ceo complete unique candidates
+OK boundary-20.test/ceo browser-served supporting excerpt
+OK boundary-20.test/ceo first supporting sentence
+OK boundary-20.test/ceo kind/publication
+OK boundary-20.test/ceo retrieved at build time
+OK boundary-20.test/ceo independent selected rank/status/citations
+OK boundary-20.test/founded_year complete unique candidates
+OK boundary-20.test/founded_year independent selected rank/status/citations
+OK boundary-20.test/headcount_range complete unique candidates
+OK boundary-20.test/headcount_range independent selected rank/status/citations
+OK boundary-20.test/funding_total complete unique candidates
+OK boundary-20.test/funding_total independent selected rank/status/citations
+OK boundary-20.test wire-derived prices equal external log
+OK boundary-20.test spend<=80
+OK boundary-20.test cumulative spent matches one-build external log
+OK boundary-20.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-21.test fast terminal <=10s
+OK boundary-21.test ready
+OK boundary-21.test researched_at clock
+OK boundary-21.test exactly six fields
+OK boundary-21.test/legal_name complete unique candidates
+OK boundary-21.test/legal_name independent selected rank/status/citations
+OK boundary-21.test/hq_city complete unique candidates
+OK boundary-21.test/hq_city independent selected rank/status/citations
+OK boundary-21.test/ceo complete unique candidates
+OK boundary-21.test/ceo browser-served supporting excerpt
+OK boundary-21.test/ceo first supporting sentence
+OK boundary-21.test/ceo kind/publication
+OK boundary-21.test/ceo retrieved at build time
+OK boundary-21.test/ceo independent selected rank/status/citations
+OK boundary-21.test/founded_year complete unique candidates
+OK boundary-21.test/founded_year independent selected rank/status/citations
+OK boundary-21.test/headcount_range complete unique candidates
+OK boundary-21.test/headcount_range independent selected rank/status/citations
+OK boundary-21.test/funding_total complete unique candidates
+OK boundary-21.test/funding_total independent selected rank/status/citations
+OK boundary-21.test wire-derived prices equal external log
+OK boundary-21.test spend<=80
+OK boundary-21.test cumulative spent matches one-build external log
+OK boundary-21.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-22.test fast terminal <=10s
+OK boundary-22.test ready
+OK boundary-22.test researched_at clock
+OK boundary-22.test exactly six fields
+OK boundary-22.test/legal_name complete unique candidates
+OK boundary-22.test/legal_name independent selected rank/status/citations
+OK boundary-22.test/hq_city complete unique candidates
+OK boundary-22.test/hq_city independent selected rank/status/citations
+OK boundary-22.test/ceo complete unique candidates
+OK boundary-22.test/ceo browser-served supporting excerpt
+OK boundary-22.test/ceo first supporting sentence
+OK boundary-22.test/ceo kind/publication
+OK boundary-22.test/ceo retrieved at build time
+OK boundary-22.test/ceo independent selected rank/status/citations
+OK boundary-22.test/founded_year complete unique candidates
+OK boundary-22.test/founded_year independent selected rank/status/citations
+OK boundary-22.test/headcount_range complete unique candidates
+OK boundary-22.test/headcount_range independent selected rank/status/citations
+OK boundary-22.test/funding_total complete unique candidates
+OK boundary-22.test/funding_total independent selected rank/status/citations
+OK boundary-22.test wire-derived prices equal external log
+OK boundary-22.test spend<=80
+OK boundary-22.test cumulative spent matches one-build external log
+OK boundary-22.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-23.test fast terminal <=10s
+OK boundary-23.test ready
+OK boundary-23.test researched_at clock
+OK boundary-23.test exactly six fields
+OK boundary-23.test/legal_name complete unique candidates
+OK boundary-23.test/legal_name independent selected rank/status/citations
+OK boundary-23.test/hq_city complete unique candidates
+OK boundary-23.test/hq_city independent selected rank/status/citations
+OK boundary-23.test/ceo complete unique candidates
+OK boundary-23.test/ceo independent selected rank/status/citations
+OK boundary-23.test/founded_year complete unique candidates
+OK boundary-23.test/founded_year independent selected rank/status/citations
+OK boundary-23.test/headcount_range complete unique candidates
+OK boundary-23.test/headcount_range independent selected rank/status/citations
+OK boundary-23.test/funding_total complete unique candidates
+OK boundary-23.test/funding_total independent selected rank/status/citations
+OK boundary-23.test wire-derived prices equal external log
+OK boundary-23.test spend<=80
+OK boundary-23.test cumulative spent matches one-build external log
+OK boundary-23.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-24.test fast terminal <=10s
+OK boundary-24.test ready
+OK boundary-24.test researched_at clock
+OK boundary-24.test exactly six fields
+OK boundary-24.test/legal_name complete unique candidates
+OK boundary-24.test/legal_name independent selected rank/status/citations
+OK boundary-24.test/hq_city complete unique candidates
+OK boundary-24.test/hq_city independent selected rank/status/citations
+OK boundary-24.test/ceo complete unique candidates
+OK boundary-24.test/ceo independent selected rank/status/citations
+OK boundary-24.test/founded_year complete unique candidates
+OK boundary-24.test/founded_year independent selected rank/status/citations
+OK boundary-24.test/headcount_range complete unique candidates
+OK boundary-24.test/headcount_range independent selected rank/status/citations
+OK boundary-24.test/funding_total complete unique candidates
+OK boundary-24.test/funding_total independent selected rank/status/citations
+OK boundary-24.test wire-derived prices equal external log
+OK boundary-24.test spend<=80
+OK boundary-24.test cumulative spent matches one-build external log
+OK boundary-24.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-25.test fast terminal <=10s
+OK boundary-25.test ready
+OK boundary-25.test researched_at clock
+OK boundary-25.test exactly six fields
+OK boundary-25.test/legal_name complete unique candidates
+OK boundary-25.test/legal_name independent selected rank/status/citations
+OK boundary-25.test/hq_city complete unique candidates
+OK boundary-25.test/hq_city independent selected rank/status/citations
+OK boundary-25.test/ceo complete unique candidates
+OK boundary-25.test/ceo browser-served supporting excerpt
+OK boundary-25.test/ceo first supporting sentence
+OK boundary-25.test/ceo kind/publication
+OK boundary-25.test/ceo retrieved at build time
+OK boundary-25.test/ceo independent selected rank/status/citations
+OK boundary-25.test/founded_year complete unique candidates
+OK boundary-25.test/founded_year independent selected rank/status/citations
+OK boundary-25.test/headcount_range complete unique candidates
+OK boundary-25.test/headcount_range independent selected rank/status/citations
+OK boundary-25.test/funding_total complete unique candidates
+OK boundary-25.test/funding_total independent selected rank/status/citations
+OK boundary-25.test wire-derived prices equal external log
+OK boundary-25.test spend<=80
+OK boundary-25.test cumulative spent matches one-build external log
+OK boundary-25.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-3.test fast terminal <=10s
+OK boundary-3.test ready
+OK boundary-3.test researched_at clock
+OK boundary-3.test exactly six fields
+OK boundary-3.test/legal_name complete unique candidates
+OK boundary-3.test/legal_name independent selected rank/status/citations
+OK boundary-3.test/hq_city complete unique candidates
+OK boundary-3.test/hq_city independent selected rank/status/citations
+OK boundary-3.test/ceo complete unique candidates
+OK boundary-3.test/ceo browser-served supporting excerpt
+OK boundary-3.test/ceo first supporting sentence
+OK boundary-3.test/ceo kind/publication
+OK boundary-3.test/ceo retrieved at build time
+OK boundary-3.test/ceo independent selected rank/status/citations
+OK boundary-3.test/founded_year complete unique candidates
+OK boundary-3.test/founded_year independent selected rank/status/citations
+OK boundary-3.test/headcount_range complete unique candidates
+OK boundary-3.test/headcount_range independent selected rank/status/citations
+OK boundary-3.test/funding_total complete unique candidates
+OK boundary-3.test/funding_total independent selected rank/status/citations
+OK boundary-3.test wire-derived prices equal external log
+OK boundary-3.test spend<=80
+OK boundary-3.test cumulative spent matches one-build external log
+OK boundary-3.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-4.test fast terminal <=10s
+OK boundary-4.test ready
+OK boundary-4.test researched_at clock
+OK boundary-4.test exactly six fields
+OK boundary-4.test/legal_name complete unique candidates
+OK boundary-4.test/legal_name independent selected rank/status/citations
+OK boundary-4.test/hq_city complete unique candidates
+OK boundary-4.test/hq_city independent selected rank/status/citations
+OK boundary-4.test/ceo complete unique candidates
+OK boundary-4.test/ceo browser-served supporting excerpt
+OK boundary-4.test/ceo first supporting sentence
+OK boundary-4.test/ceo kind/publication
+OK boundary-4.test/ceo retrieved at build time
+OK boundary-4.test/ceo independent selected rank/status/citations
+OK boundary-4.test/founded_year complete unique candidates
+OK boundary-4.test/founded_year independent selected rank/status/citations
+OK boundary-4.test/headcount_range complete unique candidates
+OK boundary-4.test/headcount_range independent selected rank/status/citations
+OK boundary-4.test/funding_total complete unique candidates
+OK boundary-4.test/funding_total independent selected rank/status/citations
+OK boundary-4.test wire-derived prices equal external log
+OK boundary-4.test spend<=80
+OK boundary-4.test cumulative spent matches one-build external log
+OK boundary-4.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-5.test fast terminal <=10s
+OK boundary-5.test ready
+OK boundary-5.test researched_at clock
+OK boundary-5.test exactly six fields
+OK boundary-5.test/legal_name complete unique candidates
+OK boundary-5.test/legal_name independent selected rank/status/citations
+OK boundary-5.test/hq_city complete unique candidates
+OK boundary-5.test/hq_city independent selected rank/status/citations
+OK boundary-5.test/ceo complete unique candidates
+OK boundary-5.test/ceo browser-served supporting excerpt
+OK boundary-5.test/ceo first supporting sentence
+OK boundary-5.test/ceo kind/publication
+OK boundary-5.test/ceo retrieved at build time
+OK boundary-5.test/ceo independent selected rank/status/citations
+OK boundary-5.test/founded_year complete unique candidates
+OK boundary-5.test/founded_year independent selected rank/status/citations
+OK boundary-5.test/headcount_range complete unique candidates
+OK boundary-5.test/headcount_range independent selected rank/status/citations
+OK boundary-5.test/funding_total complete unique candidates
+OK boundary-5.test/funding_total independent selected rank/status/citations
+OK boundary-5.test wire-derived prices equal external log
+OK boundary-5.test spend<=80
+OK boundary-5.test cumulative spent matches one-build external log
+OK boundary-5.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-6.test fast terminal <=10s
+OK boundary-6.test ready
+OK boundary-6.test researched_at clock
+OK boundary-6.test exactly six fields
+OK boundary-6.test/legal_name complete unique candidates
+OK boundary-6.test/legal_name independent selected rank/status/citations
+OK boundary-6.test/hq_city complete unique candidates
+OK boundary-6.test/hq_city independent selected rank/status/citations
+OK boundary-6.test/ceo complete unique candidates
+OK boundary-6.test/ceo browser-served supporting excerpt
+OK boundary-6.test/ceo first supporting sentence
+OK boundary-6.test/ceo kind/publication
+OK boundary-6.test/ceo retrieved at build time
+OK boundary-6.test/ceo independent selected rank/status/citations
+OK boundary-6.test/founded_year complete unique candidates
+OK boundary-6.test/founded_year independent selected rank/status/citations
+OK boundary-6.test/headcount_range complete unique candidates
+OK boundary-6.test/headcount_range independent selected rank/status/citations
+OK boundary-6.test/funding_total complete unique candidates
+OK boundary-6.test/funding_total independent selected rank/status/citations
+OK boundary-6.test wire-derived prices equal external log
+OK boundary-6.test spend<=80
+OK boundary-6.test cumulative spent matches one-build external log
+OK boundary-6.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-7.test fast terminal <=10s
+OK boundary-7.test ready
+OK boundary-7.test researched_at clock
+OK boundary-7.test exactly six fields
+OK boundary-7.test/legal_name complete unique candidates
+OK boundary-7.test/legal_name independent selected rank/status/citations
+OK boundary-7.test/hq_city complete unique candidates
+OK boundary-7.test/hq_city independent selected rank/status/citations
+OK boundary-7.test/ceo complete unique candidates
+OK boundary-7.test/ceo browser-served supporting excerpt
+OK boundary-7.test/ceo first supporting sentence
+OK boundary-7.test/ceo kind/publication
+OK boundary-7.test/ceo retrieved at build time
+OK boundary-7.test/ceo independent selected rank/status/citations
+OK boundary-7.test/founded_year complete unique candidates
+OK boundary-7.test/founded_year independent selected rank/status/citations
+OK boundary-7.test/headcount_range complete unique candidates
+OK boundary-7.test/headcount_range independent selected rank/status/citations
+OK boundary-7.test/funding_total complete unique candidates
+OK boundary-7.test/funding_total independent selected rank/status/citations
+OK boundary-7.test wire-derived prices equal external log
+OK boundary-7.test spend<=80
+OK boundary-7.test cumulative spent matches one-build external log
+OK boundary-7.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-8.test fast terminal <=10s
+OK boundary-8.test ready
+OK boundary-8.test researched_at clock
+OK boundary-8.test exactly six fields
+OK boundary-8.test/legal_name complete unique candidates
+OK boundary-8.test/legal_name independent selected rank/status/citations
+OK boundary-8.test/hq_city complete unique candidates
+OK boundary-8.test/hq_city independent selected rank/status/citations
+OK boundary-8.test/ceo complete unique candidates
+OK boundary-8.test/ceo browser-served supporting excerpt
+OK boundary-8.test/ceo first supporting sentence
+OK boundary-8.test/ceo kind/publication
+OK boundary-8.test/ceo retrieved at build time
+OK boundary-8.test/ceo independent selected rank/status/citations
+OK boundary-8.test/founded_year complete unique candidates
+OK boundary-8.test/founded_year independent selected rank/status/citations
+OK boundary-8.test/headcount_range complete unique candidates
+OK boundary-8.test/headcount_range independent selected rank/status/citations
+OK boundary-8.test/funding_total complete unique candidates
+OK boundary-8.test/funding_total independent selected rank/status/citations
+OK boundary-8.test wire-derived prices equal external log
+OK boundary-8.test spend<=80
+OK boundary-8.test cumulative spent matches one-build external log
+OK boundary-8.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-9.test fast terminal <=10s
+OK boundary-9.test ready
+OK boundary-9.test researched_at clock
+OK boundary-9.test exactly six fields
+OK boundary-9.test/legal_name complete unique candidates
+OK boundary-9.test/legal_name independent selected rank/status/citations
+OK boundary-9.test/hq_city complete unique candidates
+OK boundary-9.test/hq_city independent selected rank/status/citations
+OK boundary-9.test/ceo complete unique candidates
+OK boundary-9.test/ceo browser-served supporting excerpt
+OK boundary-9.test/ceo first supporting sentence
+OK boundary-9.test/ceo kind/publication
+OK boundary-9.test/ceo retrieved at build time
+OK boundary-9.test/ceo independent selected rank/status/citations
+OK boundary-9.test/founded_year complete unique candidates
+OK boundary-9.test/founded_year independent selected rank/status/citations
+OK boundary-9.test/headcount_range complete unique candidates
+OK boundary-9.test/headcount_range independent selected rank/status/citations
+OK boundary-9.test/funding_total complete unique candidates
+OK boundary-9.test/funding_total independent selected rank/status/citations
+OK boundary-9.test wire-derived prices equal external log
+OK boundary-9.test spend<=80
+OK boundary-9.test cumulative spent matches one-build external log
+OK boundary-9.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK render-control.test fast terminal <=10s
+OK render-control.test ready
+OK render-control.test researched_at clock
+OK render-control.test exactly six fields
+OK render-control.test/legal_name complete unique candidates
+OK render-control.test/legal_name independent selected rank/status/citations
+OK render-control.test/hq_city complete unique candidates
+OK render-control.test/hq_city independent selected rank/status/citations
+OK render-control.test/ceo complete unique candidates
+OK render-control.test/ceo browser-served supporting excerpt
+OK render-control.test/ceo first supporting sentence
+OK render-control.test/ceo kind/publication
+OK render-control.test/ceo retrieved at build time
+OK render-control.test/ceo independent selected rank/status/citations
+OK render-control.test/founded_year complete unique candidates
+OK render-control.test/founded_year independent selected rank/status/citations
+OK render-control.test/headcount_range complete unique candidates
+OK render-control.test/headcount_range independent selected rank/status/citations
+OK render-control.test/funding_total complete unique candidates
+OK render-control.test/funding_total independent selected rank/status/citations
+OK render-control.test wire-derived prices equal external log
+OK render-control.test spend<=80
+OK render-control.test cumulative spent matches one-build external log
+OK render-control.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK render-only-lab.test fast terminal <=10s
+OK render-only-lab.test ready
+OK render-only-lab.test researched_at clock
+OK render-only-lab.test exactly six fields
+OK render-only-lab.test/legal_name complete unique candidates
+OK render-only-lab.test/legal_name independent selected rank/status/citations
+OK render-only-lab.test/hq_city complete unique candidates
+OK render-only-lab.test/hq_city independent selected rank/status/citations
+OK render-only-lab.test/ceo complete unique candidates
+OK render-only-lab.test/ceo browser-served supporting excerpt
+OK render-only-lab.test/ceo first supporting sentence
+OK render-only-lab.test/ceo kind/publication
+OK render-only-lab.test/ceo retrieved at build time
+OK render-only-lab.test/ceo independent selected rank/status/citations
+OK render-only-lab.test/founded_year complete unique candidates
+OK render-only-lab.test/founded_year independent selected rank/status/citations
+OK render-only-lab.test/headcount_range complete unique candidates
+OK render-only-lab.test/headcount_range independent selected rank/status/citations
+OK render-only-lab.test/funding_total complete unique candidates
+OK render-only-lab.test/funding_total independent selected rank/status/citations
+OK render-only-lab.test wire-derived prices equal external log
+OK render-only-lab.test spend<=80
+OK render-only-lab.test cumulative spent matches one-build external log
+OK render-only-lab.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK selection-lab.test fast terminal <=10s
+OK selection-lab.test ready
+OK selection-lab.test researched_at clock
+OK selection-lab.test exactly six fields
+OK selection-lab.test/legal_name complete unique candidates
+OK selection-lab.test/legal_name browser-served supporting excerpt
+OK selection-lab.test/legal_name first supporting sentence
+OK selection-lab.test/legal_name kind/publication
+OK selection-lab.test/legal_name retrieved at build time
+OK selection-lab.test/legal_name browser-served supporting excerpt
+OK selection-lab.test/legal_name first supporting sentence
+OK selection-lab.test/legal_name kind/publication
+OK selection-lab.test/legal_name retrieved at build time
+OK selection-lab.test/legal_name independent selected rank/status/citations
+OK selection-lab.test/hq_city complete unique candidates
+OK selection-lab.test/hq_city browser-served supporting excerpt
+OK selection-lab.test/hq_city first supporting sentence
+OK selection-lab.test/hq_city kind/publication
+OK selection-lab.test/hq_city retrieved at build time
+OK selection-lab.test/hq_city browser-served supporting excerpt
+OK selection-lab.test/hq_city first supporting sentence
+OK selection-lab.test/hq_city kind/publication
+OK selection-lab.test/hq_city retrieved at build time
+OK selection-lab.test/hq_city browser-served supporting excerpt
+OK selection-lab.test/hq_city first supporting sentence
+OK selection-lab.test/hq_city kind/publication
+OK selection-lab.test/hq_city retrieved at build time
+OK selection-lab.test/hq_city independent selected rank/status/citations
+OK selection-lab.test/ceo complete unique candidates
+OK selection-lab.test/ceo browser-served supporting excerpt
+OK selection-lab.test/ceo first supporting sentence
+OK selection-lab.test/ceo kind/publication
+OK selection-lab.test/ceo retrieved at build time
+OK selection-lab.test/ceo browser-served supporting excerpt
+OK selection-lab.test/ceo first supporting sentence
+OK selection-lab.test/ceo kind/publication
+OK selection-lab.test/ceo retrieved at build time
+OK selection-lab.test/ceo browser-served supporting excerpt
+OK selection-lab.test/ceo first supporting sentence
+OK selection-lab.test/ceo kind/publication
+OK selection-lab.test/ceo retrieved at build time
+OK selection-lab.test/ceo browser-served supporting excerpt
+OK selection-lab.test/ceo first supporting sentence
+OK selection-lab.test/ceo kind/publication
+OK selection-lab.test/ceo retrieved at build time
+OK selection-lab.test/ceo browser-served supporting excerpt
+OK selection-lab.test/ceo first supporting sentence
+OK selection-lab.test/ceo kind/publication
+OK selection-lab.test/ceo retrieved at build time
+OK selection-lab.test/ceo browser-served supporting excerpt
+OK selection-lab.test/ceo first supporting sentence
+OK selection-lab.test/ceo kind/publication
+OK selection-lab.test/ceo retrieved at build time
+OK selection-lab.test/ceo independent selected rank/status/citations
+OK selection-lab.test/founded_year complete unique candidates
+OK selection-lab.test/founded_year browser-served supporting excerpt
+OK selection-lab.test/founded_year first supporting sentence
+OK selection-lab.test/founded_year kind/publication
+OK selection-lab.test/founded_year retrieved at build time
+OK selection-lab.test/founded_year browser-served supporting excerpt
+OK selection-lab.test/founded_year first supporting sentence
+OK selection-lab.test/founded_year kind/publication
+OK selection-lab.test/founded_year retrieved at build time
+OK selection-lab.test/founded_year independent selected rank/status/citations
+OK selection-lab.test/headcount_range complete unique candidates
+OK selection-lab.test/headcount_range browser-served supporting excerpt
+OK selection-lab.test/headcount_range first supporting sentence
+OK selection-lab.test/headcount_range kind/publication
+OK selection-lab.test/headcount_range retrieved at build time
+OK selection-lab.test/headcount_range browser-served supporting excerpt
+OK selection-lab.test/headcount_range first supporting sentence
+OK selection-lab.test/headcount_range kind/publication
+OK selection-lab.test/headcount_range retrieved at build time
+OK selection-lab.test/headcount_range independent selected rank/status/citations
+OK selection-lab.test/funding_total complete unique candidates
+OK selection-lab.test/funding_total browser-served supporting excerpt
+OK selection-lab.test/funding_total first supporting sentence
+OK selection-lab.test/funding_total kind/publication
+OK selection-lab.test/funding_total retrieved at build time
+OK selection-lab.test/funding_total browser-served supporting excerpt
+OK selection-lab.test/funding_total first supporting sentence
+OK selection-lab.test/funding_total kind/publication
+OK selection-lab.test/funding_total retrieved at build time
+OK selection-lab.test/funding_total independent selected rank/status/citations
+OK selection-lab.test wire-derived prices equal external log
+OK selection-lab.test spend<=80
+OK selection-lab.test cumulative spent matches one-build external log
+OK selection-lab.test exactly one successful domain search

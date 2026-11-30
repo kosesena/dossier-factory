@@ -1,0 +1,31 @@
+{
+  "domain": "render-only-lab.test",
+  "names": [
+    "Render Only Lab"
+  ],
+  "pages": [
+    {
+      "url": "https://directory.test/render-only-lab",
+      "title": "Render Only Lab company profile",
+      "text": "Render Only Lab CEO: Dana Ruiz.",
+      "static_text": "Company information.",
+      "kind": "news",
+      "published_at": "2026-02-01T00:00:00Z",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "directory.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    }
+  ],
+  "research": {
+    "nimble": {
+      "0": []
+    }
+  }
+}

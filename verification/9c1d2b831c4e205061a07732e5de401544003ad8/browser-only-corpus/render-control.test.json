@@ -1,0 +1,31 @@
+{
+  "domain": "render-control.test",
+  "names": [
+    "Render Control"
+  ],
+  "pages": [
+    {
+      "url": "https://directory.test/render-control",
+      "title": "Render Control company profile",
+      "text": "Render Control CEO: Dana Ruiz.",
+      "static_text": "Render Control CEO: Dana Ruiz.",
+      "kind": "news",
+      "published_at": "2026-02-01T00:00:00Z",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "directory.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    }
+  ],
+  "research": {
+    "nimble": {
+      "0": []
+    }
+  }
+}

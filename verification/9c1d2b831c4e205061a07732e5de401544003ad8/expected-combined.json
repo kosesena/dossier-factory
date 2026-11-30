@@ -1,0 +1,1707 @@
+{
+  "epoch": 0,
+  "corpus_sha256": {
+    "boundary-0.test.json": "cf7ba4a2ca2e8d1e31e46e0abe5d29ea82bc4fb3c41ee323c07b37c45a548e22",
+    "boundary-1.test.json": "37d2c419d2f4306fd48016c3ce7a8bfa2efe96cd7c1c750bcf197975797e3979",
+    "boundary-10.test.json": "5545c347f41f13ceb472894c2ee5bd9bb95d2abf1b3438466e44f546f8f375de",
+    "boundary-11.test.json": "cbfde25ebc82890558c94148afc5137c99bc2d07c91a525c2403b2cda3f7f3f0",
+    "boundary-12.test.json": "6669365bafe19817345bf39e5c34aaa66554023adb86638e77a5a5b9e8e93c37",
+    "boundary-13.test.json": "ead92de37d41c43bb5fb8f60afd4fad653526fbde76c7a2bcf17b58ea4bb55c9",
+    "boundary-14.test.json": "9de39d26f601f15a592ef62972684ee1b289b1e0b11ed5b1c5135e7a50f25491",
+    "boundary-15.test.json": "e5d44c3ba11e6ac9663656f3d943f6d00b66d9c25d6fc22eb56efd3b7c339e6a",
+    "boundary-16.test.json": "19245236a6261f9ca4f899ee3d3b467ab54c549219a5655e656f6101893d86a0",
+    "boundary-17.test.json": "f56fb2bb3f3c5c763a0936c848bfed684bb18240e0e7349b983f38c0d070ddf6",
+    "boundary-18.test.json": "28da15ae717b94717fc7f98fc68558a6e01d6d95c801d47be942616a922d9356",
+    "boundary-19.test.json": "2cfa5f9519b83d81c018a3ff3ca9b790a088d47fd388e8bea4e12e2fe12006c3",
+    "boundary-2.test.json": "990e2b7832af41e162d1cde50164b4aa56b72bf738f57baee8ed865c51a0b799",
+    "boundary-20.test.json": "a26cdc05a9b26739498dbd9273bce5b956b31dace700011e98a08d8325db5fb9",
+    "boundary-21.test.json": "8fe9951b36c1ff1a400b32154df07f783e072904d98882c1ef05b94031d8be7c",
+    "boundary-22.test.json": "c5a03d2ec2b99c2bab26ea6cf8d7e442ba6b32ac89ed96c277e475dd0148df16",
+    "boundary-23.test.json": "4d2dabb9068168b4e76d2888989d19a5bc466370771fdb39f61174af95e6ddd4",
+    "boundary-24.test.json": "3b2e494bb7a770fd5f14c0d9825a2cfaef1831a6c371eeaf74a0730c7d7fb505",
+    "boundary-25.test.json": "59483ce2b67cbe0d60891fa6d12e7db5e3e7d025ea1a40d5cad0a87b5ea9a661",
+    "boundary-3.test.json": "d0d5a0d4539e4a7fe2143b302fe32263351307472721c111887516e07908efc0",
+    "boundary-4.test.json": "a46a2c7258ba840646b132426931720ec81d74754feab3d567020d083161d5e3",
+    "boundary-5.test.json": "7ce72d5eabba4db7f1accb94f98fc4fc6ab9f222ea03e396f0ddca89ee9a39d5",
+    "boundary-6.test.json": "e54fb57d2e76d4f5772385e4da267357b7d9c1daacbb676334c5ae192de2f538",
+    "boundary-7.test.json": "8052bca825619f5000c86672ba7983d3f10cc27783f032d4c6f571898b6acac6",
+    "boundary-8.test.json": "e153693349d708ad68b38d3bb1943ccd867b5d1a6e1dc7289f2475ed760fab22",
+    "boundary-9.test.json": "59a1e23d0bf0559dacd80221f2b95656b3ead27c0c3750800c53b57dab1426ad",
+    "render-control.test.json": "15ea7e5d0cd4228a8a1cbcbd62776c012a1f35ec325b2df828cd96999c42915b",
+    "render-only-lab.test.json": "ef26708d1c808fd0e5c156473ffd1926e0cb2f5ed627cb06fba01b547a25aa14",
+    "selection-lab.test.json": "c7014886406ae4dc47fbfdc953d32fac2add91ea23ec254f713b2799592c21f4"
+  },
+  "companies": {
+    "boundary-0.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-0.test/about",
+            "excerpt": "boundary-0.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-0.test/about",
+            "excerpt": "boundary-0.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-1.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-1.test/about",
+            "excerpt": "boundary-1.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-1.test/about",
+            "excerpt": "boundary-1.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-10.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-10.test/about",
+            "excerpt": "boundary-10.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-10.test/about",
+            "excerpt": "boundary-10.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-11.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-11.test/about",
+            "excerpt": "boundary-11.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-11.test/about",
+            "excerpt": "boundary-11.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-12.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-12.test/about",
+            "excerpt": "boundary-12.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-12.test/about",
+            "excerpt": "boundary-12.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-13.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-13.test/about",
+            "excerpt": "boundary-13.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-13.test/about",
+            "excerpt": "boundary-13.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-14.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-14.test/about",
+            "excerpt": "boundary-14.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-14.test/about",
+            "excerpt": "boundary-14.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-15.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-16.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-17.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-18.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-19.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-2.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-2.test/about",
+            "excerpt": "boundary-2.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-2.test/about",
+            "excerpt": "boundary-2.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-20.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-20.test/about",
+            "excerpt": "… boundary-20.test CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-20.test/about",
+            "excerpt": "… boundary-20.test CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-21.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-21.test/about",
+            "excerpt": "boundary-21.test CEO: Dana Ruiz …",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-21.test/about",
+            "excerpt": "boundary-21.test CEO: Dana Ruiz …",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-22.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-22.test/about",
+            "excerpt": "boundary-22.test CEO: Dana Ruiz … today.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-22.test/about",
+            "excerpt": "boundary-22.test CEO: Dana Ruiz … today.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-23.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-24.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-25.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-25.test/about",
+            "excerpt": "boundary-25.test CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-25.test/about",
+            "excerpt": "boundary-25.test CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-3.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-3.test/about",
+            "excerpt": "boundary-3.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-3.test/about",
+            "excerpt": "boundary-3.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-4.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-4.test/about",
+            "excerpt": "boundary-4.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-4.test/about",
+            "excerpt": "boundary-4.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-5.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-5.test/about",
+            "excerpt": "boundary-5.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-5.test/about",
+            "excerpt": "boundary-5.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-6.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-6.test/about",
+            "excerpt": "boundary-6.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-6.test/about",
+            "excerpt": "boundary-6.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-7.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-7.test/about",
+            "excerpt": "boundary-7.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-7.test/about",
+            "excerpt": "boundary-7.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-8.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-8.test/about",
+            "excerpt": "boundary-8.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-8.test/about",
+            "excerpt": "boundary-8.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "boundary-9.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://boundary-9.test/about",
+            "excerpt": "boundary-9.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://boundary-9.test/about",
+            "excerpt": "boundary-9.test CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "render-control.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://directory.test/render-control",
+            "excerpt": "Render Control CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://directory.test/render-control",
+            "excerpt": "Render Control CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-02-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "render-only-lab.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://directory.test/render-only-lab",
+            "excerpt": "Render Only Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://directory.test/render-only-lab",
+            "excerpt": "Render Only Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-02-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "selection-lab.test": {
+      "legal_name": {
+        "value": "Selection Lab LLC",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://filing.test/selection-lab",
+            "excerpt": "Selection Lab legal name is Selection Lab LLC.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Selection Lab LLC",
+            "url": "https://filing.test/selection-lab",
+            "excerpt": "Selection Lab legal name is Selection Lab LLC.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T02:00:00+02:00",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Selection Lab, Inc.",
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab legal name is Selection Lab, Inc.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      },
+      "hq_city": {
+        "value": "Zürich",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab is headquartered in Zürich.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Zürich",
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab is headquartered in Zürich.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Porto",
+            "url": "https://www.selection-lab.test/default",
+            "excerpt": "Selection Lab is headquartered in Porto.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Lisbon",
+            "url": "https://news.test/selection-lab",
+            "excerpt": "Selection Lab is based in Lisbon.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2099-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      },
+      "ceo": {
+        "value": "Hidden Person",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://selection-lab.test/research-only",
+            "excerpt": "Selection Lab CEO: Hidden Person.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Hidden Person",
+            "url": "https://selection-lab.test/research-only",
+            "excerpt": "Selection Lab CEO: Hidden Person.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-02-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Sam Ortiz",
+            "url": "https://filing.test/selection-lab",
+            "excerpt": "Selection Lab CEO: Sam Ortiz.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T02:00:00+02:00",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Alex Chen",
+            "url": "https://selection-lab.test/team",
+            "excerpt": "Selection Lab CEO: Alex Chen.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2025-12-31T23:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "News Person",
+            "url": "https://news.test/selection-lab",
+            "excerpt": "Selection Lab CEO: News Person.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2099-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Other Person",
+            "url": "https://aggregator.test/selection-lab",
+            "excerpt": "Selection Lab CEO: Other Person.",
+            "provider": "nimble",
+            "kind": "aggregator",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      },
+      "founded_year": {
+        "value": 1999,
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab was established in 1999.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": 1999,
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab was established in 1999.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": 2001,
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab was founded in 2001.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      },
+      "headcount_range": {
+        "value": "201-500",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab employs 300 people.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "201-500",
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab employs 300 people.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "51-200",
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab employs 120 people.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      },
+      "funding_total": {
+        "value": 24000000,
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://selection-lab.test/research-only",
+            "excerpt": "Selection Lab raised $24M.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": 24000000,
+            "url": "https://selection-lab.test/research-only",
+            "excerpt": "Selection Lab raised $24M.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-02-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": 12000000,
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab raised $12M.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      }
+    }
+  }
+}

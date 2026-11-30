@@ -1,0 +1,258 @@
+{
+  "epoch": 0,
+  "corpus_sha256": {
+    "selection-lab.test.json": "c7014886406ae4dc47fbfdc953d32fac2add91ea23ec254f713b2799592c21f4"
+  },
+  "companies": {
+    "selection-lab.test": {
+      "legal_name": {
+        "value": "Selection Lab LLC",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://filing.test/selection-lab",
+            "excerpt": "Selection Lab legal name is Selection Lab LLC.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Selection Lab LLC",
+            "url": "https://filing.test/selection-lab",
+            "excerpt": "Selection Lab legal name is Selection Lab LLC.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T02:00:00+02:00",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Selection Lab, Inc.",
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab legal name is Selection Lab, Inc.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      },
+      "hq_city": {
+        "value": "Zürich",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab is headquartered in Zürich.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Zürich",
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab is headquartered in Zürich.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Porto",
+            "url": "https://www.selection-lab.test/default",
+            "excerpt": "Selection Lab is headquartered in Porto.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Lisbon",
+            "url": "https://news.test/selection-lab",
+            "excerpt": "Selection Lab is based in Lisbon.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2099-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      },
+      "ceo": {
+        "value": "Hidden Person",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://selection-lab.test/research-only",
+            "excerpt": "Selection Lab CEO: Hidden Person.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Hidden Person",
+            "url": "https://selection-lab.test/research-only",
+            "excerpt": "Selection Lab CEO: Hidden Person.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-02-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Sam Ortiz",
+            "url": "https://filing.test/selection-lab",
+            "excerpt": "Selection Lab CEO: Sam Ortiz.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T02:00:00+02:00",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Alex Chen",
+            "url": "https://selection-lab.test/team",
+            "excerpt": "Selection Lab CEO: Alex Chen.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2025-12-31T23:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "News Person",
+            "url": "https://news.test/selection-lab",
+            "excerpt": "Selection Lab CEO: News Person.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2099-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Other Person",
+            "url": "https://aggregator.test/selection-lab",
+            "excerpt": "Selection Lab CEO: Other Person.",
+            "provider": "nimble",
+            "kind": "aggregator",
+            "published_at": null,
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      },
+      "founded_year": {
+        "value": 1999,
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab was established in 1999.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": 1999,
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab was established in 1999.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": 2001,
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab was founded in 2001.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      },
+      "headcount_range": {
+        "value": "201-500",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab employs 300 people.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "201-500",
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab employs 300 people.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "51-200",
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab employs 120 people.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      },
+      "funding_total": {
+        "value": 24000000,
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://selection-lab.test/research-only",
+            "excerpt": "Selection Lab raised $24M.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": 24000000,
+            "url": "https://selection-lab.test/research-only",
+            "excerpt": "Selection Lab raised $24M.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-02-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": 12000000,
+            "url": "https://selection-lab.test/about",
+            "excerpt": "Selection Lab raised $12M.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ]
+      }
+    }
+  }
+}

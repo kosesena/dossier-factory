@@ -1,0 +1,316 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK GET /dossiers status 401
+OK /dossiers error unauthenticated
+OK GET /dossiers timeout
+OK GET /dossiers/missing.test status 401
+OK /dossiers/missing.test error unauthenticated
+OK GET /dossiers/missing.test timeout
+OK POST /dossiers/missing.test/refresh status 401
+OK /dossiers/missing.test/refresh error unauthenticated
+OK POST /dossiers/missing.test/refresh timeout
+OK POST /dossiers status 400
+OK /dossiers error missing_idempotency_key
+OK POST /dossiers timeout
+OK POST /dossiers status 400
+OK /dossiers error missing_idempotency_key
+OK POST /dossiers timeout
+OK POST /dossiers status 422
+OK /dossiers error validation_failed
+OK POST /dossiers timeout
+OK POST /dossiers status 400
+OK /dossiers error malformed_request
+OK POST /dossiers timeout
+OK POST /dossiers status 400
+OK /dossiers error malformed_request
+OK POST /dossiers timeout
+OK POST /dossiers status 400
+OK /dossiers error malformed_request
+OK POST /dossiers timeout
+OK POST /dossiers status 400
+OK /dossiers error malformed_request
+OK POST /dossiers timeout
+OK POST /dossiers status 400
+OK /dossiers error malformed_request
+OK POST /dossiers timeout
+OK POST /dossiers status 400
+OK /dossiers error malformed_request
+OK POST /dossiers timeout
+OK POST /dossiers status 400
+OK /dossiers error malformed_request
+OK POST /dossiers timeout
+OK POST /dossiers status 400
+OK /dossiers error malformed_request
+OK POST /dossiers timeout
+OK POST /dossiers status 422
+OK /dossiers error validation_failed
+OK POST /dossiers timeout
+OK POST /dossiers status 422
+OK /dossiers error validation_failed
+OK POST /dossiers timeout
+OK POST /dossiers status 422
+OK /dossiers error validation_failed
+OK POST /dossiers timeout
+OK POST /dossiers status 422
+OK /dossiers error validation_failed
+OK POST /dossiers timeout
+OK POST /dossiers status 422
+OK /dossiers error validation_failed
+OK POST /dossiers timeout
+OK POST /dossiers status 422
+OK /dossiers error validation_failed
+OK POST /dossiers timeout
+OK POST /dossiers status 422
+OK /dossiers error validation_failed
+OK POST /dossiers timeout
+OK POST /dossiers status 422
+OK /dossiers error validation_failed
+OK POST /dossiers timeout
+OK POST /dossiers status 422
+OK /dossiers error validation_failed
+OK POST /dossiers timeout
+OK body >1MiB rejected 4xx
+OK GET /dossiers?limit=0 status 422
+OK /dossiers?limit=0 error validation_failed
+OK GET /dossiers?limit=0 timeout
+OK GET /dossiers?limit=201 status 422
+OK /dossiers?limit=201 error validation_failed
+OK GET /dossiers?limit=201 timeout
+OK GET /dossiers?limit=1e9 status 422
+OK /dossiers?limit=1e9 error validation_failed
+OK GET /dossiers?limit=1e9 timeout
+OK GET /dossiers?limit=4.0 status 422
+OK /dossiers?limit=4.0 error validation_failed
+OK GET /dossiers?limit=4.0 timeout
+OK GET /dossiers?limit=%2B4 status 422
+OK /dossiers?limit=%2B4 error validation_failed
+OK GET /dossiers?limit=%2B4 timeout
+OK GET /dossiers?offset=-1 status 422
+OK /dossiers?offset=-1 error validation_failed
+OK GET /dossiers?offset=-1 timeout
+OK GET /dossiers?offset=2.0 status 422
+OK /dossiers?offset=2.0 error validation_failed
+OK GET /dossiers?offset=2.0 timeout
+OK GET /dossiers?limit=1 status 200
+OK GET /dossiers?limit=1 timeout
+OK GET /dossiers?limit=200 status 200
+OK GET /dossiers?limit=200 timeout
+OK GET /dossiers?offset=0 status 200
+OK GET /dossiers?offset=0 timeout
+OK GET /dossiers?unknown=yes status 200
+OK GET /dossiers?unknown=yes timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /_test/clock status 422
+OK /_test/clock error validation_failed
+OK POST /_test/clock timeout
+OK POST /_test/clock status 422
+OK /_test/clock error validation_failed
+OK POST /_test/clock timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK GET /dossiers/%20www.X.TEST.%20 status 200
+OK GET /dossiers/%20www.X.TEST.%20 timeout
+OK path normalization
+OK POST /dossiers status 409
+OK /dossiers error idempotency_key_reuse
+OK POST /dossiers timeout
+OK POST /auth/signup status 422
+OK POST /auth/signup timeout
+OK POST /auth/signup status 201
+OK POST /auth/signup timeout
+OK POST /auth/signup status 409
+OK /auth/signup error email_taken
+OK POST /auth/signup timeout
+OK POST /auth/signup status 422
+OK POST /auth/signup timeout
+OK POST /auth/signup status 201
+OK POST /auth/signup timeout
+OK POST /auth/signup status 422
+OK POST /auth/signup timeout
+OK POST /auth/login status 401
+OK /auth/login error unauthenticated
+OK POST /auth/login timeout
+OK POST /auth/signup status 422
+OK /auth/signup error validation_failed
+OK POST /auth/signup timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK quillmate.test fast terminal <=10s
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK replay original JSON after build
+OK replay no calls
+OK POST /dossiers status 409
+OK /dossiers error idempotency_key_reuse
+OK POST /dossiers timeout
+OK POST /dossiers status 409
+OK /dossiers error idempotency_key_reuse
+OK POST /dossiers timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK POST /dossiers/quillmate.test/refresh status 202
+OK POST /dossiers/quillmate.test/refresh timeout
+OK POST /dossiers/quillmate.test/refresh status 200
+OK POST /dossiers/quillmate.test/refresh timeout
+OK refresh ignores arbitrary body
+OK refresh adds spend
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers/quillmate.test/refresh status 202
+OK POST /dossiers/quillmate.test/refresh timeout
+OK all errors failed preserves fields and researched_at
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK 20 concurrent create statuses
+OK 20 concurrent creates one dossier
+OK 20 identical replays same body
+OK corvid-security.test wire-derived prices equal external log
+OK corvid-security.test spend<=80
+OK corvid-security.test cumulative spent matches one-build external log
+OK corvid-security.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK 20 concurrent create statuses
+OK 20 concurrent creates one dossier
+OK corvid-security.test wire-derived prices equal external log
+OK corvid-security.test spend<=80
+OK corvid-security.test cumulative spent matches one-build external log
+OK corvid-security.test exactly one successful domain search
+OK 50 mixed requests success under 5s
+OK read/list/login no provider calls
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK quillmate.test fast terminal <=10s
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK export envelope
+OK export no plaintext fixture password
+OK POST /_test/reset status 422
+OK POST /_test/reset timeout
+OK GET /dossiers/quillmate.test status 200
+OK GET /dossiers/quillmate.test timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK GET /dossiers status 401
+OK GET /dossiers timeout
+OK POST /auth/signup status 201
+OK POST /auth/signup timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK import no calls
+OK GET /dossiers/quillmate.test status 200
+OK GET /dossiers/quillmate.test timeout
+OK import dossier identical
+OK GET /dossiers status 401
+OK GET /dossiers timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK import preserves replay body
+OK POST /_test/import status 422
+OK POST /_test/import timeout
+OK invalid import atomic
+OK POST /_test/import status 422
+OK POST /_test/import timeout
+OK invalid import atomic
+OK POST /_test/import status 422
+OK POST /_test/import timeout
+OK invalid import atomic
+OK POST /_test/import status 422
+OK POST /_test/import timeout
+OK invalid import atomic
+OK POST /_test/import status 422
+OK POST /_test/import timeout
+OK invalid import atomic
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK reset stale build cannot write
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/quillmate.test status 200
+OK GET /dossiers/quillmate.test timeout
+OK mid first build imports failed unknown
+OK mid import no calls
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK import stale build cannot write
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/quillmate.test status 200
+OK GET /dossiers/quillmate.test timeout
+OK mid first build imports failed unknown
+OK mid import no calls

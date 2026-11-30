@@ -1,0 +1,37 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK quillmate.test fast terminal <=10s
+OK authority valid independently-ranked import
+OK authority persisted exact independent selection
+OK recency-offset valid independently-ranked import
+OK recency-offset persisted exact independent selection
+OK missing-publication valid independently-ranked import
+OK missing-publication persisted exact independent selection
+OK equal-instant-url valid independently-ranked import
+OK equal-instant-url persisted exact independent selection
+OK provider valid independently-ranked import
+OK provider persisted exact independent selection
+OK string-value valid independently-ranked import
+OK string-value persisted exact independent selection
+OK equal-values valid independently-ranked import
+OK equal-values persisted exact independent selection
+OK imported-null-kind valid independently-ranked import
+OK imported-null-kind persisted exact independent selection
+OK none valid independently-ranked import
+OK none persisted exact independent selection
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+Traceback (most recent call last):
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s2/r1/state_checks.py", line 51, in <module>
+    doc=deepcopy(original);f=doc['state']['dossiers'][0]['fields']['ceo'];mutation(f)
+                                                                          ~~~~~~~~^^^
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s2/r1/state_checks.py", line 39, in <lambda>
+    'provider':lambda f:f['candidates'][0].update(provider='unknown'),
+                        ~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range

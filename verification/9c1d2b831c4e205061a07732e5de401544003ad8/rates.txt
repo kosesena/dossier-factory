@@ -1,0 +1,174 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ashgrove-solar.test exactly six fields
+OK ashgrove-solar.test/legal_name complete unique candidates
+OK ashgrove-solar.test/legal_name browser-served supporting excerpt
+OK ashgrove-solar.test/legal_name first supporting sentence
+OK ashgrove-solar.test/legal_name kind/publication
+OK ashgrove-solar.test/legal_name retrieved at build time
+OK ashgrove-solar.test/legal_name independent selected rank/status/citations
+OK ashgrove-solar.test/hq_city complete unique candidates
+OK ashgrove-solar.test/hq_city independent selected rank/status/citations
+OK ashgrove-solar.test/ceo complete unique candidates
+OK ashgrove-solar.test/ceo browser-served supporting excerpt
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo kind/publication
+OK ashgrove-solar.test/ceo retrieved at build time
+OK ashgrove-solar.test/ceo browser-served supporting excerpt
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo kind/publication
+OK ashgrove-solar.test/ceo retrieved at build time
+OK ashgrove-solar.test/ceo independent selected rank/status/citations
+OK ashgrove-solar.test/founded_year complete unique candidates
+OK ashgrove-solar.test/founded_year browser-served supporting excerpt
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year kind/publication
+OK ashgrove-solar.test/founded_year retrieved at build time
+OK ashgrove-solar.test/founded_year browser-served supporting excerpt
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year kind/publication
+OK ashgrove-solar.test/founded_year retrieved at build time
+OK ashgrove-solar.test/founded_year independent selected rank/status/citations
+OK ashgrove-solar.test/headcount_range complete unique candidates
+OK ashgrove-solar.test/headcount_range browser-served supporting excerpt
+OK ashgrove-solar.test/headcount_range first supporting sentence
+OK ashgrove-solar.test/headcount_range kind/publication
+OK ashgrove-solar.test/headcount_range retrieved at build time
+OK ashgrove-solar.test/headcount_range independent selected rank/status/citations
+OK ashgrove-solar.test/funding_total complete unique candidates
+OK ashgrove-solar.test/funding_total browser-served supporting excerpt
+OK ashgrove-solar.test/funding_total first supporting sentence
+OK ashgrove-solar.test/funding_total kind/publication
+OK ashgrove-solar.test/funding_total retrieved at build time
+OK ashgrove-solar.test/funding_total independent selected rank/status/citations
+OK ashgrove-solar.test wire-derived prices equal external log
+OK ashgrove-solar.test spend<=80
+OK ashgrove-solar.test cumulative spent matches one-build external log
+OK ashgrove-solar.test exactly one successful domain search
+OK no-refusal retry gaps>=1s
+OK no-refusal prompt-provider condition
+OK no-refusal wall less union-required-waits<=10s
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ashgrove-solar.test exactly six fields
+OK ashgrove-solar.test/legal_name complete unique candidates
+OK ashgrove-solar.test/legal_name browser-served supporting excerpt
+OK ashgrove-solar.test/legal_name first supporting sentence
+OK ashgrove-solar.test/legal_name kind/publication
+OK ashgrove-solar.test/legal_name retrieved at build time
+OK ashgrove-solar.test/legal_name independent selected rank/status/citations
+OK ashgrove-solar.test/hq_city complete unique candidates
+OK ashgrove-solar.test/hq_city independent selected rank/status/citations
+OK ashgrove-solar.test/ceo complete unique candidates
+OK ashgrove-solar.test/ceo browser-served supporting excerpt
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo kind/publication
+OK ashgrove-solar.test/ceo retrieved at build time
+OK ashgrove-solar.test/ceo browser-served supporting excerpt
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo kind/publication
+OK ashgrove-solar.test/ceo retrieved at build time
+OK ashgrove-solar.test/ceo independent selected rank/status/citations
+OK ashgrove-solar.test/founded_year complete unique candidates
+OK ashgrove-solar.test/founded_year browser-served supporting excerpt
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year kind/publication
+OK ashgrove-solar.test/founded_year retrieved at build time
+OK ashgrove-solar.test/founded_year browser-served supporting excerpt
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year kind/publication
+OK ashgrove-solar.test/founded_year retrieved at build time
+OK ashgrove-solar.test/founded_year independent selected rank/status/citations
+OK ashgrove-solar.test/headcount_range complete unique candidates
+OK ashgrove-solar.test/headcount_range browser-served supporting excerpt
+OK ashgrove-solar.test/headcount_range first supporting sentence
+OK ashgrove-solar.test/headcount_range kind/publication
+OK ashgrove-solar.test/headcount_range retrieved at build time
+OK ashgrove-solar.test/headcount_range independent selected rank/status/citations
+OK ashgrove-solar.test/funding_total complete unique candidates
+OK ashgrove-solar.test/funding_total browser-served supporting excerpt
+OK ashgrove-solar.test/funding_total first supporting sentence
+OK ashgrove-solar.test/funding_total kind/publication
+OK ashgrove-solar.test/funding_total retrieved at build time
+OK ashgrove-solar.test/funding_total independent selected rank/status/citations
+OK ashgrove-solar.test wire-derived prices equal external log
+OK ashgrove-solar.test spend<=80
+OK ashgrove-solar.test cumulative spent matches one-build external log
+OK ashgrove-solar.test exactly one successful domain search
+OK first-refusal retry gaps>=1s
+OK first-refusal prompt-provider condition
+OK first-refusal wall less union-required-waits<=10s
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ashgrove-solar.test exactly six fields
+OK ashgrove-solar.test/legal_name complete unique candidates
+OK ashgrove-solar.test/legal_name browser-served supporting excerpt
+OK ashgrove-solar.test/legal_name first supporting sentence
+OK ashgrove-solar.test/legal_name kind/publication
+OK ashgrove-solar.test/legal_name retrieved at build time
+OK ashgrove-solar.test/legal_name independent selected rank/status/citations
+OK ashgrove-solar.test/hq_city complete unique candidates
+OK ashgrove-solar.test/hq_city independent selected rank/status/citations
+OK ashgrove-solar.test/ceo complete unique candidates
+OK ashgrove-solar.test/ceo browser-served supporting excerpt
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo kind/publication
+OK ashgrove-solar.test/ceo retrieved at build time
+OK ashgrove-solar.test/ceo browser-served supporting excerpt
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo kind/publication
+OK ashgrove-solar.test/ceo retrieved at build time
+OK ashgrove-solar.test/ceo independent selected rank/status/citations
+OK ashgrove-solar.test/founded_year complete unique candidates
+OK ashgrove-solar.test/founded_year browser-served supporting excerpt
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year kind/publication
+OK ashgrove-solar.test/founded_year retrieved at build time
+OK ashgrove-solar.test/founded_year browser-served supporting excerpt
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year kind/publication
+OK ashgrove-solar.test/founded_year retrieved at build time
+OK ashgrove-solar.test/founded_year independent selected rank/status/citations
+OK ashgrove-solar.test/headcount_range complete unique candidates
+OK ashgrove-solar.test/headcount_range browser-served supporting excerpt
+OK ashgrove-solar.test/headcount_range first supporting sentence
+OK ashgrove-solar.test/headcount_range kind/publication
+OK ashgrove-solar.test/headcount_range retrieved at build time
+OK ashgrove-solar.test/headcount_range independent selected rank/status/citations
+OK ashgrove-solar.test/funding_total complete unique candidates
+OK ashgrove-solar.test/funding_total browser-served supporting excerpt
+OK ashgrove-solar.test/funding_total first supporting sentence
+OK ashgrove-solar.test/funding_total kind/publication
+OK ashgrove-solar.test/funding_total retrieved at build time
+OK ashgrove-solar.test/funding_total independent selected rank/status/citations
+OK ashgrove-solar.test wire-derived prices equal external log
+OK ashgrove-solar.test spend<=80
+OK ashgrove-solar.test cumulative spent matches one-build external log
+OK ashgrove-solar.test exactly one successful domain search
+OK three-refusals retry gaps>=1s
+OK three-refusals prompt-provider condition
+OK three-refusals wall less union-required-waits<=10s

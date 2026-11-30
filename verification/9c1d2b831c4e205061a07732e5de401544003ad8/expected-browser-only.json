@@ -1,0 +1,119 @@
+{
+  "epoch": 0,
+  "corpus_sha256": {
+    "render-control.test.json": "15ea7e5d0cd4228a8a1cbcbd62776c012a1f35ec325b2df828cd96999c42915b",
+    "render-only-lab.test.json": "ef26708d1c808fd0e5c156473ffd1926e0cb2f5ed627cb06fba01b547a25aa14"
+  },
+  "companies": {
+    "render-control.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://directory.test/render-control",
+            "excerpt": "Render Control CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://directory.test/render-control",
+            "excerpt": "Render Control CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-02-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    },
+    "render-only-lab.test": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://directory.test/render-only-lab",
+            "excerpt": "Render Only Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://directory.test/render-only-lab",
+            "excerpt": "Render Only Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-02-01T00:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": []
+      }
+    }
+  }
+}
