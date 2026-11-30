@@ -37,14 +37,20 @@ A ready build's record, history entries and feed entries are added together.
 
 State is written to SQLite in `$DATA_DIR` (WAL, full sync) in one transaction before the
 request that changed it is answered, or before a finished build is visible to anyone. A
-killed process restarts with all of that and none of the results of a build that was
-still running: its dossier shows its last completed build, or `failed` if none. Each
-charge is also written as it is made, and at the next start the interrupted build is
-recorded as a failed one with its time and what it had been charged, so `spent_units`
-(also with `as_of`) keeps it. The engine reports a call's price before sending it and
-takes it back only when the provider refuses the call with an error status, so calls
-still unanswered at the kill are counted too. The rows are export records, checked on
-load like an import.
+build's own row is written when it starts. The engine asks to spend before sending each
+call (`on_spend`), and the reservation is written, together with its batch's total, before
+the call may leave; a refused call is released. A killed process restarts with all of
+that. Every build that was running is then ended at once as `failed`: the fields stay as
+they were, and everything reserved or billed stays in `spent_units`, also in the batch's.
+It is not resumed, so a build never spends more than 80 units across a restart. The rows
+are export records, checked on load like an import.
+
+## Batches
+
+A batch's builds reserve from one budget: a call that would take the batch past
+`budget_units` is refused before it is sent, and the build completes with what it has.
+All reservations happen on the event loop, so concurrent builds cannot overrun it. A
+domain that already has a dossier is listed but not researched.
 
 ## Screens (`app/web/`)
 
@@ -73,6 +79,10 @@ the stored ones to be exactly those. A candidate's `learned_at` is therefore the
 the first build, in build order, that gathered it.
 
 ## Upgrades
+
+Imported candidates take the host of their URL as origin; no earlier stage gathered
+investors. A stage-3 export keeps its builds: each is made again from its page versions
+by this stage's rules, and what stage 3 had stored must come out the same.
 
 Stage-1 and stage-2 exports record no earlier builds, so a researched dossier arrives as
 one ready build at `researched_at` holding all its spending, with one page version per
