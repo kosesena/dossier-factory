@@ -1,0 +1,146 @@
+[
+  {
+    "scenario": "control",
+    "served_ceo_sentences": [
+      {
+        "url": "https://evidence-lab.test/team",
+        "text": "Evidence Lab CEO: Dana Ruiz."
+      },
+      {
+        "url": "https://evidence-lab.test/team",
+        "text": "Evidence Lab CEO: Dana Ruiz."
+      }
+    ],
+    "independent_values": [
+      "Dana Ruiz",
+      "Dana Ruiz"
+    ],
+    "returned_ceo": "Dana Ruiz",
+    "valid_returned_citations": [
+      {
+        "url": "https://evidence-lab.test/team",
+        "excerpt": "Evidence Lab CEO: Dana Ruiz.",
+        "provider": "nimble"
+      }
+    ],
+    "extract_statuses": [
+      200
+    ],
+    "elapsed_seconds": 6.293283044011332
+  },
+  {
+    "scenario": "one",
+    "served_ceo_sentences": [
+      {
+        "url": "https://evidence-lab.test/team",
+        "text": "Evidence Lab CEO: Dana Ruiz."
+      },
+      {
+        "url": "https://evidence-lab.test/team",
+        "text": "Evidence Lab CEO: Dana Ruiz."
+      }
+    ],
+    "independent_values": [
+      "Dana Ruiz",
+      "Dana Ruiz"
+    ],
+    "returned_ceo": "Dana Ruiz",
+    "valid_returned_citations": [
+      {
+        "url": "https://evidence-lab.test/team",
+        "excerpt": "Evidence Lab CEO: Dana Ruiz.",
+        "provider": "nimble"
+      }
+    ],
+    "extract_statuses": [
+      429,
+      200
+    ],
+    "elapsed_seconds": 7.275295419967733
+  },
+  {
+    "scenario": "three",
+    "served_ceo_sentences": [
+      {
+        "url": "https://evidence-lab.test/team",
+        "text": "Evidence Lab CEO: Dana Ruiz."
+      },
+      {
+        "url": "https://evidence-lab.test/team",
+        "text": "Evidence Lab CEO: Dana Ruiz."
+      }
+    ],
+    "independent_values": [
+      "Dana Ruiz",
+      "Dana Ruiz"
+    ],
+    "returned_ceo": "Dana Ruiz",
+    "valid_returned_citations": [
+      {
+        "url": "https://evidence-lab.test/team",
+        "excerpt": "Evidence Lab CEO: Dana Ruiz.",
+        "provider": "nimble"
+      }
+    ],
+    "extract_statuses": [
+      429,
+      429,
+      429,
+      200
+    ],
+    "elapsed_seconds": 9.03488108702004
+  },
+  {
+    "scenario": "three-1s",
+    "served_ceo_sentences": [
+      {
+        "url": "https://evidence-lab.test/team",
+        "text": "Evidence Lab CEO: Dana Ruiz."
+      },
+      {
+        "url": "https://evidence-lab.test/team",
+        "text": "Evidence Lab CEO: Dana Ruiz."
+      }
+    ],
+    "independent_values": [
+      "Dana Ruiz",
+      "Dana Ruiz"
+    ],
+    "returned_ceo": "Dana Ruiz",
+    "valid_returned_citations": [
+      {
+        "url": "https://evidence-lab.test/team",
+        "excerpt": "Evidence Lab CEO: Dana Ruiz.",
+        "provider": "nimble"
+      }
+    ],
+    "extract_statuses": [
+      429,
+      429,
+      429,
+      200
+    ],
+    "elapsed_seconds": 9.51810150500387
+  },
+  {
+    "scenario": "extract-refused",
+    "served_ceo_sentences": [
+      {
+        "url": "https://evidence-lab.test/team",
+        "text": "Evidence Lab CEO: Dana Ruiz."
+      }
+    ],
+    "independent_values": [
+      "Dana Ruiz"
+    ],
+    "returned_ceo": null,
+    "valid_returned_citations": [],
+    "extract_statuses": [
+      429,
+      429,
+      429,
+      429
+    ],
+    "elapsed_seconds": 5.968010753043927
+  }
+]

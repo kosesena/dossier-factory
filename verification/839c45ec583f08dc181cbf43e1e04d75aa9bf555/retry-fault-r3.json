@@ -1,0 +1,260 @@
+[
+  {
+    "refusals": 3,
+    "elapsed_seconds": 9.291160713066347,
+    "expected": {
+      "ceo": "Dana Ruiz",
+      "funding_total": 12000000
+    },
+    "actual": {
+      "ceo": null,
+      "funding_total": 12000000
+    },
+    "complete": false,
+    "within_10_seconds": true,
+    "spent": 32,
+    "budget_ok": true,
+    "outcome_ok": true,
+    "calls": [
+      {
+        "method": "search",
+        "key": "evidence-lab.test",
+        "attempt": 1,
+        "status": 429,
+        "seconds": 0.9514960839878768
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test legal name registered name company register",
+        "attempt": 1,
+        "status": 429,
+        "seconds": 0.9536759170005098
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test headquarters head office based in",
+        "attempt": 1,
+        "status": 429,
+        "seconds": 0.9539755420992151
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test chief executive CEO leadership team",
+        "attempt": 1,
+        "status": 429,
+        "seconds": 0.954807374975644
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test founded established incorporated",
+        "attempt": 1,
+        "status": 429,
+        "seconds": 0.9548410420538858
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test employees staff headcount people",
+        "attempt": 1,
+        "status": 429,
+        "seconds": 0.9548636669060215
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test total funding raised investment",
+        "attempt": 1,
+        "status": 429,
+        "seconds": 0.9548828760161996
+      },
+      {
+        "method": "research",
+        "key": "Research the company at the domain evidence-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+        "attempt": 1,
+        "status": 429,
+        "seconds": 0.9548583339201286
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test",
+        "attempt": 2,
+        "status": 429,
+        "seconds": 0.9522891259985045
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test legal name registered name company register",
+        "attempt": 2,
+        "status": 429,
+        "seconds": 0.955166665953584
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test headquarters head office based in",
+        "attempt": 2,
+        "status": 429,
+        "seconds": 0.9560660409042612
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test chief executive CEO leadership team",
+        "attempt": 2,
+        "status": 429,
+        "seconds": 0.9561032500350848
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test founded established incorporated",
+        "attempt": 2,
+        "status": 429,
+        "seconds": 0.9561255840817466
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test employees staff headcount people",
+        "attempt": 2,
+        "status": 429,
+        "seconds": 0.9561934580560774
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test total funding raised investment",
+        "attempt": 2,
+        "status": 429,
+        "seconds": 0.9562304170103744
+      },
+      {
+        "method": "research",
+        "key": "Research the company at the domain evidence-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+        "attempt": 2,
+        "status": 429,
+        "seconds": 0.9562814160017297
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test",
+        "attempt": 3,
+        "status": 429,
+        "seconds": 0.9513730409089476
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test legal name registered name company register",
+        "attempt": 3,
+        "status": 429,
+        "seconds": 0.9518351260339841
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test headquarters head office based in",
+        "attempt": 3,
+        "status": 429,
+        "seconds": 0.9522585840895772
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test chief executive CEO leadership team",
+        "attempt": 3,
+        "status": 429,
+        "seconds": 0.9522816260578111
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test founded established incorporated",
+        "attempt": 3,
+        "status": 429,
+        "seconds": 0.9522985010407865
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test employees staff headcount people",
+        "attempt": 3,
+        "status": 429,
+        "seconds": 0.9523161260876805
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test total funding raised investment",
+        "attempt": 3,
+        "status": 429,
+        "seconds": 0.9523299590218812
+      },
+      {
+        "method": "research",
+        "key": "Research the company at the domain evidence-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+        "attempt": 3,
+        "status": 429,
+        "seconds": 0.9523908339906484
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test",
+        "attempt": 4,
+        "status": 200,
+        "seconds": 0.9506948339985684
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test legal name registered name company register",
+        "attempt": 4,
+        "status": 200,
+        "seconds": 0.955290584010072
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test headquarters head office based in",
+        "attempt": 4,
+        "status": 200,
+        "seconds": 0.955368208931759
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test chief executive CEO leadership team",
+        "attempt": 4,
+        "status": 200,
+        "seconds": 0.9553674589842558
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test founded established incorporated",
+        "attempt": 4,
+        "status": 200,
+        "seconds": 0.9553674170747399
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test employees staff headcount people",
+        "attempt": 4,
+        "status": 200,
+        "seconds": 0.9553932920098305
+      },
+      {
+        "method": "search",
+        "key": "evidence-lab.test total funding raised investment",
+        "attempt": 4,
+        "status": 200,
+        "seconds": 0.9553980010095984
+      },
+      {
+        "method": "research",
+        "key": "Research the company at the domain evidence-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+        "attempt": 4,
+        "status": 200,
+        "seconds": 0.9554029590217397
+      },
+      {
+        "method": "extract",
+        "key": "https://evidence-lab.test/team",
+        "attempt": 1,
+        "status": 429,
+        "seconds": 0.9530680000316352
+      },
+      {
+        "method": "extract",
+        "key": "https://evidence-lab.test/team",
+        "attempt": 2,
+        "status": 429,
+        "seconds": 0.9550756259122863
+      }
+    ],
+    "simulation": true
+  }
+]

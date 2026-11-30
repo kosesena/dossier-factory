@@ -1,0 +1,250 @@
+{
+  "sha": "839c45ec583f08dc181cbf43e1e04d75aa9bf555",
+  "checks": [
+    {
+      "clause": "§5",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0459
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.037
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§8",
+      "check": "every actual provider answer <=1s",
+      "ok": true,
+      "actual": 0.9019717089831829
+    },
+    {
+      "clause": "§8",
+      "check": "actual service build terminal within 10s",
+      "ok": true,
+      "actual": 5.180209461017512,
+      "expected": 10
+    },
+    {
+      "clause": "§8/§9",
+      "check": "all-provider-errors failed zero spend",
+      "ok": true
+    }
+  ],
+  "artifacts": {
+    "provider_calls": [
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9006130000343546,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9004496249835938,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.900626334012486,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9007806669687852,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/agents/runs",
+        "status": 500,
+        "elapsed_seconds": 0.9004789169412106,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9011174590559676,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9004547919612378,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9011890429537743,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.900497917085886,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/agents/runs",
+        "status": 500,
+        "elapsed_seconds": 0.9005576260387897,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9007923341123387,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9009451670572162,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9003944180440158,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9011556679615751,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9010580839822069,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9007643760414794,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9001575829461217,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9008454590803012,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/agents/runs",
+        "status": 500,
+        "elapsed_seconds": 0.9015730420360342,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9015202090376988,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9013850420014933,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9014311669161543,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9019717089831829,
+        "cost": 0
+      },
+      {
+        "path": "/nimble/v2/search",
+        "status": 500,
+        "elapsed_seconds": 0.9010328750591725,
+        "cost": 0
+      }
+    ],
+    "elapsed_seconds": 5.180209461017512,
+    "dossier": {
+      "dossier_id": "d_e3b6419d4377705998399566",
+      "domain": "quillmate.test",
+      "state": "failed",
+      "researched_at": null,
+      "spent_units": 0,
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": []
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": []
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": []
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": []
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": []
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": []
+        }
+      }
+    }
+  }
+}
