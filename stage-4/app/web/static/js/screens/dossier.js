@@ -16,16 +16,28 @@ const POLL_MS = 1500;
 // A stage-1 service, which a browser may still be reading while it is upgraded, sends none.
 const candidatesOf = (field) => field.candidates ?? [];
 
-// How many of the six company facts are supported, and by how many pages.
+// How well the six company facts are supported. Pages of one origin are one source.
 function supportLine(fields) {
   const all = FIELDS.map((name) => fields[name]);
   const supported = all.filter((field) => field.status !== "unknown").length;
-  const sources = new Set(all.flatMap((field) =>
-    [...candidatesOf(field), ...field.citations].map((entry) => entry.url))).size;
   const contested = all.filter((field) => field.status === "contested").length;
   if (!supported) return "No field is supported by evidence yet.";
-  return `${supported} of 6 fields supported by ${plural(sources, "source page")}`
+  const corroborated = all.filter((field) => field.corroborated).length;
+  return `${supported} of 6 fields supported · ${corroborated} backed by independent sources`
     + (contested ? ` · ${plural(contested, "field")} contested` : " · no disagreements");
+}
+
+// The independent sources behind the value, and since when there have been two or more.
+function support(field) {
+  if (!field.origins?.length) return null; // unknown, or an older service answering
+  const since = field.corroborated_since
+    ? `Two or more standing sources since ${formatTime(field.corroborated_since)}` : null;
+  return el("div", { class: "support-by" },
+    el("span", { class: `chip ${field.corroborated ? "chip-info" : "status-chip-unknown"}` },
+      field.corroborated ? "Corroborated" : "Not corroborated"),
+    el("span", { class: "small" },
+      `${plural(field.origins.length, "independent source")}: ${field.origins.join(", ")}`),
+    since ? el("span", { class: "muted small" }, since) : null);
 }
 
 function hero(dossier) {
@@ -109,6 +121,20 @@ function executivesCard(field) {
     members.length ? el("dl", { class: "members" }, ...members)
       : el("p", { class: "no-value" }, "No source names a finance, operations or technology chief."),
     dates(field),
+    support(field),
+    el("div", { class: "citations" },
+      ...field.citations.map((entry) => citation(entry, field.candidates))));
+}
+
+// Like the executives card, outside the screen contract's test ids.
+function investorsCard(field) {
+  return el("section", { class: `card field full status-${field.status}` },
+    el("header", {}, el("h2", {}, fieldIcon("investors"), "Investors"), statusChip(field.status)),
+    field.value
+      ? el("ul", { class: "investors" }, ...field.value.map((name) => el("li", {}, name)))
+      : el("p", { class: "no-value" }, "No investor is confirmed by a company page, a filing or two independent sources."),
+    dates(field),
+    support(field),
     el("div", { class: "citations" },
       ...field.citations.map((entry) => citation(entry, field.candidates))));
 }
@@ -132,6 +158,7 @@ function fieldCard(name, field) {
         `Sources disagree. Also reported: ${others.join("; ")}`)
       : null,
     dates(field),
+    support(field),
     testid(`field-citations-${name}`, "div", { class: "citations" },
       ...field.citations.map((entry, index) => citation(entry, candidatesOf(field),
         { "data-testid": `citation-${name}-${index + 1}`, "data-provider": entry.provider }))));
@@ -188,10 +215,11 @@ export function dossierScreen(screen, requested) {
     const snapshot = JSON.stringify(dossier);
     if (snapshot === shown) return;
     shown = snapshot;
-    const { executives } = dossier.fields; // absent while an older service answers
+    const { executives, investors } = dossier.fields; // absent while an older service answers
     content.replaceChildren(...[hero(dossier), stateNotice(dossier),
       ...FIELDS.map((name) => fieldCard(name, dossier.fields[name])),
-      executives ? executivesCard(executives) : null].filter(Boolean));
+      executives ? executivesCard(executives) : null,
+      investors ? investorsCard(investors) : null].filter(Boolean));
   }
 
   const reads = latestReads(() => call("GET", path), render, () => {

@@ -10,7 +10,8 @@ import json
 from app.checks import an_array, an_object, count, filled, require, text, timestamp
 from app.clock import is_date, parse_timestamp
 from app.history import VERSION_CANDIDATE_KEYS
-from app.state import ALL_FIELDS, EXECUTIVE_TITLES, EXECUTIVES, HEADCOUNT_RANGES
+from app.state import (ALL_FIELDS, EXECUTIVE_TITLES, EXECUTIVES, HEADCOUNT_RANGES,
+                       INVESTORS)
 
 EXCERPT_LIMIT = 500
 PROVIDERS = ("nimble", "tavily", "kernel", "browserbase")
@@ -28,7 +29,8 @@ def person(value: object) -> None:
 
 
 def check_value(name: str, value: object) -> None:
-    """The value domains of stage-1 spec §4 and Appendix A.4, and of executives."""
+    """The value domains of stage-1 spec §4 and Appendix A.4, of executives and of
+    investors."""
     if name == "founded_year":
         require(1800 <= count(value) <= 2099)
     elif name == "funding_total":
@@ -41,6 +43,11 @@ def check_value(name: str, value: object) -> None:
         require(bool(titles) and titles == [t for t in EXECUTIVE_TITLES if t in titles])
         for member in members:
             person(member["name"])
+    elif name == INVESTORS:
+        names = an_array(value)
+        for entry in names:
+            person(entry)
+        require(bool(names) and names == sorted(set(names)))
     else:
         person(value)
 
@@ -60,6 +67,8 @@ def check_page(name: str, item: dict) -> None:
     if name == EXECUTIVES:
         require(item["title"] in EXECUTIVE_TITLES)
         person(item["value"])
+    elif name == INVESTORS:
+        person(item["value"])  # a candidate names one investor
     else:
         check_value(name, item["value"])
     check_source(item)
@@ -76,16 +85,32 @@ def _titled(name: str, keys: tuple[str, ...]) -> tuple[str, ...]:
     return (*keys, "title") if name == EXECUTIVES else keys
 
 
-def version(value: object) -> dict:
+def version(value: object, names: tuple[str, ...] = ALL_FIELDS,
+            keys: tuple[str, ...] = VERSION_CANDIDATE_KEYS) -> dict:
+    """A page version; `names` and `keys` are those of the stage that exported it."""
     item = an_object(value, ("url", "true_from", "candidates"))
     filled(item["url"])
     check_date(item["true_from"])
     for candidate in an_array(item["candidates"]):
         require(isinstance(candidate, dict) and "field" in candidate)
         name = candidate["field"]
-        require(name in ALL_FIELDS)
-        an_object(candidate, _titled(name, VERSION_CANDIDATE_KEYS))
+        require(name in names)
+        an_object(candidate, _titled(name, keys))
         check_page(name, candidate)
         check_date(candidate["true_from"])
+        if "origin" in keys:
+            filled(candidate["origin"])
         require(candidate["url"] == item["url"])
     return item
+
+
+def check_pages(versions: list) -> None:
+    """One version for each page a build gathered, its candidates dated as the page is,
+    of one origin, and each stated once."""
+    require(len({entry["url"] for entry in versions}) == len(versions))
+    found = [(c["field"], c.get("title"), c["value"], c["url"])
+             for entry in versions for c in entry["candidates"]]
+    require(len(set(found)) == len(found))
+    for entry in versions:
+        require(all(c["true_from"] == entry["true_from"] for c in entry["candidates"]))
+        require(len({c.get("origin") for c in entry["candidates"]}) <= 1)

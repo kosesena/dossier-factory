@@ -11,7 +11,7 @@ import unittest
 
 from app.errors import ApiError
 from app.snapshot import export_document, read_document
-from test_history import researched
+from test_history import as_stage3, researched, with_a_batch
 from test_snapshot import document, stage1_document
 
 JUNK = (None, True, 0, -1, 1.5, 10**30, "", "bogus", "executives", "cfo", "ceo", "a.test",
@@ -43,8 +43,9 @@ def changed(document_, path, value):
 
 class RobustnessTest(unittest.TestCase):
     def test_no_replaced_part_crashes_an_import(self):
-        shapes = {"stage 3": export_document(researched()), "stage 2": document(),
-                  "stage 1": stage1_document()}
+        shapes = {"stage 4": export_document(with_a_batch()),
+                  "stage 3": as_stage3(export_document(researched())),
+                  "stage 2": document(), "stage 1": stage1_document()}
         crashes = {}
         for shape, original in shapes.items():
             read_document(copy.deepcopy(original))  # control

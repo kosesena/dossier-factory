@@ -8,15 +8,16 @@ Docker: `pip install -r requirements.txt && PORT=8080 python -m app`.
 | Module | Responsibility |
 |---|---|
 | `__main__.py`, `application.py` | Server start; routes and error handlers |
-| `api/` | Endpoints: `auth`, `dossiers`, `changes`, `control`; shared `session` (bearer) and `idempotency` |
+| `api/` | Endpoints: `auth`, `dossiers`, `batches`, `changes`, `control`; shared `session` (bearer) and `idempotency` |
 | `requests.py`, `errors.py` | Bounded input parsing; the error envelope |
 | `state.py` | In-memory data model |
 | `storage.py` | The `Store` holding the current state and its copy on disk |
 | `history.py` | What a ready build adds: fields, `learned_at`, history and feed; `as_of` and versions |
-| `builds.py` | Background builds, one per dossier |
+| `builds.py` | Background builds, one per dossier; reserves a batch's budget |
+| `standing.py` | `corroborated_since`, from the standing origins of each value or member |
 | `fixtures.py` | Reset fixtures |
 | `snapshot.py`, `imported_fields.py`, `checks.py` | Export and import of this stage's state |
-| `upgrade.py` | Dossiers from stage-1 and stage-2 exports |
+| `upgrade.py` | Dossiers from exports of stages 1 to 3 |
 | `passwords.py`, `clock.py`, `domains.py` | scrypt hashing; service clock; domain rules |
 
 - **Atomicity:** state is only touched on the event loop, with no `await` inside a
@@ -36,14 +37,24 @@ A ready build's record, history entries and feed entries are added together.
 
 State is written to SQLite in `$DATA_DIR` (WAL, full sync) in one transaction before the
 request that changed it is answered, or before a finished build is visible to anyone. A
-killed process restarts with all of that and none of the results of a build that was
-still running: its dossier shows its last completed build, or `failed` if none. Each
-charge is also written as it is made, and at the next start the interrupted build is
-recorded as a failed one with its time and what it had been charged, so `spent_units`
-(also with `as_of`) keeps it. The engine reports a call's price before sending it and
-takes it back only when the provider refuses the call with an error status, so calls
-still unanswered at the kill are counted too. The rows are export records, checked on
-load like an import.
+build's own row is written when it starts. The engine asks to spend before sending each
+call (`on_spend`), and the reservation is written, together with its batch's total, before
+the call may leave; a refused call is released. A killed process restarts with all of
+that. Every build that was running is then ended at once as `failed`: the fields stay as
+they were, and everything reserved or billed stays in `spent_units`, also in the batch's.
+It is not resumed, so a build never spends more than 80 units across a restart. The rows
+are export records, checked on load like an import.
+
+## Batches
+
+A batch's builds reserve from one budget. The first call that would take the batch past
+`budget_units` is refused before it is sent and closes the batch: none of its builds
+makes another provider call, even a cheaper one or after a release, and each completes
+with what it has. (A build's own 80-unit limit affects that build only.) The engine is
+also told to plan each build around an even share of the budget (at most 80), so that the
+research runs of a large batch do not take what is needed to read pages.
+All reservations happen on the event loop, so concurrent builds cannot overrun it. A
+domain that already has a dossier is listed but not researched.
 
 ## Screens (`app/web/`)
 
@@ -72,6 +83,10 @@ the stored ones to be exactly those. A candidate's `learned_at` is therefore the
 the first build, in build order, that gathered it.
 
 ## Upgrades
+
+Imported candidates take the host of their URL as origin; no earlier stage gathered
+investors. A stage-3 export keeps its builds: each is made again from its page versions
+by this stage's rules, and what stage 3 had stored must come out the same.
 
 Stage-1 and stage-2 exports record no earlier builds, so a researched dossier arrives as
 one ready build at `researched_at` holding all its spending, with one page version per

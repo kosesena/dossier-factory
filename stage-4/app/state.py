@@ -14,8 +14,13 @@ HEADCOUNT_RANGES = ("1-10", "11-50", "51-200", "201-500", "501-1000", "1001-5000
                     "10001+")
 EXECUTIVES = "executives"
 EXECUTIVE_TITLES = ("cfo", "coo", "cto")
+INVESTORS = "investors"
 # Every field of a dossier, in the order the change feed numbers them.
-ALL_FIELDS = (*FIELD_NAMES, EXECUTIVES)
+ALL_FIELDS = (*FIELD_NAMES, EXECUTIVES, INVESTORS)
+BATCH_DOMAIN_LIMIT = 50
+# No build spends more (stage-1 spec §9).
+BUILD_BUDGET_LIMIT = 80
+BATCH_BUDGET_LIMIT = 100_000
 ID_LIMIT = 64
 IDEMPOTENCY_KEY_LIMIT = 255
 
@@ -26,7 +31,8 @@ def new_id(prefix: str) -> str:
 
 def unknown_fields() -> dict:
     return {name: {"value": None, "status": "unknown", "citations": [], "true_from": None,
-                   "learned_at": None, "candidates": []}
+                   "learned_at": None, "candidates": [], "origins": [], "corroborated": False,
+                   "corroborated_since": None}
             for name in ALL_FIELDS}
 
 
@@ -95,6 +101,44 @@ class Dossier:
         return self.fields["legal_name"]["value"]
 
 
+@dataclass
+class Batch:
+    """Several first builds under one budget (stage-4 spec, Batches)."""
+
+    batch_id: str
+    user_id: str
+    budget_units: int
+    domains: tuple[str, ...]
+    # Reserved or billed by its builds; never more than the budget.
+    spent_units: int = 0
+    # Set by the first call that did not fit the budget. Not kept on disk or in
+    # exports: it matters only while builds run, and none survives either.
+    closed: bool = False
+    # The dossiers whose build by this batch is still running, by domain.
+    running: dict[str, Dossier] = field(default_factory=dict)
+
+    @property
+    def state(self) -> str:
+        return "running" if self.running else "done"
+
+    def share(self, number: int, builds: int) -> int:
+        """The part of the budget the engine plans build `number` of `builds` around, so
+        that the first calls of some do not take what the others need to read pages."""
+        return self.budget_units // builds + (number < self.budget_units % builds)
+
+    def admits(self, units: int) -> bool:
+        """Whether the batch may make a call costing `units`. The first that would
+        take it past its budget closes it to every later call (D4-7)."""
+        if self.spent_units + units > self.budget_units:
+            self.closed = True
+        return not self.closed
+
+    @property
+    def settled_units(self) -> int:
+        """What its finished builds spent."""
+        return self.spent_units - sum(d.running_units for d in self.running.values())
+
+
 @dataclass(frozen=True)
 class IdempotencyKey:
     user_id: str
@@ -116,6 +160,7 @@ class State:
         self.tokens: dict[str, str] = {}
         self.dossiers: dict[str, Dossier] = {}
         self.idempotency: dict[IdempotencyKey, IdempotencyRecord] = {}
+        self.batches: dict[str, Batch] = {}
         # The change feed, in ascending seq.
         self.changes: list[dict] = []
 

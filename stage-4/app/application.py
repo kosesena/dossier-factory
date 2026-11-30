@@ -8,7 +8,7 @@ from starlette.exceptions import HTTPException
 from starlette.requests import ClientDisconnect, Request
 from starlette.routing import Mount, Route
 
-from app.api import auth, changes, control, dossiers, pages
+from app.api import auth, batches, changes, control, dossiers, pages
 from app.builds import BuildRunner
 from app.clock import Clock
 from app.errors import ApiError, error_response
@@ -38,8 +38,8 @@ async def _unexpected(_: Request, error: Exception):
 
 
 def create_app(data_directory: Path) -> Starlette:
-    endpoints = (auth.ROUTES + pages.ROUTES + dossiers.ROUTES + changes.ROUTES
-                 + control.ROUTES)
+    endpoints = (auth.ROUTES + pages.ROUTES + dossiers.ROUTES + batches.ROUTES
+                 + changes.ROUTES + control.ROUTES)
     app = Starlette(
         routes=[Route(path, endpoint, methods=[method]) for method, path, endpoint in endpoints]
         + [Mount("/static", app=pages.static_files)],

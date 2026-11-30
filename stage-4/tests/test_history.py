@@ -16,21 +16,26 @@ from app.history import record_failure, record_ready, snapshot_at, versions_at
 from app.passwords import DECOY_HASH
 from app.research.versions import values_at
 from app.snapshot import export_document, import_document
-from app.state import Dossier, State, User
+from app.state import Batch, Dossier, IdempotencyKey, IdempotencyRecord, State, User
 from app.storage import Store
 
 DAY = "2026-03-{:02d}T09:00:00+00:00"
 
 
-def version(url, true_from, **found):
-    """A page version; each keyword is a field or executive title and the name it states."""
+def version(url, true_from, origin=None, investor=None, **found):
+    """A page version; each keyword is a field or executive title and the name it states.
+    Its origin is its host unless given."""
+    shared = {"url": url, "excerpt": "", "provider": "nimble", "kind": "own",
+              "published_at": None, "true_from": true_from,
+              "origin": origin or url.split("/")[2]}
     candidates = []
     for name, value in found.items():
         label = {"title": name} if name in ("cfo", "coo", "cto") else {}
-        candidates.append({
-            "field": "executives" if label else name, **label, "value": value, "url": url,
-            "excerpt": f"a sentence stating {value}", "provider": "nimble", "kind": "own",
-            "published_at": None, "true_from": true_from})
+        candidates.append({**shared, "field": "executives" if label else name, **label,
+                           "value": value, "excerpt": f"a sentence stating {value}"})
+    if investor:
+        candidates.append({**shared, "field": "investors", "value": investor,
+                           "excerpt": f"a sentence naming {investor}"})
     return {"url": url, "true_from": true_from, "candidates": candidates}
 
 
@@ -138,7 +143,103 @@ INVALID = {
 }
 
 
+class CorroborationTest(unittest.TestCase):
+    def build(self, day, *versions):
+        record_ready(self.state, self.dossier, DAY.format(day), 1, list(versions))
+        return self.dossier.fields
+
+    def setUp(self):
+        self.state = State()
+        self.dossier = self.state.dossiers["a.test"] = Dossier("d_1", "a.test")
+
+    def test_standing_origins_gather_across_builds_while_the_value_holds(self):
+        first = self.build(1, version("https://a.test/", "2025-01-01", ceo="Dana Ruiz"))
+        self.assertIsNone(first["ceo"]["corroborated_since"])
+        # Only another origin is seen now; the first one still stands.
+        second = self.build(2, version("https://b.test/", "2025-01-01", ceo="Dana Ruiz"))
+        self.assertEqual((second["ceo"]["corroborated"], second["ceo"]["corroborated_since"]),
+                         (False, DAY.format(2)))
+        third = self.build(3, version("https://b.test/", "2025-01-01", ceo="Dana Ruiz"))
+        self.assertEqual(third["ceo"]["corroborated_since"], DAY.format(2))
+
+    def test_pages_of_one_origin_are_one_source(self):
+        fields = self.build(1, version("https://a.test/", None, ceo="Dana Ruiz"),
+                            version("https://copy.test/", None, origin="a.test",
+                                    ceo="Dana Ruiz"))
+        self.assertIsNone(fields["ceo"]["corroborated_since"])
+
+    def test_a_new_value_starts_with_no_standing_origin(self):
+        self.build(1, version("https://a.test/", "2025-01-01", ceo="Dana Ruiz"),
+                   version("https://b.test/", "2025-01-01", ceo="Dana Ruiz"))
+        self.build(2, version("https://a.test/", "2026-01-01", ceo="Lee Park"))
+        back = self.build(3, version("https://b.test/", "2027-01-01", ceo="Dana Ruiz"))
+        self.assertIsNone(back["ceo"]["corroborated_since"])
+
+    def test_a_member_that_left_does_not_delay_the_others(self):
+        ana = (version("https://a.test/", None, cfo="Ana Silva"),
+               version("https://b.test/", None, cfo="Ana Silva"))
+        self.build(1, *ana)
+        joined = self.build(2, *ana, version("https://a.test/t", None, cto="Ben Okafor"))
+        self.assertIsNone(joined["executives"]["corroborated_since"])
+        left = self.build(3, *ana)
+        self.assertEqual(left["executives"]["corroborated_since"], DAY.format(1))
+
+    def test_every_executive_needs_two_origins(self):
+        pages = (version("https://a.test/", None, cfo="Ana Silva", cto="Ben Okafor"),
+                 version("https://b.test/", None, cfo="Ana Silva"))
+        self.assertIsNone(self.build(1, *pages)["executives"]["corroborated_since"])
+        later = self.build(2, *pages, version("https://c.test/", None, cto="Ben Okafor"))
+        self.assertEqual(later["executives"]["corroborated_since"], DAY.format(2))
+
+
+def as_stage3(exported):
+    """The export a stage-3 service would have made of the same state: no origins,
+    corroboration, investors or batches."""
+    document_ = copy.deepcopy(exported)
+    content = document_["state"]
+    content["schema"] = 3
+    del content["batches"]
+    for record in content["dossiers"]:
+        del record["history"]["investors"]
+        for build in record["builds"]:
+            for page in build["versions"]:
+                for candidate in page["candidates"]:
+                    del candidate["origin"]
+            for result in (build["fields"] or {}).values():
+                for added in ("origins", "corroborated", "corroborated_since"):
+                    del result[added]
+                for candidate in result["candidates"]:
+                    del candidate["origin"]
+            (build["fields"] or {}).pop("investors", None)
+    return document_
+
+
+def with_a_batch():
+    state = researched()
+    state.batches["b_1"] = Batch("b_1", "u_1", 100, ("a.test",), spent_units=33)
+    response = {"batch_id": "b_1", "state": "running", "budget_units": 100, "spent_units": 0,
+                "dossiers": [{"domain": "a.test", "state": "building"}]}
+    state.idempotency[IdempotencyKey("u_1", "POST", "/batches", "k")] = IdempotencyRecord(
+        '{"budget_units": 100, "domains": ["WWW.a.test"]}', response)
+    return state
+
+
 class SnapshotTest(unittest.TestCase):
+    def test_batches_and_their_responses_round_trip(self):
+        exported = export_document(with_a_batch())
+        self.assertEqual(export_document(import_document(copy.deepcopy(exported))), exported)
+
+    def test_stage3_export_keeps_its_builds_history_and_feed(self):
+        exported = export_document(researched())
+        upgraded = export_document(import_document(as_stage3(exported)))
+        self.assertEqual(upgraded, exported)
+
+    def test_stage3_export_that_stage_3_could_not_have_made_is_rejected(self):
+        broken = as_stage3(export_document(researched()))
+        broken["state"]["dossiers"][0]["builds"][0]["fields"]["ceo"]["value"] = "Someone"
+        with self.assertRaises(ApiError):
+            import_document(broken)
+
     def test_backstop_turns_an_unforeseen_error_into_a_rejection(self):
         with mock.patch("app.snapshot.read_document", side_effect=KeyError("bogus")), \
                 self.assertLogs("app.snapshot", "ERROR"), \
@@ -207,12 +308,12 @@ class StorageTest(unittest.TestCase):
             dossier.building = True
             for units in (25, 10):
                 dossier.running_units += units
-                store.save_spending(store.state, dossier, DAY.format(5))
+                store.save_spending(store.state, dossier, DAY.format(5), None)
             for _ in range(2):  # a second restart must not count it again
                 again, _ = self.reopened(directory)
                 found = again.state.dossiers["a.test"]
                 self.assertEqual((found.state, found.researched_at, found.spent_units),
-                                 ("ready", DAY.format(3), 68))
+                                 ("failed", DAY.format(3), 68))
             before = snapshot_at(found, parse_timestamp(DAY.format(4)))[1]
             after = snapshot_at(found, parse_timestamp(DAY.format(5)))[1]
             self.assertEqual((before, after), (33, 68))
@@ -225,13 +326,13 @@ class StorageTest(unittest.TestCase):
             store.replace(researched())
             dossier = store.state.dossiers["a.test"]
             dossier.running_units = 9
-            store.save_spending(store.state, dossier, DAY.format(5))
+            store.save_spending(store.state, dossier, DAY.format(5), None)
             dossier.running_units = 0
             record_failure(dossier, DAY.format(5), 9)
             store.commit(store.state, dossiers=[dossier], ended=[dossier])
             self.assertEqual(self.reopened(directory)[0].state.dossiers["a.test"].spent_units, 42)
             dossier.running_units = 4
-            store.save_spending(store.state, dossier, DAY.format(6))
+            store.save_spending(store.state, dossier, DAY.format(6), None)
             store.replace(researched())
             self.assertEqual(self.reopened(directory)[0].state.dossiers["a.test"].spent_units, 33)
 

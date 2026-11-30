@@ -11,6 +11,8 @@ const PATHS = {
 
 PATHS.executives = "M8 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2 20c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5M16 8h6M16 12h6M17 16h5";
 
+PATHS.investors = "M3 21h18M5 21V10M19 21V10M9.5 21V10M14.5 21V10M3 10l9-6 9 6z";
+
 const SVG = "http://www.w3.org/2000/svg";
 
 export function fieldIcon(field) {

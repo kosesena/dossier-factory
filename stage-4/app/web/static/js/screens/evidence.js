@@ -12,6 +12,7 @@ function candidate(domain, legalName, value, entry, attributes = {}) {
     : "No publication date", `Retrieved ${formatTime(entry.retrieved_at)}`];
   if (entry.true_from) times.push(`Holds since ${formatDate(entry.true_from)}`);
   if (entry.learned_at) times.push(`First recorded ${formatTime(entry.learned_at)}`);
+  if (entry.origin) times.unshift(`Source of origin: ${entry.origin}`);
   return el("article", { class: `row candidate ${entry.selected ? "selected" : ""}`, ...attributes },
   monogram(domain, legalName),
   el("div", { class: "row-main" },
@@ -36,8 +37,8 @@ function contract(field, entry, number) {
   };
 }
 
-function section(icon, title, { status, candidates }, list) {
-  return el("section", { class: `card ${icon === "executives" ? "full" : "half"}` },
+function section(icon, title, { status, candidates }, list, width = "half") {
+  return el("section", { class: `card ${width}` },
     el("header", {},
       el("h2", {}, fieldIcon(icon), title),
       el("span", { class: "chips" },
@@ -58,15 +59,16 @@ function fieldSection(dossier, field) {
           "No source states this.")])));
 }
 
-function executivesSection(dossier) {
-  const result = dossier.fields.executives;
+// Executives and investors: lists of people or firms, outside the screen contract.
+function memberSection(dossier, name, title, describe) {
+  const result = dossier.fields[name];
   const legalName = dossier.fields.legal_name.value;
-  return section("executives", "Executives", result,
+  return section(name, title, result,
     el("div", { class: "candidates" },
       ...(result.candidates.length
         ? result.candidates.map((entry) => candidate(dossier.domain, legalName,
-          `${titleLabel(entry.title)}: ${entry.value}`, entry))
-        : [el("p", { class: "no-value" }, "No source names one.")])));
+          describe(entry), entry))
+        : [el("p", { class: "no-value" }, "No source names one.")])), "full");
 }
 
 export async function evidenceScreen(screen, requested) {
@@ -97,5 +99,8 @@ export async function evidenceScreen(screen, requested) {
             ? "Research is running. This page shows the last completed research; reload to update."
             : "Candidates are listed in the order they are ranked; the first is selected."))),
       ...FIELDS.map((field) => fieldSection(dossier, field)),
-      dossier.fields.executives ? executivesSection(dossier) : null));
+      dossier.fields.executives ? memberSection(dossier, "executives", "Executives",
+        (entry) => `${titleLabel(entry.title)}: ${entry.value}`) : null,
+      dossier.fields.investors ? memberSection(dossier, "investors", "Investors",
+        (entry) => entry.value) : null));
 }
