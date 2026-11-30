@@ -6,8 +6,9 @@ from .support import collapse, sentences
 
 MAX_EXCERPT_CHARS = 500
 LITE_CUT_CHARS = 300     # a `lite` snippet of exactly this length may have been cut off
-ELLIPSIS = re.compile(r"\.\.\.|…")
-ENDS_IN_ELLIPSIS = re.compile(r"(?:\.\.\.|…)[\"”’)]*\Z")
+ELLIPSIS = r"\.\.\.|…"
+STARTS_WITH_ELLIPSIS = re.compile(rf"\s*(?:{ELLIPSIS})")
+ENDS_WITH_ELLIPSIS = re.compile(rf"(?:{ELLIPSIS})[\"”’)]*\s*\Z")
 HEADER_LINE = re.compile(r"(?P<name>[^\W\d_]+(?:-[^\W\d_]+)*): ")
 
 
@@ -35,20 +36,32 @@ def as_excerpt(sentence):
 
 
 def snippet_excerpts(snippet):
-    """The excerpts of a search snippet: every sentence that is certainly whole. The last may
-    be cut off, and the lost part could take back what it seems to state, when the snippet is
-    exactly as long as a cut one and does not end with its line. Text joined to an
-    ellipsis may lack words too. Header lines are not prose."""
+    """The excerpts of a search snippet: every sentence of its prose, except one at an edge
+    that shows a cut, since the lost words could take back what it seems to state. A sentence
+    that a line break follows is whole. Otherwise the last may be cut when the snippet ends in
+    an ellipsis or is exactly as long as a cut one, and the first when the snippet begins with
+    an ellipsis. Header lines are not prose."""
     found = sentences(snippet)
-    if len(snippet) == LITE_CUT_CHARS and not snippet.endswith("\n"):
-        found = found[:-1]
-    whole = []
-    follows_ellipsis = False
-    for sentence in found:
-        if not (follows_ellipsis or ELLIPSIS.search(sentence) or is_header_line(sentence)):
-            whole.append(as_excerpt(sentence))
-        follows_ellipsis = bool(ENDS_IN_ELLIPSIS.search(sentence))
-    return [excerpt for excerpt in whole if excerpt]
+    cut = set()
+    if "\n" not in snippet[len(snippet.rstrip()):] and (
+            len(snippet) == LITE_CUT_CHARS or ENDS_WITH_ELLIPSIS.search(snippet)):
+        cut.add(len(found) - 1)
+    if STARTS_WITH_ELLIPSIS.match(snippet):
+        cut.add(_leading_cut(snippet.lstrip()))
+    return [excerpt for index, sentence in enumerate(found)
+            if index not in cut and not is_header_line(sentence)
+            and (excerpt := as_excerpt(sentence))]
+
+
+def _leading_cut(snippet):
+    """For a snippet that begins with an ellipsis, the index of the sentence holding the
+    first words after it, or None when a line break follows that sentence."""
+    first_line = snippet.splitlines()[0]
+    on_first_line = sentences(first_line)
+    # `...` before a space splits off as a sentence of its own: the cut is in the next one.
+    index = next((i for i, s in enumerate(on_first_line) if any(map(str.isalnum, s))), None)
+    ends_its_line = first_line != snippet and index == len(on_first_line) - 1
+    return None if ends_its_line else index
 
 
 def excerpts(text):

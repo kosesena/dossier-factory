@@ -20,10 +20,15 @@ Every text a provider serves for a URL, as soon as it arrives: each result's sni
 every search (also for a URL seen before), each extracted page, and each research citation.
 Nothing later has to confirm it or removes it. Two exclusions keep citations honest:
 
-- From a snippet, only certainly-whole sentences: none joined to an ellipsis, and not the
-  last one when the snippet is exactly 300 characters (where `lite` cuts) and does not end
-  with its line. A provider that cut elsewhere without a mark would be trusted.
+- From a snippet, only an edge sentence that shows a cut and that no line break follows: the
+  last one when the snippet ends in an ellipsis or is exactly 300 characters (where `lite`
+  cuts); the first words when the snippet begins with an ellipsis. A line break proves a
+  sentence whole. An ellipsis anywhere else excludes nothing.
 - A research citation, or any excerpt, that the extracted page has only in its header.
+
+**For production:** a live provider that cut text elsewhere without a mark, or joined distant
+fragments with an ellipsis in mid-text, could have a fragment cited that the full page words
+differently. The mock does neither.
 
 ## What bounds a build
 
