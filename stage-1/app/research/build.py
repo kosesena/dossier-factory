@@ -8,7 +8,11 @@ because no further evidence could then change whether a field is known:
 3. one research run, whose claims count only where their citations support them.
 
 Searches are `lite` and each page is extracted once: whole pages for less than a `fast`
-search costs. Stages 1 and 2 leave the price of the research run unspent.
+search costs. The price of the research run stays unspent until it is started.
+
+A stage waits for the ones before it, so that it asks only for what is still unknown. When
+slow refusals put the build behind, the stages not yet started run alongside instead: that
+can cost more units, and loses no evidence to the time they would have waited.
 """
 
 import asyncio
@@ -16,7 +20,7 @@ from dataclasses import dataclass
 from itertools import chain, zip_longest
 
 from .pages import as_excerpt, excerpts, is_header_line, prose_of
-from .providers import PROVIDER, RESEARCH_COST, Gateway
+from .providers import PROVIDER, Gateway
 from .support import FIELDS, collapse, headcount_range, supported_value
 
 MAX_CITATIONS = 10
@@ -106,18 +110,27 @@ async def run_build(domain, *, on_spend, cancelled):
         urls = [url for url in dict.fromkeys(chain.from_iterable(ranked))
                 if url is not None and url not in gathered]
         gathered.update(urls)
-        texts = await asyncio.gather(
-            *(gateway.extract(url, keep=RESEARCH_COST) for url in urls))
+        texts = await asyncio.gather(*(gateway.extract(url) for url in urls))
         for url, text in zip(urls, texts):
             if text is not None:
                 evidence.add_page(url, text)
 
-    await gather([await gateway.search(domain, retry_unanswered=True)])
-    if evidence.unknown():
+    async def search_domain():
+        await gather([await gateway.search(domain, retry_unanswered=True)])
+
+    async def search_unknown_fields():
         await gather(await asyncio.gather(
             *(gateway.search(f"{domain} {FIELD_QUERIES[field]}")
               for field in evidence.unknown())))
-    if evidence.unknown():
+
+    async def research():
         for claim in await gateway.research(domain):
             evidence.add_claim(claim)
+
+    async with asyncio.TaskGroup() as group:
+        started = []
+        for stage in (search_domain, search_unknown_fields, research):
+            await gateway.wait_unless_behind(started)
+            if evidence.unknown():
+                started.append(group.create_task(stage()))
     return BuildOutcome(ok=gateway.succeeded and not cancelled(), fields=evidence.fields())
