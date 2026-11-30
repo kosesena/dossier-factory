@@ -2,8 +2,12 @@
 
 import re
 from decimal import Decimal
+from functools import partial
 
 FIELDS = ("legal_name", "hq_city", "ceo", "founded_year", "headcount_range", "funding_total")
+# The members of the seventh field. For Appendix A each is a field of its own, with the
+# format of `ceo` and its own statement phrases.
+EXECUTIVE_TITLES = ("cfo", "coo", "cto")
 
 STATEMENT_PHRASES = {
     "legal_name": ("legal name", "registered name", "registered as", "registered company",
@@ -14,6 +18,9 @@ STATEMENT_PHRASES = {
     "founded_year": ("founded", "founding", "established", "incorporated"),
     "headcount_range": ("employs", "employees", "staff", "people", "headcount", "workforce"),
     "funding_total": ("raised", "funding", "invested", "investment"),
+    "cfo": ("chief financial officer", "CFO"),
+    "coo": ("chief operating officer", "COO"),
+    "cto": ("chief technology officer", "CTO"),
 }
 NEGATING_PHRASES = ("in talks to", "plans to", "planning to", "wants to", "expects to",
                     "hopes to", "aims to", "seeking", "could", "would", "might", "reportedly",
@@ -137,9 +144,9 @@ def _hq_cities(sentence, _domain):
     return values
 
 
-def _people(sentence, domain):
+def _people(sentence, domain, title):
     remaining = sentence
-    for pattern in (_phrase(company_name(domain)), *STATEMENTS["ceo"]):
+    for pattern in (_phrase(company_name(domain)), *STATEMENTS[title]):
         remaining = pattern.sub("\0", remaining)
     return [remaining[start:end] for start, end, words in _capitalised_runs(remaining, (" ",))
             if words in (2, 3)]
@@ -184,9 +191,10 @@ def _headcounts(sentence, _domain):
     return [headcount_range(int(n)) for n in counts if int(n) >= 1]
 
 
-VALUE_READERS = {"legal_name": _legal_names, "hq_city": _hq_cities, "ceo": _people,
-                 "founded_year": _years, "headcount_range": _headcounts,
-                 "funding_total": _amounts}
+VALUE_READERS = {"legal_name": _legal_names, "hq_city": _hq_cities,
+                 "ceo": partial(_people, title="ceo"), "founded_year": _years,
+                 "headcount_range": _headcounts, "funding_total": _amounts,
+                 **{title: partial(_people, title=title) for title in EXECUTIVE_TITLES}}
 
 
 def supported_value(excerpt, domain, field):

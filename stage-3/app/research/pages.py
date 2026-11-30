@@ -1,15 +1,17 @@
 """Pages: a served text's header and prose, the excerpts a citation may use, and the page's
-kind and publication time."""
+kind, publication time and the date from which it says its facts hold."""
 
 import re
-from datetime import datetime
+from datetime import date, datetime
 from urllib.parse import urlsplit
 
 from .support import collapse, sentences
+from .versions import utc_date
 
 MAX_EXCERPT_CHARS = 500
 KINDS = ("own", "filing", "news", "aggregator")
 HEADER_LINE = re.compile(r"(?P<name>[^\W\d_]+(?:-[^\W\d_]+)*): ")
+DATE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}")
 RFC_3339 = re.compile(
     r"\d{4}-\d{2}-\d{2}[Tt]\d{2}:\d{2}:\d{2}(\.\d+)?([Zz]|[+-]\d{2}:\d{2})")
 
@@ -69,6 +71,18 @@ def published_at(text):
         return datetime.fromisoformat(value.upper()).isoformat()
     except ValueError:                  # a date or time that does not exist
         return None
+
+
+def true_from(text):
+    """The date of a valid `Effective: YYYY-MM-DD` header; else the UTC date of the
+    publication time; else None."""
+    value = headers_of(text).get("Effective", "")
+    if DATE.fullmatch(value):
+        try:
+            return date.fromisoformat(value).isoformat()
+        except ValueError:              # a date that does not exist
+            pass
+    return utc_date(published_at(text))
 
 
 def as_excerpt(sentence):
