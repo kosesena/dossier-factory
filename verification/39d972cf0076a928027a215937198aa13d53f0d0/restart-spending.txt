@@ -1,0 +1,64 @@
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/timeline-lab.test
+OK idle restart identical /dossiers/timeline-lab.test/history
+OK idle restart identical /changes?limit=200
+OK idle restart identical /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z
+OK idle restart identical /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z
+OK idle restart identical /dossiers/timeline-lab.test?as_of=2026-03-08T09%3A00%3A00Z
+OK idle restart identical /dossiers/timeline-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01
+OK idle restart identical /dossiers/timeline-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-02-01
+OK idle restart identical /dossiers/timeline-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-04-01
+OK idle restart identical /dossiers/timeline-lab.test/values?as_of=2026-03-02T09%3A00%3A00Z&true_at=2025-01-01
+OK idle restart identical /dossiers/timeline-lab.test/values?as_of=2026-03-02T09%3A00%3A00Z&true_at=2025-02-01
+OK idle restart identical /dossiers/timeline-lab.test/values?as_of=2026-03-02T09%3A00%3A00Z&true_at=2025-04-01
+OK idle restart identical /dossiers/timeline-lab.test/values?as_of=2026-03-08T09%3A00%3A00Z&true_at=2025-01-01
+OK idle restart identical /dossiers/timeline-lab.test/values?as_of=2026-03-08T09%3A00%3A00Z&true_at=2025-02-01
+OK idle restart identical /dossiers/timeline-lab.test/values?as_of=2026-03-08T09%3A00%3A00Z&true_at=2025-04-01
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK pre-kill confirmed provider spending first
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK postkill completed state first
+OK postkill first unknown first
+OK postkill retains confirmed units first
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK postkill original replay first
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK pre-kill confirmed provider spending refresh
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK postkill completed state refresh
+OK postkill committed fields refresh
+OK postkill retains confirmed units refresh
+OK POST /dossiers/timeline-lab.test/refresh status 200
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK postkill original replay refresh
+{"checks": 63, "failed": []}

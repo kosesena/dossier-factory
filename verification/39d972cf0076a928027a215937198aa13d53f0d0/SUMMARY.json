@@ -1,0 +1,83 @@
+{
+  "candidate_sha": "39d972cf0076a928027a215937198aa13d53f0d0",
+  "verdict": "BLOCK",
+  "results": [
+    {
+      "result": "temporal",
+      "checks": 590,
+      "failed": 0
+    },
+    {
+      "result": "restart-spending",
+      "checks": 63,
+      "failed": 0
+    },
+    {
+      "result": "import-temporal",
+      "checks": 31,
+      "failed": 0
+    },
+    {
+      "result": "import-model",
+      "checks": 64,
+      "failed": 0
+    },
+    {
+      "result": "import-unknown-field",
+      "checks": 17,
+      "failed": 1
+    },
+    {
+      "result": "reservation",
+      "checks": 107,
+      "failed": 0
+    },
+    {
+      "result": "upgrade-temporal",
+      "checks": 974,
+      "failed": 0
+    },
+    {
+      "result": "sample-epoch0",
+      "checks": 888,
+      "failed": 0
+    },
+    {
+      "result": "rates",
+      "checks": 211,
+      "failed": 0
+    },
+    {
+      "result": "load50",
+      "checks": 275,
+      "failed": 0
+    },
+    {
+      "result": "mixed-concurrency",
+      "checks": 19,
+      "failed": 0
+    },
+    {
+      "result": "cancel-rates",
+      "checks": 42,
+      "failed": 0
+    },
+    {
+      "result": "unanswered",
+      "checks": 13,
+      "failed": 0
+    },
+    {
+      "result": "temporal-limits",
+      "checks": 44,
+      "failed": 0
+    },
+    {
+      "result": "export-controls",
+      "checks": 108,
+      "failed": 0
+    }
+  ],
+  "total_checks": 3446,
+  "total_failed": 1
+}

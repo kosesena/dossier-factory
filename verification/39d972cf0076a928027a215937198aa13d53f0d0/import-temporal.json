@@ -1,0 +1,208 @@
+{
+  "candidate_sha": "39d972cf0076a928027a215937198aa13d53f0d0",
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0883
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0035
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0445
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0047
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/epoch status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/epoch timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0038
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers/timeline-lab.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers/timeline-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0036
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0031
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0061
+    },
+    {
+      "clause": "\u00a710",
+      "check": "valid exported temporal state roundtrip",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3 temporal model",
+      "check": "feed from contradicts preceding selected value rejected",
+      "ok": true,
+      "actual": {
+        "status": 422
+      },
+      "expected": 422
+    },
+    {
+      "clause": "\u00a710",
+      "check": "feed from contradicts preceding selected value atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0065
+    },
+    {
+      "clause": "\u00a710/S3 temporal model",
+      "check": "page version date contradicts candidate date rejected",
+      "ok": true,
+      "actual": {
+        "status": 422
+      },
+      "expected": 422
+    },
+    {
+      "clause": "\u00a710",
+      "check": "page version date contradicts candidate date atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0125
+    },
+    {
+      "clause": "\u00a710/S3 temporal model",
+      "check": "candidate learned later than gathering build rejected",
+      "ok": true,
+      "actual": {
+        "status": 422
+      },
+      "expected": 422
+    },
+    {
+      "clause": "\u00a710",
+      "check": "candidate learned later than gathering build atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0048
+    }
+  ]
+}

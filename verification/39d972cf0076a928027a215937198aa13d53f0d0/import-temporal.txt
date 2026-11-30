@@ -1,0 +1,32 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK valid exported temporal state roundtrip
+OK feed from contradicts preceding selected value rejected
+OK feed from contradicts preceding selected value atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK page version date contradicts candidate date rejected
+OK page version date contradicts candidate date atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK candidate learned later than gathering build rejected
+OK candidate learned later than gathering build atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+{"checks": 31, "failed": []}

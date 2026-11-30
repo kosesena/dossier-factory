@@ -1,0 +1,120 @@
+{
+  "candidate_sha": "39d972cf0076a928027a215937198aa13d53f0d0",
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0876
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0122
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0057
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0037
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0042
+    },
+    {
+      "clause": "\u00a710",
+      "check": "valid model roundtrip",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S3 Candidates",
+      "check": "unknown candidate field rejected422",
+      "ok": false,
+      "actual": {
+        "status": 500,
+        "body": {
+          "error": {
+            "code": "internal_error",
+            "message": "Unexpected server error."
+          }
+        }
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "invalid field import atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0043
+    }
+  ]
+}

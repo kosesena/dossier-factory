@@ -1,0 +1,108 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK pass completed charges exact
+OK pass terminal state
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK error completed charges exact
+OK error terminal state
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK pre-kill reservation covers independently observed in-flight hold
+OK restart healthy <=60s
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK post-kill reservation exact hold
+OK last completed fields/state hold
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK original replay after kill hold
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK interrupted build export/import identical hold
+OK restart healthy <=60s
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK second restart no double counting hold
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK pre-kill reservation covers independently observed in-flight hold_extract
+OK restart healthy <=60s
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK post-kill reservation exact hold_extract
+OK last completed fields/state hold_extract
+OK POST /dossiers/timeline-lab.test/refresh status 200
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK original replay after kill hold_extract
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK interrupted build export/import identical hold_extract
+OK restart healthy <=60s
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK second restart no double counting hold_extract
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK pre-kill reservation covers independently observed in-flight 429_hold
+OK restart healthy <=60s
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK post-kill reservation exact 429_hold
+OK last completed fields/state 429_hold
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK original replay after kill 429_hold
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK interrupted build export/import identical 429_hold
+OK restart healthy <=60s
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK second restart no double counting 429_hold
+OK every retry after refunded 429 >=1s
+{"checks": 107, "failed": []}

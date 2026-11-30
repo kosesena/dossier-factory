@@ -1,0 +1,57 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 338B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 69B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/python:3.12-slim@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f
+#4 resolve docker.io/library/python:3.12-slim@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 164.50kB 0.0s done
+#5 DONE 0.0s
+
+#6 [2/6] WORKDIR /srv
+#6 CACHED
+
+#7 [3/6] COPY requirements.txt .
+#7 CACHED
+
+#8 [4/6] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [5/6] COPY app ./app
+#9 CACHED
+
+#10 [6/6] RUN mkdir data && chown nobody data
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:8c400981f5364058ce978016ef2558a0361167ff0a9845cc83ac6a7a5a7ade40 done
+#11 exporting config sha256:f35fd08748b338aaf31b6885587c136bb2bfeaafc0ae58720b0ef5bd3766fa4b done
+#11 exporting attestation manifest sha256:bb9384696459f2ed2714c49b1d2207c85d6d409cc1132f066d3f3aae9beb6b4e 0.0s done
+#11 exporting manifest list sha256:33a4306ae482b601fd9f09d815538252dcd7cdd75f07dbf7ab5487510b3c990a 0.0s done
+#11 naming to docker.io/library/s3-verify-r1:latest done
+#11 unpacking to docker.io/library/s3-verify-r1:latest done
+#11 DONE 0.1s
+0f39a9b7d8e49add20262ba9eb174e15c280bd1b9a339e5e8122f896bbd058a8
+cbd0a6ca0a9e4167db10d9d318e7aa016906c9845e0847cb793699e82253baca
+47e6bd6eb81edd837a17a2443dfa791c6d5ebfae6b849a8870d21c1f0a0ad570
+d34620a56962345ea775953aaa979e3d86634789876b7c3d551483ee3d468406
+d3596b6f785424ab3d462014568f6c52217b1b6f0befcf6698d8ff7bca430cba
+eaf90d48435ccee84a11affe9d6a2fee2c484f99fe563dd9d8e6c0af2905bb44
+c579fb39143ff4306df5a92bf2e983952533f70a867cc11ed5d3020443a91553
+ac959b40bc51ae8b664d31565038c75238ec4f987f7d3b21557ae249cc5363eb
+698c4f764a713ada64afca5d9430c0db4393867dc5ce2a76bd381049f92b16cd
+37a620ec6d415f5607e12682418aea55ebaf77d2471d14c94d0c1879656b6a69
+a0f5b1639e8abc886e14e512a0fa445656f2b9b91de3d3d96e08575fd35ea937
+Reviewer services healthy; run scripts sequentially. Never run against a retained personal instance.

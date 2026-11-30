@@ -1,0 +1,590 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK epoch0 nofault <=10 seconds
+OK epoch0 external <=80
+OK epoch0 aggregate spend
+OK epoch0 all seven fields
+OK epoch0 build request time
+OK GET /dossiers/timeline-lab.test/history status 200
+OK GET /dossiers/timeline-lab.test/history timeout
+OK epoch0 history
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK epoch0 feed
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch0 true_at 2024-11-30
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch0 true_at 2024-12-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch0 true_at 2025-01-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch0 true_at 2025-01-14
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch0 true_at 2025-01-15
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch0 true_at 2025-02-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch0 true_at 2025-03-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch0 true_at 2025-04-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch0 true_at 2025-05-01
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch0 snapshot 2026-03-01T09:00:00Z fields
+OK epoch0 snapshot spend
+OK epoch0 snapshot ready
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK epoch1 nofault <=10 seconds
+OK epoch1 external <=80
+OK epoch1 aggregate spend
+OK epoch1 all seven fields
+OK epoch1 build request time
+OK GET /dossiers/timeline-lab.test/history status 200
+OK GET /dossiers/timeline-lab.test/history timeout
+OK epoch1 history
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK epoch1 feed
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch1 true_at 2024-11-30
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch1 true_at 2024-12-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch1 true_at 2025-01-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch1 true_at 2025-01-14
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch1 true_at 2025-01-15
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch1 true_at 2025-02-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch1 true_at 2025-03-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch1 true_at 2025-04-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch1 true_at 2025-05-01
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch1 snapshot 2026-03-01T09:00:00Z fields
+OK epoch1 snapshot spend
+OK epoch1 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch1 snapshot 2026-03-02T09:00:00Z fields
+OK epoch1 snapshot spend
+OK epoch1 snapshot ready
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK epoch2 nofault <=10 seconds
+OK epoch2 external <=80
+OK epoch2 aggregate spend
+OK epoch2 all seven fields
+OK epoch2 build request time
+OK GET /dossiers/timeline-lab.test/history status 200
+OK GET /dossiers/timeline-lab.test/history timeout
+OK epoch2 history
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK epoch2 feed
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch2 true_at 2024-11-30
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch2 true_at 2024-12-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch2 true_at 2025-01-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch2 true_at 2025-01-14
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch2 true_at 2025-01-15
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch2 true_at 2025-02-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch2 true_at 2025-03-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch2 true_at 2025-04-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch2 true_at 2025-05-01
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch2 snapshot 2026-03-01T09:00:00Z fields
+OK epoch2 snapshot spend
+OK epoch2 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch2 snapshot 2026-03-02T09:00:00Z fields
+OK epoch2 snapshot spend
+OK epoch2 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch2 snapshot 2026-03-02T12:00:00+03:00 fields
+OK epoch2 snapshot spend
+OK epoch2 snapshot ready
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK epoch3 nofault <=10 seconds
+OK epoch3 external <=80
+OK epoch3 aggregate spend
+OK epoch3 all seven fields
+OK epoch3 build request time
+OK GET /dossiers/timeline-lab.test/history status 200
+OK GET /dossiers/timeline-lab.test/history timeout
+OK epoch3 history
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK epoch3 feed
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch3 true_at 2024-11-30
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch3 true_at 2024-12-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch3 true_at 2025-01-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch3 true_at 2025-01-14
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch3 true_at 2025-01-15
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch3 true_at 2025-02-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch3 true_at 2025-03-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch3 true_at 2025-04-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch3 true_at 2025-05-01
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch3 snapshot 2026-03-01T09:00:00Z fields
+OK epoch3 snapshot spend
+OK epoch3 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch3 snapshot 2026-03-02T09:00:00Z fields
+OK epoch3 snapshot spend
+OK epoch3 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch3 snapshot 2026-03-02T12:00:00+03:00 fields
+OK epoch3 snapshot spend
+OK epoch3 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch3 snapshot 2026-03-04T09:00:00Z fields
+OK epoch3 snapshot spend
+OK epoch3 snapshot ready
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK epoch4 nofault <=10 seconds
+OK epoch4 external <=80
+OK epoch4 aggregate spend
+OK epoch4 all seven fields
+OK epoch4 build request time
+OK GET /dossiers/timeline-lab.test/history status 200
+OK GET /dossiers/timeline-lab.test/history timeout
+OK epoch4 history
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK epoch4 feed
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch4 true_at 2024-11-30
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch4 true_at 2024-12-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch4 true_at 2025-01-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch4 true_at 2025-01-14
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch4 true_at 2025-01-15
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch4 true_at 2025-02-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch4 true_at 2025-03-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch4 true_at 2025-04-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch4 true_at 2025-05-01
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch4 snapshot 2026-03-01T09:00:00Z fields
+OK epoch4 snapshot spend
+OK epoch4 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch4 snapshot 2026-03-02T09:00:00Z fields
+OK epoch4 snapshot spend
+OK epoch4 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch4 snapshot 2026-03-02T12:00:00+03:00 fields
+OK epoch4 snapshot spend
+OK epoch4 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch4 snapshot 2026-03-04T09:00:00Z fields
+OK epoch4 snapshot spend
+OK epoch4 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch4 snapshot 2026-03-05T09:00:00Z fields
+OK epoch4 snapshot spend
+OK epoch4 snapshot ready
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK epoch5 nofault <=10 seconds
+OK epoch5 external <=80
+OK epoch5 aggregate spend
+OK epoch5 all seven fields
+OK epoch5 build request time
+OK GET /dossiers/timeline-lab.test/history status 200
+OK GET /dossiers/timeline-lab.test/history timeout
+OK epoch5 history
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK epoch5 feed
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch5 true_at 2024-11-30
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch5 true_at 2024-12-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch5 true_at 2025-01-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch5 true_at 2025-01-14
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch5 true_at 2025-01-15
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch5 true_at 2025-02-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch5 true_at 2025-03-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch5 true_at 2025-04-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch5 true_at 2025-05-01
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch5 snapshot 2026-03-01T09:00:00Z fields
+OK epoch5 snapshot spend
+OK epoch5 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch5 snapshot 2026-03-02T09:00:00Z fields
+OK epoch5 snapshot spend
+OK epoch5 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch5 snapshot 2026-03-02T12:00:00+03:00 fields
+OK epoch5 snapshot spend
+OK epoch5 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch5 snapshot 2026-03-04T09:00:00Z fields
+OK epoch5 snapshot spend
+OK epoch5 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch5 snapshot 2026-03-05T09:00:00Z fields
+OK epoch5 snapshot spend
+OK epoch5 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch5 snapshot 2026-03-06T09:00:00Z fields
+OK epoch5 snapshot spend
+OK epoch5 snapshot ready
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK epoch6 nofault <=10 seconds
+OK epoch6 external <=80
+OK epoch6 aggregate spend
+OK epoch6 all seven fields
+OK epoch6 build request time
+OK GET /dossiers/timeline-lab.test/history status 200
+OK GET /dossiers/timeline-lab.test/history timeout
+OK epoch6 history
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK epoch6 feed
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch6 true_at 2024-11-30
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch6 true_at 2024-12-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch6 true_at 2025-01-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch6 true_at 2025-01-14
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch6 true_at 2025-01-15
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch6 true_at 2025-02-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch6 true_at 2025-03-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch6 true_at 2025-04-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch6 true_at 2025-05-01
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch6 snapshot 2026-03-01T09:00:00Z fields
+OK epoch6 snapshot spend
+OK epoch6 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch6 snapshot 2026-03-02T09:00:00Z fields
+OK epoch6 snapshot spend
+OK epoch6 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch6 snapshot 2026-03-02T12:00:00+03:00 fields
+OK epoch6 snapshot spend
+OK epoch6 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch6 snapshot 2026-03-04T09:00:00Z fields
+OK epoch6 snapshot spend
+OK epoch6 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch6 snapshot 2026-03-05T09:00:00Z fields
+OK epoch6 snapshot spend
+OK epoch6 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch6 snapshot 2026-03-06T09:00:00Z fields
+OK epoch6 snapshot spend
+OK epoch6 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch6 snapshot 2026-03-07T09:00:00Z fields
+OK epoch6 snapshot spend
+OK epoch6 snapshot ready
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK epoch7 nofault <=10 seconds
+OK epoch7 external <=80
+OK epoch7 aggregate spend
+OK epoch7 all seven fields
+OK epoch7 build request time
+OK GET /dossiers/timeline-lab.test/history status 200
+OK GET /dossiers/timeline-lab.test/history timeout
+OK epoch7 history
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK epoch7 feed
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-08T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-11-30&as_of=2026-03-08T09%3A00%3A00Z timeout
+OK epoch7 true_at 2024-11-30
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-08T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2024-12-01&as_of=2026-03-08T09%3A00%3A00Z timeout
+OK epoch7 true_at 2024-12-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-08T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-08T09%3A00%3A00Z timeout
+OK epoch7 true_at 2025-01-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-08T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-14&as_of=2026-03-08T09%3A00%3A00Z timeout
+OK epoch7 true_at 2025-01-14
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-08T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-15&as_of=2026-03-08T09%3A00%3A00Z timeout
+OK epoch7 true_at 2025-01-15
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-08T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-01&as_of=2026-03-08T09%3A00%3A00Z timeout
+OK epoch7 true_at 2025-02-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-08T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-03-01&as_of=2026-03-08T09%3A00%3A00Z timeout
+OK epoch7 true_at 2025-03-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-08T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-04-01&as_of=2026-03-08T09%3A00%3A00Z timeout
+OK epoch7 true_at 2025-04-01
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-08T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-05-01&as_of=2026-03-08T09%3A00%3A00Z timeout
+OK epoch7 true_at 2025-05-01
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK epoch7 snapshot 2026-03-01T09:00:00Z fields
+OK epoch7 snapshot spend
+OK epoch7 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK epoch7 snapshot 2026-03-02T09:00:00Z fields
+OK epoch7 snapshot spend
+OK epoch7 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T12%3A00%3A00%2B03%3A00 timeout
+OK epoch7 snapshot 2026-03-02T12:00:00+03:00 fields
+OK epoch7 snapshot spend
+OK epoch7 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-04T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-04T09%3A00%3A00Z timeout
+OK epoch7 snapshot 2026-03-04T09:00:00Z fields
+OK epoch7 snapshot spend
+OK epoch7 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-05T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-05T09%3A00%3A00Z timeout
+OK epoch7 snapshot 2026-03-05T09:00:00Z fields
+OK epoch7 snapshot spend
+OK epoch7 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-06T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-06T09%3A00%3A00Z timeout
+OK epoch7 snapshot 2026-03-06T09:00:00Z fields
+OK epoch7 snapshot spend
+OK epoch7 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-07T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-07T09%3A00%3A00Z timeout
+OK epoch7 snapshot 2026-03-07T09:00:00Z fields
+OK epoch7 snapshot spend
+OK epoch7 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-08T09%3A00%3A00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-08T09%3A00%3A00Z timeout
+OK epoch7 snapshot 2026-03-08T09:00:00Z fields
+OK epoch7 snapshot spend
+OK epoch7 snapshot ready
+OK GET /dossiers/timeline-lab.test?as_of=2026-02-28T00%3A00%3A00Z status 404
+OK /dossiers/timeline-lab.test?as_of=2026-02-28T00%3A00%3A00Z error not_found
+OK GET /dossiers/timeline-lab.test?as_of=2026-02-28T00%3A00%3A00Z timeout
+OK GET /dossiers/timeline-lab.test/values? status 422
+OK /dossiers/timeline-lab.test/values? error validation_failed
+OK GET /dossiers/timeline-lab.test/values? timeout
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-29 status 422
+OK /dossiers/timeline-lab.test/values?true_at=2025-02-29 error validation_failed
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-02-29 timeout
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-1-01 status 422
+OK /dossiers/timeline-lab.test/values?true_at=2025-1-01 error validation_failed
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-1-01 timeout
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-01T09:00:00 status 422
+OK /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-01T09:00:00 error validation_failed
+OK GET /dossiers/timeline-lab.test/values?true_at=2025-01-01&as_of=2026-03-01T09:00:00 timeout
+OK GET /changes?since=-1 status 422
+OK /changes?since=-1 error validation_failed
+OK GET /changes?since=-1 timeout
+OK GET /changes?since=1.0 status 422
+OK /changes?since=1.0 error validation_failed
+OK GET /changes?since=1.0 timeout
+OK GET /changes?since=%2B1 status 422
+OK /changes?since=%2B1 error validation_failed
+OK GET /changes?since=%2B1 timeout
+OK GET /changes?since=1e2 status 422
+OK /changes?since=1e2 error validation_failed
+OK GET /changes?since=1e2 timeout
+OK GET /changes?limit=0 status 422
+OK /changes?limit=0 error validation_failed
+OK GET /changes?limit=0 timeout
+OK GET /changes?limit=201 status 422
+OK /changes?limit=201 error validation_failed
+OK GET /changes?limit=201 timeout
+OK GET /changes?since=0&limit=1 status 200
+OK GET /changes?since=0&limit=1 timeout
+OK feed pagination 0/1
+OK GET /changes?since=0&limit=200 status 200
+OK GET /changes?since=0&limit=200 timeout
+OK feed pagination 0/200
+OK GET /changes?since=1&limit=1 status 200
+OK GET /changes?since=1&limit=1 timeout
+OK feed pagination 1/1
+OK GET /changes?since=25&limit=1 status 200
+OK GET /changes?since=25&limit=1 timeout
+OK feed pagination 25/1
+OK GET /changes?since=26&limit=200 status 200
+OK GET /changes?since=26&limit=200 timeout
+OK feed pagination 26/200
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK historical create replay original response
+OK replay no provider work

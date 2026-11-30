@@ -1,0 +1,10 @@
+{
+  "candidate_sha": "39d972cf0076a928027a215937198aa13d53f0d0",
+  "candidate_stage3_tree": "dc13fd0b5e76bae2d503299abe50bafb4c2fb21a",
+  "stage1_tree": "e0a067a781f703e6926260cb26022c5b4d19cbcb",
+  "stage2_tree": "79ce7af7442421c798846a1fe3b25a47aeea7c54",
+  "accepted_stage1_tree": "e0a067a781f703e6926260cb26022c5b4d19cbcb",
+  "accepted_stage2_tree": "79ce7af7442421c798846a1fe3b25a47aeea7c54",
+  "unchanged_web_vs_R1": true,
+  "clone_status": ""
+}

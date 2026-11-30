@@ -1,0 +1,65 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK feed from rejects
+OK feed from atomic
+OK feed to rejects
+OK feed to atomic
+OK feed type rejects
+OK feed type atomic
+OK feed true_from rejects
+OK feed true_from atomic
+OK feed learned_at rejects
+OK feed learned_at atomic
+OK missing feed rejects
+OK missing feed atomic
+OK duplicate feed rejects
+OK duplicate feed atomic
+OK duplicate seq rejects
+OK duplicate seq atomic
+OK field value selection rejects
+OK field value selection atomic
+OK candidate first learned rejects
+OK candidate first learned atomic
+OK candidate retrieval time rejects
+OK candidate retrieval time atomic
+OK history learned time rejects
+OK history learned time atomic
+OK history selected value rejects
+OK history selected value atomic
+OK missing history rejects
+OK missing history atomic
+OK duplicate page rejects
+OK duplicate page atomic
+OK duplicate page candidate rejects
+OK duplicate page candidate atomic
+OK mixed page true_from rejects
+OK mixed page true_from atomic
+OK page true_from rejects
+OK page true_from atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK first build order lineage valid despite reversed timestamps
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK candidate first learned later than current build time retained
+{"checks": 64, "failed": []}

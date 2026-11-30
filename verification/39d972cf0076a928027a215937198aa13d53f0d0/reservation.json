@@ -1,0 +1,1987 @@
+{
+  "candidate_sha": "39d972cf0076a928027a215937198aa13d53f0d0",
+  "simulation_fault": false,
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0711
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0159
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0439
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0054
+    },
+    {
+      "clause": "\u00a79/D3-7",
+      "check": "pass completed charges exact",
+      "ok": true,
+      "actual": 41,
+      "expected": 41
+    },
+    {
+      "clause": "\u00a78",
+      "check": "pass terminal state",
+      "ok": true
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0427
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0421
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0046
+    },
+    {
+      "clause": "\u00a79/D3-7",
+      "check": "error completed charges exact",
+      "ok": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "clause": "\u00a78",
+      "check": "error terminal state",
+      "ok": true
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0534
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0023
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0441
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0043
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "D3-7",
+      "check": "pre-kill reservation covers independently observed in-flight hold",
+      "ok": true,
+      "actual": 35,
+      "expected": 35
+    },
+    {
+      "clause": "G9",
+      "check": "restart healthy <=60s",
+      "ok": true,
+      "actual": 0.8766004999633878
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "D3-7",
+      "check": "post-kill reservation exact hold",
+      "ok": true,
+      "actual": 35,
+      "expected": 35
+    },
+    {
+      "clause": "D3-4",
+      "check": "last completed fields/state hold",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "\u00a77",
+      "check": "original replay after kill hold",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0014
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0033
+    },
+    {
+      "clause": "\u00a710",
+      "check": "interrupted build export/import identical hold",
+      "ok": true
+    },
+    {
+      "clause": "G9",
+      "check": "restart healthy <=60s",
+      "ok": true,
+      "actual": 0.7550929590361193
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "D3-7",
+      "check": "second restart no double counting hold",
+      "ok": true
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0474
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0078
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0428
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0027
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers/timeline-lab.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers/timeline-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0034
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "D3-7",
+      "check": "pre-kill reservation covers independently observed in-flight hold_extract",
+      "ok": true,
+      "actual": 82,
+      "expected": 82
+    },
+    {
+      "clause": "G9",
+      "check": "restart healthy <=60s",
+      "ok": true,
+      "actual": 0.7789246669271961
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0039
+    },
+    {
+      "clause": "D3-7",
+      "check": "post-kill reservation exact hold_extract",
+      "ok": true,
+      "actual": 82,
+      "expected": 82
+    },
+    {
+      "clause": "D3-4",
+      "check": "last completed fields/state hold_extract",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers/timeline-lab.test/refresh status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers/timeline-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "\u00a77",
+      "check": "original replay after kill hold_extract",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0044
+    },
+    {
+      "clause": "\u00a710",
+      "check": "interrupted build export/import identical hold_extract",
+      "ok": true
+    },
+    {
+      "clause": "G9",
+      "check": "restart healthy <=60s",
+      "ok": true,
+      "actual": 0.8579153750324622
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "D3-7",
+      "check": "second restart no double counting hold_extract",
+      "ok": true
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0908
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0023
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0411
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0035
+    },
+    {
+      "clause": "D3-7",
+      "check": "pre-kill reservation covers independently observed in-flight 429_hold",
+      "ok": true,
+      "actual": 35,
+      "expected": 35
+    },
+    {
+      "clause": "G9",
+      "check": "restart healthy <=60s",
+      "ok": true,
+      "actual": 0.8209249170031399
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "D3-7",
+      "check": "post-kill reservation exact 429_hold",
+      "ok": true,
+      "actual": 35,
+      "expected": 35
+    },
+    {
+      "clause": "D3-4",
+      "check": "last completed fields/state 429_hold",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "\u00a77",
+      "check": "original replay after kill 429_hold",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0059
+    },
+    {
+      "clause": "\u00a710",
+      "check": "interrupted build export/import identical 429_hold",
+      "ok": true
+    },
+    {
+      "clause": "G9",
+      "check": "restart healthy <=60s",
+      "ok": true,
+      "actual": 0.8364120839396492
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "D3-7",
+      "check": "second restart no double counting 429_hold",
+      "ok": true
+    },
+    {
+      "clause": "D2-8/D3-7",
+      "check": "every retry after refunded 429 >=1s",
+      "ok": true,
+      "actual": [
+        1.0604102510260418,
+        1.0632232499774545,
+        1.0635074169840664,
+        1.0634848340414464,
+        1.063192459056154,
+        1.063841584022157,
+        1.0637304169358686,
+        1.063823083997704,
+        1.064889917965047,
+        1.0650067500537261,
+        1.0645404589595273
+      ]
+    }
+  ],
+  "artifacts": {
+    "pass": {
+      "calls": [
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.053783527,
+          "answered": 556373.08458361,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.05520586,
+          "answered": 556373.086035152,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.055614235,
+          "answered": 556373.082827235,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.055908652,
+          "answered": 556373.082222527,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.056229027,
+          "answered": 556373.084089527,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.056874277,
+          "answered": 556373.081728152,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.05726311,
+          "answered": 556373.084963735,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain timeline-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 556373.057612569,
+          "answered": 556373.08214736,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.057955444,
+          "answered": 556373.083731277,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.058335027,
+          "answered": 556373.085493777,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.058624277,
+          "answered": 556373.08289486,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/agent-web-router-research/runs/run-14",
+          "body": null,
+          "cost": 0,
+          "started": 556373.098618652,
+          "answered": 556373.100056527,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/agent-web-router-research/runs/run-14/result",
+          "body": null,
+          "cost": 0,
+          "started": 556373.102282235,
+          "answered": 556373.103704527,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/extract",
+          "body": {
+            "url": "https://timeline-lab.test/facts",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "cost": 3,
+          "started": 556373.11547811,
+          "answered": 556373.11662961,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/extract",
+          "body": {
+            "url": "https://boundary-lab.test/facts",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "cost": 3,
+          "started": 556373.11569686,
+          "answered": 556373.11708061,
+          "status": 200,
+          "attempt": 1
+        }
+      ],
+      "spent": 41
+    },
+    "error": {
+      "calls": [
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain timeline-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 556373.279012736,
+          "answered": 556373.279016569,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.279131361,
+          "answered": 556373.279133236,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.279317861,
+          "answered": 556373.279320236,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.279376069,
+          "answered": 556373.279377652,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.279822277,
+          "answered": 556373.279823694,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.280305361,
+          "answered": 556373.280306569,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.280379361,
+          "answered": 556373.280380694,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.280505819,
+          "answered": 556373.280506819,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.280609986,
+          "answered": 556373.280610944,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.280719736,
+          "answered": 556373.280720944,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.280808569,
+          "answered": 556373.280809361,
+          "status": 500,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.631729444,
+          "answered": 556373.631732902,
+          "status": 500,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.633207277,
+          "answered": 556373.633210027,
+          "status": 500,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.633300319,
+          "answered": 556373.633303319,
+          "status": 500,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.633414194,
+          "answered": 556373.633416777,
+          "status": 500,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.633489027,
+          "answered": 556373.633490361,
+          "status": 500,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.633608027,
+          "answered": 556373.633610111,
+          "status": 500,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.633678069,
+          "answered": 556373.633679111,
+          "status": 500,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain timeline-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 556373.633751902,
+          "answered": 556373.633753152,
+          "status": 500,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.633801694,
+          "answered": 556373.633802652,
+          "status": 500,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.634729819,
+          "answered": 556373.634732486,
+          "status": 500,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.634932736,
+          "answered": 556373.634935069,
+          "status": 500,
+          "attempt": 2
+        }
+      ],
+      "spent": 0
+    },
+    "hold": {
+      "calls": [
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.825040277,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.825075361,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.825092111,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.825118236,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.825549527,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.825574027,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.826033819,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain timeline-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 556373.826098152,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.826127069,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.826231361,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556373.826307694,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        }
+      ],
+      "baseline": 0,
+      "expected_reserved": 35,
+      "before": 35,
+      "after": 35
+    },
+    "hold_extract": {
+      "calls": [
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556377.008322987,
+          "answered": 556377.012237112,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain timeline-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 556377.008466154,
+          "answered": 556377.015749154,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556377.008576987,
+          "answered": 556377.013580862,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556377.008989446,
+          "answered": 556377.012277821,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556377.009098737,
+          "answered": 556377.012511529,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556377.009216987,
+          "answered": 556377.014039404,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556377.009494862,
+          "answered": 556377.015797946,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556377.009760196,
+          "answered": 556377.014474987,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556377.009866404,
+          "answered": 556377.014808904,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556377.010020904,
+          "answered": 556377.014416029,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556377.010226404,
+          "answered": 556377.013516196,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/agent-web-router-research/runs/run-16",
+          "body": null,
+          "cost": 0,
+          "started": 556377.018367321,
+          "answered": 556377.019122362,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/agent-web-router-research/runs/run-16/result",
+          "body": null,
+          "cost": 0,
+          "started": 556377.020766237,
+          "answered": 556377.022171737,
+          "status": 200,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/extract",
+          "body": {
+            "url": "https://boundary-lab.test/facts",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "cost": 3,
+          "started": 556377.029247154,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/extract",
+          "body": {
+            "url": "https://timeline-lab.test/facts",
+            "formats": [
+              "markdown"
+            ],
+            "render": true
+          },
+          "cost": 3,
+          "started": 556377.029363612,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        }
+      ],
+      "baseline": 41,
+      "expected_reserved": 82,
+      "before": 82,
+      "after": 82
+    },
+    "429_hold": {
+      "calls": [
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556380.005873197,
+          "answered": 556380.005878364,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556380.005934239,
+          "answered": 556380.005935905,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556380.005987822,
+          "answered": 556380.00598903,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556380.00610628,
+          "answered": 556380.006107072,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain timeline-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 556380.006159405,
+          "answered": 556380.006160572,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556380.006218655,
+          "answered": 556380.006220239,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556380.006279905,
+          "answered": 556380.006280822,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556380.006331364,
+          "answered": 556380.006332072,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556380.006382989,
+          "answered": 556380.006384197,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556380.006467405,
+          "answered": 556380.006468114,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556380.006601697,
+          "answered": 556380.006602614,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556381.066742323,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556381.069691364,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556381.069727656,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556381.069765656,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556381.069795073,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556381.069830614,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain timeline-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 556381.069890989,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556381.069930156,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556381.070825823,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556381.070885114,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "timeline-lab.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 556381.070924656,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        }
+      ],
+      "baseline": 0,
+      "expected_reserved": 35,
+      "before": 35,
+      "after": 35
+    }
+  }
+}

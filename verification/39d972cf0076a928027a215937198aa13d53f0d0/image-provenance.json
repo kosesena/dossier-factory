@@ -1,0 +1,206 @@
+{
+  "candidate_sha": "39d972cf0076a928027a215937198aa13d53f0d0",
+  "files": [
+    {
+      "path": "app/__init__.py",
+      "sha256": "9821235f2a956055bd5dbefd9abb2171d734ba0d05ec84f13d7da84d9fc83e51"
+    },
+    {
+      "path": "app/__main__.py",
+      "sha256": "734e82c1b478bd72bfebf5a78d22c9b8dd7f6973709423294fbabb973a022915"
+    },
+    {
+      "path": "app/api/__init__.py",
+      "sha256": "2e4fcd9239215cd553097a0c875b9b4dd4e02e845c933315886f0f796efdeee7"
+    },
+    {
+      "path": "app/api/auth.py",
+      "sha256": "fb7bdf4168b65068c1d47d5763970513d6dcce671affec44c30c9b3171d8861c"
+    },
+    {
+      "path": "app/api/changes.py",
+      "sha256": "be091ecadb88eb8652729524232fe87e8072eeb190920d1e461da4c81c32cda9"
+    },
+    {
+      "path": "app/api/control.py",
+      "sha256": "88d1aaf072efaf4e2465e87e93388d3bb9eb08a8a43025808840f9562c3a1dd5"
+    },
+    {
+      "path": "app/api/dossiers.py",
+      "sha256": "8a00cff2a7163c5011508c7da6bf5eb7441a5020f5b92d838b4a0801d2595ea2"
+    },
+    {
+      "path": "app/api/idempotency.py",
+      "sha256": "2570149c060c73d782044c288e7135fe4abbba9ea7f8b7868e28bd3b45da85d8"
+    },
+    {
+      "path": "app/api/pages.py",
+      "sha256": "729fd0e3c30db8060110ba0096cccf96e9d03a6b6b4226431ebc8f825e9a4c90"
+    },
+    {
+      "path": "app/api/session.py",
+      "sha256": "d01470eaa89ddd3d554a6deff125c4eec9c636c38f6f772f2cb76a6055af816e"
+    },
+    {
+      "path": "app/application.py",
+      "sha256": "f31a2cc3f853f0cdf05b6ef8121d5659831375258fbdb0c9e9664ab3b82dd7f7"
+    },
+    {
+      "path": "app/builds.py",
+      "sha256": "89fa74af1eddf1282d2a34fd7fb6b4d667dd24e396b06aef3be8a9a52acd33b3"
+    },
+    {
+      "path": "app/checks.py",
+      "sha256": "d9ed28ec99eb9cf564a3abf033317ceebbf42bad022be5e17780be4ff5f55872"
+    },
+    {
+      "path": "app/clock.py",
+      "sha256": "b09dada3a8be623d82e5c98567f84cb49975747dbffb5b3839063852dfaf055b"
+    },
+    {
+      "path": "app/domains.py",
+      "sha256": "135ae0873870090fa6fe9aab8921b46772fbf671c6f82ad413c543fb7b12c1e7"
+    },
+    {
+      "path": "app/errors.py",
+      "sha256": "aa878f0561100d23891960773bc72cbf993112be7af419ee7b0cbc68f8692c5a"
+    },
+    {
+      "path": "app/fixtures.py",
+      "sha256": "464e7b0c302d21035d2dba8dea3ab5af27b10aeb0cdf0e5f47fc1c4d80214231"
+    },
+    {
+      "path": "app/history.py",
+      "sha256": "207f2e82339c35d77a5368ecbf672543f95a12f294235dafaa6d7d7da81716f8"
+    },
+    {
+      "path": "app/imported_fields.py",
+      "sha256": "d65e09b957663c82135b40075313ccbfe24807cea2e0645322103483ed56658b"
+    },
+    {
+      "path": "app/passwords.py",
+      "sha256": "e553ab8419797395d505cab8e7746305e7019859d473c521b0521c3e3465f5fc"
+    },
+    {
+      "path": "app/requests.py",
+      "sha256": "8eb5c6add284c51c476c2ffaa307bea4ce1561198c8d6aaab623c26b0382ea2b"
+    },
+    {
+      "path": "app/research/README.md",
+      "sha256": "f767164305b896b75dcc30926870317140bff4d50d2114d02b58a829d476eb33"
+    },
+    {
+      "path": "app/research/__init__.py",
+      "sha256": "b25de069e5e231716b5ff79729e32787414640209b1fce70d01677db645d0620"
+    },
+    {
+      "path": "app/research/build.py",
+      "sha256": "f10ac193fb9d8518293aecfb7c1568553c51312ffe2aeed3f82b73cc5b34f6d0"
+    },
+    {
+      "path": "app/research/changes.py",
+      "sha256": "e4e27f989b99a2987c2e0d498f9204459f8743bf1c09265cee4c77111197f309"
+    },
+    {
+      "path": "app/research/pages.py",
+      "sha256": "e165a291e8939ec21f5a4aa448f1877357cc2e43a6e05786e54fb098f9c49eab"
+    },
+    {
+      "path": "app/research/providers.py",
+      "sha256": "658098a757783ac61422cfda0208a70cf67c0e240234c6988019736ebb0bdc03"
+    },
+    {
+      "path": "app/research/selection.py",
+      "sha256": "9defd6fdbab2fc1fd04d1b3f95da887c7eea4766587489f67c152d0da2386da3"
+    },
+    {
+      "path": "app/research/support.py",
+      "sha256": "ea962197d582ea2bc876c41e5c2fb2b19d994630d708c0982513aa31c3cae26a"
+    },
+    {
+      "path": "app/research/versions.py",
+      "sha256": "8767bcdac03ff79037c82bd2246443c272772637947d9fa8b2c5bdc08261e9a7"
+    },
+    {
+      "path": "app/snapshot.py",
+      "sha256": "303072822d6c00c245a31b053c9b6d2428b2b6a8b7ddc5a603478ee1f298eb94"
+    },
+    {
+      "path": "app/state.py",
+      "sha256": "e8bac7605f3b87c7f73204d5ba6aeff207c9c598121582f52187ca5193d0e880"
+    },
+    {
+      "path": "app/storage.py",
+      "sha256": "7213f1cc5f21e9703d87c6254d0048148f166e33b3b74edc6c4659ea8900eeb5"
+    },
+    {
+      "path": "app/upgrade.py",
+      "sha256": "3bf748302daa5b8d7c17a3046c6796f2003d8f1207fb3a26c9b07f167d7c90f4"
+    },
+    {
+      "path": "app/web/index.html",
+      "sha256": "f8793b384932a6cbfa7aa65d25cb32b66a93503a275a6fb06d1d1698b5f45d26"
+    },
+    {
+      "path": "app/web/static/icon.svg",
+      "sha256": "bf8f533938d5a4cb2c758d4d09ff2ec14c783d8499ef48373f50e2682c72c4dd"
+    },
+    {
+      "path": "app/web/static/js/api.js",
+      "sha256": "18e00008b521b3bd88a9c72af480035f135689ec75531b278c73f0f960966b77"
+    },
+    {
+      "path": "app/web/static/js/dom.js",
+      "sha256": "7bffd6458143655bf9df72a9cb3f882aa6ad10f5333c838d74dfee0107ac1d69"
+    },
+    {
+      "path": "app/web/static/js/format.js",
+      "sha256": "4ba060f41413c8a9b67b8ba3e2e6fd4bc05162b779f5974c2e27ef097d44bae6"
+    },
+    {
+      "path": "app/web/static/js/icons.js",
+      "sha256": "1b007898d6d43a2074f6d8c90bebed594c36ddb6f6142d0dfdd7464968233569"
+    },
+    {
+      "path": "app/web/static/js/identity.js",
+      "sha256": "ac1c5b7fa44cff02d0da4c45887ede17140f0d85e0b8f921169c20bc140cbe8d"
+    },
+    {
+      "path": "app/web/static/js/main.js",
+      "sha256": "09570ffedbaadf3634e0a3f68db5297bbe29fb6347b7c7fcdeef78745c5bfe11"
+    },
+    {
+      "path": "app/web/static/js/reads.js",
+      "sha256": "55e60787c7ec0784f4da398b10755a6ac6a6237b70feda54a16a476cc3bcf2c8"
+    },
+    {
+      "path": "app/web/static/js/screens/auth.js",
+      "sha256": "f3055ebfdd45f0634ce93bafce044be56ea135eebdefb1c63ed8d490f1ce52f1"
+    },
+    {
+      "path": "app/web/static/js/screens/contested.js",
+      "sha256": "c34bb0dd4bf880c8df4b3fa58189f3eab4fffe99adce21d7543288baf445af0e"
+    },
+    {
+      "path": "app/web/static/js/screens/dossier.js",
+      "sha256": "39b1e7d711263f7bfc8bce25e33f2e0e13f4233e9942389d86ec882e1fdfc450"
+    },
+    {
+      "path": "app/web/static/js/screens/evidence.js",
+      "sha256": "056b459f2f41cf3437ed4d29b800f68a4d9006daf2adc92dc8a938c7c98a68e2"
+    },
+    {
+      "path": "app/web/static/js/screens/list.js",
+      "sha256": "403fa98dc74633f6b4d027c332422969190622171255dbda327955443d70d233"
+    },
+    {
+      "path": "app/web/static/js/writes.js",
+      "sha256": "5f864ff2937b64e4888db3f342424011e8c7fd00b74c375961c78f3d478a8359"
+    },
+    {
+      "path": "app/web/static/styles.css",
+      "sha256": "30c5bbe82a469dadc37eba90f4654a88284fcc50a640f085ba81e52a995b28af"
+    }
+  ],
+  "note": "Copied setup reused R1 resource labels; freshly built image files verified against clean R2 clone before renaming. Initial F1/F2/temporal runs used this same image."
+}

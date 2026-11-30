@@ -1,0 +1,645 @@
+{
+  "sha": "39d972cf0076a928027a215937198aa13d53f0d0",
+  "checks": [
+    {
+      "clause": "§5",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0733
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/corvid-security.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/corvid-security.test timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "§5",
+      "check": "GET /changes?limit=200 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /changes?limit=200 timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0038
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0014
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "§5",
+      "check": "GET /changes?limit=200 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /changes?limit=200 timeout",
+      "ok": true,
+      "actual": 0.0024
+    },
+    {
+      "clause": "G10/§2",
+      "check": "50 mixed valid within5s",
+      "ok": true
+    },
+    {
+      "clause": "G10",
+      "check": "feed once/ordered after mixed requests",
+      "ok": true,
+      "actual": {
+        "changes": [],
+        "has_more": false
+      }
+    },
+    {
+      "clause": "G10",
+      "check": "one build under50mixed",
+      "ok": true
+    }
+  ],
+  "artifacts": {
+    "before": {
+      "dossier_id": "d_6412cd5ed4b54c9bf8d0c50a",
+      "domain": "corvid-security.test",
+      "state": "ready",
+      "researched_at": "2026-03-02T09:00:00+00:00",
+      "spent_units": 154,
+      "fields": {
+        "legal_name": {
+          "value": "Corvid Security Inc.",
+          "status": "contested",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/company",
+              "excerpt": "Corvid Security Inc. is the registered company behind the Corvid Security brand.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Corvid Security Inc.",
+              "url": "https://corvid-security.test/company",
+              "excerpt": "Corvid Security Inc. is the registered company behind the Corvid Security brand.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-02T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Corvid Security Holdings Inc.",
+              "url": "https://companyfile.test/companies/corvid-security",
+              "excerpt": "Corvid Security Holdings Inc. is listed as the legal entity for Corvid Security.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-08-04T08:15:00+00:00",
+              "true_from": "2025-08-04",
+              "retrieved_at": "2026-03-02T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "hq_city": {
+          "value": "Austin",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/company",
+              "excerpt": "The Corvid Security team works from its headquarters in Austin.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Austin",
+              "url": "https://corvid-security.test/company",
+              "excerpt": "The Corvid Security team works from its headquarters in Austin.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-02T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "ceo": {
+          "value": "Marcus Dalton",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/team",
+              "excerpt": "Marcus Dalton serves as CEO of Corvid Security.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Marcus Dalton",
+              "url": "https://corvid-security.test/team",
+              "excerpt": "Marcus Dalton serves as CEO of Corvid Security.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-02T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "founded_year": {
+          "value": 2003,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/company",
+              "excerpt": "Founded in 2003, Corvid Security now sells inbox threat filtering in several countries.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://companyfile.test/companies/corvid-security",
+              "excerpt": "Corvid Security was established in 2003.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 2003,
+              "url": "https://corvid-security.test/company",
+              "excerpt": "Founded in 2003, Corvid Security now sells inbox threat filtering in several countries.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-02T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": 2003,
+              "url": "https://companyfile.test/companies/corvid-security",
+              "excerpt": "Corvid Security was established in 2003.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-08-04T08:15:00+00:00",
+              "true_from": "2025-08-04",
+              "retrieved_at": "2026-03-02T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "headcount_range": {
+          "value": "1001-5000",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/careers",
+              "excerpt": "Corvid Security employs about 1,575 people.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "1001-5000",
+              "url": "https://corvid-security.test/careers",
+              "excerpt": "Corvid Security employs about 1,575 people.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-02T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "funding_total": {
+          "value": 84000000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://businessbeat.test/2025/11/corvid-security-eyes-new-markets",
+              "excerpt": "Corvid Security has raised US$84 million from investors to date.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 84000000,
+              "url": "https://businessbeat.test/2025/11/corvid-security-eyes-new-markets",
+              "excerpt": "Corvid Security has raised US$84 million from investors to date.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2025-11-09T11:00:00+00:00",
+              "true_from": "2025-11-09",
+              "retrieved_at": "2026-03-02T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-11-09",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Rowan Ellery"
+            },
+            {
+              "title": "coo",
+              "name": "Tobias Aldridge"
+            }
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/about/leadership",
+              "excerpt": "The finance team at corvid-security.test reports to CFO Rowan Ellery.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://corvid-security.test/about/leadership",
+              "excerpt": "corvid-security.test COO Tobias Aldridge looks after daily operations.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Rowan Ellery",
+              "url": "https://corvid-security.test/about/leadership",
+              "excerpt": "The finance team at corvid-security.test reports to CFO Rowan Ellery.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": "2023-12-25",
+              "title": "cfo",
+              "retrieved_at": "2026-03-02T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Tobias Aldridge",
+              "url": "https://corvid-security.test/about/leadership",
+              "excerpt": "corvid-security.test COO Tobias Aldridge looks after daily operations.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": "2023-12-25",
+              "title": "coo",
+              "retrieved_at": "2026-03-02T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2023-12-25",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        }
+      }
+    },
+    "after": {
+      "dossier_id": "d_6412cd5ed4b54c9bf8d0c50a",
+      "domain": "corvid-security.test",
+      "state": "ready",
+      "researched_at": "2026-03-03T09:00:00+00:00",
+      "spent_units": 231,
+      "fields": {
+        "legal_name": {
+          "value": "Corvid Security Inc.",
+          "status": "contested",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/company",
+              "excerpt": "Corvid Security Inc. is the registered company behind the Corvid Security brand.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Corvid Security Inc.",
+              "url": "https://corvid-security.test/company",
+              "excerpt": "Corvid Security Inc. is the registered company behind the Corvid Security brand.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-03T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Corvid Security Holdings Inc.",
+              "url": "https://companyfile.test/companies/corvid-security",
+              "excerpt": "Corvid Security Holdings Inc. is listed as the legal entity for Corvid Security.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-08-04T08:15:00+00:00",
+              "true_from": "2025-08-04",
+              "retrieved_at": "2026-03-03T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "hq_city": {
+          "value": "Austin",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/company",
+              "excerpt": "The Corvid Security team works from its headquarters in Austin.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Austin",
+              "url": "https://corvid-security.test/company",
+              "excerpt": "The Corvid Security team works from its headquarters in Austin.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-03T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "ceo": {
+          "value": "Marcus Dalton",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/team",
+              "excerpt": "Marcus Dalton serves as CEO of Corvid Security.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Marcus Dalton",
+              "url": "https://corvid-security.test/team",
+              "excerpt": "Marcus Dalton serves as CEO of Corvid Security.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-03T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "founded_year": {
+          "value": 2003,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/company",
+              "excerpt": "Founded in 2003, Corvid Security now sells inbox threat filtering in several countries.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://companyfile.test/companies/corvid-security",
+              "excerpt": "Corvid Security was established in 2003.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 2003,
+              "url": "https://corvid-security.test/company",
+              "excerpt": "Founded in 2003, Corvid Security now sells inbox threat filtering in several countries.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-03T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": 2003,
+              "url": "https://companyfile.test/companies/corvid-security",
+              "excerpt": "Corvid Security was established in 2003.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-08-04T08:15:00+00:00",
+              "true_from": "2025-08-04",
+              "retrieved_at": "2026-03-03T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "headcount_range": {
+          "value": "1001-5000",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/careers",
+              "excerpt": "Corvid Security employs about 1,575 people.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "1001-5000",
+              "url": "https://corvid-security.test/careers",
+              "excerpt": "Corvid Security employs about 1,575 people.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "retrieved_at": "2026-03-03T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": null,
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "funding_total": {
+          "value": 84000000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://businessbeat.test/2025/11/corvid-security-eyes-new-markets",
+              "excerpt": "Corvid Security has raised US$84 million from investors to date.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 84000000,
+              "url": "https://businessbeat.test/2025/11/corvid-security-eyes-new-markets",
+              "excerpt": "Corvid Security has raised US$84 million from investors to date.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2025-11-09T11:00:00+00:00",
+              "true_from": "2025-11-09",
+              "retrieved_at": "2026-03-03T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-11-09",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Rowan Ellery"
+            },
+            {
+              "title": "coo",
+              "name": "Tobias Aldridge"
+            }
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://corvid-security.test/about/leadership",
+              "excerpt": "The finance team at corvid-security.test reports to CFO Rowan Ellery.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://corvid-security.test/about/leadership",
+              "excerpt": "corvid-security.test COO Tobias Aldridge looks after daily operations.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Rowan Ellery",
+              "url": "https://corvid-security.test/about/leadership",
+              "excerpt": "The finance team at corvid-security.test reports to CFO Rowan Ellery.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": "2023-12-25",
+              "title": "cfo",
+              "retrieved_at": "2026-03-03T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Tobias Aldridge",
+              "url": "https://corvid-security.test/about/leadership",
+              "excerpt": "corvid-security.test COO Tobias Aldridge looks after daily operations.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": "2023-12-25",
+              "title": "coo",
+              "retrieved_at": "2026-03-03T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2023-12-25",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        }
+      }
+    },
+    "feed": {
+      "changes": [],
+      "has_more": false
+    },
+    "max_request": 0.027474791975691915
+  }
+}

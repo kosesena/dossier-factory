@@ -1,0 +1,29 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+FAIL pre-kill reservation covers independently observed in-flight hold
+OK restart healthy <=60s
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+FAIL post-kill reservation exact hold
+OK last completed fields/state hold
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK original replay after kill hold
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK interrupted build export/import identical hold
+OK restart healthy <=60s
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK second restart no double counting hold
+{"checks": 28, "failed": [{"clause": "D3-7", "check": "pre-kill reservation covers independently observed in-flight hold", "ok": false, "actual": 0, "expected": 35}, {"clause": "D3-7", "check": "post-kill reservation exact hold", "ok": false, "actual": 0, "expected": 35}]}
