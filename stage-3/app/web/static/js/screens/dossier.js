@@ -83,7 +83,9 @@ function citation(entry, candidates, attributes = {}) {
 function dates(field) {
   const parts = [];
   if (field.true_from) parts.push(`Holds since ${formatDate(field.true_from)}`);
-  if (field.learned_at) parts.push(`first recorded ${formatTime(field.learned_at)}`);
+  if (field.learned_at) {
+    parts.push(`${parts.length ? "first" : "First"} recorded ${formatTime(field.learned_at)}`);
+  }
   return parts.length ? el("p", { class: "muted small dates" }, parts.join(" · ")) : null;
 }
 
