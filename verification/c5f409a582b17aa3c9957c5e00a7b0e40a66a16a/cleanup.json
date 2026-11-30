@@ -1,0 +1,106 @@
+{
+  "containers": [
+    {
+      "name": "s4-verify-r1-standingweb",
+      "id": "954658e4249424345870b6d35876d4db5b7ece8ea9492e6b21026340e8b5ca58",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-lineageweb",
+      "id": "72f3fa75f6d654a9482eb326b80595d0c361b26a87a96f825034f767eaebcf61",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-scopeweb",
+      "id": "e83a8fdbd4c86f2b2b8ba3942542c803165d887cfb24d817345fa6cbe8b98b25",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-sampleweb",
+      "id": "656d73cb16c2a4909a21b3847e967ab71176645c0810d311bbd69446b2bd271c",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-audit",
+      "id": "0b7429834a32f264e922f073d0dd1c0088aeef291e4f2ce6f51362176864bf4d",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-standing",
+      "id": "c020c1e0d0b6ff608e6e75cf991b2d643c27f9668c4a97d3f28f71676e5a2695",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-lineage",
+      "id": "af06ecc2bfa6b509190d36c5523fe7565ebf73e2e8d39c74454d7019e437bb23",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-scope",
+      "id": "9883f21294523b43545b2feb041c81d2c07abc475c7ffdc65e60804deb6cda56",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-sample",
+      "id": "c54f3246f3e290d034ffa877acb714aed5d74bf3a8f3641754c23dc1d015efb8",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-load",
+      "id": "3343d8c8981243b705e58f1cb7f9c29e58c7fd6d81b0593f557388447970d186",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-barrier",
+      "id": "01cbb7c6969f9dc9d36287507bfe5066c5c27265c682450d81f6b4a971e54674",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-reserved",
+      "id": "580a2366d5f0924d1d8bdf16c28738efb33dd03f9263a99efae1e6058122fc58",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-old1",
+      "id": "2656257ecd26fce88a43920007b85ebad0b9605c41e6b86478384c9ddf3369b4",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-old2",
+      "id": "286df4294514c38598547083155b2d026b1a88cc09034925f5f78da02713af5d",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-old3",
+      "id": "d8c87652e3fef56c847b2721b8c0483440b9c8997f8d61517814954c1f0c38e4",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-holdbackweb",
+      "id": "aa8c0fe090b77f4c4dec8be2da41a29894671648b4e5079de009de3a93f41879",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-holdbackaudit",
+      "id": "8ebaacf1289c328aa177154dbed74ce1423d204a47d8c780da8eb261e8da180f",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-holdback",
+      "id": "479b08578709e28fc214fff2e2d39516ee53dbdb3173bf2ebcc036edb9d3d2ff",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-unansweredweb",
+      "id": "ec6089f9d9aefc35257523179de3c273e535dc5b462f3149a781d34db8c22888",
+      "removed": true
+    },
+    {
+      "name": "s4-verify-r1-unanswered",
+      "id": "7b2ae5c766e1ad3dbdd96cb26ac93402acfbb10ed29b192683f7f19f3605c1be",
+      "removed": true
+    }
+  ],
+  "network_removed": "s4-verify-r1-net",
+  "disposable_fault_sources_absent": true
+}

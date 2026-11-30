@@ -1,0 +1,9 @@
+# Visual review — exact c5f409a582b17aa3c9957c5e00a7b0e40a66a16a
+
+The actual main-screen screenshots at 375/768/1280 were inspected against S2-part2's carried brief. Main dossier, evidence, list, contested, login and signup use warm off-white pages, rounded white cards, near-black hero, domain-derived local monograms, local icons, larger name/headquarters, visible values/excerpts/source links and spend. Known/contested/unknown use words alongside the specified green/amber/neutral palette; lavender information and lime-on-dark accents are present. Investors and executive candidates/origins are visible without new required testids. No new stated-brief miss was observed.
+
+The independent computed-geometry matrix covers eleven main/empty/failed/not-found states at ten widths: 375,599,600,601,768,960,961,1023,1280,1366. All333 rows pass, including no horizontal scroll or clipped card/chip/quote/link/value. Every screen has one column through599, two from600–1023, at least two at1280+. Full-width hero/prominent sections remain allowed alongside the two-column field grid. Saved state screenshots confirm the geometry. New768px control passes, then replacing only the stylesheet with withdrawn S2-R3 CSS is detected.
+
+Palette luminance calculations in contrast.json cover19 foreground/background pairs, including every monogram colour; all meet4.5:1. This is a palette calculation, not a claim of exhaustive pixel-level accessibility testing. System font stack, local assets and absence of external scripts/fonts/images were also checked by the browser driver.
+
+Evidence: screens/, layout-screens/, layout-matrix.json, contrast.json; ui_journey.py, layout_review.py and ui_review.py. UI182 and real accepted-S3 same-open-browser upgrade17 checks pass. The screenshots are from the exact integrated candidate with corrected engine0a013c5, not the builder's earlier-core screenshots.

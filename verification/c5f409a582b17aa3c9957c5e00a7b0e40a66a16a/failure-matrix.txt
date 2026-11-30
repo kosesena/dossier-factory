@@ -1,0 +1,86 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK other500 correct terminal within10s
+OK other500 refused free and spend reconciled
+OK other500 supported selected legal_name
+OK other500 supported selected hq_city
+OK other500 supported selected ceo
+OK other500 supported selected founded_year
+OK other500 supported selected headcount_range
+OK other500 supported selected funding_total
+OK other500 supported selected executives
+OK other500 supported selected investors
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK other429 correct terminal within10s
+OK other429 refused free and spend reconciled
+OK other429 supported selected legal_name
+OK other429 supported selected hq_city
+OK other429 supported selected ceo
+OK other429 supported selected founded_year
+OK other429 supported selected headcount_range
+OK other429 supported selected funding_total
+OK other429 supported selected executives
+OK other429 supported selected investors
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK research500 correct terminal within10s
+OK research500 refused free and spend reconciled
+OK research500 supported selected legal_name
+OK research500 supported selected hq_city
+OK research500 supported selected ceo
+OK research500 supported selected founded_year
+OK research500 supported selected headcount_range
+OK research500 supported selected funding_total
+OK research500 supported selected executives
+OK research500 supported selected investors
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK all500 correct terminal within10s
+OK all500 refused free and spend reconciled
+OK all failed zero spend unknown
+{"checks": 85, "failed": []}

@@ -1,0 +1,20 @@
+{
+  "candidate_sha": "c5f409a582b17aa3c9957c5e00a7b0e40a66a16a",
+  "fault": true,
+  "checks": [
+    {
+      "check": "First-Published-By priority origin",
+      "ok": false,
+      "actual": "x.test",
+      "expected": "wire.test"
+    },
+    {
+      "check": "First-Published-By priority <=3 fetch trace",
+      "ok": false,
+      "actual": [
+        "https://x.test/a"
+      ],
+      "expected": []
+    }
+  ]
+}

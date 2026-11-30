@@ -1,0 +1,34 @@
+A baseline (render all while units last)
+  units all 24 builds=1832 (mean 76.3); keyed: 96/96 correct, 9.44 units/correct; known fields all=185 units/known=9.90; candidates=308 lost=0 gained=0 field differences=0
+B skip pages whose whole snippet shows nothing
+  units all 24 builds=1490 (mean 62.1); keyed: 96/96 correct, 7.09 units/correct; known fields all=185 units/known=8.05; candidates=308 lost=0 gained=0 field differences=0
+C baseline without the three wording searches
+  units all 24 builds=1796 (mean 74.8); keyed: 96/96 correct, 9.06 units/correct; known fields all=185 units/known=9.71; candidates=301 lost=7 gained=0 field differences=6
+    lost ('0/ferncliff-foods.test', 'headcount_range', '501-1000', 'https://techcurrent.test/2025/09/inside-the-rise-of-ferncliff-foods')
+    lost ('0/larkspur-health.test', 'hq_city', 'Plzen', 'https://startupindex.test/companies/larkspur-health')
+    lost ('0/tidemark-energy.test', 'ceo', 'Priya Haddad', 'https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy')
+    lost ('0/tidemark-energy.test', 'ceo', 'Priya Haddad', 'https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy')
+    lost ('1/larkspur-health.test', 'hq_city', 'Plzen', 'https://startupindex.test/companies/larkspur-health')
+    lost ('1/tidemark-energy.test', 'ceo', 'Priya Haddad', 'https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy')
+    lost ('1/tidemark-energy.test', 'ceo', 'Priya Haddad', 'https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy')
+    diff ('0/ferncliff-foods.test', 'headcount_range', 'origins', ['startupindex.test', 'techcurrent.test'], ['startupindex.test'])
+    diff ('0/ferncliff-foods.test', 'headcount_range', 'corroborated', True, False)
+    diff ('0/larkspur-health.test', 'hq_city', 'origins', ['larkspur-health.test', 'startupindex.test'], ['larkspur-health.test'])
+    diff ('0/larkspur-health.test', 'hq_city', 'corroborated', True, False)
+    diff ('1/larkspur-health.test', 'hq_city', 'origins', ['larkspur-health.test', 'startupindex.test'], ['larkspur-health.test'])
+    diff ('1/larkspur-health.test', 'hq_city', 'corroborated', True, False)
+D B without the three wording searches
+  units all 24 builds=1391 (mean 58.0); keyed: 96/96 correct, 6.66 units/correct; known fields all=185 units/known=7.52; candidates=301 lost=7 gained=0 field differences=6
+    lost ('0/ferncliff-foods.test', 'headcount_range', '501-1000', 'https://techcurrent.test/2025/09/inside-the-rise-of-ferncliff-foods')
+    lost ('0/larkspur-health.test', 'hq_city', 'Plzen', 'https://startupindex.test/companies/larkspur-health')
+    lost ('0/tidemark-energy.test', 'ceo', 'Priya Haddad', 'https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy')
+    lost ('0/tidemark-energy.test', 'ceo', 'Priya Haddad', 'https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy')
+    lost ('1/larkspur-health.test', 'hq_city', 'Plzen', 'https://startupindex.test/companies/larkspur-health')
+    lost ('1/tidemark-energy.test', 'ceo', 'Priya Haddad', 'https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy')
+    lost ('1/tidemark-energy.test', 'ceo', 'Priya Haddad', 'https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy')
+    diff ('0/ferncliff-foods.test', 'headcount_range', 'origins', ['startupindex.test', 'techcurrent.test'], ['startupindex.test'])
+    diff ('0/ferncliff-foods.test', 'headcount_range', 'corroborated', True, False)
+    diff ('0/larkspur-health.test', 'hq_city', 'origins', ['larkspur-health.test', 'startupindex.test'], ['larkspur-health.test'])
+    diff ('0/larkspur-health.test', 'hq_city', 'corroborated', True, False)
+    diff ('1/larkspur-health.test', 'hq_city', 'origins', ['larkspur-health.test', 'startupindex.test'], ['larkspur-health.test'])
+    diff ('1/larkspur-health.test', 'hq_city', 'corroborated', True, False)

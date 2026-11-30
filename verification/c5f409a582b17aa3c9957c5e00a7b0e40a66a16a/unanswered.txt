@@ -1,0 +1,13 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK unanswered terminates failed
+OK waits at least30seconds
+OK external watchdog90seconds
+OK unanswered calls fully charged externally
+OK unanswered remains<=80

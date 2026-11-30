@@ -1,0 +1,121 @@
+{
+  "candidate_sha": "c5f409a582b17aa3c9957c5e00a7b0e40a66a16a",
+  "files": [
+    {
+      "file": "standing.json",
+      "checks": 401,
+      "failed": 0
+    },
+    {
+      "file": "members.json",
+      "checks": 401,
+      "failed": 0
+    },
+    {
+      "file": "controlled.json",
+      "checks": 63,
+      "failed": 0
+    },
+    {
+      "file": "pure-rules.json",
+      "checks": 153,
+      "failed": 0
+    },
+    {
+      "file": "batches.json",
+      "checks": 338,
+      "failed": 0
+    },
+    {
+      "file": "batch-edges.json",
+      "checks": 74,
+      "failed": 0
+    },
+    {
+      "file": "batch-restart.json",
+      "checks": 88,
+      "failed": 0
+    },
+    {
+      "file": "batch-concurrency.json",
+      "checks": 276,
+      "failed": 0
+    },
+    {
+      "file": "load50.json",
+      "checks": 782,
+      "failed": 0
+    },
+    {
+      "file": "upgrades.json",
+      "checks": 254,
+      "failed": 0
+    },
+    {
+      "file": "export-controls.json",
+      "checks": 139,
+      "failed": 0
+    },
+    {
+      "file": "import-matrix.json",
+      "checks": 47,
+      "failed": 0
+    },
+    {
+      "file": "failure-matrix.json",
+      "checks": 85,
+      "failed": 0
+    },
+    {
+      "file": "rates.json",
+      "checks": 283,
+      "failed": 0
+    },
+    {
+      "file": "idle-cancel.json",
+      "checks": 71,
+      "failed": 0
+    },
+    {
+      "file": "unanswered.json",
+      "checks": 13,
+      "failed": 0
+    },
+    {
+      "file": "efficiency.json",
+      "checks": 2082,
+      "failed": 0
+    },
+    {
+      "file": "budget-rules.json",
+      "checks": 21,
+      "failed": 0
+    },
+    {
+      "file": "contrast.json",
+      "checks": 19,
+      "failed": 0
+    },
+    {
+      "file": "import-origin.json",
+      "checks": 17,
+      "failed": 2
+    },
+    {
+      "file": "import-batch.json",
+      "checks": 18,
+      "failed": 2
+    },
+    {
+      "file": "sample-epoch0.json",
+      "checks": 1252,
+      "failed": 1
+    },
+    {
+      "file": "sample-epoch1.json",
+      "checks": 1296,
+      "failed": 3
+    }
+  ],
+  "note": "Not all failure rows are mandatory findings: sample ceilings are coverage misses. Diagnostic and deliberate-fault files excluded. UI counts separately reported."
+}

@@ -1,0 +1,302 @@
+{
+  "candidate_sha": "c5f409a582b17aa3c9957c5e00a7b0e40a66a16a",
+  "candidate_control_pass": true,
+  "fault_detected": true,
+  "fault": "one condition disables shared-budget admission priority in disposable source only",
+  "control": [
+    {
+      "check": "flood cap 1",
+      "ok": true,
+      "actual": {
+        "spent": 0,
+        "sends": 0,
+        "expected": 0
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 1",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "flood cap 2",
+      "ok": true,
+      "actual": {
+        "spent": 0,
+        "sends": 0,
+        "expected": 0
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 2",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "flood cap 3",
+      "ok": true,
+      "actual": {
+        "spent": 3,
+        "sends": 1,
+        "expected": 3
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 3",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "flood cap 24",
+      "ok": true,
+      "actual": {
+        "spent": 24,
+        "sends": 8,
+        "expected": 24
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 24",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "flood cap 25",
+      "ok": true,
+      "actual": {
+        "spent": 24,
+        "sends": 8,
+        "expected": 24
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 25",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "flood cap 26",
+      "ok": true,
+      "actual": {
+        "spent": 24,
+        "sends": 8,
+        "expected": 24
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 26",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "flood cap 79",
+      "ok": true,
+      "actual": {
+        "spent": 78,
+        "sends": 26,
+        "expected": 78
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 79",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "flood cap 80",
+      "ok": true,
+      "actual": {
+        "spent": 78,
+        "sends": 26,
+        "expected": 78
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 80",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "flood cap 81",
+      "ok": true,
+      "actual": {
+        "spent": 81,
+        "sends": 27,
+        "expected": 81
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 81",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "refusal releases units",
+      "ok": true,
+      "actual": 0
+    },
+    {
+      "check": "refund cannot reopen closed batch",
+      "ok": true,
+      "actual": {
+        "closed": true,
+        "sent": []
+      }
+    },
+    {
+      "check": "per-build cap leaves other build open",
+      "ok": true,
+      "actual": null
+    }
+  ],
+  "fault_checks": [
+    {
+      "check": "flood cap 1",
+      "ok": false,
+      "actual": {
+        "spent": 150,
+        "sends": 50,
+        "expected": 0
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 1",
+      "ok": false,
+      "actual": null
+    },
+    {
+      "check": "flood cap 2",
+      "ok": false,
+      "actual": {
+        "spent": 150,
+        "sends": 50,
+        "expected": 0
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 2",
+      "ok": false,
+      "actual": null
+    },
+    {
+      "check": "flood cap 3",
+      "ok": false,
+      "actual": {
+        "spent": 150,
+        "sends": 50,
+        "expected": 3
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 3",
+      "ok": false,
+      "actual": null
+    },
+    {
+      "check": "flood cap 24",
+      "ok": false,
+      "actual": {
+        "spent": 150,
+        "sends": 50,
+        "expected": 24
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 24",
+      "ok": false,
+      "actual": null
+    },
+    {
+      "check": "flood cap 25",
+      "ok": false,
+      "actual": {
+        "spent": 150,
+        "sends": 50,
+        "expected": 24
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 25",
+      "ok": false,
+      "actual": null
+    },
+    {
+      "check": "flood cap 26",
+      "ok": false,
+      "actual": {
+        "spent": 150,
+        "sends": 50,
+        "expected": 24
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 26",
+      "ok": false,
+      "actual": null
+    },
+    {
+      "check": "flood cap 79",
+      "ok": false,
+      "actual": {
+        "spent": 150,
+        "sends": 50,
+        "expected": 78
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 79",
+      "ok": false,
+      "actual": null
+    },
+    {
+      "check": "flood cap 80",
+      "ok": false,
+      "actual": {
+        "spent": 150,
+        "sends": 50,
+        "expected": 78
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 80",
+      "ok": false,
+      "actual": null
+    },
+    {
+      "check": "flood cap 81",
+      "ok": false,
+      "actual": {
+        "spent": 150,
+        "sends": 50,
+        "expected": 81
+      }
+    },
+    {
+      "check": "closure blocks cheaper/free 81",
+      "ok": false,
+      "actual": null
+    },
+    {
+      "check": "refusal releases units",
+      "ok": false,
+      "actual": 1
+    },
+    {
+      "check": "refund cannot reopen closed batch",
+      "ok": false,
+      "actual": {
+        "closed": true,
+        "sent": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "check": "per-build cap leaves other build open",
+      "ok": true,
+      "actual": null
+    }
+  ]
+}

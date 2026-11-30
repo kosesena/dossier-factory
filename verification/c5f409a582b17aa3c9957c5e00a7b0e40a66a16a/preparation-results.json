@@ -1,0 +1,66 @@
+{
+  "status": "prepared, candidate untested",
+  "sample_summaries": {
+    "0": {
+      "companies": 12,
+      "candidates": 153,
+      "selected_fields": 93,
+      "contested_fields": 10,
+      "corroborated_fields": 18,
+      "investor_candidates": 24,
+      "investor_members": 19,
+      "executive_members": 25
+    },
+    "1": {
+      "companies": 12,
+      "candidates": 158,
+      "selected_fields": 93,
+      "contested_fields": 11,
+      "corroborated_fields": 19,
+      "investor_candidates": 26,
+      "investor_members": 21,
+      "executive_members": 25
+    }
+  },
+  "sha256": {
+    "README.md": "217a65be9d18c92370dddb891cf35d1cd47d60c1fe7ba27762393598f615707e",
+    "batch_review.py": "6808a5a9ea2e204d8ea4d00869ab51d66d2c01e30212d7cde986d585fac8e7c5",
+    "expected-epoch0.json": "f254a29197a1ab1741999ed8a5cdbb6096e1040ffe669298aefde6494861451a",
+    "expected-epoch1.json": "e2126da190b4b45aa035c37aa5a8722a86d161b13dcd03fbcda8a0cc319c1333",
+    "expected-lineage.json": "e1da9ea73c7977b6a9fd9fabb520abf6e3ea2a5efaef6232d2ee2ae53962ec8d",
+    "expected-scope.json": "1bb0f4573c20dfe486d9c5a44797d672893bbfac0b6e9a3990f495e62c3b5d2b",
+    "expected-standing.json": "f4db0d81a006b9532a52bebd12dd4f68d499403d97253d80a2fcb74a6e55f7b1",
+    "http_base.py": "7903f3267f9c7fa57aefd8273b728363bb517ee303e8f928457fde6e4eaddacb",
+    "lineage-corpus/lineage-lab.test.json": "fac19157e0ae7a96b6efab8522e5474b09b6ce5e113004a83d15bc1d1e761dee",
+    "lineage-corpus/traits.json": "cda8672120b270456fdb23af540694f658806b24dcb24e51acdc884d59816ddb",
+    "lineage_oracle.py": "42c242ffbf2d572ede43d77a1c74ef0d69b8dd58cbdc1c0ea1d5a61ce86d11fe",
+    "oracle-results-fixture-error.json": "1f49f079c73517552dadec6292c2c688afd7a0544880e4671054baaac7845dd2",
+    "oracle-results.json": "d7079b6ecc062bee3078c6628b74b819c6ca4153c9877314d4ec9a04d13a96b4",
+    "oracle_checks.py": "ad707320bbe91e7d14e52ce870405da256603c2c48010eb549dccdb2079adec6",
+    "plan.md": "d363c18168ec9d981547534eb754c61b0f90eee2acb24fa74899ff902dba3d51",
+    "prepare.py": "2771b957b24d6d3344c8c82d256a3d0b805f38d7f865cb047d19a96898957cb0",
+    "scope-corpus/origin-scope-lab.test.json": "b8947373dfbfd5b146e1643d827fe24e6af67c0c04c205214441d0c3ee83aded",
+    "scope-corpus/traits.json": "cda8672120b270456fdb23af540694f658806b24dcb24e51acdc884d59816ddb",
+    "selection_oracle.py": "1c163ec8449abfcb2df000a55aa74ca235de6da42a0d0d3ee242d784d9346c62",
+    "standing-corpus/standing-lab.test.json": "a418517d3d918abd8d18be5a9d5c6c2a8e9e6df358e82f36bd77d22277dc89d5",
+    "standing-corpus/traits.json": "cda8672120b270456fdb23af540694f658806b24dcb24e51acdc884d59816ddb",
+    "standing_review.py": "138e148f7d9f4341a4eae2464f4dcb7e78dd1fba3a4abd7a89381804e98052ac",
+    "support_oracle.py": "75f01b8d05f368350e7507367e9aaf564b30c7dc9b25906ed4a63316533ce56c",
+    "temporal_oracle.py": "7d7104a77e7c5f832ea02a93a5a28d0e6a1892bfacb4651b3f6d2405e1ddd88d",
+    "temporal_review.py": "1ef16e858f850d10b664462d766973ce00d2ae0e8b7b2e44f88a33bc8f47bd6c"
+  },
+  "oracle_self_checks": {
+    "passed": 125,
+    "total": 125
+  },
+  "python_files_parsed": 10,
+  "http_drivers_executed": false,
+  "candidate_tested": false,
+  "decisions": [
+    "D4-6",
+    "D4-7",
+    "D4-8",
+    "D4-9"
+  ],
+  "pending_interpretations": []
+}

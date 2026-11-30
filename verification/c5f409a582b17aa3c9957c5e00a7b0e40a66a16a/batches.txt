@@ -1,0 +1,338 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK missing domains atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK empty domains atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK 51 domains atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK duplicate normalized atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad domain atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK missing budget atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 0 atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 1 atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 2 atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 3 atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 4 atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 5 atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 6 atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 7 atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 8 atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 9 atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK bad budget 10 atomic
+OK POST /batches status 401
+OK /batches error unauthenticated
+OK POST /batches timeout
+OK POST /batches status 400
+OK /batches error missing_idempotency_key
+OK POST /batches timeout
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK all rejected work no calls
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK GET /dossiers/batch-0.test status 200
+OK GET /dossiers/batch-0.test timeout
+OK GET /dossiers/batch-1.test status 200
+OK GET /dossiers/batch-1.test timeout
+OK GET /dossiers/batch-2.test status 200
+OK GET /dossiers/batch-2.test timeout
+OK budget1 order
+OK budget1 batch external
+OK budget1 dossier aggregate
+OK budget1 all terminal<=10s and perbuild<=80
+OK budget1 aggregate cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK GET /dossiers/batch-0.test status 200
+OK GET /dossiers/batch-0.test timeout
+OK GET /dossiers/batch-1.test status 200
+OK GET /dossiers/batch-1.test timeout
+OK GET /dossiers/batch-2.test status 200
+OK GET /dossiers/batch-2.test timeout
+OK budget2 order
+OK budget2 batch external
+OK budget2 dossier aggregate
+OK budget2 all terminal<=10s and perbuild<=80
+OK budget2 aggregate cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK GET /dossiers/batch-0.test status 200
+OK GET /dossiers/batch-0.test timeout
+OK GET /dossiers/batch-1.test status 200
+OK GET /dossiers/batch-1.test timeout
+OK GET /dossiers/batch-2.test status 200
+OK GET /dossiers/batch-2.test timeout
+OK budget3 order
+OK budget3 batch external
+OK budget3 dossier aggregate
+OK budget3 all terminal<=10s and perbuild<=80
+OK budget3 aggregate cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK GET /dossiers/batch-0.test status 200
+OK GET /dossiers/batch-0.test timeout
+OK GET /dossiers/batch-1.test status 200
+OK GET /dossiers/batch-1.test timeout
+OK GET /dossiers/batch-2.test status 200
+OK GET /dossiers/batch-2.test timeout
+OK budget24 order
+OK budget24 batch external
+OK budget24 dossier aggregate
+OK budget24 all terminal<=10s and perbuild<=80
+OK budget24 aggregate cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK GET /dossiers/batch-0.test status 200
+OK GET /dossiers/batch-0.test timeout
+OK GET /dossiers/batch-1.test status 200
+OK GET /dossiers/batch-1.test timeout
+OK GET /dossiers/batch-2.test status 200
+OK GET /dossiers/batch-2.test timeout
+OK budget25 order
+OK budget25 batch external
+OK budget25 dossier aggregate
+OK budget25 all terminal<=10s and perbuild<=80
+OK budget25 aggregate cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK GET /dossiers/batch-0.test status 200
+OK GET /dossiers/batch-0.test timeout
+OK GET /dossiers/batch-1.test status 200
+OK GET /dossiers/batch-1.test timeout
+OK GET /dossiers/batch-2.test status 200
+OK GET /dossiers/batch-2.test timeout
+OK budget26 order
+OK budget26 batch external
+OK budget26 dossier aggregate
+OK budget26 all terminal<=10s and perbuild<=80
+OK budget26 aggregate cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK GET /dossiers/batch-0.test status 200
+OK GET /dossiers/batch-0.test timeout
+OK GET /dossiers/batch-1.test status 200
+OK GET /dossiers/batch-1.test timeout
+OK GET /dossiers/batch-2.test status 200
+OK GET /dossiers/batch-2.test timeout
+OK budget79 order
+OK budget79 batch external
+OK budget79 dossier aggregate
+OK budget79 all terminal<=10s and perbuild<=80
+OK budget79 aggregate cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK GET /dossiers/batch-0.test status 200
+OK GET /dossiers/batch-0.test timeout
+OK GET /dossiers/batch-1.test status 200
+OK GET /dossiers/batch-1.test timeout
+OK GET /dossiers/batch-2.test status 200
+OK GET /dossiers/batch-2.test timeout
+OK budget80 order
+OK budget80 batch external
+OK budget80 dossier aggregate
+OK budget80 all terminal<=10s and perbuild<=80
+OK budget80 aggregate cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK GET /dossiers/batch-0.test status 200
+OK GET /dossiers/batch-0.test timeout
+OK GET /dossiers/batch-1.test status 200
+OK GET /dossiers/batch-1.test timeout
+OK GET /dossiers/batch-2.test status 200
+OK GET /dossiers/batch-2.test timeout
+OK budget81 order
+OK budget81 batch external
+OK budget81 dossier aggregate
+OK budget81 all terminal<=10s and perbuild<=80
+OK budget81 aggregate cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK GET /dossiers/batch-0.test status 200
+OK GET /dossiers/batch-0.test timeout
+OK GET /dossiers/batch-1.test status 200
+OK GET /dossiers/batch-1.test timeout
+OK GET /dossiers/batch-2.test status 200
+OK GET /dossiers/batch-2.test timeout
+OK budget100000 order
+OK budget100000 batch external
+OK budget100000 dossier aggregate
+OK budget100000 all terminal<=10s and perbuild<=80
+OK budget100000 aggregate cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK one original202
+OK nineteen replays200
+OK all identical original bodies
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK POST /batches status 200
+OK POST /batches timeout
+OK completed replay original
+OK POST /batches status 409
+OK /batches error idempotency_key_reuse
+OK POST /batches timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK GET /batches/b_338843ae9654bce9b12e0aa2 status 404
+OK /batches/b_338843ae9654bce9b12e0aa2 error not_found
+OK GET /batches/b_338843ae9654bce9b12e0aa2 timeout
+OK GET /batches/not-a-batch status 404
+OK /batches/not-a-batch error not_found
+OK GET /batches/not-a-batch timeout
+OK GET /dossiers/batch-one.test status 200
+OK GET /dossiers/batch-one.test timeout
+OK GET /dossiers/batch-two.test status 200
+OK GET /dossiers/batch-two.test timeout
+OK reads/replay no calls
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK existing batch zero
+OK existing order
+OK existing batch no calls

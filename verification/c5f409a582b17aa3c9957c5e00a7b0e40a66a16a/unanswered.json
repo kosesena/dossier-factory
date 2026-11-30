@@ -1,0 +1,251 @@
+{
+  "sha": "c5f409a582b17aa3c9957c5e00a7b0e40a66a16a",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1188
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0342
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0439
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0032
+    },
+    {
+      "clause": "§8/C05",
+      "check": "unanswered terminates failed",
+      "ok": true,
+      "actual": "failed"
+    },
+    {
+      "clause": "§8/C05",
+      "check": "waits at least30seconds",
+      "ok": true,
+      "actual": 62.69694258295931
+    },
+    {
+      "clause": "§8/C05",
+      "check": "external watchdog90seconds",
+      "ok": true,
+      "actual": 62.69694258295931
+    },
+    {
+      "clause": "§9/C05",
+      "check": "unanswered calls fully charged externally",
+      "ok": true,
+      "actual": {
+        "spent": 36,
+        "external": 36
+      }
+    },
+    {
+      "clause": "§9/C05",
+      "check": "unanswered remains<=80",
+      "ok": true
+    }
+  ],
+  "artifacts": {
+    "elapsed": 62.69694258295931,
+    "calls": [
+      {
+        "path": "/nimble/v2/search",
+        "at": 563596.383678608,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 563596.385165441,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 563596.385241274,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 563596.385283983,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 563596.385326191,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 563596.385359691,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 563596.385401524,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 563596.385441774,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/agents/runs",
+        "at": 563596.385485024,
+        "cost": 25
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 563596.385527149,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 563596.385560358,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 563627.445811997,
+        "cost": 1
+      }
+    ],
+    "dossier": {
+      "dossier_id": "d_a2d6835bb266cf525f1c58da",
+      "domain": "budget-lab.test",
+      "state": "failed",
+      "researched_at": null,
+      "spent_units": 36,
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "true_from": null,
+          "learned_at": null,
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "true_from": null,
+          "learned_at": null,
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "true_from": null,
+          "learned_at": null,
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "true_from": null,
+          "learned_at": null,
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "true_from": null,
+          "learned_at": null,
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "true_from": null,
+          "learned_at": null,
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "executives": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "true_from": null,
+          "learned_at": null,
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        },
+        "investors": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "true_from": null,
+          "learned_at": null,
+          "candidates": [],
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null
+        }
+      }
+    }
+  }
+}

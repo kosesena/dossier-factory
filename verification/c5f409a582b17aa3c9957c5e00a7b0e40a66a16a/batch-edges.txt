@@ -1,0 +1,74 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK combined invalid remains atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK combined invalid remains atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK combined invalid remains atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK combined invalid remains atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK combined invalid remains atomic
+OK POST /batches status 422
+OK /batches error validation_failed
+OK POST /batches timeout
+OK combined invalid remains atomic
+OK POST /batches status 400
+OK /batches error missing_idempotency_key
+OK POST /batches timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK POST /batches status 202
+OK POST /batches timeout
+OK observed batch never exceeds cap
+OK observed batch never exceeds cap
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK positive existing building
+OK POST /batches status 202
+OK POST /batches timeout
+OK existing running build adds no batch work
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK positive existing failed
+OK POST /batches status 202
+OK POST /batches timeout
+OK failed existing adds no work

@@ -1,0 +1,3116 @@
+{
+  "sha": "c5f409a582b17aa3c9957c5e00a7b0e40a66a16a",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.3732
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.407
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.1902
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0324
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "health <=60s",
+      "ok": true,
+      "actual": 0.9951741659315303
+    },
+    {
+      "clause": "§5",
+      "check": "GET /batches/b_e8becc6747e3db463d205d1b status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /batches/b_e8becc6747e3db463d205d1b timeout",
+      "ok": true,
+      "actual": 0.0033
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/standing-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/standing-lab.test timeout",
+      "ok": true,
+      "actual": 0.0055
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/batch-stop-a.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/batch-stop-a.test timeout",
+      "ok": true,
+      "actual": 0.0039
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/batch-stop-b.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/batch-stop-b.test timeout",
+      "ok": true,
+      "actual": 0.0041
+    },
+    {
+      "clause": "D4-2",
+      "check": "batch and builds terminal within10s after health",
+      "ok": true
+    },
+    {
+      "clause": "D3-7/D4-2",
+      "check": "all independently arrived reservations retained",
+      "ok": true,
+      "actual": {
+        "before": 6,
+        "after": 6,
+        "wire": 6
+      }
+    },
+    {
+      "clause": "D4-3",
+      "check": "batch and per-build caps; costs reconcile",
+      "ok": true
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "failed first builds unknown",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0115
+    },
+    {
+      "clause": "§7",
+      "check": "original batch replay after restart",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0129
+    },
+    {
+      "clause": "§10",
+      "check": "interrupted batch roundtrip identical",
+      "ok": true
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "health <=60s",
+      "ok": true,
+      "actual": 1.2741055829683319
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "second restart no double count",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0811
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0076
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0424
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0036
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "health <=60s",
+      "ok": true,
+      "actual": 1.1181639999849722
+    },
+    {
+      "clause": "§5",
+      "check": "GET /batches/b_2fc7fd014cc199b717b6bf5f status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /batches/b_2fc7fd014cc199b717b6bf5f timeout",
+      "ok": true,
+      "actual": 0.0031
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/standing-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/standing-lab.test timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/batch-stop-a.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/batch-stop-a.test timeout",
+      "ok": true,
+      "actual": 0.0028
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/batch-stop-b.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/batch-stop-b.test timeout",
+      "ok": true,
+      "actual": 0.0026
+    },
+    {
+      "clause": "D4-2",
+      "check": "batch and builds terminal within10s after health",
+      "ok": true
+    },
+    {
+      "clause": "D3-7/D4-2",
+      "check": "all independently arrived reservations retained",
+      "ok": true,
+      "actual": {
+        "before": 105,
+        "after": 105,
+        "wire": 105
+      }
+    },
+    {
+      "clause": "D4-3",
+      "check": "batch and per-build caps; costs reconcile",
+      "ok": true
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "failed first builds unknown",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0032
+    },
+    {
+      "clause": "§7",
+      "check": "original batch replay after restart",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0037
+    },
+    {
+      "clause": "§10",
+      "check": "interrupted batch roundtrip identical",
+      "ok": true
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "health <=60s",
+      "ok": true,
+      "actual": 1.0766055419808254
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "second restart no double count",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1922
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0097
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0466
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0042
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "health <=60s",
+      "ok": true,
+      "actual": 0.8852596669457853
+    },
+    {
+      "clause": "§5",
+      "check": "GET /batches/b_2ce37a70bb07c432bd9afca3 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /batches/b_2ce37a70bb07c432bd9afca3 timeout",
+      "ok": true,
+      "actual": 0.0014
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/standing-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/standing-lab.test timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/batch-stop-a.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/batch-stop-a.test timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/batch-stop-b.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/batch-stop-b.test timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "D4-2",
+      "check": "batch and builds terminal within10s after health",
+      "ok": true
+    },
+    {
+      "clause": "D3-7/D4-2",
+      "check": "all independently arrived reservations retained",
+      "ok": true,
+      "actual": {
+        "before": 105,
+        "after": 105,
+        "wire": 105
+      }
+    },
+    {
+      "clause": "D4-3",
+      "check": "batch and per-build caps; costs reconcile",
+      "ok": true
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "failed first builds unknown",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§7",
+      "check": "original batch replay after restart",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0035
+    },
+    {
+      "clause": "§10",
+      "check": "interrupted batch roundtrip identical",
+      "ok": true
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "health <=60s",
+      "ok": true,
+      "actual": 1.1322623329469934
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "second restart no double count",
+      "ok": true
+    },
+    {
+      "clause": "D2-8/D4-3",
+      "check": "refund and re-reserve after >=1s",
+      "ok": true,
+      "actual": [
+        1.1086626260075718,
+        1.1087949589127675,
+        1.1098507919814438,
+        1.1083399589406326,
+        1.1098252930678427,
+        1.1107929169666022,
+        1.1088633759645745,
+        1.1125002090120688,
+        1.1080576259410009,
+        1.1118453340604901,
+        1.1072983340127394,
+        1.1127892509102821,
+        1.1079636679496616,
+        1.1068025840213522,
+        1.109537334064953,
+        1.1109204590320587,
+        1.1133149169618264,
+        1.10831133404281,
+        1.1106880009174347,
+        1.113165250979364,
+        1.1149557920871302,
+        1.1085538340266794,
+        1.1147938759531826,
+        1.109512417926453,
+        1.1114762510405853,
+        1.1084216259187087,
+        1.1118658339837566,
+        1.114546125056222,
+        1.108159751049243,
+        1.111361916991882,
+        1.1092622509459034,
+        1.1137183760292828,
+        1.10800508398097
+      ]
+    }
+  ],
+  "artifacts": {
+    "26hold": {
+      "calls": [
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562838.431659722,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562838.432784138,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562838.434027805,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562838.434722805,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562838.435516013,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562838.43784193,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        }
+      ],
+      "batch": {
+        "batch_id": "b_e8becc6747e3db463d205d1b",
+        "state": "done",
+        "budget_units": 26,
+        "spent_units": 6,
+        "dossiers": [
+          {
+            "domain": "standing-lab.test",
+            "state": "failed"
+          },
+          {
+            "domain": "batch-stop-a.test",
+            "state": "failed"
+          },
+          {
+            "domain": "batch-stop-b.test",
+            "state": "failed"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_394ab276c68b13a18f242831",
+          "domain": "standing-lab.test",
+          "state": "failed",
+          "researched_at": null,
+          "spent_units": 2,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_4db519dd3635dc2fa043e49e",
+          "domain": "batch-stop-a.test",
+          "state": "failed",
+          "researched_at": null,
+          "spent_units": 2,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_c55c012cca8d99ff6aa591f7",
+          "domain": "batch-stop-b.test",
+          "state": "failed",
+          "researched_at": null,
+          "spent_units": 2,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            }
+          }
+        }
+      ]
+    },
+    "240hold": {
+      "calls": [
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain batch-stop-b.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 562843.165229766,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.168428766,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.168503724,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain batch-stop-a.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 562843.168592974,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.168634391,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.168709224,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.168771224,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.168803849,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain standing-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 562843.168844557,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.168876182,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.169605266,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.169663932,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.169703182,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.169727807,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.169751099,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.169786474,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.169914307,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.170099141,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.170358391,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.170633266,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.170959974,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.171239307,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.171546849,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.171841349,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.172088849,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.172667266,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.172900599,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.173488182,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.173691932,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.173976724,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.174666932,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.175314682,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562843.175614682,
+          "answered": null,
+          "status": null,
+          "attempt": 1
+        }
+      ],
+      "batch": {
+        "batch_id": "b_2fc7fd014cc199b717b6bf5f",
+        "state": "done",
+        "budget_units": 240,
+        "spent_units": 105,
+        "dossiers": [
+          {
+            "domain": "standing-lab.test",
+            "state": "failed"
+          },
+          {
+            "domain": "batch-stop-a.test",
+            "state": "failed"
+          },
+          {
+            "domain": "batch-stop-b.test",
+            "state": "failed"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_bb787b719d42075c962a42aa",
+          "domain": "standing-lab.test",
+          "state": "failed",
+          "researched_at": null,
+          "spent_units": 35,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_804b369d58a50b5cbc45de34",
+          "domain": "batch-stop-a.test",
+          "state": "failed",
+          "researched_at": null,
+          "spent_units": 35,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_8be565f9aac07b54525be0bf",
+          "domain": "batch-stop-b.test",
+          "state": "failed",
+          "researched_at": null,
+          "spent_units": 35,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            }
+          }
+        }
+      ]
+    },
+    "240429_hold": {
+      "calls": [
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.647893559,
+          "answered": 562847.647920101,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.648132851,
+          "answered": 562847.648135809,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.648297851,
+          "answered": 562847.648299601,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.648431393,
+          "answered": 562847.648433018,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.648492893,
+          "answered": 562847.648493976,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.648546018,
+          "answered": 562847.648547643,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain batch-stop-b.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 562847.649057893,
+          "answered": 562847.649059893,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.649165726,
+          "answered": 562847.649167934,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.649341268,
+          "answered": 562847.649342893,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.649495934,
+          "answered": 562847.649497226,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain batch-stop-a.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 562847.649667809,
+          "answered": 562847.649668726,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.650034976,
+          "answered": 562847.650036101,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.650357601,
+          "answered": 562847.650358726,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.650843559,
+          "answered": 562847.650844518,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.650886726,
+          "answered": 562847.650888351,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.650949143,
+          "answered": 562847.650950184,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.651195393,
+          "answered": 562847.651197101,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.651503184,
+          "answered": 562847.651505476,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.651725893,
+          "answered": 562847.651727059,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.651789768,
+          "answered": 562847.651790518,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.651997434,
+          "answered": 562847.651998351,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.652067851,
+          "answered": 562847.652068893,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.652915768,
+          "answered": 562847.652916601,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.653155184,
+          "answered": 562847.653156184,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.653429143,
+          "answered": 562847.653443434,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.653757476,
+          "answered": 562847.653758351,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.653923809,
+          "answered": 562847.653924559,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.654078309,
+          "answered": 562847.654078934,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.654344226,
+          "answered": 562847.654345476,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain standing-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 562847.654603351,
+          "answered": 562847.654604351,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.654772434,
+          "answered": 562847.654773393,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.654957518,
+          "answered": 562847.654958476,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562847.655232518,
+          "answered": 562847.655234184,
+          "status": 429,
+          "attempt": 1
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.757156602,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.759153685,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.759193685,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.75922831,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.760775477,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.760829018,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.760861727,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.760933227,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.760974227,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.761013268,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.761056685,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.761088852,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.761119852,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test total funding raised investment",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.761575977,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.761606227,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.761764977,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain batch-stop-b.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 562848.76237481,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.762390268,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.76241506,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain batch-stop-a.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 562848.762833977,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test headquartered in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.762875893,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test legal name registered name company register",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.76289931,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.762929685,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.762955852,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test founded established incorporated",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.762981727,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "body": {
+            "input": "Research the company at the domain standing-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+            "agent_name": "web-router-research",
+            "output_schema": {
+              "type": "object",
+              "properties": {
+                "legal_name": {
+                  "type": "string"
+                },
+                "hq_city": {
+                  "type": "string"
+                },
+                "ceo": {
+                  "type": "string"
+                },
+                "founded_year": {
+                  "type": "integer"
+                },
+                "headcount_range": {
+                  "type": "string"
+                },
+                "funding_total": {
+                  "type": "integer"
+                }
+              }
+            },
+            "use_case": "research"
+          },
+          "cost": 25,
+          "started": 562848.763025977,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test employees staff headcount people",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.763062935,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test people work at",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.763093768,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.763118227,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test chief executive CEO leadership team",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.763152435,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-b.test said CEO",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.76318681,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "batch-stop-a.test headquarters head office based in",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.763215602,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        },
+        {
+          "path": "/nimble/v2/search",
+          "body": {
+            "query": "standing-lab.test",
+            "max_results": 10,
+            "search_depth": "lite"
+          },
+          "cost": 1,
+          "started": 562848.763239268,
+          "answered": null,
+          "status": null,
+          "attempt": 2
+        }
+      ],
+      "batch": {
+        "batch_id": "b_2ce37a70bb07c432bd9afca3",
+        "state": "done",
+        "budget_units": 240,
+        "spent_units": 105,
+        "dossiers": [
+          {
+            "domain": "standing-lab.test",
+            "state": "failed"
+          },
+          {
+            "domain": "batch-stop-a.test",
+            "state": "failed"
+          },
+          {
+            "domain": "batch-stop-b.test",
+            "state": "failed"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_568cc779fef17227c1a96f0a",
+          "domain": "standing-lab.test",
+          "state": "failed",
+          "researched_at": null,
+          "spent_units": 35,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_3f05e97269ff349905c89d36",
+          "domain": "batch-stop-a.test",
+          "state": "failed",
+          "researched_at": null,
+          "spent_units": 35,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_afb768254421577586bafa08",
+          "domain": "batch-stop-b.test",
+          "state": "failed",
+          "researched_at": null,
+          "spent_units": 35,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "true_from": null,
+              "learned_at": null,
+              "candidates": [],
+              "origins": [],
+              "corroborated": false,
+              "corroborated_since": null
+            }
+          }
+        }
+      ]
+    }
+  }
+}

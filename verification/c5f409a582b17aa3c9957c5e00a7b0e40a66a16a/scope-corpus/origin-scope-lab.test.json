@@ -1,0 +1,66 @@
+{
+  "domain": "origin-scope-lab.test",
+  "names": [
+    "Origin Scope Lab"
+  ],
+  "pages": [
+    {
+      "url": "https://origin-scope-lab.test/copy",
+      "title": "Company evidence",
+      "text": "Origin Scope Lab CEO: Dana Ruiz.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0,
+        1
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "origin-scope-lab.test",
+        "canonical": "https://original.test/scope",
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://original.test/scope",
+      "title": "Company evidence",
+      "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital.",
+      "kind": "filing",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": false,
+      "facts": {},
+      "lineage": {
+        "registrant": "original.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://original.test/scope",
+      "title": "Company evidence",
+      "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital.",
+      "kind": "filing",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        1
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "original.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    }
+  ],
+  "research": {
+    "nimble": {}
+  }
+}

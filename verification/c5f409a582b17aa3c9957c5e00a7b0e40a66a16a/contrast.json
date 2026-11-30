@@ -1,0 +1,100 @@
+{
+  "method": "WCAG sRGB luminance from actual candidate CSS palette; screenshots separately inspected",
+  "checks": [
+    {
+      "check": "ink/page",
+      "ratio": 16.173368427681815,
+      "ok": true
+    },
+    {
+      "check": "muted/page",
+      "ratio": 6.844407689395289,
+      "ok": true
+    },
+    {
+      "check": "ink/card",
+      "ratio": 18.083232548474577,
+      "ok": true
+    },
+    {
+      "check": "muted/card",
+      "ratio": 7.652643075394456,
+      "ok": true
+    },
+    {
+      "check": "dark-muted/dark",
+      "ratio": 9.63280952460732,
+      "ok": true
+    },
+    {
+      "check": "lime/dark",
+      "ratio": 16.1023136176346,
+      "ok": true
+    },
+    {
+      "check": "known-ink/known-bg",
+      "ratio": 7.925076883009903,
+      "ok": true
+    },
+    {
+      "check": "contested-ink/contested-bg",
+      "ratio": 10.545422671952203,
+      "ok": true
+    },
+    {
+      "check": "info-ink/info-bg",
+      "ratio": 11.311049739990061,
+      "ok": true
+    },
+    {
+      "check": "error-ink/error-bg",
+      "ratio": 9.270401832046282,
+      "ok": true
+    },
+    {
+      "check": "info-ink/card",
+      "ratio": 14.022669537368143,
+      "ok": true
+    },
+    {
+      "check": "white monogram/#3730a3",
+      "ratio": 9.933329874512658,
+      "ok": true
+    },
+    {
+      "check": "white monogram/#9d174d",
+      "ratio": 7.88482877584797,
+      "ok": true
+    },
+    {
+      "check": "white monogram/#065f46",
+      "ratio": 7.683677009324036,
+      "ok": true
+    },
+    {
+      "check": "white monogram/#9a3412",
+      "ratio": 7.3070519776298735,
+      "ok": true
+    },
+    {
+      "check": "white monogram/#1e40af",
+      "ratio": 8.722410784954462,
+      "ok": true
+    },
+    {
+      "check": "white monogram/#6b21a8",
+      "ratio": 8.720447908771723,
+      "ok": true
+    },
+    {
+      "check": "white monogram/#115e59",
+      "ratio": 7.583501565900062,
+      "ok": true
+    },
+    {
+      "check": "white monogram/#854d0e",
+      "ratio": 6.8511000196797465,
+      "ok": true
+    }
+  ]
+}

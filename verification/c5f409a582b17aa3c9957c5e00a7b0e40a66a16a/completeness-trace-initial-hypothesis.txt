@@ -1,0 +1,15 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK brightwater-labs.test fast terminal <=10s
+FAIL page returned by actual search/claim
+OK candidate did not render page
+OK three units remain after build
+OK actual browser text supports missing investor
+FAIL returned affordable supported candidate retained
+{"checks": 14, "failed": ["page returned by actual search/claim", "returned affordable supported candidate retained"]}

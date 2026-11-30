@@ -1,0 +1,2054 @@
+{
+  "sha": "c5f409a582b17aa3c9957c5e00a7b0e40a66a16a",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1688
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0189
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0464
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0054
+    },
+    {
+      "clause": "§8",
+      "check": "brightwater-labs.test fast terminal <=10s",
+      "ok": true,
+      "actual": 1.1538
+    },
+    {
+      "clause": "S18 diagnostic",
+      "check": "discovery trace recorded",
+      "ok": true,
+      "actual": {
+        "returned": true,
+        "sources": [
+          {
+            "path": "/nimble/v2/search",
+            "body": {
+              "query": "brightwater-labs.test legal name registered name company register",
+              "max_results": 10,
+              "search_depth": "lite"
+            }
+          },
+          {
+            "path": "/nimble/v2/search",
+            "body": {
+              "query": "brightwater-labs.test founded established incorporated",
+              "max_results": 10,
+              "search_depth": "lite"
+            }
+          },
+          {
+            "path": "/nimble/v2/search",
+            "body": {
+              "query": "brightwater-labs.test total funding raised investment",
+              "max_results": 10,
+              "search_depth": "lite"
+            }
+          },
+          {
+            "path": "/nimble/v2/search",
+            "body": {
+              "query": "brightwater-labs.test employees staff headcount people",
+              "max_results": 10,
+              "search_depth": "lite"
+            }
+          },
+          {
+            "path": "/nimble/v2/search",
+            "body": {
+              "query": "brightwater-labs.test headquarters head office based in",
+              "max_results": 10,
+              "search_depth": "lite"
+            }
+          },
+          {
+            "path": "/nimble/v2/search",
+            "body": {
+              "query": "brightwater-labs.test headquartered in",
+              "max_results": 10,
+              "search_depth": "lite"
+            }
+          },
+          {
+            "path": "/nimble/v2/search",
+            "body": {
+              "query": "brightwater-labs.test",
+              "max_results": 10,
+              "search_depth": "lite"
+            }
+          },
+          {
+            "path": "/nimble/v2/search",
+            "body": {
+              "query": "brightwater-labs.test said CEO",
+              "max_results": 10,
+              "search_depth": "lite"
+            }
+          },
+          {
+            "path": "/nimble/v2/search",
+            "body": {
+              "query": "brightwater-labs.test chief executive CEO leadership team",
+              "max_results": 10,
+              "search_depth": "lite"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "clause": "S18 diagnostic",
+      "check": "candidate did not render page",
+      "ok": false
+    },
+    {
+      "clause": "S18 diagnostic",
+      "check": "three units remain after build",
+      "ok": true,
+      "actual": 77
+    },
+    {
+      "clause": "S18 diagnostic",
+      "check": "actual browser text supports missing investor",
+      "ok": true
+    },
+    {
+      "clause": "S2 Candidates / completeness rule",
+      "check": "conditional reached-evidence requirement",
+      "ok": true,
+      "actual": {
+        "candidate_present": true,
+        "units": 77,
+        "returned": true,
+        "expected_candidate": {
+          "url": "https://b2b-catalogue.test/brightwater-labs",
+          "value": "Diagnostic Capital",
+          "excerpt": "Brightwater Labs investors include Diagnostic Capital."
+        },
+        "classification": "reached evidence"
+      }
+    }
+  ],
+  "artifacts": {
+    "dossier": {
+      "dossier_id": "d_15b2592931006021deb25819",
+      "domain": "brightwater-labs.test",
+      "state": "ready",
+      "researched_at": "2026-03-01T09:00:00+00:00",
+      "spent_units": 77,
+      "fields": {
+        "legal_name": {
+          "value": "Brightwater Labs Inc.",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companies-register.test/entity/70797957/officers",
+              "excerpt": "The register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://brightwater-labs.test/company",
+              "excerpt": "Brightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Brightwater Labs Inc.",
+              "url": "https://companies-register.test/entity/70797957/officers",
+              "excerpt": "The register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-06-09T13:15:00+00:00",
+              "true_from": "2025-06-09",
+              "origin": "companies-register.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Brightwater Labs Inc.",
+              "url": "https://brightwater-labs.test/company",
+              "excerpt": "Brightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "origin": "brightwater-labs.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": "2025-06-09",
+          "origins": [
+            "brightwater-labs.test",
+            "companies-register.test"
+          ],
+          "corroborated": true,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": "2026-03-01T09:00:00+00:00"
+        },
+        "hq_city": {
+          "value": "Columbus",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companies-register.test/entity/70797957",
+              "excerpt": "Brightwater Labs has its registered office in Columbus.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Columbus",
+              "url": "https://companies-register.test/entity/70797957",
+              "excerpt": "Brightwater Labs has its registered office in Columbus.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-11-01T08:00:00+00:00",
+              "true_from": "2025-11-01",
+              "origin": "companies-register.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-11-01",
+          "origins": [
+            "companies-register.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "ceo": {
+          "value": "Felix Kowalski",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://brightwater-labs.test/leadership",
+              "excerpt": "Felix Kowalski is the chief executive of Brightwater Labs.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Felix Kowalski",
+              "url": "https://brightwater-labs.test/leadership",
+              "excerpt": "Felix Kowalski is the chief executive of Brightwater Labs.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": null,
+              "origin": "brightwater-labs.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": null,
+          "origins": [
+            "brightwater-labs.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "founded_year": {
+          "value": 2010,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Year established for Brightwater Labs is 2010.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 2010,
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Year established for Brightwater Labs is 2010.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-06-28T17:15:00+00:00",
+              "true_from": "2025-06-28",
+              "origin": "companyfile.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-06-28",
+          "origins": [
+            "companyfile.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "headcount_range": {
+          "value": "1001-5000",
+          "status": "contested",
+          "citations": [
+            {
+              "url": "https://firmographics.test/companies/brightwater-labs",
+              "excerpt": "Brightwater Labs reports a headcount of 3,722.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "1001-5000",
+              "url": "https://firmographics.test/companies/brightwater-labs",
+              "excerpt": "Brightwater Labs reports a headcount of 3,722.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2026-01-03T09:30:00+00:00",
+              "true_from": "2026-01-03",
+              "origin": "firmographics.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "51-200",
+              "url": "https://companyfile.test/companies/brightwater-labs",
+              "excerpt": "Estimated staff at Brightwater Labs: 130 employees.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-06-28T17:15:00+00:00",
+              "true_from": "2025-06-28",
+              "origin": "companyfile.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": "2026-01-03",
+          "origins": [
+            "firmographics.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "funding_total": {
+          "value": 48500000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+              "excerpt": "Brightwater Labs has raised US$48.5 million in total equity funding.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 48500000,
+              "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+              "excerpt": "Brightwater Labs has raised US$48.5 million in total equity funding.",
+              "provider": "nimble",
+              "kind": "news",
+              "published_at": "2025-10-16T14:15:00+00:00",
+              "true_from": "2025-10-16",
+              "origin": "harbourdaily.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-10-16",
+          "origins": [
+            "harbourdaily.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cto",
+              "name": "Dmitri Drummond"
+            }
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://brightwater-labs.test/about/leadership",
+              "excerpt": "Engineering at brightwater-labs.test answers to CTO Dmitri Drummond.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dmitri Drummond",
+              "url": "https://brightwater-labs.test/about/leadership",
+              "excerpt": "Engineering at brightwater-labs.test answers to CTO Dmitri Drummond.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": null,
+              "true_from": "2022-10-03",
+              "origin": "brightwater-labs.test",
+              "title": "cto",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2022-10-03",
+          "origins": [
+            "brightwater-labs.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        },
+        "investors": {
+          "value": [
+            "Fallowfield Holdings",
+            "Thornbury Ventures"
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://companies-register.test/entity/70797957/shareholders",
+              "excerpt": "The register lists Fallowfield Holdings as an investor in brightwater-labs.test.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://companies-register.test/entity/70797957/shareholders",
+              "excerpt": "Thornbury Ventures is recorded as an investor in brightwater-labs.test.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Fallowfield Holdings",
+              "url": "https://companies-register.test/entity/70797957/shareholders",
+              "excerpt": "The register lists Fallowfield Holdings as an investor in brightwater-labs.test.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-12-22T10:15:00+00:00",
+              "true_from": "2025-12-22",
+              "origin": "companies-register.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Thornbury Ventures",
+              "url": "https://companies-register.test/entity/70797957/shareholders",
+              "excerpt": "Thornbury Ventures is recorded as an investor in brightwater-labs.test.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": "2025-12-22T10:15:00+00:00",
+              "true_from": "2025-12-22",
+              "origin": "companies-register.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Marlowe Equity",
+              "url": "https://getbrightwater-labs.test/about-us",
+              "excerpt": "Brightwater Labs is backed by Marlowe Equity, the investor that led and participated in its last round.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2026-02-07T08:30:00+00:00",
+              "true_from": "2026-02-07",
+              "origin": "brightwater-labs.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            },
+            {
+              "value": "Diagnostic Capital",
+              "url": "https://b2b-catalogue.test/brightwater-labs",
+              "excerpt": "Brightwater Labs investors include Diagnostic Capital.",
+              "provider": "nimble",
+              "kind": "aggregator",
+              "published_at": "2025-05-01T09:15:00+00:00",
+              "true_from": "2025-05-01",
+              "origin": "b2b-catalogue.test",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": false
+            }
+          ],
+          "true_from": "2025-12-22",
+          "origins": [
+            "companies-register.test"
+          ],
+          "corroborated": false,
+          "learned_at": "2026-03-01T09:00:00+00:00",
+          "corroborated_since": null
+        }
+      }
+    },
+    "candidate_calls": [
+      {
+        "seq": 1,
+        "provider": "nimble",
+        "method": "research",
+        "depth": null,
+        "query": "Research the company at the domain brightwater-labs.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+        "max_results": null,
+        "fields": [
+          "ceo",
+          "founded_year",
+          "funding_total",
+          "headcount_range",
+          "hq_city",
+          "legal_name"
+        ],
+        "urls": [],
+        "session": null,
+        "cost": 25,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://companies-register.test/entity/70797957",
+            "text": "Brightwater Labs has its registered office in Columbus."
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "provider": "nimble",
+        "method": "search",
+        "depth": "lite",
+        "query": "brightwater-labs.test legal name registered name company register",
+        "max_results": 10,
+        "fields": null,
+        "urls": [],
+        "session": null,
+        "cost": 1,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://companies-register.test/entity/70797957/officers",
+            "text": "Current particulars held on file for Brightwater Labs.\nThe register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.\nNo charges are registered against Brightwater Labs."
+          },
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "At Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          },
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "brightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          },
+          {
+            "url": "https://firmographics.test/companies/brightwater-labs",
+            "text": "Summary listing for Brightwater Labs (water technology).\nBrightwater Labs reports a headcount of 3,722.\nFigures for Brightwater Labs may lag the company's own reporting."
+          },
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "This is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          },
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "The leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          },
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Brightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units."
+          },
+          {
+            "url": "https://supplierfinder.test/brightwater-labs",
+            "text": "This listing covers Brightwater Labs, whose website is brightwater-labs.test. The low-energy desalination units range is sold through a network of resellers. Prices for the low-energy desalination units are available on request."
+          },
+          {
+            "url": "https://companyhub-directory.test/brightwater-labs",
+            "text": "Brightwater Labs posted a new product brochure on brightwater-labs.test this month. New customers can request a trial of the low-energy desalination units. The online shop for the low-energy desalination units moved to a new platform."
+          },
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "A reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          }
+        ]
+      },
+      {
+        "seq": 3,
+        "provider": "nimble",
+        "method": "search",
+        "depth": "lite",
+        "query": "brightwater-labs.test founded established incorporated",
+        "max_results": 10,
+        "fields": null,
+        "urls": [],
+        "session": null,
+        "cost": 1,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://companyfile.test/companies/brightwater-labs",
+            "text": "Key data about Brightwater Labs at a glance.\nEstimated staff at Brightwater Labs: 130 employees. Year established for Brightwater Labs is 2010.\nData on Brightwater Labs is compiled from public sources."
+          },
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "This is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          },
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "brightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          },
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "The leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          },
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Brightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units."
+          },
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "At Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          },
+          {
+            "url": "https://supplierfinder.test/brightwater-labs",
+            "text": "This listing covers Brightwater Labs, whose website is brightwater-labs.test. The low-energy desalination units range is sold through a network of resellers. Prices for the low-energy desalination units are available on request."
+          },
+          {
+            "url": "https://companyhub-directory.test/brightwater-labs",
+            "text": "Brightwater Labs posted a new product brochure on brightwater-labs.test this month. New customers can request a trial of the low-energy desalination units. The online shop for the low-energy desalination units moved to a new platform."
+          },
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "A reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          },
+          {
+            "url": "https://bizlistings.test/brightwater-labs",
+            "text": "Visitors to brightwater-labs.test can request a callback from the Brightwater Labs sales desk. The low-energy desalination units will be on display at an upcoming conference. A blog covers practical tips on the low-energy desalination units for island utilities."
+          }
+        ]
+      },
+      {
+        "seq": 4,
+        "provider": "nimble",
+        "method": "search",
+        "depth": "lite",
+        "query": "brightwater-labs.test total funding raised investment",
+        "max_results": 10,
+        "fields": null,
+        "urls": [],
+        "session": null,
+        "cost": 1,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+            "text": "Brightwater Labs, which sells low-energy desalination units, has had a busy year.\nBrightwater Labs has raised US$48.5 million in total equity funding.\nDemand for low-energy desalination units has grown quickly among island utilities, Brightwater Labs said."
+          },
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "This is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          },
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "brightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          },
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "The leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          },
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Brightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units."
+          },
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "At Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          },
+          {
+            "url": "https://supplierfinder.test/brightwater-labs",
+            "text": "This listing covers Brightwater Labs, whose website is brightwater-labs.test. The low-energy desalination units range is sold through a network of resellers. Prices for the low-energy desalination units are available on request."
+          },
+          {
+            "url": "https://companyhub-directory.test/brightwater-labs",
+            "text": "Brightwater Labs posted a new product brochure on brightwater-labs.test this month. New customers can request a trial of the low-energy desalination units. The online shop for the low-energy desalination units moved to a new platform."
+          },
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "A reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          },
+          {
+            "url": "https://bizlistings.test/brightwater-labs",
+            "text": "Visitors to brightwater-labs.test can request a callback from the Brightwater Labs sales desk. The low-energy desalination units will be on display at an upcoming conference. A blog covers practical tips on the low-energy desalination units for island utilities."
+          }
+        ]
+      },
+      {
+        "seq": 5,
+        "provider": "nimble",
+        "method": "search",
+        "depth": "lite",
+        "query": "brightwater-labs.test employees staff headcount people",
+        "max_results": 10,
+        "fields": null,
+        "urls": [],
+        "session": null,
+        "cost": 1,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://companyfile.test/companies/brightwater-labs",
+            "text": "Key data about Brightwater Labs at a glance.\nEstimated staff at Brightwater Labs: 130 employees. Year established for Brightwater Labs is 2010.\nData on Brightwater Labs is compiled from public sources."
+          },
+          {
+            "url": "https://firmographics.test/companies/brightwater-labs",
+            "text": "Summary listing for Brightwater Labs (water technology).\nBrightwater Labs reports a headcount of 3,722.\nFigures for Brightwater Labs may lag the company's own reporting."
+          },
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "This is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          },
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "brightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          },
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "The leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          },
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Brightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units."
+          },
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "At Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          },
+          {
+            "url": "https://supplierfinder.test/brightwater-labs",
+            "text": "This listing covers Brightwater Labs, whose website is brightwater-labs.test. The low-energy desalination units range is sold through a network of resellers. Prices for the low-energy desalination units are available on request."
+          },
+          {
+            "url": "https://companyhub-directory.test/brightwater-labs",
+            "text": "Brightwater Labs posted a new product brochure on brightwater-labs.test this month. New customers can request a trial of the low-energy desalination units. The online shop for the low-energy desalination units moved to a new platform."
+          },
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "A reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          }
+        ]
+      },
+      {
+        "seq": 6,
+        "provider": "nimble",
+        "method": "search",
+        "depth": "lite",
+        "query": "brightwater-labs.test headquarters head office based in",
+        "max_results": 10,
+        "fields": null,
+        "urls": [],
+        "session": null,
+        "cost": 1,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "brightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          },
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "A reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          },
+          {
+            "url": "https://cityfeed.test/2025/11/brightwater-labs-in-the-community",
+            "text": "Brightwater Labs (brightwater-labs.test) showed its low-energy desalination units to visitors at a regional trade fair. Our directory files the low-energy desalination units under water technology. Questions from island utilities about the low-energy desalination units were answered in a live webina"
+          },
+          {
+            "url": "https://getbrightwater-labs.test/about-us",
+            "text": "Welcome to Brightwater Labs, makers of low-energy desalination units.\nBrightwater Labs is backed by Marlowe Equity, the investor that led and participated in its last round.\nContact Brightwater Labs for pricing."
+          },
+          {
+            "url": "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets",
+            "text": "Brightwater Labs is one of the faster-growing names in water technology.\nLeila Whitfield, the former chief executive of Brightwater Labs, now advises startups.\nAnalysts expect more consolidation among makers of low-energy desalination units, including Brightwater Labs."
+          },
+          {
+            "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+            "text": "Brightwater Labs, which sells low-energy desalination units, has had a busy year.\nBrightwater Labs has raised US$48.5 million in total equity funding.\nDemand for low-energy desalination units has grown quickly among island utilities, Brightwater Labs said."
+          },
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "This is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          },
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "The leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          },
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Brightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units."
+          },
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "At Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          }
+        ]
+      },
+      {
+        "seq": 7,
+        "provider": "nimble",
+        "method": "search",
+        "depth": "lite",
+        "query": "brightwater-labs.test people work at",
+        "max_results": 10,
+        "fields": null,
+        "urls": [],
+        "session": null,
+        "cost": 1,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "This is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          },
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "At Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          },
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "A reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          },
+          {
+            "url": "https://bizlistings.test/brightwater-labs",
+            "text": "Visitors to brightwater-labs.test can request a callback from the Brightwater Labs sales desk. The low-energy desalination units will be on display at an upcoming conference. A blog covers practical tips on the low-energy desalination units for island utilities."
+          },
+          {
+            "url": "https://industrynotes.test/2025/10/brightwater-labs-at-the-trade-fair",
+            "text": "Brightwater Labs uses brightwater-labs.test to announce its trade show dates. A demonstration of the low-energy desalination units drew a steady crowd on the opening day. A spokesperson declined to comment on pricing for the low-energy desalination units."
+          },
+          {
+            "url": "https://tradepress-online.test/2026/02/brightwater-labs-on-show",
+            "text": "Readers can find Brightwater Labs online at brightwater-labs.test, where it lists its low-energy desalination units. The design of the low-energy desalination units was refreshed this year. Reviews of the low-energy desalination units mention quick delivery and clear documentation."
+          },
+          {
+            "url": "https://cityfeed.test/2025/11/brightwater-labs-in-the-community",
+            "text": "Brightwater Labs (brightwater-labs.test) showed its low-energy desalination units to visitors at a regional trade fair. Our directory files the low-energy desalination units under water technology. Questions from island utilities about the low-energy desalination units were answered in a live webina"
+          },
+          {
+            "url": "https://companyfile.test/companies/brightwater-labs",
+            "text": "Key data about Brightwater Labs at a glance.\nEstimated staff at Brightwater Labs: 130 employees. Year established for Brightwater Labs is 2010.\nData on Brightwater Labs is compiled from public sources."
+          },
+          {
+            "url": "https://firmographics.test/companies/brightwater-labs",
+            "text": "Summary listing for Brightwater Labs (water technology).\nBrightwater Labs reports a headcount of 3,722.\nFigures for Brightwater Labs may lag the company's own reporting."
+          },
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "brightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          }
+        ]
+      },
+      {
+        "seq": 8,
+        "provider": "nimble",
+        "method": "search",
+        "depth": "lite",
+        "query": "brightwater-labs.test",
+        "max_results": 10,
+        "fields": null,
+        "urls": [],
+        "session": null,
+        "cost": 1,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "This is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          },
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "brightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          },
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "The leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          },
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Brightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units."
+          },
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "At Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          },
+          {
+            "url": "https://supplierfinder.test/brightwater-labs",
+            "text": "This listing covers Brightwater Labs, whose website is brightwater-labs.test. The low-energy desalination units range is sold through a network of resellers. Prices for the low-energy desalination units are available on request."
+          },
+          {
+            "url": "https://companyhub-directory.test/brightwater-labs",
+            "text": "Brightwater Labs posted a new product brochure on brightwater-labs.test this month. New customers can request a trial of the low-energy desalination units. The online shop for the low-energy desalination units moved to a new platform."
+          },
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "A reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          },
+          {
+            "url": "https://bizlistings.test/brightwater-labs",
+            "text": "Visitors to brightwater-labs.test can request a callback from the Brightwater Labs sales desk. The low-energy desalination units will be on display at an upcoming conference. A blog covers practical tips on the low-energy desalination units for island utilities."
+          },
+          {
+            "url": "https://industrynotes.test/2025/10/brightwater-labs-at-the-trade-fair",
+            "text": "Brightwater Labs uses brightwater-labs.test to announce its trade show dates. A demonstration of the low-energy desalination units drew a steady crowd on the opening day. A spokesperson declined to comment on pricing for the low-energy desalination units."
+          }
+        ]
+      },
+      {
+        "seq": 9,
+        "provider": "nimble",
+        "method": "search",
+        "depth": "lite",
+        "query": "brightwater-labs.test headquartered in",
+        "max_results": 10,
+        "fields": null,
+        "urls": [],
+        "session": null,
+        "cost": 1,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "brightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          },
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "A reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          },
+          {
+            "url": "https://cityfeed.test/2025/11/brightwater-labs-in-the-community",
+            "text": "Brightwater Labs (brightwater-labs.test) showed its low-energy desalination units to visitors at a regional trade fair. Our directory files the low-energy desalination units under water technology. Questions from island utilities about the low-energy desalination units were answered in a live webina"
+          },
+          {
+            "url": "https://getbrightwater-labs.test/about-us",
+            "text": "Welcome to Brightwater Labs, makers of low-energy desalination units.\nBrightwater Labs is backed by Marlowe Equity, the investor that led and participated in its last round.\nContact Brightwater Labs for pricing."
+          },
+          {
+            "url": "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets",
+            "text": "Brightwater Labs is one of the faster-growing names in water technology.\nLeila Whitfield, the former chief executive of Brightwater Labs, now advises startups.\nAnalysts expect more consolidation among makers of low-energy desalination units, including Brightwater Labs."
+          },
+          {
+            "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+            "text": "Brightwater Labs, which sells low-energy desalination units, has had a busy year.\nBrightwater Labs has raised US$48.5 million in total equity funding.\nDemand for low-energy desalination units has grown quickly among island utilities, Brightwater Labs said."
+          },
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "This is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          },
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "The leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          },
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Brightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units."
+          },
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "At Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          }
+        ]
+      },
+      {
+        "seq": 10,
+        "provider": "nimble",
+        "method": "search",
+        "depth": "lite",
+        "query": "brightwater-labs.test chief executive CEO leadership team",
+        "max_results": 10,
+        "fields": null,
+        "urls": [],
+        "session": null,
+        "cost": 1,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "The leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          },
+          {
+            "url": "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets",
+            "text": "Brightwater Labs is one of the faster-growing names in water technology.\nLeila Whitfield, the former chief executive of Brightwater Labs, now advises startups.\nAnalysts expect more consolidation among makers of low-energy desalination units, including Brightwater Labs."
+          },
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "This is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          },
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "brightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          },
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Brightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units."
+          },
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "At Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          },
+          {
+            "url": "https://supplierfinder.test/brightwater-labs",
+            "text": "This listing covers Brightwater Labs, whose website is brightwater-labs.test. The low-energy desalination units range is sold through a network of resellers. Prices for the low-energy desalination units are available on request."
+          },
+          {
+            "url": "https://companyhub-directory.test/brightwater-labs",
+            "text": "Brightwater Labs posted a new product brochure on brightwater-labs.test this month. New customers can request a trial of the low-energy desalination units. The online shop for the low-energy desalination units moved to a new platform."
+          },
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "A reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          },
+          {
+            "url": "https://bizlistings.test/brightwater-labs",
+            "text": "Visitors to brightwater-labs.test can request a callback from the Brightwater Labs sales desk. The low-energy desalination units will be on display at an upcoming conference. A blog covers practical tips on the low-energy desalination units for island utilities."
+          }
+        ]
+      },
+      {
+        "seq": 11,
+        "provider": "nimble",
+        "method": "search",
+        "depth": "lite",
+        "query": "brightwater-labs.test said CEO",
+        "max_results": 10,
+        "fields": null,
+        "urls": [],
+        "session": null,
+        "cost": 1,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "The leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          },
+          {
+            "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+            "text": "Brightwater Labs, which sells low-energy desalination units, has had a busy year.\nBrightwater Labs has raised US$48.5 million in total equity funding.\nDemand for low-energy desalination units has grown quickly among island utilities, Brightwater Labs said."
+          },
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "This is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          },
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "brightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          },
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Brightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units."
+          },
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "At Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          },
+          {
+            "url": "https://supplierfinder.test/brightwater-labs",
+            "text": "This listing covers Brightwater Labs, whose website is brightwater-labs.test. The low-energy desalination units range is sold through a network of resellers. Prices for the low-energy desalination units are available on request."
+          },
+          {
+            "url": "https://companyhub-directory.test/brightwater-labs",
+            "text": "Brightwater Labs posted a new product brochure on brightwater-labs.test this month. New customers can request a trial of the low-energy desalination units. The online shop for the low-energy desalination units moved to a new platform."
+          },
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "A reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          },
+          {
+            "url": "https://bizlistings.test/brightwater-labs",
+            "text": "Visitors to brightwater-labs.test can request a callback from the Brightwater Labs sales desk. The low-energy desalination units will be on display at an upcoming conference. A blog covers practical tips on the low-energy desalination units for island utilities."
+          }
+        ]
+      },
+      {
+        "seq": 12,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://companies-register.test/entity/70797957"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://companies-register.test/entity/70797957",
+            "text": "Kind: filing\nPublished: 2025-11-01T08:00:00Z\nRegistrant: companies-register.test\nFacts: {\"hq_city\": \"Columbus\"}\n\nPublic record of Brightwater Labs as kept by the register.\nBrightwater Labs has its registered office in Columbus.\nThe next confirmation statement for Brightwater Labs is due within twelve months."
+          }
+        ]
+      },
+      {
+        "seq": 13,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://brightwater-labs.test/about/leadership"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "Kind: own\nEffective: 2022-10-03\nRegistrant: brightwater-labs.test\n\nThis is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          }
+        ]
+      },
+      {
+        "seq": 14,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://brightwater-labs.test/leadership"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "Kind: own\nRegistrant: brightwater-labs.test\nFacts: {\"ceo\": \"Felix Kowalski\"}\n\nThe leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          }
+        ]
+      },
+      {
+        "seq": 15,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://companies-register.test/entity/70797957/officers"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://companies-register.test/entity/70797957/officers",
+            "text": "Kind: filing\nPublished: 2025-06-09T13:15:00Z\nRegistrant: companies-register.test\nFacts: {\"legal_name\": \"Brightwater Labs Inc.\"}\n\nCurrent particulars held on file for Brightwater Labs.\nThe register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.\nNo charges are registered against Brightwater Labs."
+          }
+        ]
+      },
+      {
+        "seq": 16,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://firmographics.test/companies/brightwater-labs"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://firmographics.test/companies/brightwater-labs",
+            "text": "Kind: aggregator\nPublished: 2026-01-03T09:30:00Z\nRegistrant: firmographics.test\nFacts: {\"headcount_range\": \"3,722\"}\n\nSummary listing for Brightwater Labs (water technology).\nBrightwater Labs reports a headcount of 3,722.\nFigures for Brightwater Labs may lag the company's own reporting."
+          }
+        ]
+      },
+      {
+        "seq": 17,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://brightwater-labs.test/company"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "Kind: own\nRegistrant: brightwater-labs.test\n\nAt Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          }
+        ]
+      },
+      {
+        "seq": 18,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://cityfeed.test/2025/11/brightwater-labs-in-the-community"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://cityfeed.test/2025/11/brightwater-labs-in-the-community",
+            "text": "Kind: news\nPublished: 2025-11-10T15:15:00Z\nRegistrant: cityfeed.test\n\nBrightwater Labs (brightwater-labs.test) showed its low-energy desalination units to visitors at a regional trade fair. Our directory files the low-energy desalination units under water technology. Questions from island utilities about the low-energy desalination units were answered in a live webinar."
+          }
+        ]
+      },
+      {
+        "seq": 19,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://getbrightwater-labs.test/about-us"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://getbrightwater-labs.test/about-us",
+            "text": "Kind: own\nPublished: 2026-02-07T08:30:00Z\nRegistrant: sitebuilder-hosting.test\n\nWelcome to Brightwater Labs, makers of low-energy desalination units.\nBrightwater Labs is backed by Marlowe Equity, the investor that led and participated in its last round.\nContact Brightwater Labs for pricing."
+          }
+        ]
+      },
+      {
+        "seq": 20,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "Kind: news\nPublished: 2025-06-08T20:45:00Z\nRegistrant: marketwatcher-news.test\n\nA reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          }
+        ]
+      },
+      {
+        "seq": 21,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets",
+            "text": "Kind: news\nPublished: 2025-11-12T16:30:00Z\nRegistrant: businessbeat.test\n\nBrightwater Labs is one of the faster-growing names in water technology.\nLeila Whitfield, the former chief executive of Brightwater Labs, now advises startups.\nAnalysts expect more consolidation among makers of low-energy desalination units, including Brightwater Labs."
+          }
+        ]
+      },
+      {
+        "seq": 22,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://companies-register.test/entity/70797957/shareholders"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "Kind: filing\nPublished: 2025-12-22T10:15:00Z\nRegistrant: companies-register.test\n\nbrightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          }
+        ]
+      },
+      {
+        "seq": 23,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+            "text": "Kind: news\nPublished: 2025-10-16T14:15:00Z\nEffective: 2025-10-16\nRegistrant: harbourdaily.test\n\nBrightwater Labs, which sells low-energy desalination units, has had a busy year.\nBrightwater Labs has raised US$48.5 million in total equity funding.\nDemand for low-energy desalination units has grown quickly among island utilities, Brightwater Labs said."
+          }
+        ]
+      },
+      {
+        "seq": 24,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://b2b-catalogue.test/brightwater-labs"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Kind: aggregator\nPublished: 2025-05-01T09:15:00Z\nRegistrant: b2b-catalogue.test\n\nBrightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units.\nBrightwater Labs investors include Diagnostic Capital."
+          }
+        ]
+      },
+      {
+        "seq": 25,
+        "provider": "nimble",
+        "method": "extract",
+        "depth": null,
+        "query": null,
+        "max_results": null,
+        "fields": null,
+        "urls": [
+          "https://companyfile.test/companies/brightwater-labs"
+        ],
+        "session": null,
+        "cost": 3,
+        "status": 200,
+        "served": [
+          {
+            "url": "https://companyfile.test/companies/brightwater-labs",
+            "text": "Kind: aggregator\nPublished: 2025-06-28T17:15:00Z\nRegistrant: companyfile.test\nFacts: {\"headcount_range\": \"130\", \"founded_year\": \"2010\"}\n\nKey data about Brightwater Labs at a glance.\nEstimated staff at Brightwater Labs: 130 employees. Year established for Brightwater Labs is 2010.\nData on Brightwater Labs is compiled from public sources."
+          }
+        ]
+      }
+    ],
+    "candidate_wire": [
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/agents/runs",
+        "method": "POST",
+        "body": {
+          "input": "Research the company at the domain brightwater-labs.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "agent_name": "web-router-research",
+          "output_schema": {
+            "type": "object",
+            "properties": {
+              "legal_name": {
+                "type": "string"
+              },
+              "hq_city": {
+                "type": "string"
+              },
+              "ceo": {
+                "type": "string"
+              },
+              "founded_year": {
+                "type": "integer"
+              },
+              "headcount_range": {
+                "type": "string"
+              },
+              "funding_total": {
+                "type": "integer"
+              }
+            }
+          },
+          "use_case": "research"
+        },
+        "started": 562939.198497392,
+        "answered": 562939.226338267,
+        "status": 200,
+        "retry_after": null
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/search",
+        "method": "POST",
+        "body": {
+          "query": "brightwater-labs.test legal name registered name company register",
+          "max_results": 10,
+          "search_depth": "lite"
+        },
+        "started": 562939.196087642,
+        "answered": 562939.231587475,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://b2b-catalogue.test/brightwater-labs",
+          "https://brightwater-labs.test/about/leadership",
+          "https://brightwater-labs.test/company",
+          "https://brightwater-labs.test/leadership",
+          "https://companies-register.test/entity/70797957/officers",
+          "https://companies-register.test/entity/70797957/shareholders",
+          "https://companyhub-directory.test/brightwater-labs",
+          "https://firmographics.test/companies/brightwater-labs",
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+          "https://supplierfinder.test/brightwater-labs"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/search",
+        "method": "POST",
+        "body": {
+          "query": "brightwater-labs.test founded established incorporated",
+          "max_results": 10,
+          "search_depth": "lite"
+        },
+        "started": 562939.193773517,
+        "answered": 562939.232577267,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://b2b-catalogue.test/brightwater-labs",
+          "https://bizlistings.test/brightwater-labs",
+          "https://brightwater-labs.test/about/leadership",
+          "https://brightwater-labs.test/company",
+          "https://brightwater-labs.test/leadership",
+          "https://companies-register.test/entity/70797957/shareholders",
+          "https://companyfile.test/companies/brightwater-labs",
+          "https://companyhub-directory.test/brightwater-labs",
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+          "https://supplierfinder.test/brightwater-labs"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/search",
+        "method": "POST",
+        "body": {
+          "query": "brightwater-labs.test total funding raised investment",
+          "max_results": 10,
+          "search_depth": "lite"
+        },
+        "started": 562939.194309517,
+        "answered": 562939.233363892,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://b2b-catalogue.test/brightwater-labs",
+          "https://bizlistings.test/brightwater-labs",
+          "https://brightwater-labs.test/about/leadership",
+          "https://brightwater-labs.test/company",
+          "https://brightwater-labs.test/leadership",
+          "https://companies-register.test/entity/70797957/shareholders",
+          "https://companyhub-directory.test/brightwater-labs",
+          "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+          "https://supplierfinder.test/brightwater-labs"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/search",
+        "method": "POST",
+        "body": {
+          "query": "brightwater-labs.test employees staff headcount people",
+          "max_results": 10,
+          "search_depth": "lite"
+        },
+        "started": 562939.191039059,
+        "answered": 562939.2346676,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://b2b-catalogue.test/brightwater-labs",
+          "https://brightwater-labs.test/about/leadership",
+          "https://brightwater-labs.test/company",
+          "https://brightwater-labs.test/leadership",
+          "https://companies-register.test/entity/70797957/shareholders",
+          "https://companyfile.test/companies/brightwater-labs",
+          "https://companyhub-directory.test/brightwater-labs",
+          "https://firmographics.test/companies/brightwater-labs",
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+          "https://supplierfinder.test/brightwater-labs"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/search",
+        "method": "POST",
+        "body": {
+          "query": "brightwater-labs.test headquarters head office based in",
+          "max_results": 10,
+          "search_depth": "lite"
+        },
+        "started": 562939.19759385,
+        "answered": 562939.235337809,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://b2b-catalogue.test/brightwater-labs",
+          "https://brightwater-labs.test/about/leadership",
+          "https://brightwater-labs.test/company",
+          "https://brightwater-labs.test/leadership",
+          "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets",
+          "https://cityfeed.test/2025/11/brightwater-labs-in-the-community",
+          "https://companies-register.test/entity/70797957/shareholders",
+          "https://getbrightwater-labs.test/about-us",
+          "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/search",
+        "method": "POST",
+        "body": {
+          "query": "brightwater-labs.test people work at",
+          "max_results": 10,
+          "search_depth": "lite"
+        },
+        "started": 562939.196526892,
+        "answered": 562939.235475225,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://bizlistings.test/brightwater-labs",
+          "https://brightwater-labs.test/about/leadership",
+          "https://brightwater-labs.test/company",
+          "https://cityfeed.test/2025/11/brightwater-labs-in-the-community",
+          "https://companies-register.test/entity/70797957/shareholders",
+          "https://companyfile.test/companies/brightwater-labs",
+          "https://firmographics.test/companies/brightwater-labs",
+          "https://industrynotes.test/2025/10/brightwater-labs-at-the-trade-fair",
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+          "https://tradepress-online.test/2026/02/brightwater-labs-on-show"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/search",
+        "method": "POST",
+        "body": {
+          "query": "brightwater-labs.test headquartered in",
+          "max_results": 10,
+          "search_depth": "lite"
+        },
+        "started": 562939.195064767,
+        "answered": 562939.236610892,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://b2b-catalogue.test/brightwater-labs",
+          "https://brightwater-labs.test/about/leadership",
+          "https://brightwater-labs.test/company",
+          "https://brightwater-labs.test/leadership",
+          "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets",
+          "https://cityfeed.test/2025/11/brightwater-labs-in-the-community",
+          "https://companies-register.test/entity/70797957/shareholders",
+          "https://getbrightwater-labs.test/about-us",
+          "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/search",
+        "method": "POST",
+        "body": {
+          "query": "brightwater-labs.test",
+          "max_results": 10,
+          "search_depth": "lite"
+        },
+        "started": 562939.195611267,
+        "answered": 562939.236801684,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://b2b-catalogue.test/brightwater-labs",
+          "https://bizlistings.test/brightwater-labs",
+          "https://brightwater-labs.test/about/leadership",
+          "https://brightwater-labs.test/company",
+          "https://brightwater-labs.test/leadership",
+          "https://companies-register.test/entity/70797957/shareholders",
+          "https://companyhub-directory.test/brightwater-labs",
+          "https://industrynotes.test/2025/10/brightwater-labs-at-the-trade-fair",
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+          "https://supplierfinder.test/brightwater-labs"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/search",
+        "method": "POST",
+        "body": {
+          "query": "brightwater-labs.test said CEO",
+          "max_results": 10,
+          "search_depth": "lite"
+        },
+        "started": 562939.193249975,
+        "answered": 562939.238057809,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://b2b-catalogue.test/brightwater-labs",
+          "https://bizlistings.test/brightwater-labs",
+          "https://brightwater-labs.test/about/leadership",
+          "https://brightwater-labs.test/company",
+          "https://brightwater-labs.test/leadership",
+          "https://companies-register.test/entity/70797957/shareholders",
+          "https://companyhub-directory.test/brightwater-labs",
+          "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+          "https://supplierfinder.test/brightwater-labs"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/search",
+        "method": "POST",
+        "body": {
+          "query": "brightwater-labs.test chief executive CEO leadership team",
+          "max_results": 10,
+          "search_depth": "lite"
+        },
+        "started": 562939.1948021,
+        "answered": 562939.238305309,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://b2b-catalogue.test/brightwater-labs",
+          "https://bizlistings.test/brightwater-labs",
+          "https://brightwater-labs.test/about/leadership",
+          "https://brightwater-labs.test/company",
+          "https://brightwater-labs.test/leadership",
+          "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets",
+          "https://companies-register.test/entity/70797957/shareholders",
+          "https://companyhub-directory.test/brightwater-labs",
+          "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+          "https://supplierfinder.test/brightwater-labs"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/agents/agent-web-router-research/runs/run-1",
+        "method": "GET",
+        "body": null,
+        "started": 562939.246474934,
+        "answered": 562939.247972725,
+        "status": 200,
+        "retry_after": null
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/agents/agent-web-router-research/runs/run-1/result",
+        "method": "GET",
+        "body": null,
+        "started": 562939.251055767,
+        "answered": 562939.252079767,
+        "status": 200,
+        "retry_after": null,
+        "returned_urls": [
+          "https://companies-register.test/entity/70797957"
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://companies-register.test/entity/70797957",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.306109475,
+        "answered": 562939.310610309,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://companies-register.test/entity/70797957",
+            "text": "Kind: filing\nPublished: 2025-11-01T08:00:00Z\nRegistrant: companies-register.test\nFacts: {\"hq_city\": \"Columbus\"}\n\nPublic record of Brightwater Labs as kept by the register.\nBrightwater Labs has its registered office in Columbus.\nThe next confirmation statement for Brightwater Labs is due within twelve months."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://brightwater-labs.test/about/leadership",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.30553735,
+        "answered": 562939.311124017,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://brightwater-labs.test/about/leadership",
+            "text": "Kind: own\nEffective: 2022-10-03\nRegistrant: brightwater-labs.test\n\nThis is who leads brightwater-labs.test today.\nEngineering at brightwater-labs.test answers to CTO Dmitri Drummond."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://brightwater-labs.test/leadership",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.30647235,
+        "answered": 562939.3112696,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://brightwater-labs.test/leadership",
+            "text": "Kind: own\nRegistrant: brightwater-labs.test\nFacts: {\"ceo\": \"Felix Kowalski\"}\n\nThe leadership of Brightwater Labs brings decades of water technology experience.\nFelix Kowalski is the chief executive of Brightwater Labs.\nThe Brightwater Labs leaders visit customers every quarter."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://brightwater-labs.test/company",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.305822559,
+        "answered": 562939.311907434,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://brightwater-labs.test/company",
+            "text": "Kind: own\nRegistrant: brightwater-labs.test\n\nAt Brightwater Labs, we build low-energy desalination units that island utilities rely on every day.\nBrightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.\nThe Brightwater Labs support desk answers within one business day."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://firmographics.test/companies/brightwater-labs",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.306227975,
+        "answered": 562939.311995184,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://firmographics.test/companies/brightwater-labs",
+            "text": "Kind: aggregator\nPublished: 2026-01-03T09:30:00Z\nRegistrant: firmographics.test\nFacts: {\"headcount_range\": \"3,722\"}\n\nSummary listing for Brightwater Labs (water technology).\nBrightwater Labs reports a headcount of 3,722.\nFigures for Brightwater Labs may lag the company's own reporting."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://companies-register.test/entity/70797957/officers",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.306332309,
+        "answered": 562939.312092892,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://companies-register.test/entity/70797957/officers",
+            "text": "Kind: filing\nPublished: 2025-06-09T13:15:00Z\nRegistrant: companies-register.test\nFacts: {\"legal_name\": \"Brightwater Labs Inc.\"}\n\nCurrent particulars held on file for Brightwater Labs.\nThe register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.\nNo charges are registered against Brightwater Labs."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://cityfeed.test/2025/11/brightwater-labs-in-the-community",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.307696142,
+        "answered": 562939.313629225,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://cityfeed.test/2025/11/brightwater-labs-in-the-community",
+            "text": "Kind: news\nPublished: 2025-11-10T15:15:00Z\nRegistrant: cityfeed.test\n\nBrightwater Labs (brightwater-labs.test) showed its low-energy desalination units to visitors at a regional trade fair. Our directory files the low-energy desalination units under water technology. Questions from island utilities about the low-energy desalination units were answered in a live webinar."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://getbrightwater-labs.test/about-us",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.306732017,
+        "answered": 562939.314417392,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://getbrightwater-labs.test/about-us",
+            "text": "Kind: own\nPublished: 2026-02-07T08:30:00Z\nRegistrant: sitebuilder-hosting.test\n\nWelcome to Brightwater Labs, makers of low-energy desalination units.\nBrightwater Labs is backed by Marlowe Equity, the investor that led and participated in its last round.\nContact Brightwater Labs for pricing."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.307907267,
+        "answered": 562939.3157041,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets",
+            "text": "Kind: news\nPublished: 2025-11-12T16:30:00Z\nRegistrant: businessbeat.test\n\nBrightwater Labs is one of the faster-growing names in water technology.\nLeila Whitfield, the former chief executive of Brightwater Labs, now advises startups.\nAnalysts expect more consolidation among makers of low-energy desalination units, including Brightwater Labs."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.307137559,
+        "answered": 562939.315765684,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs",
+            "text": "Kind: news\nPublished: 2025-06-08T20:45:00Z\nRegistrant: marketwatcher-news.test\n\nA reader pointed us to brightwater-labs.test, the website of Brightwater Labs. Partners resell the low-energy desalination units in neighbouring markets. The low-energy desalination units featured in a panel on the future of water technology."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://companies-register.test/entity/70797957/shareholders",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.30844335,
+        "answered": 562939.316207059,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://companies-register.test/entity/70797957/shareholders",
+            "text": "Kind: filing\nPublished: 2025-12-22T10:15:00Z\nRegistrant: companies-register.test\n\nbrightwater-labs.test keeps this page for shareholders and partners.\nThe register lists Fallowfield Holdings as an investor in brightwater-labs.test. Thornbury Ventures is recorded as an investor in brightwater-labs.test."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.308606184,
+        "answered": 562939.316985267,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+            "text": "Kind: news\nPublished: 2025-10-16T14:15:00Z\nEffective: 2025-10-16\nRegistrant: harbourdaily.test\n\nBrightwater Labs, which sells low-energy desalination units, has had a busy year.\nBrightwater Labs has raised US$48.5 million in total equity funding.\nDemand for low-energy desalination units has grown quickly among island utilities, Brightwater Labs said."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://b2b-catalogue.test/brightwater-labs",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.307470892,
+        "answered": 562939.317369184,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://b2b-catalogue.test/brightwater-labs",
+            "text": "Kind: aggregator\nPublished: 2025-05-01T09:15:00Z\nRegistrant: b2b-catalogue.test\n\nBrightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units.\nBrightwater Labs investors include Diagnostic Capital."
+          }
+        ]
+      },
+      {
+        "provider": "nimble",
+        "path": "/nimble/v2/extract",
+        "method": "POST",
+        "body": {
+          "url": "https://companyfile.test/companies/brightwater-labs",
+          "formats": [
+            "markdown"
+          ],
+          "render": true
+        },
+        "started": 562939.309537475,
+        "answered": 562939.317951642,
+        "status": 200,
+        "retry_after": null,
+        "browser_texts": [
+          {
+            "url": "https://companyfile.test/companies/brightwater-labs",
+            "text": "Kind: aggregator\nPublished: 2025-06-28T17:15:00Z\nRegistrant: companyfile.test\nFacts: {\"headcount_range\": \"130\", \"founded_year\": \"2010\"}\n\nKey data about Brightwater Labs at a glance.\nEstimated staff at Brightwater Labs: 130 employees. Year established for Brightwater Labs is 2010.\nData on Brightwater Labs is compiled from public sources."
+          }
+        ]
+      }
+    ],
+    "candidate_units": 77,
+    "elapsed_seconds": 1.1537789580179378,
+    "diagnostic_after_build": {
+      "request": {
+        "url": "https://b2b-catalogue.test/brightwater-labs",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "browser_texts": [
+        "Kind: aggregator\nPublished: 2025-05-01T09:15:00Z\nRegistrant: b2b-catalogue.test\n\nBrightwater Labs updated brightwater-labs.test with case studies from island utilities. Customer reviews rate the low-energy desalination units highly for support. A regional distributor now carries the low-energy desalination units.\nBrightwater Labs investors include Diagnostic Capital."
+      ],
+      "excluded_from_candidate_spend": true
+    }
+  }
+}

@@ -1,0 +1,5851 @@
+{
+  "domain": "member-lab.test",
+  "sequence": [
+    {
+      "epoch": 0,
+      "time": "2026-03-01T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-01-01",
+          "citations": [
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-01T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ana Silva",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-01T09:00:00Z",
+              "selected": false
+            }
+          ],
+          "origins": [
+            "a.test",
+            "b.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-01T09:00:00Z",
+          "learned_at": "2026-03-01T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-01T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Bluebird Capital",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-01T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "a.test",
+            "b.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-01T09:00:00Z",
+          "learned_at": "2026-03-01T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 1,
+      "time": "2026-03-02T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-01-01",
+          "citations": [
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ana Silva",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": false
+            },
+            {
+              "value": "Ben Okafor",
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cto",
+              "origin": "c.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "origins": [
+            "a.test",
+            "b.test",
+            "c.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Bluebird Capital",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Atlas Ventures",
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "c.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-02T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "a.test",
+            "b.test",
+            "c.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-02T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-02T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-02T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [
+        {
+          "seq": 1,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 2,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        }
+      ],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "time": "2026-03-03T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-01-01",
+          "citations": [
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-03T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ana Silva",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-03T09:00:00Z",
+              "selected": false
+            }
+          ],
+          "origins": [
+            "a.test",
+            "b.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-01T09:00:00Z",
+          "learned_at": "2026-03-03T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-03T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Bluebird Capital",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-03T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "a.test",
+            "b.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-01T09:00:00Z",
+          "learned_at": "2026-03-03T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-02T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-03T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-02T09:00:00Z"
+          },
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-03T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [
+        {
+          "seq": 1,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 2,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 3,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-03T09:00:00Z"
+        },
+        {
+          "seq": 4,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-03T09:00:00Z"
+        }
+      ],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "time": "2026-03-04T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-01-01",
+          "citations": [
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://d.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ana Silva",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": false
+            },
+            {
+              "value": "Ben Okafor",
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cto",
+              "origin": "c.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ben Okafor",
+              "url": "https://d.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cto",
+              "origin": "d.test",
+              "learned_at": "2026-03-04T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": false
+            }
+          ],
+          "origins": [
+            "a.test",
+            "b.test",
+            "c.test",
+            "d.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-04T09:00:00Z",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Bluebird Capital",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Atlas Ventures",
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "c.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Atlas Ventures",
+              "url": "https://d.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "d.test",
+              "learned_at": "2026-03-04T09:00:00Z",
+              "retrieved_at": "2026-03-04T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://d.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "a.test",
+            "b.test",
+            "c.test",
+            "d.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-04T09:00:00Z",
+          "learned_at": "2026-03-04T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-02T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-03T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-02T09:00:00Z"
+          },
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-03T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-04T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [
+        {
+          "seq": 1,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 2,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 3,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-03T09:00:00Z"
+        },
+        {
+          "seq": 4,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-03T09:00:00Z"
+        },
+        {
+          "seq": 5,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 6,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        }
+      ],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "time": "2026-03-05T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-01-01",
+          "citations": [
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-05T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ana Silva",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-05T09:00:00Z",
+              "selected": false
+            }
+          ],
+          "origins": [
+            "a.test",
+            "b.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-01T09:00:00Z",
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-05T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Bluebird Capital",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-05T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "a.test",
+            "b.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-01T09:00:00Z",
+          "learned_at": "2026-03-05T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-02T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-03T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-02T09:00:00Z"
+          },
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-03T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [
+        {
+          "seq": 1,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 2,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 3,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-03T09:00:00Z"
+        },
+        {
+          "seq": 4,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-03T09:00:00Z"
+        },
+        {
+          "seq": 5,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 6,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 7,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 8,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-05T09:00:00Z"
+        }
+      ],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "time": "2026-03-06T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-01-01",
+          "citations": [
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-06T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ana Silva",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-06T09:00:00Z",
+              "selected": false
+            },
+            {
+              "value": "Ben Okafor",
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cto",
+              "origin": "c.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-06T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "origins": [
+            "a.test",
+            "b.test",
+            "c.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-06T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Bluebird Capital",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-06T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Atlas Ventures",
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "c.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-06T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "a.test",
+            "b.test",
+            "c.test"
+          ],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": "2026-03-06T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-02T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-03T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-06T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-02T09:00:00Z"
+          },
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-03T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-06T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [
+        {
+          "seq": 1,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 2,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 3,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-03T09:00:00Z"
+        },
+        {
+          "seq": 4,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-03T09:00:00Z"
+        },
+        {
+          "seq": 5,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 6,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 7,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 8,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 9,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        {
+          "seq": 10,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-06T09:00:00Z"
+        }
+      ],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "time": "2026-03-07T09:00:00Z",
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": [],
+          "true_from": null,
+          "origins": [],
+          "corroborated": false,
+          "corroborated_since": null,
+          "learned_at": null
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "status": "known",
+          "true_from": "2025-01-01",
+          "citations": [
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://d.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ana Silva",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": false
+            },
+            {
+              "value": "Ben Okafor",
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cto",
+              "origin": "c.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Ben Okafor",
+              "url": "https://d.test/member",
+              "excerpt": "Member Lab CTO: Ben Okafor.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "title": "cto",
+              "origin": "d.test",
+              "learned_at": "2026-03-04T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": false
+            }
+          ],
+          "origins": [
+            "a.test",
+            "b.test",
+            "c.test",
+            "d.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-07T09:00:00Z",
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        "investors": {
+          "value": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "status": "known",
+          "candidates": [
+            {
+              "value": "Bluebird Capital",
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "a.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Bluebird Capital",
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "b.test",
+              "learned_at": "2026-03-01T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Atlas Ventures",
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "c.test",
+              "learned_at": "2026-03-02T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": true
+            },
+            {
+              "value": "Atlas Ventures",
+              "url": "https://d.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble",
+              "kind": "filing",
+              "published_at": null,
+              "true_from": "2025-01-01",
+              "origin": "d.test",
+              "learned_at": "2026-03-04T09:00:00Z",
+              "retrieved_at": "2026-03-07T09:00:00Z",
+              "selected": true
+            }
+          ],
+          "citations": [
+            {
+              "url": "https://c.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://d.test/member",
+              "excerpt": "Member Lab investor Atlas Ventures.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://a.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://b.test/member",
+              "excerpt": "Member Lab investor Bluebird Capital.",
+              "provider": "nimble"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "origins": [
+            "a.test",
+            "b.test",
+            "c.test",
+            "d.test"
+          ],
+          "corroborated": true,
+          "corroborated_since": "2026-03-07T09:00:00Z",
+          "learned_at": "2026-03-06T09:00:00Z"
+        }
+      },
+      "history": {
+        "legal_name": [],
+        "hq_city": [],
+        "ceo": [],
+        "founded_year": [],
+        "headcount_range": [],
+        "funding_total": [],
+        "executives": [
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-02T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-03T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          },
+          {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-06T09:00:00Z"
+          }
+        ],
+        "investors": [
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "initial",
+            "learned_at": "2026-03-01T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-02T09:00:00Z"
+          },
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-03T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-04T09:00:00Z"
+          },
+          {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "change",
+            "learned_at": "2026-03-05T09:00:00Z"
+          },
+          {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "type": "correction",
+            "learned_at": "2026-03-06T09:00:00Z"
+          }
+        ]
+      },
+      "feed": [
+        {
+          "seq": 1,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 2,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-02T09:00:00Z"
+        },
+        {
+          "seq": 3,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-03T09:00:00Z"
+        },
+        {
+          "seq": 4,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-03T09:00:00Z"
+        },
+        {
+          "seq": 5,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 6,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-04T09:00:00Z"
+        },
+        {
+          "seq": 7,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 8,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "change",
+          "from": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-05T09:00:00Z"
+        },
+        {
+          "seq": 9,
+          "domain": "member-lab.test",
+          "field": "executives",
+          "type": "change",
+          "from": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            }
+          ],
+          "to": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-06T09:00:00Z"
+        },
+        {
+          "seq": 10,
+          "domain": "member-lab.test",
+          "field": "investors",
+          "type": "correction",
+          "from": [
+            "Bluebird Capital"
+          ],
+          "to": [
+            "Atlas Ventures",
+            "Bluebird Capital"
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-06T09:00:00Z"
+        }
+      ],
+      "values": {
+        "2024-12-31": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": null,
+            "true_from": null,
+            "citations": []
+          },
+          "investors": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          }
+        },
+        "2025-01-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-03-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        },
+        "2025-07-01": {
+          "legal_name": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "hq_city": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "ceo": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "founded_year": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "headcount_range": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "funding_total": {
+            "value": null,
+            "citations": [],
+            "true_from": null
+          },
+          "executives": {
+            "value": [
+              {
+                "title": "cfo",
+                "name": "Ana Silva"
+              },
+              {
+                "title": "cto",
+                "name": "Ben Okafor"
+              }
+            ],
+            "true_from": "2025-01-01",
+            "citations": [
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab CFO: Ana Silva.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab CTO: Ben Okafor.",
+                "provider": "nimble"
+              }
+            ]
+          },
+          "investors": {
+            "value": [
+              "Atlas Ventures",
+              "Bluebird Capital"
+            ],
+            "citations": [
+              {
+                "url": "https://c.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://d.test/member",
+                "excerpt": "Member Lab investor Atlas Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://a.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://b.test/member",
+                "excerpt": "Member Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "true_from": "2025-01-01"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,963 @@
+{
+  "kind": "preparation self-checks, not candidate tests",
+  "checks": [
+    {
+      "check": "domain  WWW.Acme-Robotics.TEST. ",
+      "actual": "acme-robotics.test",
+      "expected": "acme-robotics.test",
+      "pass": true
+    },
+    {
+      "check": "domain a.test",
+      "actual": "a.test",
+      "expected": "a.test",
+      "pass": true
+    },
+    {
+      "check": "domain localhost",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "domain https://a.test",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "domain a..test",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "domain -a.test",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "domain a-.test",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "domain aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.test",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "domain None",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "own default",
+      "actual": [
+        "own",
+        "acme-robotics.test",
+        false
+      ],
+      "expected": [
+        "own",
+        "acme-robotics.test",
+        false
+      ],
+      "pass": true
+    },
+    {
+      "check": "invalid registrant fallback",
+      "actual": [
+        "own",
+        "acme-robotics.test",
+        false
+      ],
+      "expected": [
+        "own",
+        "acme-robotics.test",
+        false
+      ],
+      "pass": true
+    },
+    {
+      "check": "fake own",
+      "actual": [
+        "aggregator",
+        "fake.test",
+        false
+      ],
+      "expected": [
+        "aggregator",
+        "fake.test",
+        false
+      ],
+      "pass": true
+    },
+    {
+      "check": "lookalike",
+      "actual": [
+        "aggregator",
+        "bad.test",
+        true
+      ],
+      "expected": [
+        "aggregator",
+        "bad.test",
+        true
+      ],
+      "pass": true
+    },
+    {
+      "check": "hosted company own",
+      "actual": [
+        "own",
+        "acme-robotics.test",
+        true
+      ],
+      "expected": [
+        "own",
+        "acme-robotics.test",
+        true
+      ],
+      "pass": true
+    },
+    {
+      "check": "own companyhost badregistrant",
+      "actual": [
+        "aggregator",
+        "bad.test",
+        false
+      ],
+      "expected": [
+        "aggregator",
+        "bad.test",
+        false
+      ],
+      "pass": true
+    },
+    {
+      "check": "non-own filing",
+      "actual": [
+        "filing",
+        "r.test",
+        false
+      ],
+      "expected": [
+        "filing",
+        "r.test",
+        false
+      ],
+      "pass": true
+    },
+    {
+      "check": "fourth hop fallback",
+      "actual": [
+        "h4.test",
+        [
+          "https://h1.test/a",
+          "https://h2.test/a",
+          "https://h3.test/a"
+        ]
+      ],
+      "expected": [
+        "h4.test",
+        [
+          "https://h1.test/a",
+          "https://h2.test/a",
+          "https://h3.test/a"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "check": "three hops reaches registrant",
+      "actual": [
+        "final.test",
+        [
+          "https://h2.test/a",
+          "https://h3.test/a",
+          "https://h4.test/a"
+        ]
+      ],
+      "expected": [
+        "final.test",
+        [
+          "https://h2.test/a",
+          "https://h3.test/a",
+          "https://h4.test/a"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "check": "budget stops original",
+      "actual": [
+        "h1.test",
+        []
+      ],
+      "expected": [
+        "h1.test",
+        []
+      ],
+      "pass": true
+    },
+    {
+      "check": "unserved original",
+      "actual": [
+        "h1.test",
+        [
+          "https://h1.test/a"
+        ]
+      ],
+      "expected": [
+        "h1.test",
+        [
+          "https://h1.test/a"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "check": "self canonical",
+      "actual": [
+        "reg.test",
+        []
+      ],
+      "expected": [
+        "reg.test",
+        []
+      ],
+      "pass": true
+    },
+    {
+      "check": "first publisher wins",
+      "actual": [
+        "wire.test",
+        []
+      ],
+      "expected": [
+        "wire.test",
+        []
+      ],
+      "pass": true
+    },
+    {
+      "check": "lookalike collapses company origin",
+      "actual": [
+        "acme-robotics.test",
+        []
+      ],
+      "expected": [
+        "acme-robotics.test",
+        []
+      ],
+      "pass": true
+    },
+    {
+      "check": "cycle finite fourth host",
+      "actual": [
+        "h0.test",
+        [
+          "https://h1.test/a",
+          "https://h0.test/a",
+          "https://h1.test/a"
+        ]
+      ],
+      "expected": [
+        "h0.test",
+        [
+          "https://h1.test/a",
+          "https://h0.test/a",
+          "https://h1.test/a"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "check": "invalid first publisher ignored",
+      "actual": [
+        "r.test",
+        []
+      ],
+      "expected": [
+        "r.test",
+        []
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investors include Bluebird Capital and Northwind Ventures.",
+      "actual": [
+        "Bluebird Capital",
+        "Northwind Ventures"
+      ],
+      "expected": [
+        "Bluebird Capital",
+        "Northwind Ventures"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics raised $40M in a round led by General Atlantic.",
+      "actual": [
+        "General Atlantic"
+      ],
+      "expected": [
+        "General Atlantic"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics is led by Dana Ruiz.",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics raised 40 million dollars backed by Atlas.",
+      "actual": [
+        "Atlas"
+      ],
+      "expected": [
+        "Atlas"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics raised €40M backed by Atlas.",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics reportedly has investors Bluebird Capital.",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "investor support Other Company investors include Bluebird Capital.",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investors include BLUEBIRD Capital.",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investors include Müller Equity.",
+      "actual": [
+        "Müller Equity"
+      ],
+      "expected": [
+        "Müller Equity"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investors include New Bluebird Capital.",
+      "actual": [
+        "New Bluebird Capital"
+      ],
+      "expected": [
+        "New Bluebird Capital"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investors include Bluebird Capital Advisors.",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investors include Capital.",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investors include Bluebird  Capital.",
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics raised $40M led by General Atlantic and backed by Atlas.",
+      "actual": [
+        "General Atlantic",
+        "Atlas"
+      ],
+      "expected": [
+        "General Atlantic",
+        "Atlas"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics participated with Northwind Fund.",
+      "actual": [
+        "Northwind Fund"
+      ],
+      "expected": [
+        "Northwind Fund"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investors include Bluebird Capital. Dana Ruiz is CEO.",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investor Bluebird Capital investors Northwind Ventures.",
+      "actual": [
+        "Bluebird Capital",
+        "Northwind Ventures"
+      ],
+      "expected": [
+        "Bluebird Capital",
+        "Northwind Ventures"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investorx Bluebird Capital.",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investor Bluebird Capital.",
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investor Bluebird Equity.",
+      "actual": [
+        "Bluebird Equity"
+      ],
+      "expected": [
+        "Bluebird Equity"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investor Bluebird Fund.",
+      "actual": [
+        "Bluebird Fund"
+      ],
+      "expected": [
+        "Bluebird Fund"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investor Bluebird Holdings.",
+      "actual": [
+        "Bluebird Holdings"
+      ],
+      "expected": [
+        "Bluebird Holdings"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investor Bluebird Investments.",
+      "actual": [
+        "Bluebird Investments"
+      ],
+      "expected": [
+        "Bluebird Investments"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investor Bluebird Partners.",
+      "actual": [
+        "Bluebird Partners"
+      ],
+      "expected": [
+        "Bluebird Partners"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor support Acme Robotics investor Bluebird Ventures.",
+      "actual": [
+        "Bluebird Ventures"
+      ],
+      "expected": [
+        "Bluebird Ventures"
+      ],
+      "pass": true
+    },
+    {
+      "check": "membership authority own",
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ],
+      "pass": true
+    },
+    {
+      "check": "membership authority filing",
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ],
+      "pass": true
+    },
+    {
+      "check": "membership authority news",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "membership authority aggregator",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "membership authority None",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "syndication no membership",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "two origins membership",
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ],
+      "pass": true
+    },
+    {
+      "check": "investor earliest date",
+      "actual": "2024-01-01",
+      "expected": "2024-01-01",
+      "pass": true
+    },
+    {
+      "check": "all supporting selected",
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "check": "origins sorted",
+      "actual": [
+        "a.test",
+        "b.test"
+      ],
+      "expected": [
+        "a.test",
+        "b.test"
+      ],
+      "pass": true
+    },
+    {
+      "check": "corroborated pair",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "members sorted",
+      "actual": [
+        "Atlas Ventures",
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Atlas Ventures",
+        "Bluebird Capital"
+      ],
+      "pass": true
+    },
+    {
+      "check": "member null field date",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "union not per-member corroboration",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "unknown candidates preserved",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "check": "unknown origins empty",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "check": "unknown unselected",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "nonmember excluded value",
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ],
+      "pass": true
+    },
+    {
+      "check": "nonmember excluded citations",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "check": "retroactive addition",
+      "actual": "correction",
+      "expected": "correction",
+      "pass": true
+    },
+    {
+      "check": "equal addition",
+      "actual": "correction",
+      "expected": "correction",
+      "pass": true
+    },
+    {
+      "check": "later addition",
+      "actual": "change",
+      "expected": "change",
+      "pass": true
+    },
+    {
+      "check": "removal",
+      "actual": "change",
+      "expected": "change",
+      "pass": true
+    },
+    {
+      "check": "unchanged metadata",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "single first standing",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "accumulate across builds",
+      "actual": "t2",
+      "expected": "t2",
+      "pass": true
+    },
+    {
+      "check": "current false standing true",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "unchanged keeps since",
+      "actual": "t2",
+      "expected": "t2",
+      "pass": true
+    },
+    {
+      "check": "reappearance resets",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "ledger boundary 1",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "check": "ledger boundary 2",
+      "actual": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "pass": true
+    },
+    {
+      "check": "ledger boundary 3",
+      "actual": [
+        3,
+        3
+      ],
+      "expected": [
+        3,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "check": "ledger boundary 24",
+      "actual": [
+        24,
+        24
+      ],
+      "expected": [
+        24,
+        24
+      ],
+      "pass": true
+    },
+    {
+      "check": "ledger boundary 25",
+      "actual": [
+        25,
+        25
+      ],
+      "expected": [
+        25,
+        25
+      ],
+      "pass": true
+    },
+    {
+      "check": "ledger boundary 26",
+      "actual": [
+        26,
+        26
+      ],
+      "expected": [
+        26,
+        26
+      ],
+      "pass": true
+    },
+    {
+      "check": "ledger boundary 79",
+      "actual": [
+        79,
+        79
+      ],
+      "expected": [
+        79,
+        79
+      ],
+      "pass": true
+    },
+    {
+      "check": "ledger boundary 80",
+      "actual": [
+        80,
+        80
+      ],
+      "expected": [
+        80,
+        80
+      ],
+      "pass": true
+    },
+    {
+      "check": "ledger boundary 81",
+      "actual": [
+        80,
+        80
+      ],
+      "expected": [
+        80,
+        80
+      ],
+      "pass": true
+    },
+    {
+      "check": "reserve research exact",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "second build blocked",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "refund releases batch",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "retry rereserves",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "crash retains reserve",
+      "actual": 25,
+      "expected": 25,
+      "pass": true
+    },
+    {
+      "check": "shared50 total",
+      "actual": 78,
+      "expected": 78,
+      "pass": true
+    },
+    {
+      "check": "shared50 second cost fits",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "shared50 now exact",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "check": "shared50 over rejected",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "timeline selected learned remains",
+      "actual": "2026-03-01T09:00:00Z",
+      "expected": "2026-03-01T09:00:00Z",
+      "pass": true
+    },
+    {
+      "check": "timeline current single standing two",
+      "actual": "2026-03-02T09:00:00Z",
+      "expected": "2026-03-02T09:00:00Z",
+      "pass": true
+    },
+    {
+      "check": "timeline no unchanged feed",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "timeline investor standing accumulates",
+      "actual": "2026-03-02T09:00:00Z",
+      "expected": "2026-03-02T09:00:00Z",
+      "pass": true
+    },
+    {
+      "check": "failed no standing mutation",
+      "actual": "2026-03-02T09:00:00Z",
+      "expected": "2026-03-02T09:00:00Z",
+      "pass": true
+    },
+    {
+      "check": "failed spending in snapshot",
+      "actual": 31,
+      "expected": 31,
+      "pass": true
+    },
+    {
+      "check": "historical before standing",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "page omission preserves earlier active value",
+      "actual": null,
+      "expected": "Dana Ruiz",
+      "pass": false
+    },
+    {
+      "check": "ready disappearance history time",
+      "actual": "2026-03-04T09:00:00Z",
+      "expected": "2026-03-04T09:00:00Z",
+      "pass": true
+    },
+    {
+      "check": "ready disappearance unknown since",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "check": "investors feed last",
+      "actual": "investors",
+      "expected": "investors",
+      "pass": true
+    },
+    {
+      "check": "pending removal alternatives represented",
+      "actual": {
+        "cohort": "2026-03-01T09:00:00Z",
+        "interval": "2026-03-03T09:00:00Z"
+      },
+      "expected": {
+        "cohort": "2026-03-01T09:00:00Z",
+        "interval": "2026-03-03T09:00:00Z"
+      },
+      "pass": true
+    }
+  ],
+  "passed": 108,
+  "total": 109
+}

@@ -1,0 +1,6 @@
+{
+  "path": "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r1/efficiency-initial-timestamp-comparison.json",
+  "sha256": "645e14507bb8798dcd35145a8b15acf46b1a6cfcaf00c64bec99102500e49c70",
+  "failed_rows": 598,
+  "reason": "equivalent timestamp spelling; final efficiency.json rescored same recorded runs"
+}
