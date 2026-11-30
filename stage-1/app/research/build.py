@@ -50,6 +50,7 @@ class Evidence:
         self._domain = domain
         self._support = {field: {} for field in FIELDS}     # value -> {(url, excerpt): None}
         self._pages = {}                                    # url -> (collapsed text, prose)
+        self._read = set()                                  # (url, excerpt) already judged
 
     def add_page(self, url, text):
         self._pages[url] = collapse(text), collapse(prose_of(text))
@@ -61,7 +62,11 @@ class Evidence:
         self._add_excerpts(url, snippet_excerpts(snippet))
 
     def _add_excerpts(self, url, candidates):
+        # Snippets repeat each other and their pages: each sentence is judged once.
         for excerpt in candidates:
+            if (url, excerpt) in self._read:
+                continue
+            self._read.add((url, excerpt))
             for field in FIELDS:
                 value = supported_value(excerpt, self._domain, field)
                 if value is not None:
