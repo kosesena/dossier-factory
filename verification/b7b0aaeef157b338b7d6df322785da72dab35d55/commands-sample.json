@@ -1,0 +1,57 @@
+[
+  {
+    "label": "sample-epoch0",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/sample_review.py",
+      "--service",
+      "http://127.0.0.1:19031",
+      "--mock",
+      "http://127.0.0.1:19032",
+      "--audit",
+      "http://127.0.0.1:19033",
+      "--expected",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/expected-epoch0.json",
+      "--out",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/sample-epoch0.json",
+      "--sha",
+      "b7b0aaeef157b338b7d6df322785da72dab35d55"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 2.9056278750067577,
+    "exit_code": 0
+  },
+  {
+    "label": "sample-epoch1",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/sample_review.py",
+      "--service",
+      "http://127.0.0.1:19031",
+      "--mock",
+      "http://127.0.0.1:19032",
+      "--audit",
+      "http://127.0.0.1:19033",
+      "--expected",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/expected-epoch1.json",
+      "--out",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/sample-epoch1.json",
+      "--sha",
+      "b7b0aaeef157b338b7d6df322785da72dab35d55"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 2.9344380410620943,
+    "exit_code": 0
+  },
+  {
+    "label": "efficiency",
+    "command": [
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/checks/core/venv/bin/python",
+      "-B",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/efficiency_review.py"
+    ],
+    "external_timeout": 300,
+    "elapsed_seconds": 5.895046082907356,
+    "exit_code": 0
+  }
+]

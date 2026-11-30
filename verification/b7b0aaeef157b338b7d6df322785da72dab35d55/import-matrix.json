@@ -1,0 +1,394 @@
+{
+  "sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "checks": [
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0166
+    },
+    {
+      "clause": "§10",
+      "check": "real standing export identical control",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "unknown candidate field422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "unknown candidate field atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "title on fact422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "title on fact atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "bad provider422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "bad provider atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "bad kind422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "bad kind atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "bad origin shape422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "bad origin shape atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "missing origin422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "missing origin atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "derived origins mismatch422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "derived origins mismatch atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "derived corroboration mismatch422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "derived corroboration mismatch atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "derived since mismatch422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "derived since mismatch atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "investor member omitted422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "investor member omitted atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "investor selected toggled422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "investor selected toggled atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "investor list wrong shape422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "investor list wrong shape atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "investor citations omitted422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "investor citations omitted atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "unknown outcome422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "unknown outcome atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "history bad shape422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "history bad shape atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "versions bad shape422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "§10",
+      "check": "versions bad shape atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5/10",
+      "check": "malformed envelope no5xx {",
+      "ok": true,
+      "actual": 400
+    },
+    {
+      "clause": "§10",
+      "check": "malformed envelope atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5/10",
+      "check": "malformed envelope no5xx null",
+      "ok": true,
+      "actual": 400
+    },
+    {
+      "clause": "§10",
+      "check": "malformed envelope atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5/10",
+      "check": "malformed envelope no5xx []",
+      "ok": true,
+      "actual": 400
+    },
+    {
+      "clause": "§10",
+      "check": "malformed envelope atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5/10",
+      "check": "malformed envelope no5xx {}",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "malformed envelope atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5/10",
+      "check": "malformed envelope no5xx true",
+      "ok": true,
+      "actual": 400
+    },
+    {
+      "clause": "§10",
+      "check": "malformed envelope atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5/10",
+      "check": "malformed envelope no5xx 1",
+      "ok": true,
+      "actual": 400
+    },
+    {
+      "clause": "§10",
+      "check": "malformed envelope atomic",
+      "ok": true
+    }
+  ],
+  "artifacts": {}
+}

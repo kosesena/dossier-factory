@@ -1,0 +1,89 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK health <=60s
+OK GET /batches/b_d9d6ad07d99e66fdcda0ff65 status 200
+OK GET /batches/b_d9d6ad07d99e66fdcda0ff65 timeout
+OK GET /dossiers/standing-lab.test status 200
+OK GET /dossiers/standing-lab.test timeout
+OK GET /dossiers/batch-stop-a.test status 200
+OK GET /dossiers/batch-stop-a.test timeout
+OK GET /dossiers/batch-stop-b.test status 200
+OK GET /dossiers/batch-stop-b.test timeout
+OK batch and builds terminal within10s after health
+OK all independently arrived reservations retained
+OK batch and per-build caps; costs reconcile
+OK failed first builds unknown
+OK POST /batches status 200
+OK POST /batches timeout
+OK original batch replay after restart
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK interrupted batch roundtrip identical
+OK health <=60s
+OK second restart no double count
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK health <=60s
+OK GET /batches/b_f51d3a85143a0771ddbd8ed6 status 200
+OK GET /batches/b_f51d3a85143a0771ddbd8ed6 timeout
+OK GET /dossiers/standing-lab.test status 200
+OK GET /dossiers/standing-lab.test timeout
+OK GET /dossiers/batch-stop-a.test status 200
+OK GET /dossiers/batch-stop-a.test timeout
+OK GET /dossiers/batch-stop-b.test status 200
+OK GET /dossiers/batch-stop-b.test timeout
+OK batch and builds terminal within10s after health
+OK all independently arrived reservations retained
+OK batch and per-build caps; costs reconcile
+OK failed first builds unknown
+OK POST /batches status 200
+OK POST /batches timeout
+OK original batch replay after restart
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK interrupted batch roundtrip identical
+OK health <=60s
+OK second restart no double count
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK health <=60s
+OK GET /batches/b_c5a1f33f2fc1e9c136d17962 status 200
+OK GET /batches/b_c5a1f33f2fc1e9c136d17962 timeout
+OK GET /dossiers/standing-lab.test status 200
+OK GET /dossiers/standing-lab.test timeout
+OK GET /dossiers/batch-stop-a.test status 200
+OK GET /dossiers/batch-stop-a.test timeout
+OK GET /dossiers/batch-stop-b.test status 200
+OK GET /dossiers/batch-stop-b.test timeout
+OK batch and builds terminal within10s after health
+OK all independently arrived reservations retained
+OK batch and per-build caps; costs reconcile
+OK failed first builds unknown
+OK POST /batches status 200
+OK POST /batches timeout
+OK original batch replay after restart
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK interrupted batch roundtrip identical
+OK health <=60s
+OK second restart no double count
+OK refund and re-reserve after >=1s
+{"checks": 88, "failed": []}

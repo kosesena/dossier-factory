@@ -1,0 +1,24 @@
+[
+  {
+    "label": "ui-journey",
+    "command": [
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/checks/core/venv/bin/python",
+      "-B",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/ui_journey.py"
+    ],
+    "external_timeout": 180,
+    "elapsed_seconds": 21.507501875050366,
+    "exit_code": 0
+  },
+  {
+    "label": "browser-upgrade",
+    "command": [
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/checks/core/venv/bin/python",
+      "-B",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/browser_upgrade.py"
+    ],
+    "external_timeout": 180,
+    "elapsed_seconds": 2.115031583001837,
+    "exit_code": 0
+  }
+]

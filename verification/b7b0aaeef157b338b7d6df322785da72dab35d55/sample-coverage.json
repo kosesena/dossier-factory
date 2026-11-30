@@ -1,0 +1,32 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "notes": [
+    {
+      "epoch": 0,
+      "field": "investors",
+      "missing_url": "https://getbrightwater-labs.test/about-us",
+      "value": "Marlowe Equity",
+      "observed_in_any_provider_log": false,
+      "matching_calls": [],
+      "classification": "same R1 discovery coverage note; current mock log does not list URL"
+    },
+    {
+      "epoch": 1,
+      "field": "funding_total",
+      "missing_url": "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units",
+      "value": 42500000,
+      "observed_in_any_provider_log": false,
+      "matching_calls": [],
+      "classification": "same R1 discovery coverage note; current mock log does not list URL"
+    },
+    {
+      "epoch": 1,
+      "field": "investors",
+      "missing_url": "https://getbrightwater-labs.test/about-us",
+      "value": "Marlowe Equity",
+      "observed_in_any_provider_log": false,
+      "matching_calls": [],
+      "classification": "same R1 discovery coverage note; current mock log does not list URL"
+    }
+  ]
+}

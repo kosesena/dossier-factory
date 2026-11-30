@@ -1,0 +1,23 @@
+[
+  {
+    "name": "s4-verify-r3-sample",
+    "id": "62f7a32f6cb918e42190e6f28a7ef0df347f4a1599aa771bdd640ca83fd73d40",
+    "image": "s4-verify-r3",
+    "nanocpus": 2000000000,
+    "memory_bytes": 3221225472
+  },
+  {
+    "name": "s4-verify-r3-load",
+    "id": "3051646140a61ad46793f23b7cd3ff9e6b308b01e3cdecea56b929d56e29ce5f",
+    "image": "s4-verify-r3",
+    "nanocpus": 2000000000,
+    "memory_bytes": 3221225472
+  },
+  {
+    "name": "s4-verify-r3-reserved",
+    "id": "bef5eb9ddd131ac7570aabe91ce76fd84825f9fd0522713d94fc115d3a8ab3b1",
+    "image": "s4-verify-r3",
+    "nanocpus": 2000000000,
+    "memory_bytes": 3221225472
+  }
+]

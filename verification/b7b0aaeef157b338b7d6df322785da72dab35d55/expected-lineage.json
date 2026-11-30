@@ -1,0 +1,443 @@
+{
+  "domain": "lineage-lab.test",
+  "pages": [
+    {
+      "url": "https://lineage-lab.test/facts",
+      "true_from": "2025-01-01",
+      "candidates": [
+        {
+          "field": "ceo",
+          "value": "Dana Ruiz",
+          "url": "https://lineage-lab.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble",
+          "kind": "own",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "lineage-lab.test"
+        },
+        {
+          "field": "investors",
+          "value": "Bluebird Capital",
+          "url": "https://lineage-lab.test/facts",
+          "excerpt": "Lineage Lab investor Bluebird Capital.",
+          "provider": "nimble",
+          "kind": "own",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "lineage-lab.test"
+        }
+      ]
+    },
+    {
+      "url": "https://lookalike.test/facts",
+      "true_from": "2025-01-01",
+      "candidates": [
+        {
+          "field": "ceo",
+          "value": "Sam Ortiz",
+          "url": "https://lookalike.test/facts",
+          "excerpt": "Lineage Lab CEO: Sam Ortiz.",
+          "provider": "nimble",
+          "kind": "aggregator",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "lineage-lab.test"
+        }
+      ]
+    },
+    {
+      "url": "https://copy-one.test/facts",
+      "true_from": "2025-01-01",
+      "candidates": [
+        {
+          "field": "ceo",
+          "value": "Dana Ruiz",
+          "url": "https://copy-one.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "wire.test"
+        },
+        {
+          "field": "investors",
+          "value": "Northwind Ventures",
+          "url": "https://copy-one.test/facts",
+          "excerpt": "Lineage Lab investor Northwind Ventures.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "wire.test"
+        }
+      ]
+    },
+    {
+      "url": "https://copy-two.test/facts",
+      "true_from": "2025-01-01",
+      "candidates": [
+        {
+          "field": "ceo",
+          "value": "Dana Ruiz",
+          "url": "https://copy-two.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "wire.test"
+        },
+        {
+          "field": "investors",
+          "value": "Northwind Ventures",
+          "url": "https://copy-two.test/facts",
+          "excerpt": "Lineage Lab investor Northwind Ventures.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "wire.test"
+        }
+      ]
+    },
+    {
+      "url": "https://registry.test/facts",
+      "true_from": "2025-01-01",
+      "candidates": [
+        {
+          "field": "ceo",
+          "value": "Dana Ruiz",
+          "url": "https://registry.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble",
+          "kind": "filing",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "registry.test"
+        },
+        {
+          "field": "investors",
+          "value": "Bluebird Capital",
+          "url": "https://registry.test/facts",
+          "excerpt": "Lineage Lab investor Bluebird Capital.",
+          "provider": "nimble",
+          "kind": "filing",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "registry.test"
+        }
+      ]
+    },
+    {
+      "url": "https://independent.test/facts",
+      "true_from": "2025-01-01",
+      "candidates": [
+        {
+          "field": "investors",
+          "value": "Northwind Ventures",
+          "url": "https://independent.test/facts",
+          "excerpt": "Lineage Lab investor Northwind Ventures.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "independent.test"
+        }
+      ]
+    },
+    {
+      "url": "https://chain-start.test/facts",
+      "true_from": "2025-01-01",
+      "candidates": [
+        {
+          "field": "ceo",
+          "value": "Dana Ruiz",
+          "url": "https://chain-start.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "hop4.test"
+        }
+      ]
+    }
+  ],
+  "original_urls": [
+    "https://hop1.test/facts",
+    "https://hop2.test/facts",
+    "https://hop3.test/facts"
+  ],
+  "fields": {
+    "legal_name": {
+      "value": null,
+      "status": "unknown",
+      "citations": [],
+      "candidates": [],
+      "true_from": null,
+      "origins": [],
+      "corroborated": false,
+      "corroborated_since": null
+    },
+    "hq_city": {
+      "value": null,
+      "status": "unknown",
+      "citations": [],
+      "candidates": [],
+      "true_from": null,
+      "origins": [],
+      "corroborated": false,
+      "corroborated_since": null
+    },
+    "ceo": {
+      "value": "Dana Ruiz",
+      "status": "contested",
+      "citations": [
+        {
+          "url": "https://lineage-lab.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble"
+        },
+        {
+          "url": "https://registry.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble"
+        },
+        {
+          "url": "https://chain-start.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble"
+        },
+        {
+          "url": "https://copy-one.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble"
+        },
+        {
+          "url": "https://copy-two.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble"
+        }
+      ],
+      "candidates": [
+        {
+          "value": "Dana Ruiz",
+          "url": "https://lineage-lab.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble",
+          "kind": "own",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "lineage-lab.test",
+          "selected": true
+        },
+        {
+          "value": "Dana Ruiz",
+          "url": "https://registry.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble",
+          "kind": "filing",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "registry.test",
+          "selected": false
+        },
+        {
+          "value": "Dana Ruiz",
+          "url": "https://chain-start.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "hop4.test",
+          "selected": false
+        },
+        {
+          "value": "Dana Ruiz",
+          "url": "https://copy-one.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "wire.test",
+          "selected": false
+        },
+        {
+          "value": "Dana Ruiz",
+          "url": "https://copy-two.test/facts",
+          "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "wire.test",
+          "selected": false
+        },
+        {
+          "value": "Sam Ortiz",
+          "url": "https://lookalike.test/facts",
+          "excerpt": "Lineage Lab CEO: Sam Ortiz.",
+          "provider": "nimble",
+          "kind": "aggregator",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "lineage-lab.test",
+          "selected": false
+        }
+      ],
+      "true_from": "2025-01-01",
+      "origins": [
+        "hop4.test",
+        "lineage-lab.test",
+        "registry.test",
+        "wire.test"
+      ],
+      "corroborated": true,
+      "corroborated_since": null
+    },
+    "founded_year": {
+      "value": null,
+      "status": "unknown",
+      "citations": [],
+      "candidates": [],
+      "true_from": null,
+      "origins": [],
+      "corroborated": false,
+      "corroborated_since": null
+    },
+    "headcount_range": {
+      "value": null,
+      "status": "unknown",
+      "citations": [],
+      "candidates": [],
+      "true_from": null,
+      "origins": [],
+      "corroborated": false,
+      "corroborated_since": null
+    },
+    "funding_total": {
+      "value": null,
+      "status": "unknown",
+      "citations": [],
+      "candidates": [],
+      "true_from": null,
+      "origins": [],
+      "corroborated": false,
+      "corroborated_since": null
+    },
+    "executives": {
+      "value": null,
+      "status": "unknown",
+      "true_from": null,
+      "citations": [],
+      "candidates": [],
+      "origins": [],
+      "corroborated": false,
+      "corroborated_since": null
+    },
+    "investors": {
+      "value": [
+        "Bluebird Capital",
+        "Northwind Ventures"
+      ],
+      "status": "known",
+      "candidates": [
+        {
+          "value": "Bluebird Capital",
+          "url": "https://lineage-lab.test/facts",
+          "excerpt": "Lineage Lab investor Bluebird Capital.",
+          "provider": "nimble",
+          "kind": "own",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "lineage-lab.test",
+          "selected": true
+        },
+        {
+          "value": "Bluebird Capital",
+          "url": "https://registry.test/facts",
+          "excerpt": "Lineage Lab investor Bluebird Capital.",
+          "provider": "nimble",
+          "kind": "filing",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "registry.test",
+          "selected": true
+        },
+        {
+          "value": "Northwind Ventures",
+          "url": "https://copy-one.test/facts",
+          "excerpt": "Lineage Lab investor Northwind Ventures.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "wire.test",
+          "selected": true
+        },
+        {
+          "value": "Northwind Ventures",
+          "url": "https://copy-two.test/facts",
+          "excerpt": "Lineage Lab investor Northwind Ventures.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "wire.test",
+          "selected": true
+        },
+        {
+          "value": "Northwind Ventures",
+          "url": "https://independent.test/facts",
+          "excerpt": "Lineage Lab investor Northwind Ventures.",
+          "provider": "nimble",
+          "kind": "news",
+          "published_at": "2026-01-01T00:00:00Z",
+          "true_from": "2025-01-01",
+          "origin": "independent.test",
+          "selected": true
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://lineage-lab.test/facts",
+          "excerpt": "Lineage Lab investor Bluebird Capital.",
+          "provider": "nimble"
+        },
+        {
+          "url": "https://registry.test/facts",
+          "excerpt": "Lineage Lab investor Bluebird Capital.",
+          "provider": "nimble"
+        },
+        {
+          "url": "https://copy-one.test/facts",
+          "excerpt": "Lineage Lab investor Northwind Ventures.",
+          "provider": "nimble"
+        },
+        {
+          "url": "https://copy-two.test/facts",
+          "excerpt": "Lineage Lab investor Northwind Ventures.",
+          "provider": "nimble"
+        },
+        {
+          "url": "https://independent.test/facts",
+          "excerpt": "Lineage Lab investor Northwind Ventures.",
+          "provider": "nimble"
+        }
+      ],
+      "true_from": "2025-01-01",
+      "origins": [
+        "independent.test",
+        "lineage-lab.test",
+        "registry.test",
+        "wire.test"
+      ],
+      "corroborated": true,
+      "corroborated_since": null
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "current_assertions": 8379,
+  "failed_rows": 6,
+  "classification": "two F5 rejection/atomicity rows; four pre-existing sample discovery/selected-coverage rows, separately labelled; fault runs excluded",
+  "results": [
+    {
+      "file": "import-origin.json",
+      "checks": 17,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "import-batch.json",
+      "checks": 18,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "origin-matrix.json",
+      "checks": 98,
+      "failed_rows": 2,
+      "failures": [
+        {
+          "clause": "D4-10/11",
+          "check": "origin shape '2001:DB8::1'",
+          "ok": false,
+          "actual": {
+            "status": 204,
+            "body": null
+          },
+          "expected": 422
+        },
+        {
+          "clause": "\u00a710",
+          "check": "shape atomic/roundtrip '2001:DB8::1'",
+          "ok": false
+        }
+      ]
+    },
+    {
+      "file": "hosts.json",
+      "checks": 188,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "host-property.json",
+      "checks": 23,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "malformed-rules.json",
+      "checks": 32,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "controlled.json",
+      "checks": 63,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "standing.json",
+      "checks": 401,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "members.json",
+      "checks": 401,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "import-matrix.json",
+      "checks": 47,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "batch-model.json",
+      "checks": 74,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "batch-restart.json",
+      "checks": 88,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "batches.json",
+      "checks": 340,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "batch-edges.json",
+      "checks": 73,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "batch-concurrency.json",
+      "checks": 278,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "idle-cancel.json",
+      "checks": 71,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "upgrades.json",
+      "checks": 254,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "export-controls.json",
+      "checks": 139,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "load50.json",
+      "checks": 782,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "sample-epoch0.json",
+      "checks": 1252,
+      "failed_rows": 1,
+      "failures": [
+        {
+          "clause": "Corpus coverage; classify observed discovery/budget",
+          "check": "brightwater-labs.test/investors candidate coverage",
+          "ok": false,
+          "actual": [
+            [
+              null,
+              [
+                "str",
+                "Fallowfield Holdings"
+              ],
+              "https://companies-register.test/entity/70797957/shareholders"
+            ],
+            [
+              null,
+              [
+                "str",
+                "Thornbury Ventures"
+              ],
+              "https://companies-register.test/entity/70797957/shareholders"
+            ]
+          ],
+          "expected": [
+            [
+              null,
+              [
+                "str",
+                "Fallowfield Holdings"
+              ],
+              "https://companies-register.test/entity/70797957/shareholders"
+            ],
+            [
+              null,
+              [
+                "str",
+                "Thornbury Ventures"
+              ],
+              "https://companies-register.test/entity/70797957/shareholders"
+            ],
+            [
+              null,
+              [
+                "str",
+                "Marlowe Equity"
+              ],
+              "https://getbrightwater-labs.test/about-us"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "sample-epoch1.json",
+      "checks": 1296,
+      "failed_rows": 3,
+      "failures": [
+        {
+          "clause": "Corpus coverage; classify observed discovery/budget",
+          "check": "brightwater-labs.test/funding_total candidate coverage",
+          "ok": false,
+          "actual": [],
+          "expected": [
+            [
+              null,
+              [
+                "int",
+                42500000
+              ],
+              "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units"
+            ]
+          ]
+        },
+        {
+          "clause": "Corpus selected outcome",
+          "check": "brightwater-labs.test/funding_total expected selected value",
+          "ok": false,
+          "expected": 42500000
+        },
+        {
+          "clause": "Corpus coverage; classify observed discovery/budget",
+          "check": "brightwater-labs.test/investors candidate coverage",
+          "ok": false,
+          "actual": [
+            [
+              null,
+              [
+                "str",
+                "Fallowfield Holdings"
+              ],
+              "https://companies-register.test/entity/70797957/shareholders"
+            ],
+            [
+              null,
+              [
+                "str",
+                "Thornbury Ventures"
+              ],
+              "https://companies-register.test/entity/70797957/shareholders"
+            ]
+          ],
+          "expected": [
+            [
+              null,
+              [
+                "str",
+                "Fallowfield Holdings"
+              ],
+              "https://companies-register.test/entity/70797957/shareholders"
+            ],
+            [
+              null,
+              [
+                "str",
+                "Thornbury Ventures"
+              ],
+              "https://companies-register.test/entity/70797957/shareholders"
+            ],
+            [
+              null,
+              [
+                "str",
+                "Marlowe Equity"
+              ],
+              "https://getbrightwater-labs.test/about-us"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "efficiency.json",
+      "checks": 2082,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "pure-rules.json",
+      "checks": 153,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "recording-control.json",
+      "checks": 10,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "screens/ui-results.json",
+      "checks": 182,
+      "failed_rows": 0,
+      "failures": []
+    },
+    {
+      "file": "upgrade-screens/ui-results.json",
+      "checks": 17,
+      "failed_rows": 0,
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK real old service failed
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/failed-upgrade.test status 200
+OK GET /dossiers/failed-upgrade.test timeout
+OK S1 failed upgrade keeps state/id/spend
+OK GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z status 404
+OK /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z error not_found
+OK GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z timeout
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 original failed request replay
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK S1 failed upgrade own roundtrip
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK real old service failed
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/failed-upgrade.test status 200
+OK GET /dossiers/failed-upgrade.test timeout
+OK S2 failed upgrade keeps state/id/spend
+OK GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z status 404
+OK /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z error not_found
+OK GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z timeout
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S2 original failed request replay
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK S2 failed upgrade own roundtrip
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK real old service failed
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/failed-upgrade.test status 200
+OK GET /dossiers/failed-upgrade.test timeout
+OK S3 failed upgrade keeps state/id/spend
+OK GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z status 404
+OK /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z error not_found
+OK GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z timeout
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S3 original failed request replay
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK S3 failed upgrade own roundtrip
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK source independently remains building
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK True restores prebuild state/units
+OK True restores completed fields
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK True original response preserved
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK source independently remains building
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/timeline-lab.test status 200
+OK GET /dossiers/timeline-lab.test timeout
+OK False restores prebuild state/units
+OK False restores completed fields
+OK POST /dossiers/timeline-lab.test/refresh status 200
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK False original response preserved
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+{"checks": 139, "failed": []}

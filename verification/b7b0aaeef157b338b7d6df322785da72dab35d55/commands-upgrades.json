@@ -1,0 +1,32 @@
+[
+  {
+    "label": "upgrades",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/upgrade_review.py"
+    ],
+    "external_timeout": 180,
+    "elapsed_seconds": 5.171288625104353,
+    "exit_code": 0
+  },
+  {
+    "label": "export-controls",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/export_controls.py"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 5.549539958010428,
+    "exit_code": 0
+  },
+  {
+    "label": "load50",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/load50.py"
+    ],
+    "external_timeout": 180,
+    "elapsed_seconds": 17.95167595904786,
+    "exit_code": 0
+  }
+]

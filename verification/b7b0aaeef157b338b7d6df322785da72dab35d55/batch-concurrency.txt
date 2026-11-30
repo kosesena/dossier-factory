@@ -1,0 +1,279 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK eight overlapping batch responses202<=5s none
+OK all observed caps none
+OK all observed caps none
+OK all observed caps none
+OK batch sums external none
+OK dossier deltas external none
+OK exactly13 unique dossiers none
+OK all per-build caps and refusals free none
+OK at most one successful exact search noneoverlap-1.test
+OK at most one successful exact search noneoverlap-3.test
+OK at most one successful exact search noneoverlap-11.test
+OK at most one successful exact search noneoverlap-0.test
+OK at most one successful exact search noneoverlap-2.test
+OK at most one successful exact search noneoverlap-9.test
+OK at most one successful exact search noneoverlap-8.test
+OK at most one successful exact search noneoverlap-4.test
+OK at most one successful exact search noneoverlap-7.test
+OK at most one successful exact search noneoverlap-10.test
+OK at most one successful exact search noneoverlap-6.test
+OK at most one successful exact search noneoverlap-5.test
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK eight overlapping batch responses202<=5s delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK all observed caps delay
+OK batch sums external delay
+OK dossier deltas external delay
+OK exactly13 unique dossiers delay
+OK all per-build caps and refusals free delay
+OK at most one successful exact search delayoverlap-1.test
+OK at most one successful exact search delayoverlap-3.test
+OK at most one successful exact search delayoverlap-11.test
+OK at most one successful exact search delayoverlap-0.test
+OK at most one successful exact search delayoverlap-2.test
+OK at most one successful exact search delayoverlap-9.test
+OK at most one successful exact search delayoverlap-8.test
+OK at most one successful exact search delayoverlap-4.test
+OK at most one successful exact search delayoverlap-7.test
+OK at most one successful exact search delayoverlap-10.test
+OK at most one successful exact search delayoverlap-6.test
+OK at most one successful exact search delayoverlap-5.test
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK eight overlapping batch responses202<=5s error
+OK all observed caps error
+OK all observed caps error
+OK all observed caps error
+OK all observed caps error
+OK all observed caps error
+OK all observed caps error
+OK batch sums external error
+OK dossier deltas external error
+OK exactly13 unique dossiers error
+OK all per-build caps and refusals free error
+OK at most one successful exact search erroroverlap-1.test
+OK at most one successful exact search erroroverlap-3.test
+OK at most one successful exact search erroroverlap-11.test
+OK at most one successful exact search erroroverlap-0.test
+OK at most one successful exact search erroroverlap-2.test
+OK at most one successful exact search erroroverlap-9.test
+OK at most one successful exact search erroroverlap-8.test
+OK at most one successful exact search erroroverlap-4.test
+OK at most one successful exact search erroroverlap-7.test
+OK at most one successful exact search erroroverlap-10.test
+OK at most one successful exact search erroroverlap-6.test
+OK at most one successful exact search erroroverlap-5.test
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK eight overlapping batch responses202<=5s rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK all observed caps rate_limit
+OK batch sums external rate_limit
+OK dossier deltas external rate_limit
+OK exactly13 unique dossiers rate_limit
+OK all per-build caps and refusals free rate_limit
+OK at most one successful exact search rate_limitoverlap-1.test
+OK at most one successful exact search rate_limitoverlap-3.test
+OK at most one successful exact search rate_limitoverlap-11.test
+OK at most one successful exact search rate_limitoverlap-0.test
+OK at most one successful exact search rate_limitoverlap-2.test
+OK at most one successful exact search rate_limitoverlap-9.test
+OK at most one successful exact search rate_limitoverlap-8.test
+OK at most one successful exact search rate_limitoverlap-4.test
+OK at most one successful exact search rate_limitoverlap-7.test
+OK at most one successful exact search rate_limitoverlap-10.test
+OK at most one successful exact search rate_limitoverlap-6.test
+OK at most one successful exact search rate_limitoverlap-5.test
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK 50 mixed requests <=5s
+OK one refresh build
+OK eight-field feed exactly once/order
+{"checks": 278, "failed": []}

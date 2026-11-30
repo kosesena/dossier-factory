@@ -1,0 +1,892 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0904
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0024
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0408
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.003
+    },
+    {
+      "clause": "T10 positive",
+      "check": "real old service failed",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.066
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0037
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0405
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "T10 positive",
+      "check": "real old service failed",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0024
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0797
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0417
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0051
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0036
+    },
+    {
+      "clause": "T10 positive",
+      "check": "real old service failed",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0023
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1501
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0064
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0415
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0037
+    },
+    {
+      "clause": "T10 positive",
+      "check": "source independently remains building",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0331
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0044
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.04
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0419
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers/timeline-lab.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers/timeline-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0034
+    },
+    {
+      "clause": "T10 positive",
+      "check": "source independently remains building",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0033
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0033
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0282
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/failed-upgrade.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/failed-upgrade.test timeout",
+      "ok": true,
+      "actual": 0.003
+    },
+    {
+      "clause": "S3 Upgrades",
+      "check": "S1 failed upgrade keeps state/id/spend",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z status 404",
+      "ok": true,
+      "actual": 404,
+      "expected": 404
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z error not_found",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "not_found",
+          "message": "No such resource."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z timeout",
+      "ok": true,
+      "actual": 0.0046
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0024
+    },
+    {
+      "clause": "S3 Upgrades",
+      "check": "S1 original failed request replay",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0041
+    },
+    {
+      "clause": "\u00a710",
+      "check": "S1 failed upgrade own roundtrip",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0063
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/failed-upgrade.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/failed-upgrade.test timeout",
+      "ok": true,
+      "actual": 0.0024
+    },
+    {
+      "clause": "S3 Upgrades",
+      "check": "S2 failed upgrade keeps state/id/spend",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z status 404",
+      "ok": true,
+      "actual": 404,
+      "expected": 404
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z error not_found",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "not_found",
+          "message": "No such resource."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "S3 Upgrades",
+      "check": "S2 original failed request replay",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0042
+    },
+    {
+      "clause": "\u00a710",
+      "check": "S2 failed upgrade own roundtrip",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0059
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/failed-upgrade.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/failed-upgrade.test timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "S3 Upgrades",
+      "check": "S3 failed upgrade keeps state/id/spend",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z status 404",
+      "ok": true,
+      "actual": 404,
+      "expected": 404
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z error not_found",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "not_found",
+          "message": "No such resource."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/failed-upgrade.test?as_of=2099-01-01T00:00:00Z timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0039
+    },
+    {
+      "clause": "S3 Upgrades",
+      "check": "S3 original failed request replay",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0048
+    },
+    {
+      "clause": "\u00a710",
+      "check": "S3 failed upgrade own roundtrip",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0063
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "\u00a710 in-flight export",
+      "check": "True restores prebuild state/units",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710 in-flight export",
+      "check": "True restores completed fields",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "\u00a77",
+      "check": "True original response preserved",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0053
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/timeline-lab.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/timeline-lab.test timeout",
+      "ok": true,
+      "actual": 0.0029
+    },
+    {
+      "clause": "\u00a710 in-flight export",
+      "check": "False restores prebuild state/units",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710 in-flight export",
+      "check": "False restores completed fields",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers/timeline-lab.test/refresh status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers/timeline-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "\u00a77",
+      "check": "False original response preserved",
+      "ok": true
+    }
+  ]
+}

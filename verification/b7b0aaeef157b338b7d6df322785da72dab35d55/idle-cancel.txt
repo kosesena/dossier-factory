@@ -1,0 +1,72 @@
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK GET /batches/b_972dbd524117e1caa6380510 status 200
+OK GET /batches/b_972dbd524117e1caa6380510 timeout
+OK restart healthy within60s
+OK idle restart identical /dossiers
+OK idle restart identical /dossiers/member-lab.test
+OK idle restart identical /dossiers/member-lab.test/history
+OK idle restart identical /changes?limit=200
+OK idle restart identical /dossiers/member-lab.test?as_of=2026-03-01T09%3A00%3A00Z
+OK idle restart identical /dossiers/member-lab.test?as_of=2026-03-04T09%3A00%3A00Z
+OK idle restart identical /dossiers/member-lab.test?as_of=2026-03-07T09%3A00%3A00Z
+OK idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2024-01-01
+OK idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01
+OK idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2027-01-01
+OK idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-04T09%3A00%3A00Z&true_at=2024-01-01
+OK idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-04T09%3A00%3A00Z&true_at=2025-01-01
+OK idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-04T09%3A00%3A00Z&true_at=2027-01-01
+OK idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-07T09%3A00%3A00Z&true_at=2024-01-01
+OK idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-07T09%3A00%3A00Z&true_at=2025-01-01
+OK idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-07T09%3A00%3A00Z&true_at=2027-01-01
+OK idle whole committed export identical
+OK idle batch identical
+OK POST /batches status 200
+OK POST /batches timeout
+OK idle original batch replay
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_test/clock status 422
+OK /_test/clock error validation_failed
+OK POST /_test/clock timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK first refusal wave observed reset
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK no retries after replacement reset
+OK no stale batches/dossiers reset
+OK replacement survives restart reset
+OK refused waves free reset
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK first refusal wave observed import
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK no retries after replacement import
+OK no stale batches/dossiers import
+OK replacement survives restart import
+OK refused waves free import
+{"checks": 71, "failed": []}

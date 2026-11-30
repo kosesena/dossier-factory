@@ -1,0 +1,7 @@
+# Current UI regression and visual evidence reuse
+
+Exact R3 candidate b7b0aaeef157b338b7d6df322785da72dab35d55 has unchanged stage-4 web files, styles and dependencies versus R1 c5f409a582b17aa3c9957c5e00a7b0e40a66a16a. The broad brief-linked visual/layout inspection and 333 layout assertions from R1 are explicitly reused; they were not rerun.
+
+Current engine-backed ui_journey.py passes 182 checks, including new research/refresh, dropped response retries, building/failed states, stale read ordering, investors/origins/corroboration and existing testid constraints. browser_upgrade.py passes 17 same-open-browser checks against a real accepted-S3 service followed by this S4 service.
+
+Current screenshots at screens/ cover login/signup/list/dossier/evidence/contested at 1280, 768 and 375, plus failed and refused-research states. Dossier screenshots at all three widths were inspected directly: warm off-white background, black summary panel and restrained lime accent, rounded white cards, clear typography and status pills remain consistent with the brief. Wide bento arrangement, tablet stacking/two-column small cards and mobile single-column flow remain legible; source URLs wrap, actions remain visible, investors and executives have readable evidence. No new stated-brief miss observed. Unchanged remaining screens and detailed typography/spacing/layout contract rely on the committed R1 review, rather than a claim that every screenshot was re-inspected here.

@@ -1,0 +1,36 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "workload": "12 companies, epochs0/1, fresh mock per company; no faults/delay; no batch in A/B/C/D comparison",
+  "baseline": "A: exact candidate full reading_order and wording searches",
+  "variants": {
+    "B": "omit NOTHING pages",
+    "C": "omit wording searches",
+    "D": "omit both"
+  },
+  "price": "same S1 provider table, independently reconcile on_spend sum and mock call log; paid failures included; refusals free",
+  "quality": "independent support, origin, metadata and selected value; required candidate loss disqualifies; B remains nonqualifying under D4-9/B2 even with equal sample outcomes",
+  "measurement": "actual engine through local mock; per-company external units and elapsed; local units/correct-field proxy; not official score or production workload",
+  "hashes": {
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/ashgrove-solar.test.json": "505d247657afda62aaaeea2c9c38949ff0a030ef21ff93aff7b2b490aaa15ab5",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/brightwater-labs.test.json": "b7a37ef0189b8138054a25459ea1eb7b5f894e53a27c86812bec3950db39ce19",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/corvid-security.test.json": "c41410dc158bed2624544c7653915bbeefcf351ae3f2ec8933cf84d06aaa744b",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/ferncliff-foods.test.json": "915c44e8de3322a23b9bda930d3fcc788a954c9da9d9772596261043c28d89cb",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/halvorsen-robotics.test.json": "01cc7b0721d4838e45db2f5752b3cc96a1ec18d01a1210145838c1ab2f1f94bc",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/key.json": "5928136fc32b585d1cdfd546eae7040a7d7878ccdd2bd7ca466b8f33e2960339",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/larkspur-health.test.json": "46ab10e108a5e083833ecb2b8afea58f1535931d005f344f4f7f01639cec1e44",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/mosaic-freight.test.json": "c389da3a584c2d5db463d34f7999710ac7571495d5cc22336227bfe146729ea9",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/ostrava-mobility.test.json": "944bcc745b140cd772c2351f91b02b66ae35371b736424d99869a96e31dd7068",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/pemberton-analytics.test.json": "751d083f634de4c51978a204519bc0ebb132150a357a2d566e894a7aae9570ea",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/quillmate.test.json": "1c0d45607b321dffff3211c7a7a73d000ecadaf3e0f8cde3c3b022adaa87159f",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/tidemark-energy.test.json": "7db6541096da368df3ee1314dddc67b5b7a18c9388284c9484626f7bc17a0c52",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/traits.json": "10c20d41912d65756f8a21272775ff7f2030f6d9177fc8350976fc9b1661dccc",
+    "sf-buildathon-2026/challenges/dossier/web/corpus/sample/windrush-bakery.test.json": "3b64048aa5d1c1f20348bad1aa6d5ebec31a92634eeb8d28002a227d40067006",
+    "band-work/run-4/verify/s4/r3/expected-epoch0.json": "f254a29197a1ab1741999ed8a5cdbb6096e1040ffe669298aefde6494861451a",
+    "band-work/run-4/verify/s4/r3/expected-epoch1.json": "e2126da190b4b45aa035c37aa5a8722a86d161b13dcd03fbcda8a0cc319c1333",
+    "band-work/run-4/verify/s4/r3/lineage_oracle.py": "c1c2fa19496d67323c6c06286b6eb318672f30f32392d474bc574798926cda1a",
+    "band-work/run-4/verify/s4/r3/efficiency_review.py": "f118a5bdc33cbac653e36f4e77e88543d39b781731da05ef11473e60831245d2",
+    "band-work/run-4/verify/candidate-s4-r3/stage-4/app/research/build.py": "7f105d21e28cded1125251f7b41abf7fdb018429e2028998a02c382f193192b3",
+    "band-work/run-4/verify/candidate-s4-r3/stage-4/app/research/providers.py": "5a42cff57c0e6314b739c2ee96e54df79439372696338516526bcf652771ea58",
+    "band-work/run-4/verify/candidate-s4-r3/stage-4/app/research/lineage.py": "bf661f08ee8f1da7a1d764e752adfcf6488aa37cd7be3218ef8845de136f88f9"
+  }
+}

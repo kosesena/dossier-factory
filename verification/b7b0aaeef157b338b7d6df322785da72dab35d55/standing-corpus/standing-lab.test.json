@@ -1,0 +1,173 @@
+{
+  "domain": "standing-lab.test",
+  "names": [
+    "Standing Lab"
+  ],
+  "pages": [
+    {
+      "url": "https://standing-lab.test/facts",
+      "title": "Company evidence",
+      "text": "Standing Lab CEO: Dana Ruiz.\nStanding Lab CFO: Ana Silva.\nStanding Lab investor Bluebird Capital.",
+      "kind": "own",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "standing-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://standing-lab.test/facts",
+      "title": "Company evidence",
+      "text": "Standing Lab CEO: Dana Ruiz.\nStanding Lab CFO: Ana Silva.\nStanding Lab investor Bluebird Capital.",
+      "kind": "own",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-02-01",
+      "epochs": [
+        1
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "standing-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://wire.test/standing",
+      "title": "Company evidence",
+      "text": "Standing Lab CEO: Dana Ruiz.\nStanding Lab CFO: Ana Silva.\nStanding Lab investor Bluebird Capital.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-02-01",
+      "epochs": [
+        1
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "wire.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://standing-lab.test/facts",
+      "title": "Company evidence",
+      "text": "Standing Lab CEO: Dana Ruiz.\nStanding Lab CFO: Ana Silva.\nStanding Lab investor Bluebird Capital.",
+      "kind": "own",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-03-01",
+      "epochs": [
+        2
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "standing-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://standing-lab.test/facts",
+      "title": "Company evidence",
+      "text": "Standing Lab CEO: Lee Park.\nStanding Lab CFO: Ana Silva.\nStanding Lab investor Atlas Ventures.",
+      "kind": "own",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-04-01",
+      "epochs": [
+        3
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "standing-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://standing-lab.test/facts",
+      "title": "Company evidence",
+      "text": "No company facts available.",
+      "kind": "own",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-05-01",
+      "epochs": [
+        4
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "standing-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://standing-lab.test/facts",
+      "title": "Company evidence",
+      "text": "Standing Lab CEO: Dana Ruiz.\nStanding Lab CFO: Ana Silva.\nStanding Lab investor Bluebird Capital.",
+      "kind": "own",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-06-01",
+      "epochs": [
+        5
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "standing-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://standing-lab.test/facts",
+      "title": "Company evidence",
+      "text": "Standing Lab CEO: Dana Ruiz.\nStanding Lab CFO: Ana Silva.\nStanding Lab investor Bluebird Capital.",
+      "kind": "own",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-07-01",
+      "epochs": [
+        6
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "standing-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://wire.test/standing",
+      "title": "Company evidence",
+      "text": "Standing Lab CEO: Dana Ruiz.\nStanding Lab CFO: Ana Silva.\nStanding Lab investor Bluebird Capital.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-07-01",
+      "epochs": [
+        6
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "wire.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    }
+  ],
+  "research": {
+    "nimble": {}
+  }
+}

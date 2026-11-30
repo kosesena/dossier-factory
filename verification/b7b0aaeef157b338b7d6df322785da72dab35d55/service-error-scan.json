@@ -1,0 +1,42 @@
+[
+  {
+    "name": "s4-verify-r3-standing",
+    "error_line_count": 0,
+    "matching_lines": []
+  },
+  {
+    "name": "s4-verify-r3-lineage",
+    "error_line_count": 0,
+    "matching_lines": []
+  },
+  {
+    "name": "s4-verify-r3-scope",
+    "error_line_count": 0,
+    "matching_lines": []
+  },
+  {
+    "name": "s4-verify-r3-sample",
+    "error_line_count": 0,
+    "matching_lines": []
+  },
+  {
+    "name": "s4-verify-r3-load",
+    "error_line_count": 0,
+    "matching_lines": []
+  },
+  {
+    "name": "s4-verify-r3-hosts",
+    "error_line_count": 0,
+    "matching_lines": []
+  },
+  {
+    "name": "s4-verify-r3-reserved",
+    "error_line_count": 0,
+    "matching_lines": []
+  },
+  {
+    "name": "s4-verify-r3-holdback",
+    "error_line_count": 0,
+    "matching_lines": []
+  }
+]

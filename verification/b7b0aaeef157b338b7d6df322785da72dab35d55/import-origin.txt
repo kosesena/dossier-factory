@@ -1,0 +1,18 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK origin-scope-lab.test fast terminal <=10s
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK valid roundtrip identical
+OK one candidate source
+OK invalid origin rejected422
+OK invalid origin atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+{"checks": 17, "failed": []}

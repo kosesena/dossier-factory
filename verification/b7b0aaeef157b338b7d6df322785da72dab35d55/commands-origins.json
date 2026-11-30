@@ -1,0 +1,82 @@
+[
+  {
+    "label": "host-property",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/host_property.py"
+    ],
+    "external_timeout": 90,
+    "elapsed_seconds": 4.546618374995887,
+    "exit_code": 0
+  },
+  {
+    "label": "controlled",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/controlled_review.py"
+    ],
+    "external_timeout": 90,
+    "elapsed_seconds": 2.363933457992971,
+    "exit_code": 0
+  },
+  {
+    "label": "standing",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/standing_review.py",
+      "--service",
+      "http://127.0.0.1:19021",
+      "--mock",
+      "http://127.0.0.1:19022",
+      "--expected",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/expected-standing.json",
+      "--out",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/standing.json",
+      "--sha",
+      "b7b0aaeef157b338b7d6df322785da72dab35d55"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 2.628862499957904,
+    "exit_code": 0
+  },
+  {
+    "label": "member-fixture",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/member_fixture.py"
+    ],
+    "external_timeout": 30,
+    "elapsed_seconds": 0.6657772080507129,
+    "exit_code": 0
+  },
+  {
+    "label": "members",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/standing_review.py",
+      "--service",
+      "http://127.0.0.1:19071",
+      "--mock",
+      "http://127.0.0.1:19072",
+      "--expected",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/expected-members.json",
+      "--out",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/members.json",
+      "--sha",
+      "b7b0aaeef157b338b7d6df322785da72dab35d55"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 2.4313825420103967,
+    "exit_code": 0
+  },
+  {
+    "label": "import-matrix",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/import_matrix.py"
+    ],
+    "external_timeout": 90,
+    "elapsed_seconds": 0.34149033296853304,
+    "exit_code": 0
+  }
+]

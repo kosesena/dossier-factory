@@ -1,0 +1,13 @@
+{
+  "command": "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/bin/python -m harness check /Users/kosesena/Desktop/dossier-factory/band-work/run-4/result --track dossier",
+  "workdir": "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026",
+  "phase": "before evidence commit",
+  "exit_code": 1,
+  "problems": [
+    "README.md missing",
+    "FACTORY.md missing",
+    "dossier-runway.com.json missing",
+    "room.json missing"
+  ],
+  "evidence_caused_problems": []
+}

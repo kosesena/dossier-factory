@@ -1,0 +1,56 @@
+{
+  "band-work/run-4/checks/s4-verify-r3/report.json": {
+    "revision": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+    "state": "completed",
+    "highest_contiguous": 4,
+    "claimed_stage": "4",
+    "stages": {
+      "1": "pass",
+      "2": "pass",
+      "3": "pass",
+      "4": "pass"
+    }
+  },
+  "band-work/run-4/checks/s4-verify-all-r3/stage-3/report.json": {
+    "revision": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+    "state": "completed",
+    "highest_contiguous": 3,
+    "claimed_stage": "3",
+    "stages": {
+      "1": "pass",
+      "2": "pass",
+      "3": "pass"
+    }
+  },
+  "band-work/run-4/checks/s4-verify-all-r3/stage-4/report.json": {
+    "revision": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+    "state": "completed",
+    "highest_contiguous": 4,
+    "claimed_stage": "4",
+    "stages": {
+      "1": "pass",
+      "2": "pass",
+      "3": "pass",
+      "4": "pass"
+    }
+  },
+  "band-work/run-4/checks/s4-verify-all-r3/stage-2/report.json": {
+    "revision": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+    "state": "completed",
+    "highest_contiguous": 2,
+    "claimed_stage": "2",
+    "stages": {
+      "1": "pass",
+      "2": "pass"
+    }
+  },
+  "band-work/run-4/checks/s4-verify-all-r3/stage-1/report.json": {
+    "revision": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+    "state": "completed",
+    "highest_contiguous": 1,
+    "claimed_stage": "1",
+    "stages": {
+      "1": "pass"
+    }
+  }
+}

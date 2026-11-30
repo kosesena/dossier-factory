@@ -1,0 +1,209 @@
+{
+  "domain": "lineage-lab.test",
+  "names": [
+    "Lineage Lab"
+  ],
+  "pages": [
+    {
+      "url": "https://lineage-lab.test/facts",
+      "title": "Company evidence",
+      "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital.",
+      "kind": "own",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "lineage-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://lookalike.test/facts",
+      "title": "Company evidence",
+      "text": "Lineage Lab CEO: Sam Ortiz.",
+      "kind": "own",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "evil.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://copy-one.test/facts",
+      "title": "Company evidence",
+      "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "copy-one.test",
+        "canonical": null,
+        "first_published_by": "wire.test"
+      }
+    },
+    {
+      "url": "https://copy-two.test/facts",
+      "title": "Company evidence",
+      "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "copy-two.test",
+        "canonical": null,
+        "first_published_by": "wire.test"
+      }
+    },
+    {
+      "url": "https://registry.test/facts",
+      "title": "Company evidence",
+      "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital.",
+      "kind": "filing",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "registry.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://independent.test/facts",
+      "title": "Company evidence",
+      "text": "Lineage Lab investor Northwind Ventures.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "independent.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://chain-start.test/facts",
+      "title": "Company evidence",
+      "text": "Lineage Lab CEO: Dana Ruiz.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": true,
+      "facts": {},
+      "lineage": {
+        "registrant": "chain-start.test",
+        "canonical": "https://hop1.test/facts",
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://hop1.test/facts",
+      "title": "Company evidence",
+      "text": "Original source metadata.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": false,
+      "facts": {},
+      "lineage": {
+        "registrant": "hop1.test",
+        "canonical": "https://hop2.test/facts",
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://hop2.test/facts",
+      "title": "Company evidence",
+      "text": "Original source metadata.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": false,
+      "facts": {},
+      "lineage": {
+        "registrant": "hop2.test",
+        "canonical": "https://hop3.test/facts",
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://hop3.test/facts",
+      "title": "Company evidence",
+      "text": "Original source metadata.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": false,
+      "facts": {},
+      "lineage": {
+        "registrant": "hop3.test",
+        "canonical": "https://hop4.test/facts",
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://hop4.test/facts",
+      "title": "Company evidence",
+      "text": "Original source metadata.",
+      "kind": "news",
+      "published_at": "2026-01-01T00:00:00Z",
+      "true_from": "2025-01-01",
+      "epochs": [
+        0
+      ],
+      "searchable": false,
+      "facts": {},
+      "lineage": {
+        "registrant": "final-owner.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    }
+  ],
+  "research": {
+    "nimble": {}
+  }
+}

@@ -1,0 +1,543 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0632
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0024
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.049
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "combined invalid remains atomic",
+      "ok": true,
+      "actual": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736",
+      "expected": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "combined invalid remains atomic",
+      "ok": true,
+      "actual": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736",
+      "expected": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "combined invalid remains atomic",
+      "ok": true,
+      "actual": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736",
+      "expected": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "combined invalid remains atomic",
+      "ok": true,
+      "actual": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736",
+      "expected": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "combined invalid remains atomic",
+      "ok": true,
+      "actual": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736",
+      "expected": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "combined invalid remains atomic",
+      "ok": true,
+      "actual": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736",
+      "expected": "7ceb36026f285302deb53fb06e83b2c10bc0dd0d80b029e1f4b8847acee5e736"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error missing_idempotency_key",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "missing_idempotency_key",
+          "message": "The Idempotency-Key header is required."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0046
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 1,
+        "budget": 1
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 1,
+        "budget": 1
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0071
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 1,
+        "budget": 1
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 1,
+        "budget": 1
+      }
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0527
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0471
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.003
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0033
+    },
+    {
+      "clause": "S10",
+      "check": "positive existing building",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0061
+    },
+    {
+      "clause": "S10",
+      "check": "existing running build adds no batch work",
+      "ok": true,
+      "actual": {
+        "batch_id": "b_187c7b250a8492faab54f407",
+        "state": "done",
+        "budget_units": 1,
+        "spent_units": 0,
+        "dossiers": [
+          {
+            "domain": "building.test",
+            "state": "building"
+          }
+        ]
+      }
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0512
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0026
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0466
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0045
+    },
+    {
+      "clause": "S10",
+      "check": "positive existing failed",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0041
+    },
+    {
+      "clause": "S10",
+      "check": "failed existing adds no work",
+      "ok": true,
+      "actual": {
+        "batch_id": "b_7819173a29137890bbd89657",
+        "state": "done",
+        "budget_units": 1,
+        "spent_units": 0,
+        "dossiers": [
+          {
+            "domain": "failed.test",
+            "state": "failed"
+          }
+        ]
+      }
+    }
+  ],
+  "artifacts": {}
+}

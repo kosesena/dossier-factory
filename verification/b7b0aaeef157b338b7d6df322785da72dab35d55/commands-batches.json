@@ -1,0 +1,72 @@
+[
+  {
+    "label": "batch-model",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/batch_model.py"
+    ],
+    "external_timeout": 100,
+    "elapsed_seconds": 5.173037833999842,
+    "exit_code": 0
+  },
+  {
+    "label": "batch-restart",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/batch_restart.py"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 11.69003875006456,
+    "exit_code": 0
+  },
+  {
+    "label": "batches",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/batch_review.py",
+      "--service",
+      "http://127.0.0.1:19031",
+      "--mock",
+      "http://127.0.0.1:19032",
+      "--expected",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/expected-epoch0.json",
+      "--out",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/batches.json",
+      "--sha",
+      "b7b0aaeef157b338b7d6df322785da72dab35d55"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 3.8684297079453245,
+    "exit_code": 0
+  },
+  {
+    "label": "batch-edges",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/batch_edges.py"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 3.065234125009738,
+    "exit_code": 0
+  },
+  {
+    "label": "batch-concurrency",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/batch_concurrency.py"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 15.584494916023687,
+    "exit_code": 0
+  },
+  {
+    "label": "idle-cancel",
+    "command": [
+      "python3",
+      "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s4/r3/idle_cancel.py"
+    ],
+    "external_timeout": 120,
+    "elapsed_seconds": 12.066031832946464,
+    "exit_code": 0
+  }
+]

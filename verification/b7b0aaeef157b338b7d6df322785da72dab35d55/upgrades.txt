@@ -1,0 +1,267 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/larkspur-health.test status 200
+OK GET /dossiers/larkspur-health.test timeout
+OK S1 independent host origins/standing fields larkspur-health.test
+OK S1 preserves dossier_id larkspur-health.test
+OK S1 preserves researched_at larkspur-health.test
+OK S1 preserves spent_units larkspur-health.test
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S1 history larkspur-health.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 replay larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK S1 as_of 2026-03-01T09:00:00Z larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK S1 as_of 2026-03-02T09:00:00Z larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 timeout
+OK S1 values 2020-01-01 larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 timeout
+OK S1 values 2025-06-01 larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 timeout
+OK S1 values 2027-01-01 larkspur-health.test
+OK GET /dossiers/ferncliff-foods.test status 200
+OK GET /dossiers/ferncliff-foods.test timeout
+OK S1 independent host origins/standing fields ferncliff-foods.test
+OK S1 preserves dossier_id ferncliff-foods.test
+OK S1 preserves researched_at ferncliff-foods.test
+OK S1 preserves spent_units ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S1 history ferncliff-foods.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 replay ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK S1 as_of 2026-03-01T09:00:00Z ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK S1 as_of 2026-03-02T09:00:00Z ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 timeout
+OK S1 values 2020-01-01 ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 timeout
+OK S1 values 2025-06-01 ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 timeout
+OK S1 values 2027-01-01 ferncliff-foods.test
+OK GET /changes status 200
+OK GET /changes timeout
+OK old initial feed empty
+OK upgrade no provider work
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK separate instance roundtrip identical
+OK separate instance public dossier
+OK separate instance public dossier
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK separate instance roundtrip identical
+OK separate instance public dossier
+OK separate instance public dossier
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/larkspur-health.test status 200
+OK GET /dossiers/larkspur-health.test timeout
+OK S2 independent host origins/standing fields larkspur-health.test
+OK S2 preserves dossier_id larkspur-health.test
+OK S2 preserves researched_at larkspur-health.test
+OK S2 preserves spent_units larkspur-health.test
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S2 history larkspur-health.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S2 replay larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK S2 as_of 2026-03-01T09:00:00Z larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK S2 as_of 2026-03-02T09:00:00Z larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 timeout
+OK S2 values 2020-01-01 larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 timeout
+OK S2 values 2025-06-01 larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 timeout
+OK S2 values 2027-01-01 larkspur-health.test
+OK GET /dossiers/ferncliff-foods.test status 200
+OK GET /dossiers/ferncliff-foods.test timeout
+OK S2 independent host origins/standing fields ferncliff-foods.test
+OK S2 preserves dossier_id ferncliff-foods.test
+OK S2 preserves researched_at ferncliff-foods.test
+OK S2 preserves spent_units ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S2 history ferncliff-foods.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S2 replay ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK S2 as_of 2026-03-01T09:00:00Z ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK S2 as_of 2026-03-02T09:00:00Z ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 timeout
+OK S2 values 2020-01-01 ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 timeout
+OK S2 values 2025-06-01 ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 timeout
+OK S2 values 2027-01-01 ferncliff-foods.test
+OK GET /changes status 200
+OK GET /changes timeout
+OK old initial feed empty
+OK upgrade no provider work
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK separate instance roundtrip identical
+OK separate instance public dossier
+OK separate instance public dossier
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK separate instance roundtrip identical
+OK separate instance public dossier
+OK separate instance public dossier
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/larkspur-health.test/refresh status 202
+OK POST /dossiers/larkspur-health.test/refresh timeout
+OK POST /dossiers/ferncliff-foods.test/refresh status 202
+OK POST /dossiers/ferncliff-foods.test/refresh timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/larkspur-health.test status 200
+OK GET /dossiers/larkspur-health.test timeout
+OK S3 independent host origins/standing fields larkspur-health.test
+OK S3 preserves dossier_id larkspur-health.test
+OK S3 preserves researched_at larkspur-health.test
+OK S3 preserves spent_units larkspur-health.test
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S3 history larkspur-health.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S3 replay larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK S3 as_of 2026-03-01T09:00:00Z larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK S3 as_of 2026-03-02T09:00:00Z larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 timeout
+OK S3 values 2020-01-01 larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 timeout
+OK S3 values 2025-06-01 larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 timeout
+OK S3 values 2027-01-01 larkspur-health.test
+OK GET /dossiers/ferncliff-foods.test status 200
+OK GET /dossiers/ferncliff-foods.test timeout
+OK S3 independent host origins/standing fields ferncliff-foods.test
+OK S3 preserves dossier_id ferncliff-foods.test
+OK S3 preserves researched_at ferncliff-foods.test
+OK S3 preserves spent_units ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S3 history ferncliff-foods.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S3 replay ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00Z status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00Z timeout
+OK S3 as_of 2026-03-01T09:00:00Z ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-02T09%3A00%3A00Z status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-02T09%3A00%3A00Z timeout
+OK S3 as_of 2026-03-02T09:00:00Z ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 timeout
+OK S3 values 2020-01-01 ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 timeout
+OK S3 values 2025-06-01 ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 timeout
+OK S3 values 2027-01-01 ferncliff-foods.test
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S3 feed unchanged
+OK upgrade no provider work
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK separate instance roundtrip identical
+OK separate instance public dossier
+OK separate instance public dossier
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK separate instance roundtrip identical
+OK separate instance public dossier
+OK separate instance public dossier
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+{"checks": 254, "failed": []}

@@ -1,0 +1,8 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "command": "docker run --rm --network none -v /Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/candidate-s4-r3/stage-4:/candidate:ro -w /candidate s4-verify-r3 python -B -m unittest discover -s tests",
+  "tests": 40,
+  "elapsed_seconds": 9.988,
+  "exit_code": 0,
+  "result": "OK"
+}

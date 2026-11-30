@@ -1,0 +1,3365 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.2726
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0905
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0519
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/epoch status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/epoch timeout",
+      "ok": true,
+      "actual": 0.0041
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0051
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0177
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "lineage epoch0 legal_name complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "lineage epoch0 hq_city complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "lineage epoch0 ceo complete",
+      "ok": true,
+      "actual": {
+        "value": "Dana Ruiz",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://lineage-lab.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://registry.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://chain-start.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://copy-one.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://copy-two.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://lineage-lab.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "lineage-lab.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://registry.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "registry.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://chain-start.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "hop4.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://copy-one.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "wire.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://copy-two.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "wire.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          },
+          {
+            "value": "Sam Ortiz",
+            "url": "https://lookalike.test/facts",
+            "excerpt": "Lineage Lab CEO: Sam Ortiz.",
+            "provider": "nimble",
+            "kind": "aggregator",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "lineage-lab.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": false
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "hop4.test",
+          "lineage-lab.test",
+          "registry.test",
+          "wire.test"
+        ],
+        "corroborated": true,
+        "learned_at": "2026-03-01T09:00:00+00:00",
+        "corroborated_since": "2026-03-01T09:00:00+00:00"
+      },
+      "expected": {
+        "value": "Dana Ruiz",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://lineage-lab.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://registry.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://chain-start.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://copy-one.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://copy-two.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://lineage-lab.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "lineage-lab.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": true
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://registry.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "registry.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": false
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://chain-start.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "hop4.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": false
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://copy-one.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "wire.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": false
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://copy-two.test/facts",
+            "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "wire.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": false
+          },
+          {
+            "value": "Sam Ortiz",
+            "url": "https://lookalike.test/facts",
+            "excerpt": "Lineage Lab CEO: Sam Ortiz.",
+            "provider": "nimble",
+            "kind": "aggregator",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "lineage-lab.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": false
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "hop4.test",
+          "lineage-lab.test",
+          "registry.test",
+          "wire.test"
+        ],
+        "corroborated": true,
+        "corroborated_since": "2026-03-01T09:00:00Z",
+        "learned_at": "2026-03-01T09:00:00Z"
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "lineage epoch0 founded_year complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "lineage epoch0 headcount_range complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "lineage epoch0 funding_total complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "lineage epoch0 executives complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "true_from": null,
+        "citations": [],
+        "candidates": [],
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "lineage epoch0 investors complete",
+      "ok": true,
+      "actual": {
+        "value": [
+          "Bluebird Capital",
+          "Northwind Ventures"
+        ],
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://lineage-lab.test/facts",
+            "excerpt": "Lineage Lab investor Bluebird Capital.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://registry.test/facts",
+            "excerpt": "Lineage Lab investor Bluebird Capital.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://copy-one.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://copy-two.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://independent.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "url": "https://lineage-lab.test/facts",
+            "excerpt": "Lineage Lab investor Bluebird Capital.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "lineage-lab.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Bluebird Capital",
+            "url": "https://registry.test/facts",
+            "excerpt": "Lineage Lab investor Bluebird Capital.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "registry.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Northwind Ventures",
+            "url": "https://copy-one.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "wire.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Northwind Ventures",
+            "url": "https://copy-two.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "wire.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          },
+          {
+            "value": "Northwind Ventures",
+            "url": "https://independent.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "independent.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "independent.test",
+          "lineage-lab.test",
+          "registry.test",
+          "wire.test"
+        ],
+        "corroborated": true,
+        "learned_at": "2026-03-01T09:00:00+00:00",
+        "corroborated_since": "2026-03-01T09:00:00+00:00"
+      },
+      "expected": {
+        "value": [
+          "Bluebird Capital",
+          "Northwind Ventures"
+        ],
+        "status": "known",
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "url": "https://lineage-lab.test/facts",
+            "excerpt": "Lineage Lab investor Bluebird Capital.",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "lineage-lab.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": true
+          },
+          {
+            "value": "Bluebird Capital",
+            "url": "https://registry.test/facts",
+            "excerpt": "Lineage Lab investor Bluebird Capital.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "registry.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": true
+          },
+          {
+            "value": "Northwind Ventures",
+            "url": "https://copy-one.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "wire.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": true
+          },
+          {
+            "value": "Northwind Ventures",
+            "url": "https://copy-two.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "wire.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": true
+          },
+          {
+            "value": "Northwind Ventures",
+            "url": "https://independent.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "independent.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": true
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://lineage-lab.test/facts",
+            "excerpt": "Lineage Lab investor Bluebird Capital.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://registry.test/facts",
+            "excerpt": "Lineage Lab investor Bluebird Capital.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://copy-one.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://copy-two.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://independent.test/facts",
+            "excerpt": "Lineage Lab investor Northwind Ventures.",
+            "provider": "nimble"
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "independent.test",
+          "lineage-lab.test",
+          "registry.test",
+          "wire.test"
+        ],
+        "corroborated": true,
+        "corroborated_since": "2026-03-01T09:00:00Z",
+        "learned_at": "2026-03-01T09:00:00Z"
+      }
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "lineage epoch0 bound",
+      "ok": true,
+      "actual": {
+        "seconds": 1.0957054590107873,
+        "units": 59
+      }
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "lineage epoch0 spend",
+      "ok": true
+    },
+    {
+      "clause": "D4-8",
+      "check": "lineage epoch0 page versions only evidence",
+      "ok": true,
+      "actual": [
+        "https://lineage-lab.test/facts",
+        "https://chain-start.test/facts",
+        "https://independent.test/facts",
+        "https://lookalike.test/facts",
+        "https://copy-one.test/facts",
+        "https://copy-two.test/facts",
+        "https://registry.test/facts"
+      ],
+      "expected": [
+        "https://lineage-lab.test/facts",
+        "https://lookalike.test/facts",
+        "https://copy-one.test/facts",
+        "https://copy-two.test/facts",
+        "https://registry.test/facts",
+        "https://independent.test/facts",
+        "https://chain-start.test/facts"
+      ]
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1261
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0273
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0454
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/epoch status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/epoch timeout",
+      "ok": true,
+      "actual": 0.0041
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0031
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0056
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch0 legal_name complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch0 hq_city complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch0 ceo complete",
+      "ok": true,
+      "actual": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://origin-scope-lab.test/copy",
+            "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://origin-scope-lab.test/copy",
+            "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "original.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "original.test"
+        ],
+        "corroborated": false,
+        "learned_at": "2026-03-01T09:00:00+00:00",
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://origin-scope-lab.test/copy",
+            "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://origin-scope-lab.test/copy",
+            "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "original.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-01T09:00:00Z",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "original.test"
+        ],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": "2026-03-01T09:00:00Z"
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch0 founded_year complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch0 headcount_range complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch0 funding_total complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch0 executives complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "true_from": null,
+        "citations": [],
+        "candidates": [],
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch0 investors complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "candidates": [],
+        "citations": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "scope epoch0 bound",
+      "ok": true,
+      "actual": {
+        "seconds": 0.25605304108466953,
+        "units": 39
+      }
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "scope epoch0 spend",
+      "ok": true
+    },
+    {
+      "clause": "D4-8",
+      "check": "scope epoch0 page versions only evidence",
+      "ok": true,
+      "actual": [
+        "https://origin-scope-lab.test/copy"
+      ],
+      "expected": [
+        "https://origin-scope-lab.test/copy"
+      ]
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/epoch status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/epoch timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0033
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers/origin-scope-lab.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers/origin-scope-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0039
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch1 legal_name complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch1 hq_city complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch1 ceo complete",
+      "ok": true,
+      "actual": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://origin-scope-lab.test/copy",
+            "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://origin-scope-lab.test/copy",
+            "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "original.test",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "original.test"
+        ],
+        "corroborated": false,
+        "learned_at": "2026-03-01T09:00:00+00:00",
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://origin-scope-lab.test/copy",
+            "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://origin-scope-lab.test/copy",
+            "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "original.test",
+            "learned_at": "2026-03-01T09:00:00Z",
+            "retrieved_at": "2026-03-02T09:00:00Z",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "original.test"
+        ],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": "2026-03-01T09:00:00Z"
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch1 founded_year complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch1 headcount_range complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch1 funding_total complete",
+      "ok": true,
+      "actual": {
+        "value": 40000000,
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://original.test/scope",
+            "excerpt": "Origin Scope Lab raised $40M.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": 40000000,
+            "url": "https://original.test/scope",
+            "excerpt": "Origin Scope Lab raised $40M.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "original.test",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "original.test"
+        ],
+        "corroborated": false,
+        "learned_at": "2026-03-02T09:00:00+00:00",
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": 40000000,
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://original.test/scope",
+            "excerpt": "Origin Scope Lab raised $40M.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": 40000000,
+            "url": "https://original.test/scope",
+            "excerpt": "Origin Scope Lab raised $40M.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "original.test",
+            "learned_at": "2026-03-02T09:00:00Z",
+            "retrieved_at": "2026-03-02T09:00:00Z",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "original.test"
+        ],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": "2026-03-02T09:00:00Z"
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch1 executives complete",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "true_from": null,
+        "citations": [],
+        "candidates": [],
+        "origins": [],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": null
+      }
+    },
+    {
+      "clause": "S4 lineage/investors/D4-8",
+      "check": "scope epoch1 investors complete",
+      "ok": true,
+      "actual": {
+        "value": [
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://original.test/scope",
+            "excerpt": "Origin Scope Lab investor Bluebird Capital.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "url": "https://original.test/scope",
+            "excerpt": "Origin Scope Lab investor Bluebird Capital.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "original.test",
+            "retrieved_at": "2026-03-02T09:00:00+00:00",
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "original.test"
+        ],
+        "corroborated": false,
+        "learned_at": "2026-03-02T09:00:00+00:00",
+        "corroborated_since": null
+      },
+      "expected": {
+        "value": [
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "url": "https://original.test/scope",
+            "excerpt": "Origin Scope Lab investor Bluebird Capital.",
+            "provider": "nimble",
+            "kind": "filing",
+            "published_at": "2026-01-01T00:00:00Z",
+            "true_from": "2025-01-01",
+            "origin": "original.test",
+            "learned_at": "2026-03-02T09:00:00Z",
+            "retrieved_at": "2026-03-02T09:00:00Z",
+            "selected": true
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://original.test/scope",
+            "excerpt": "Origin Scope Lab investor Bluebird Capital.",
+            "provider": "nimble"
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "original.test"
+        ],
+        "corroborated": false,
+        "corroborated_since": null,
+        "learned_at": "2026-03-02T09:00:00Z"
+      }
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "scope epoch1 bound",
+      "ok": true,
+      "actual": {
+        "seconds": 0.1499712080694735,
+        "units": 41
+      }
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "scope epoch1 spend",
+      "ok": true
+    },
+    {
+      "clause": "D4-8",
+      "check": "scope epoch1 page versions only evidence",
+      "ok": true,
+      "actual": [
+        "https://origin-scope-lab.test/copy",
+        "https://original.test/scope"
+      ],
+      "expected": [
+        "https://origin-scope-lab.test/copy",
+        "https://original.test/scope"
+      ]
+    }
+  ],
+  "artifacts": {
+    "lineage-0": {
+      "dossier": {
+        "dossier_id": "d_338b0df32af438ae3ff6a5b3",
+        "domain": "lineage-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 59,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "contested",
+            "citations": [
+              {
+                "url": "https://lineage-lab.test/facts",
+                "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://registry.test/facts",
+                "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://chain-start.test/facts",
+                "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://copy-one.test/facts",
+                "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://copy-two.test/facts",
+                "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://lineage-lab.test/facts",
+                "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "own",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "lineage-lab.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              },
+              {
+                "value": "Dana Ruiz",
+                "url": "https://registry.test/facts",
+                "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "filing",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "registry.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": false
+              },
+              {
+                "value": "Dana Ruiz",
+                "url": "https://chain-start.test/facts",
+                "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "hop4.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": false
+              },
+              {
+                "value": "Dana Ruiz",
+                "url": "https://copy-one.test/facts",
+                "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "wire.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": false
+              },
+              {
+                "value": "Dana Ruiz",
+                "url": "https://copy-two.test/facts",
+                "excerpt": "Lineage Lab CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "wire.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": false
+              },
+              {
+                "value": "Sam Ortiz",
+                "url": "https://lookalike.test/facts",
+                "excerpt": "Lineage Lab CEO: Sam Ortiz.",
+                "provider": "nimble",
+                "kind": "aggregator",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "lineage-lab.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": false
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "hop4.test",
+              "lineage-lab.test",
+              "registry.test",
+              "wire.test"
+            ],
+            "corroborated": true,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": "2026-03-01T09:00:00+00:00"
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital",
+              "Northwind Ventures"
+            ],
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://lineage-lab.test/facts",
+                "excerpt": "Lineage Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://registry.test/facts",
+                "excerpt": "Lineage Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://copy-one.test/facts",
+                "excerpt": "Lineage Lab investor Northwind Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://copy-two.test/facts",
+                "excerpt": "Lineage Lab investor Northwind Ventures.",
+                "provider": "nimble"
+              },
+              {
+                "url": "https://independent.test/facts",
+                "excerpt": "Lineage Lab investor Northwind Ventures.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Bluebird Capital",
+                "url": "https://lineage-lab.test/facts",
+                "excerpt": "Lineage Lab investor Bluebird Capital.",
+                "provider": "nimble",
+                "kind": "own",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "lineage-lab.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              },
+              {
+                "value": "Bluebird Capital",
+                "url": "https://registry.test/facts",
+                "excerpt": "Lineage Lab investor Bluebird Capital.",
+                "provider": "nimble",
+                "kind": "filing",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "registry.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              },
+              {
+                "value": "Northwind Ventures",
+                "url": "https://copy-one.test/facts",
+                "excerpt": "Lineage Lab investor Northwind Ventures.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "wire.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              },
+              {
+                "value": "Northwind Ventures",
+                "url": "https://copy-two.test/facts",
+                "excerpt": "Lineage Lab investor Northwind Ventures.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "wire.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              },
+              {
+                "value": "Northwind Ventures",
+                "url": "https://independent.test/facts",
+                "excerpt": "Lineage Lab investor Northwind Ventures.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "independent.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "independent.test",
+              "lineage-lab.test",
+              "registry.test",
+              "wire.test"
+            ],
+            "corroborated": true,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": "2026-03-01T09:00:00+00:00"
+          }
+        }
+      },
+      "calls": [
+        {
+          "seq": 1,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "lineage-lab.test headquarters head office based in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://independent.test/facts",
+              "text": "Lineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Lineage Lab CEO: Sam Ortiz."
+            },
+            {
+              "url": "https://registry.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 2,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "lineage-lab.test employees staff headcount people",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://independent.test/facts",
+              "text": "Lineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Lineage Lab CEO: Sam Ortiz."
+            },
+            {
+              "url": "https://registry.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 3,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "lineage-lab.test headquartered in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://independent.test/facts",
+              "text": "Lineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Lineage Lab CEO: Sam Ortiz."
+            },
+            {
+              "url": "https://registry.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 4,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "lineage-lab.test chief executive CEO leadership team",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Lineage Lab CEO: Sam Ortiz."
+            },
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://registry.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://independent.test/facts",
+              "text": "Lineage Lab investor Northwind Ventures."
+            }
+          ]
+        },
+        {
+          "seq": 5,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "lineage-lab.test",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://independent.test/facts",
+              "text": "Lineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Lineage Lab CEO: Sam Ortiz."
+            },
+            {
+              "url": "https://registry.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 6,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "lineage-lab.test total funding raised investment",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://independent.test/facts",
+              "text": "Lineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Lineage Lab CEO: Sam Ortiz."
+            },
+            {
+              "url": "https://registry.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 7,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "lineage-lab.test legal name registered name company register",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://independent.test/facts",
+              "text": "Lineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Lineage Lab CEO: Sam Ortiz."
+            },
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://registry.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            }
+          ]
+        },
+        {
+          "seq": 8,
+          "provider": "nimble",
+          "method": "research",
+          "depth": null,
+          "query": "Research the company at the domain lineage-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "max_results": null,
+          "fields": [
+            "ceo",
+            "founded_year",
+            "funding_total",
+            "headcount_range",
+            "hq_city",
+            "legal_name"
+          ],
+          "urls": [],
+          "session": null,
+          "cost": 25,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 9,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "lineage-lab.test people work at",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://independent.test/facts",
+              "text": "Lineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Lineage Lab CEO: Sam Ortiz."
+            },
+            {
+              "url": "https://registry.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 10,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "lineage-lab.test said CEO",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Lineage Lab CEO: Sam Ortiz."
+            },
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://registry.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://independent.test/facts",
+              "text": "Lineage Lab investor Northwind Ventures."
+            }
+          ]
+        },
+        {
+          "seq": 11,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "lineage-lab.test founded established incorporated",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            },
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://independent.test/facts",
+              "text": "Lineage Lab investor Northwind Ventures."
+            },
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Lineage Lab CEO: Sam Ortiz."
+            },
+            {
+              "url": "https://registry.test/facts",
+              "text": "Lineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 12,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://chain-start.test/facts"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://chain-start.test/facts",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: chain-start.test\nCanonical: https://hop1.test/facts\n\nLineage Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 13,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://lookalike.test/facts"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lookalike.test/facts",
+              "text": "Kind: own\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: evil.test\n\nLineage Lab CEO: Sam Ortiz."
+            }
+          ]
+        },
+        {
+          "seq": 14,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://independent.test/facts"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://independent.test/facts",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: independent.test\n\nLineage Lab investor Northwind Ventures."
+            }
+          ]
+        },
+        {
+          "seq": 15,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://copy-one.test/facts"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://copy-one.test/facts",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: copy-one.test\nFirst-Published-By: wire.test\n\nLineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            }
+          ]
+        },
+        {
+          "seq": 16,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://copy-two.test/facts"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://copy-two.test/facts",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: copy-two.test\nFirst-Published-By: wire.test\n\nLineage Lab CEO: Dana Ruiz.\nLineage Lab investor Northwind Ventures."
+            }
+          ]
+        },
+        {
+          "seq": 17,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://lineage-lab.test/facts"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://lineage-lab.test/facts",
+              "text": "Kind: own\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: lineage-lab.test\n\nLineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 18,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://registry.test/facts"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://registry.test/facts",
+              "text": "Kind: filing\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: registry.test\n\nLineage Lab CEO: Dana Ruiz.\nLineage Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 19,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://hop1.test/facts"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://hop1.test/facts",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: hop1.test\nCanonical: https://hop2.test/facts\n\nOriginal source metadata."
+            }
+          ]
+        },
+        {
+          "seq": 20,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://hop2.test/facts"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://hop2.test/facts",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: hop2.test\nCanonical: https://hop3.test/facts\n\nOriginal source metadata."
+            }
+          ]
+        },
+        {
+          "seq": 21,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://hop3.test/facts"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://hop3.test/facts",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: hop3.test\nCanonical: https://hop4.test/facts\n\nOriginal source metadata."
+            }
+          ]
+        }
+      ],
+      "page_urls": [
+        "https://lineage-lab.test/facts",
+        "https://chain-start.test/facts",
+        "https://independent.test/facts",
+        "https://lookalike.test/facts",
+        "https://copy-one.test/facts",
+        "https://copy-two.test/facts",
+        "https://registry.test/facts"
+      ]
+    },
+    "scope-0": {
+      "dossier": {
+        "dossier_id": "d_89095a03e400bbfe7e82b6b0",
+        "domain": "origin-scope-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 39,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://origin-scope-lab.test/copy",
+                "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://origin-scope-lab.test/copy",
+                "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "original.test",
+                "retrieved_at": "2026-03-01T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "original.test"
+            ],
+            "corroborated": false,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": null
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "investors": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          }
+        }
+      },
+      "calls": [
+        {
+          "seq": 1,
+          "provider": "nimble",
+          "method": "research",
+          "depth": null,
+          "query": "Research the company at the domain origin-scope-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "max_results": null,
+          "fields": [
+            "ceo",
+            "founded_year",
+            "funding_total",
+            "headcount_range",
+            "hq_city",
+            "legal_name"
+          ],
+          "urls": [],
+          "session": null,
+          "cost": 25,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 2,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test founded established incorporated",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 3,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 4,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test legal name registered name company register",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 5,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test people work at",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 6,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test headquarters head office based in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 7,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test total funding raised investment",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 8,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test said CEO",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 9,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test chief executive CEO leadership team",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 10,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test headquartered in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 11,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test employees staff headcount people",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 12,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://origin-scope-lab.test/copy"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: origin-scope-lab.test\nCanonical: https://original.test/scope\n\nOrigin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 13,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://original.test/scope"
+          ],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://original.test/scope",
+              "text": "Kind: filing\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: original.test\n\nOrigin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        }
+      ],
+      "page_urls": [
+        "https://origin-scope-lab.test/copy"
+      ]
+    },
+    "scope-1": {
+      "dossier": {
+        "dossier_id": "d_89095a03e400bbfe7e82b6b0",
+        "domain": "origin-scope-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-02T09:00:00+00:00",
+        "spent_units": 80,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "ceo": {
+            "value": "Dana Ruiz",
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://origin-scope-lab.test/copy",
+                "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Dana Ruiz",
+                "url": "https://origin-scope-lab.test/copy",
+                "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+                "provider": "nimble",
+                "kind": "news",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "original.test",
+                "retrieved_at": "2026-03-02T09:00:00+00:00",
+                "learned_at": "2026-03-01T09:00:00+00:00",
+                "selected": true
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "original.test"
+            ],
+            "corroborated": false,
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "corroborated_since": null
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "funding_total": {
+            "value": 40000000,
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://original.test/scope",
+                "excerpt": "Origin Scope Lab raised $40M.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": 40000000,
+                "url": "https://original.test/scope",
+                "excerpt": "Origin Scope Lab raised $40M.",
+                "provider": "nimble",
+                "kind": "filing",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "original.test",
+                "retrieved_at": "2026-03-02T09:00:00+00:00",
+                "learned_at": "2026-03-02T09:00:00+00:00",
+                "selected": true
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "original.test"
+            ],
+            "corroborated": false,
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "corroborated_since": null
+          },
+          "executives": {
+            "value": null,
+            "status": "unknown",
+            "citations": [],
+            "candidates": [],
+            "true_from": null,
+            "origins": [],
+            "corroborated": false,
+            "learned_at": null,
+            "corroborated_since": null
+          },
+          "investors": {
+            "value": [
+              "Bluebird Capital"
+            ],
+            "status": "known",
+            "citations": [
+              {
+                "url": "https://original.test/scope",
+                "excerpt": "Origin Scope Lab investor Bluebird Capital.",
+                "provider": "nimble"
+              }
+            ],
+            "candidates": [
+              {
+                "value": "Bluebird Capital",
+                "url": "https://original.test/scope",
+                "excerpt": "Origin Scope Lab investor Bluebird Capital.",
+                "provider": "nimble",
+                "kind": "filing",
+                "published_at": "2026-01-01T00:00:00+00:00",
+                "true_from": "2025-01-01",
+                "origin": "original.test",
+                "retrieved_at": "2026-03-02T09:00:00+00:00",
+                "learned_at": "2026-03-02T09:00:00+00:00",
+                "selected": true
+              }
+            ],
+            "true_from": "2025-01-01",
+            "origins": [
+              "original.test"
+            ],
+            "corroborated": false,
+            "learned_at": "2026-03-02T09:00:00+00:00",
+            "corroborated_since": null
+          }
+        }
+      },
+      "calls": [
+        {
+          "seq": 14,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test chief executive CEO leadership team",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://original.test/scope",
+              "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 15,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test headquartered in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://original.test/scope",
+              "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 16,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test founded established incorporated",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://original.test/scope",
+              "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 17,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test total funding raised investment",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://original.test/scope",
+              "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 18,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test said CEO",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://original.test/scope",
+              "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 19,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test employees staff headcount people",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://original.test/scope",
+              "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 20,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test people work at",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://original.test/scope",
+              "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 21,
+          "provider": "nimble",
+          "method": "research",
+          "depth": null,
+          "query": "Research the company at the domain origin-scope-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "max_results": null,
+          "fields": [
+            "ceo",
+            "founded_year",
+            "funding_total",
+            "headcount_range",
+            "hq_city",
+            "legal_name"
+          ],
+          "urls": [],
+          "session": null,
+          "cost": 25,
+          "status": 200,
+          "served": []
+        },
+        {
+          "seq": 22,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://original.test/scope",
+              "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 23,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test headquarters head office based in",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://original.test/scope",
+              "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 24,
+          "provider": "nimble",
+          "method": "search",
+          "depth": "lite",
+          "query": "origin-scope-lab.test legal name registered name company register",
+          "max_results": 10,
+          "fields": null,
+          "urls": [],
+          "session": null,
+          "cost": 1,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Origin Scope Lab CEO: Dana Ruiz."
+            },
+            {
+              "url": "https://original.test/scope",
+              "text": "Origin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        },
+        {
+          "seq": 25,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://origin-scope-lab.test/copy"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://origin-scope-lab.test/copy",
+              "text": "Kind: news\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: origin-scope-lab.test\nCanonical: https://original.test/scope\n\nOrigin Scope Lab CEO: Dana Ruiz."
+            }
+          ]
+        },
+        {
+          "seq": 26,
+          "provider": "nimble",
+          "method": "extract",
+          "depth": null,
+          "query": null,
+          "max_results": null,
+          "fields": null,
+          "urls": [
+            "https://original.test/scope"
+          ],
+          "session": null,
+          "cost": 3,
+          "status": 200,
+          "served": [
+            {
+              "url": "https://original.test/scope",
+              "text": "Kind: filing\nPublished: 2026-01-01T00:00:00Z\nEffective: 2025-01-01\nRegistrant: original.test\n\nOrigin Scope Lab raised $40M.\nOrigin Scope Lab investor Bluebird Capital."
+            }
+          ]
+        }
+      ],
+      "page_urls": [
+        "https://origin-scope-lab.test/copy",
+        "https://original.test/scope"
+      ]
+    }
+  }
+}

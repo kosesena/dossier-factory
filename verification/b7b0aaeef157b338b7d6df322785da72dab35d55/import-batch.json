@@ -1,0 +1,286 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0602
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0428
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0056
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /batches/b_7c7e80150b10b466c4190189 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /batches/b_7c7e80150b10b466c4190189 timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "valid one first build reconciled",
+      "ok": true,
+      "actual": {
+        "batch": 39,
+        "dossier": 39,
+        "external": 39
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "\u00a710",
+      "check": "valid roundtrip identical",
+      "ok": true
+    },
+    {
+      "clause": "\u00a710/S4 Batches",
+      "check": "inconsistent batch spend rejected422",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "response": {
+          "error": {
+            "code": "validation_failed",
+            "message": "The state to import is not valid."
+          }
+        }
+      }
+    },
+    {
+      "clause": "\u00a710",
+      "check": "inconsistent batch spend atomic",
+      "ok": true
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0027
+    }
+  ],
+  "original": {
+    "batch_id": "b_7c7e80150b10b466c4190189",
+    "state": "running",
+    "budget_units": 80,
+    "spent_units": 0,
+    "dossiers": [
+      {
+        "domain": "origin-scope-lab.test",
+        "state": "building"
+      }
+    ]
+  },
+  "valid_batch": {
+    "batch_id": "b_7c7e80150b10b466c4190189",
+    "state": "done",
+    "budget_units": 80,
+    "spent_units": 39,
+    "dossiers": [
+      {
+        "domain": "origin-scope-lab.test",
+        "state": "ready"
+      }
+    ]
+  },
+  "dossier": {
+    "dossier_id": "d_da14bdd31cd1a68ad1ccca4f",
+    "domain": "origin-scope-lab.test",
+    "state": "ready",
+    "researched_at": "2026-03-01T09:00:00+00:00",
+    "spent_units": 39,
+    "fields": {
+      "legal_name": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "hq_city": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://origin-scope-lab.test/copy",
+            "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://origin-scope-lab.test/copy",
+            "excerpt": "Origin Scope Lab CEO: Dana Ruiz.",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "true_from": "2025-01-01",
+            "origin": "original.test",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "learned_at": "2026-03-01T09:00:00+00:00",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "original.test"
+        ],
+        "corroborated": false,
+        "learned_at": "2026-03-01T09:00:00+00:00",
+        "corroborated_since": null
+      },
+      "founded_year": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "headcount_range": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "funding_total": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "executives": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      },
+      "investors": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false,
+        "learned_at": null,
+        "corroborated_since": null
+      }
+    }
+  },
+  "public_after_probe": {
+    "batch_id": "b_7c7e80150b10b466c4190189",
+    "state": "done",
+    "budget_units": 80,
+    "spent_units": 39,
+    "dossiers": [
+      {
+        "domain": "origin-scope-lab.test",
+        "state": "ready"
+      }
+    ]
+  },
+  "external_units": 39
+}

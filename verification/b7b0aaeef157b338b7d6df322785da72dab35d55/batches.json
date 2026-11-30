@@ -1,0 +1,5765 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1389
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0123
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0447
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domains is required."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0104
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "missing domains atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domains must hold 1 to 50 entries."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "empty domains atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domains must hold 1 to 50 entries."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "51 domains atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domains names one company twice."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "duplicate normalized atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "domain is not a valid host name."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad domain atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "missing budget atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 0 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 1 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 2 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 3 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 4 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 5 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 6 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 7 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 8 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 9 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "budget_units must be an integer from 1 to 100000."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0014
+    },
+    {
+      "clause": "\u00a710/\u00a77 no failed mutation",
+      "check": "bad budget 10 atomic",
+      "ok": true,
+      "actual": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7",
+      "expected": "92837f946fdb44c36a8b818ddf3d5c9d507310547eb21d92524ca56a4b5f78c7"
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 401",
+      "ok": true,
+      "actual": 401,
+      "expected": 401
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error unauthenticated",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "unauthenticated",
+          "message": "A valid credential is required."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 400",
+      "ok": true,
+      "actual": 400,
+      "expected": 400
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error missing_idempotency_key",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "missing_idempotency_key",
+          "message": "The Idempotency-Key header is required."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "Idempotency-Key must be 1 to 255 characters."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "all rejected work no calls",
+      "ok": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0437
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0431
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0046
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 1,
+        "budget": 1
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 1,
+        "budget": 1
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 1,
+        "budget": 1
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 1,
+        "budget": 1
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 1,
+        "budget": 1
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-0.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-0.test timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-1.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-1.test timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-2.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-2.test timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget1 order",
+      "ok": true,
+      "actual": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ],
+      "expected": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget1 batch external",
+      "ok": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget1 dossier aggregate",
+      "ok": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "budget1 all terminal<=10s and perbuild<=80",
+      "ok": true,
+      "actual": 0.8916044579818845
+    },
+    {
+      "clause": "D4-3",
+      "check": "budget1 aggregate cap",
+      "ok": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0462
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0423
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.005
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 2,
+        "budget": 2
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 2,
+        "budget": 2
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-0.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-0.test timeout",
+      "ok": true,
+      "actual": 0.0035
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-1.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-1.test timeout",
+      "ok": true,
+      "actual": 0.0059
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-2.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-2.test timeout",
+      "ok": true,
+      "actual": 0.0054
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget2 order",
+      "ok": true,
+      "actual": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ],
+      "expected": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget2 batch external",
+      "ok": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget2 dossier aggregate",
+      "ok": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "budget2 all terminal<=10s and perbuild<=80",
+      "ok": true,
+      "actual": 0.07106033293530345
+    },
+    {
+      "clause": "D4-3",
+      "check": "budget2 aggregate cap",
+      "ok": true,
+      "actual": 2,
+      "expected": 2
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.044
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0022
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0433
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0032
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 3,
+        "budget": 3
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 3,
+        "budget": 3
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-0.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-0.test timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-1.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-1.test timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-2.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-2.test timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget3 order",
+      "ok": true,
+      "actual": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ],
+      "expected": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget3 batch external",
+      "ok": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget3 dossier aggregate",
+      "ok": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "budget3 all terminal<=10s and perbuild<=80",
+      "ok": true,
+      "actual": 0.06469670799560845
+    },
+    {
+      "clause": "D4-3",
+      "check": "budget3 aggregate cap",
+      "ok": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0486
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0418
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0045
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 6,
+        "budget": 24
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 24,
+        "budget": 24
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 24,
+        "budget": 24
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-0.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-0.test timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-1.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-1.test timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-2.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-2.test timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget24 order",
+      "ok": true,
+      "actual": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ],
+      "expected": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget24 batch external",
+      "ok": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget24 dossier aggregate",
+      "ok": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "budget24 all terminal<=10s and perbuild<=80",
+      "ok": true,
+      "actual": 0.13052245893049985
+    },
+    {
+      "clause": "D4-3",
+      "check": "budget24 aggregate cap",
+      "ok": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0447
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0453
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 6,
+        "budget": 25
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 24,
+        "budget": 25
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-0.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-0.test timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-1.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-1.test timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-2.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-2.test timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget25 order",
+      "ok": true,
+      "actual": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ],
+      "expected": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget25 batch external",
+      "ok": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget25 dossier aggregate",
+      "ok": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "budget25 all terminal<=10s and perbuild<=80",
+      "ok": true,
+      "actual": 0.07155237509869039
+    },
+    {
+      "clause": "D4-3",
+      "check": "budget25 aggregate cap",
+      "ok": true,
+      "actual": 24,
+      "expected": 25
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0422
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0457
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0033
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 6,
+        "budget": 26
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 24,
+        "budget": 26
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-0.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-0.test timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-1.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-1.test timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-2.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-2.test timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget26 order",
+      "ok": true,
+      "actual": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ],
+      "expected": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget26 batch external",
+      "ok": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget26 dossier aggregate",
+      "ok": true,
+      "actual": 24,
+      "expected": 24
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "budget26 all terminal<=10s and perbuild<=80",
+      "ok": true,
+      "actual": 0.06723945902194828
+    },
+    {
+      "clause": "D4-3",
+      "check": "budget26 aggregate cap",
+      "ok": true,
+      "actual": 24,
+      "expected": 26
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0452
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0029
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0407
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0024
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 18,
+        "budget": 79
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 54,
+        "budget": 79
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 72,
+        "budget": 79
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-0.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-0.test timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-1.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-1.test timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-2.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-2.test timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget79 order",
+      "ok": true,
+      "actual": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ],
+      "expected": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget79 batch external",
+      "ok": true,
+      "actual": 72,
+      "expected": 72
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget79 dossier aggregate",
+      "ok": true,
+      "actual": 72,
+      "expected": 72
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "budget79 all terminal<=10s and perbuild<=80",
+      "ok": true,
+      "actual": 0.1431622919626534
+    },
+    {
+      "clause": "D4-3",
+      "check": "budget79 aggregate cap",
+      "ok": true,
+      "actual": 72,
+      "expected": 79
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0427
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0029
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0421
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0029
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 18,
+        "budget": 80
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 72,
+        "budget": 80
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 72,
+        "budget": 80
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-0.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-0.test timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-1.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-1.test timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-2.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-2.test timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget80 order",
+      "ok": true,
+      "actual": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ],
+      "expected": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget80 batch external",
+      "ok": true,
+      "actual": 72,
+      "expected": 72
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget80 dossier aggregate",
+      "ok": true,
+      "actual": 72,
+      "expected": 72
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "budget80 all terminal<=10s and perbuild<=80",
+      "ok": true,
+      "actual": 0.15685629099607468
+    },
+    {
+      "clause": "D4-3",
+      "check": "budget80 aggregate cap",
+      "ok": true,
+      "actual": 72,
+      "expected": 80
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.043
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0027
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0421
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0027
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 18,
+        "budget": 81
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 72,
+        "budget": 81
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 72,
+        "budget": 81
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-0.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-0.test timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-1.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-1.test timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-2.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-2.test timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget81 order",
+      "ok": true,
+      "actual": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ],
+      "expected": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget81 batch external",
+      "ok": true,
+      "actual": 72,
+      "expected": 72
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget81 dossier aggregate",
+      "ok": true,
+      "actual": 72,
+      "expected": 72
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "budget81 all terminal<=10s and perbuild<=80",
+      "ok": true,
+      "actual": 0.15053912496659905
+    },
+    {
+      "clause": "D4-3",
+      "check": "budget81 aggregate cap",
+      "ok": true,
+      "actual": 72,
+      "expected": 81
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0426
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0397
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0043
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 105,
+        "budget": 100000
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 147,
+        "budget": 100000
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 231,
+        "budget": 100000
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 231,
+        "budget": 100000
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-0.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-0.test timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-1.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-1.test timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-2.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-2.test timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget100000 order",
+      "ok": true,
+      "actual": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ],
+      "expected": [
+        "batch-0.test",
+        "batch-1.test",
+        "batch-2.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget100000 batch external",
+      "ok": true,
+      "actual": 231,
+      "expected": 231
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "budget100000 dossier aggregate",
+      "ok": true,
+      "actual": 231,
+      "expected": 231
+    },
+    {
+      "clause": "\u00a78/9",
+      "check": "budget100000 all terminal<=10s and perbuild<=80",
+      "ok": true,
+      "actual": 0.2552059170557186
+    },
+    {
+      "clause": "D4-3",
+      "check": "budget100000 aggregate cap",
+      "ok": true,
+      "actual": 231,
+      "expected": 100000
+    },
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0454
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.002
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0425
+    },
+    {
+      "clause": "\u00a77",
+      "check": "one original202",
+      "ok": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "clause": "\u00a77",
+      "check": "nineteen replays200",
+      "ok": true,
+      "actual": 19,
+      "expected": 19
+    },
+    {
+      "clause": "\u00a77",
+      "check": "all identical original bodies",
+      "ok": true
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 20,
+        "budget": 80
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 80,
+        "budget": 80
+      }
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 80,
+        "budget": 80
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "\u00a77",
+      "check": "completed replay original",
+      "ok": true,
+      "actual": {
+        "batch_id": "b_eb8ba0fdc8c0cef2cbae9a8e",
+        "state": "running",
+        "budget_units": 80,
+        "spent_units": 0,
+        "dossiers": [
+          {
+            "domain": "batch-one.test",
+            "state": "building"
+          },
+          {
+            "domain": "batch-two.test",
+            "state": "building"
+          }
+        ]
+      },
+      "expected": {
+        "batch_id": "b_eb8ba0fdc8c0cef2cbae9a8e",
+        "state": "running",
+        "budget_units": 80,
+        "spent_units": 0,
+        "dossiers": [
+          {
+            "domain": "batch-one.test",
+            "state": "building"
+          },
+          {
+            "domain": "batch-two.test",
+            "state": "building"
+          }
+        ]
+      }
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 409",
+      "ok": true,
+      "actual": 409,
+      "expected": 409
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches error idempotency_key_reuse",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "idempotency_key_reuse",
+          "message": "This key was already used with a different body."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0479
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /batches/b_eb8ba0fdc8c0cef2cbae9a8e status 404",
+      "ok": true,
+      "actual": 404,
+      "expected": 404
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches/b_eb8ba0fdc8c0cef2cbae9a8e error not_found",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "not_found",
+          "message": "No such resource."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /batches/b_eb8ba0fdc8c0cef2cbae9a8e timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /batches/not-a-batch status 404",
+      "ok": true,
+      "actual": 404,
+      "expected": 404
+    },
+    {
+      "clause": "\u00a75",
+      "check": "/batches/not-a-batch error not_found",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "not_found",
+          "message": "No such resource."
+        }
+      }
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /batches/not-a-batch timeout",
+      "ok": true,
+      "actual": 0.0009
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-one.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-one.test timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "\u00a75",
+      "check": "GET /dossiers/batch-two.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "GET /dossiers/batch-two.test timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "reads/replay no calls",
+      "ok": true,
+      "actual": 40,
+      "expected": 40
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0034
+    },
+    {
+      "clause": "S4 batch budget",
+      "check": "observed batch never exceeds cap",
+      "ok": true,
+      "actual": {
+        "spent": 0,
+        "budget": 1
+      }
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "existing batch zero",
+      "ok": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "existing order",
+      "ok": true,
+      "actual": [
+        "batch-two.test",
+        "batch-one.test"
+      ],
+      "expected": [
+        "batch-two.test",
+        "batch-one.test"
+      ]
+    },
+    {
+      "clause": "S4 Batches",
+      "check": "existing batch no calls",
+      "ok": true,
+      "actual": 40,
+      "expected": 40
+    }
+  ],
+  "artifacts": {
+    "budget1": {
+      "batch": {
+        "batch_id": "b_00f9621af0e997fd049ece35",
+        "state": "done",
+        "budget_units": 1,
+        "spent_units": 1,
+        "dossiers": [
+          {
+            "domain": "batch-0.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-1.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-2.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_39be9949c2d099818b038b7c",
+          "domain": "batch-0.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 1,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_b305937aae111e31aed85f08",
+          "domain": "batch-1.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 0,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_c281e8374bd6a878cdafbd80",
+          "domain": "batch-2.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 0,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        }
+      ],
+      "external_units": 1,
+      "elapsed": 0.8916044579818845
+    },
+    "budget2": {
+      "batch": {
+        "batch_id": "b_b0e2644116a363cd6232e32e",
+        "state": "done",
+        "budget_units": 2,
+        "spent_units": 2,
+        "dossiers": [
+          {
+            "domain": "batch-0.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-1.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-2.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_f71eb3e7aadd8316787bf45a",
+          "domain": "batch-0.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 1,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_58ac55f456c5014761912126",
+          "domain": "batch-1.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 1,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_cb19a3fdbb6a7d4f3b6d1e50",
+          "domain": "batch-2.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 0,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        }
+      ],
+      "external_units": 2,
+      "elapsed": 0.07106033293530345
+    },
+    "budget3": {
+      "batch": {
+        "batch_id": "b_f6db86d64cbc6c21894c6eb5",
+        "state": "done",
+        "budget_units": 3,
+        "spent_units": 3,
+        "dossiers": [
+          {
+            "domain": "batch-0.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-1.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-2.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_ec16448073ba3d490e83fe41",
+          "domain": "batch-0.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 1,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_60c09d88f73d13682ed73948",
+          "domain": "batch-1.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 1,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_0418ac04781e5f952d4bee33",
+          "domain": "batch-2.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 1,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        }
+      ],
+      "external_units": 3,
+      "elapsed": 0.06469670799560845
+    },
+    "budget24": {
+      "batch": {
+        "batch_id": "b_f273db4d77897a9a64faa9ab",
+        "state": "done",
+        "budget_units": 24,
+        "spent_units": 24,
+        "dossiers": [
+          {
+            "domain": "batch-0.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-1.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-2.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_0dd929c1101fad9ed54aa15a",
+          "domain": "batch-0.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 8,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_9673dff2d33a32c77fd8fa54",
+          "domain": "batch-1.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 8,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_3041557d55ccca6e98ea2f47",
+          "domain": "batch-2.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 8,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        }
+      ],
+      "external_units": 24,
+      "elapsed": 0.13052245893049985
+    },
+    "budget25": {
+      "batch": {
+        "batch_id": "b_7ae3e598a9314af8fc584f17",
+        "state": "done",
+        "budget_units": 25,
+        "spent_units": 24,
+        "dossiers": [
+          {
+            "domain": "batch-0.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-1.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-2.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_ceaa7c7f85c31e92519815c1",
+          "domain": "batch-0.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 8,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_b85e39f40bb6fc0b15808e73",
+          "domain": "batch-1.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 8,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_bd352da09917b8d0b856e78a",
+          "domain": "batch-2.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 8,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        }
+      ],
+      "external_units": 24,
+      "elapsed": 0.07155237509869039
+    },
+    "budget26": {
+      "batch": {
+        "batch_id": "b_69936f85ecd95d5b67f0dfd8",
+        "state": "done",
+        "budget_units": 26,
+        "spent_units": 24,
+        "dossiers": [
+          {
+            "domain": "batch-0.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-1.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-2.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_2aa88ebc6f7676b1cec19237",
+          "domain": "batch-0.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 8,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_1aa96c7de68d48b832e0a7c8",
+          "domain": "batch-1.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 8,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_54f1aa95dca2ceb9e46aa617",
+          "domain": "batch-2.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 8,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        }
+      ],
+      "external_units": 24,
+      "elapsed": 0.06723945902194828
+    },
+    "budget79": {
+      "batch": {
+        "batch_id": "b_981000932ca244b2aa864c52",
+        "state": "done",
+        "budget_units": 79,
+        "spent_units": 72,
+        "dossiers": [
+          {
+            "domain": "batch-0.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-1.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-2.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_48cc71004de01b0b7290a75a",
+          "domain": "batch-0.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 24,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_97893a3c54b7ae6f135b5f54",
+          "domain": "batch-1.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 24,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_89cf453105a8f0409e6f7fea",
+          "domain": "batch-2.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 24,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        }
+      ],
+      "external_units": 72,
+      "elapsed": 0.1431622919626534
+    },
+    "budget80": {
+      "batch": {
+        "batch_id": "b_38ca37015428b542a365640a",
+        "state": "done",
+        "budget_units": 80,
+        "spent_units": 72,
+        "dossiers": [
+          {
+            "domain": "batch-0.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-1.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-2.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_531e7e805574aa2654d93a58",
+          "domain": "batch-0.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 24,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_3110ba9f666510774fd51c38",
+          "domain": "batch-1.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 24,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_5c50bf705b8a5ef5bf499607",
+          "domain": "batch-2.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 24,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        }
+      ],
+      "external_units": 72,
+      "elapsed": 0.15685629099607468
+    },
+    "budget81": {
+      "batch": {
+        "batch_id": "b_0f247754f72d56f536e5d7f3",
+        "state": "done",
+        "budget_units": 81,
+        "spent_units": 72,
+        "dossiers": [
+          {
+            "domain": "batch-0.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-1.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-2.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_92ce530d0828dd721f43c6f2",
+          "domain": "batch-0.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 24,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_c61a6145932e0b355d6c8aa3",
+          "domain": "batch-1.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 24,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_0864c012bc60f99a1756cf33",
+          "domain": "batch-2.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 24,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        }
+      ],
+      "external_units": 72,
+      "elapsed": 0.15053912496659905
+    },
+    "budget100000": {
+      "batch": {
+        "batch_id": "b_eeb8a9e71a611c0f463a7fad",
+        "state": "done",
+        "budget_units": 100000,
+        "spent_units": 231,
+        "dossiers": [
+          {
+            "domain": "batch-0.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-1.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-2.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "dossiers": [
+        {
+          "dossier_id": "d_1e4b9dec2e85903a801cbe3d",
+          "domain": "batch-0.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 77,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_62c60f2af3c43bb678e07292",
+          "domain": "batch-1.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 77,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        },
+        {
+          "dossier_id": "d_0450d6a9007727e4c07777bd",
+          "domain": "batch-2.test",
+          "state": "ready",
+          "researched_at": "2026-03-01T09:00:00+00:00",
+          "spent_units": 77,
+          "fields": {
+            "legal_name": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "hq_city": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "ceo": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "founded_year": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "headcount_range": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "funding_total": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "executives": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            },
+            "investors": {
+              "value": null,
+              "status": "unknown",
+              "citations": [],
+              "candidates": [],
+              "true_from": null,
+              "origins": [],
+              "corroborated": false,
+              "learned_at": null,
+              "corroborated_since": null
+            }
+          }
+        }
+      ],
+      "external_units": 231,
+      "elapsed": 0.2552059170557186
+    },
+    "replay": {
+      "original": {
+        "batch_id": "b_eb8ba0fdc8c0cef2cbae9a8e",
+        "state": "running",
+        "budget_units": 80,
+        "spent_units": 0,
+        "dossiers": [
+          {
+            "domain": "batch-one.test",
+            "state": "building"
+          },
+          {
+            "domain": "batch-two.test",
+            "state": "building"
+          }
+        ]
+      },
+      "completed": {
+        "batch_id": "b_eb8ba0fdc8c0cef2cbae9a8e",
+        "state": "done",
+        "budget_units": 80,
+        "spent_units": 80,
+        "dossiers": [
+          {
+            "domain": "batch-one.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-two.test",
+            "state": "ready"
+          }
+        ]
+      },
+      "existing": {
+        "batch_id": "b_5df175c53f5690292ea7cdc5",
+        "state": "done",
+        "budget_units": 1,
+        "spent_units": 0,
+        "dossiers": [
+          {
+            "domain": "batch-two.test",
+            "state": "ready"
+          },
+          {
+            "domain": "batch-one.test",
+            "state": "ready"
+          }
+        ]
+      }
+    }
+  }
+}

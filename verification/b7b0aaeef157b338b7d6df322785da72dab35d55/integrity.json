@@ -1,0 +1,8 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "clone_clean": true,
+  "stages1_3_equal_s3_accepted": true,
+  "unchanged_web_dependencies": true,
+  "owned_containers_still_exist": [],
+  "result_head_before_evidence": "b7b0aaeef157b338b7d6df322785da72dab35d55"
+}

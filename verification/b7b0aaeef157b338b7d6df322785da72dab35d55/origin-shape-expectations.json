@@ -1,0 +1,135 @@
+{
+  "decision": "D4-10/11/12",
+  "execution": "not run; next complete integrated candidate only",
+  "cases": [
+    {
+      "origin": "example.test",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "bogus",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "localhost",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "under_score.test",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "127.0.0.1",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "2001:db8::1",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "::1",
+      "expected_status": 204,
+      "basis": "D4-10 valid normalized domain/URL hostname"
+    },
+    {
+      "origin": "not/a/domain",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "bad host",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "bad\thost",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "user@host",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "host:80",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "2001:db8::g",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "Example.test",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "www.example.test",
+      "expected_status": 204,
+      "basis": "D4-11 exact engine output from www.www.example.test after one prefix removal"
+    },
+    {
+      "origin": "example.test.",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "https://example.test",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10 invalid host syntax or unnormalised spelling"
+    },
+    {
+      "origin": "a\\b.test",
+      "expected_status": 204,
+      "basis": "D4-11 exact engine-derived backslash hostname; never substitute another origin"
+    },
+    {
+      "origin": "x.test..",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-11 strips trailing dots; stored value must already match"
+    },
+    {
+      "origin": "2001:DB8::1",
+      "expected_status": 422,
+      "expected_error": "validation_failed",
+      "unchanged": true,
+      "basis": "D4-10/11 lowercased hostname; same invariant through IPv6 branch"
+    }
+  ]
+}

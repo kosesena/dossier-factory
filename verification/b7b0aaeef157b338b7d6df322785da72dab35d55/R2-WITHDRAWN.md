@@ -1,0 +1,1 @@
+S4-R2 b16f978c9c6c43cc54ac8cbd058f768ec02a90c0 was withdrawn/superseded by the complete S4-R3 handoff before any verifier clone, image build or candidate checks. No product verdict was issued. R1 evidence remains at f7fbbf941ba3c8563730575e8e7cf9d11b4a9b44.

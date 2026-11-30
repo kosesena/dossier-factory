@@ -1,0 +1,2356 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "fault": false,
+  "checks": [
+    {
+      "check": "First-Published-By priority origin",
+      "ok": true,
+      "actual": "wire.test",
+      "expected": "wire.test"
+    },
+    {
+      "check": "First-Published-By priority <=3 fetch trace",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aacme-robotics.testown",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aacme-robotics.testfiling",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aacme-robotics.testnews",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aacme-robotics.testaggregator",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aacme-robotics.testinvalid",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aacme-robotics.test",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aother.testown",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "aggregator",
+        true
+      ],
+      "expected": [
+        "other.test",
+        "aggregator",
+        true
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aother.testfiling",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "other.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aother.testnews",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "other.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aother.testaggregator",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "other.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aother.testinvalid",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "other.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aother.test",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "other.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/a WWW.ACME-ROBOTICS.TEST. own",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/a WWW.ACME-ROBOTICS.TEST. filing",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/a WWW.ACME-ROBOTICS.TEST. news",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/a WWW.ACME-ROBOTICS.TEST. aggregator",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/a WWW.ACME-ROBOTICS.TEST. invalid",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/a WWW.ACME-ROBOTICS.TEST. ",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/anot/urlown",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/anot/urlfiling",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/anot/urlnews",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/anot/urlaggregator",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/anot/urlinvalid",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/anot/url",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/alocalhostown",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/alocalhostfiling",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/alocalhostnews",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/alocalhostaggregator",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/alocalhostinvalid",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/alocalhost",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aown",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/afiling",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/anews",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/aaggregator",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/ainvalid",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://acme-robotics.test/a",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aacme-robotics.testown",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        true
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        true
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aacme-robotics.testfiling",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aacme-robotics.testnews",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aacme-robotics.testaggregator",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aacme-robotics.testinvalid",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aacme-robotics.test",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aother.testown",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "aggregator",
+        true
+      ],
+      "expected": [
+        "other.test",
+        "aggregator",
+        true
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aother.testfiling",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "other.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aother.testnews",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "other.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aother.testaggregator",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "other.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aother.testinvalid",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "other.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aother.test",
+      "ok": true,
+      "actual": [
+        "other.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "other.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/a WWW.ACME-ROBOTICS.TEST. own",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "own",
+        true
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "own",
+        true
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/a WWW.ACME-ROBOTICS.TEST. filing",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/a WWW.ACME-ROBOTICS.TEST. news",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/a WWW.ACME-ROBOTICS.TEST. aggregator",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/a WWW.ACME-ROBOTICS.TEST. invalid",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/a WWW.ACME-ROBOTICS.TEST. ",
+      "ok": true,
+      "actual": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "acme-robotics.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/anot/urlown",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/anot/urlfiling",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/anot/urlnews",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/anot/urlaggregator",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/anot/urlinvalid",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/anot/url",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/alocalhostown",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/alocalhostfiling",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/alocalhostnews",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/alocalhostaggregator",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/alocalhostinvalid",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/alocalhost",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aown",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/afiling",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "filing",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "filing",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/anews",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "news",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "news",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/aaggregator",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/ainvalid",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "registrant/kind https://host.test/a",
+      "ok": true,
+      "actual": [
+        "host.test",
+        "aggregator",
+        false
+      ],
+      "expected": [
+        "host.test",
+        "aggregator",
+        false
+      ]
+    },
+    {
+      "check": "chain1 origin",
+      "ok": true,
+      "actual": "last.test",
+      "expected": "last.test"
+    },
+    {
+      "check": "chain1 <=3 fetch trace",
+      "ok": true,
+      "actual": [
+        "https://h1.test/a"
+      ],
+      "expected": [
+        "https://h1.test/a"
+      ]
+    },
+    {
+      "check": "chain2 origin",
+      "ok": true,
+      "actual": "last.test",
+      "expected": "last.test"
+    },
+    {
+      "check": "chain2 <=3 fetch trace",
+      "ok": true,
+      "actual": [
+        "https://h1.test/a",
+        "https://h2.test/a"
+      ],
+      "expected": [
+        "https://h1.test/a",
+        "https://h2.test/a"
+      ]
+    },
+    {
+      "check": "chain3 origin",
+      "ok": true,
+      "actual": "last.test",
+      "expected": "last.test"
+    },
+    {
+      "check": "chain3 <=3 fetch trace",
+      "ok": true,
+      "actual": [
+        "https://h1.test/a",
+        "https://h2.test/a",
+        "https://h3.test/a"
+      ],
+      "expected": [
+        "https://h1.test/a",
+        "https://h2.test/a",
+        "https://h3.test/a"
+      ]
+    },
+    {
+      "check": "chain4 origin",
+      "ok": true,
+      "actual": "h4.test",
+      "expected": "h4.test"
+    },
+    {
+      "check": "chain4 <=3 fetch trace",
+      "ok": true,
+      "actual": [
+        "https://h1.test/a",
+        "https://h2.test/a",
+        "https://h3.test/a"
+      ],
+      "expected": [
+        "https://h1.test/a",
+        "https://h2.test/a",
+        "https://h3.test/a"
+      ]
+    },
+    {
+      "check": "unserved origin",
+      "ok": true,
+      "actual": "h1.test",
+      "expected": "h1.test"
+    },
+    {
+      "check": "unserved <=3 fetch trace",
+      "ok": true,
+      "actual": [
+        "https://h1.test/a"
+      ],
+      "expected": [
+        "https://h1.test/a"
+      ]
+    },
+    {
+      "check": "unaffordable origin",
+      "ok": true,
+      "actual": "h1.test",
+      "expected": "h1.test"
+    },
+    {
+      "check": "unaffordable <=3 fetch trace",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "loop origin",
+      "ok": true,
+      "actual": "h0.test",
+      "expected": "h0.test"
+    },
+    {
+      "check": "loop <=3 fetch trace",
+      "ok": true,
+      "actual": [
+        "https://h1.test/a",
+        "https://h0.test/a",
+        "https://h1.test/a"
+      ],
+      "expected": [
+        "https://h1.test/a",
+        "https://h0.test/a",
+        "https://h1.test/a"
+      ]
+    },
+    {
+      "check": "self origin",
+      "ok": true,
+      "actual": "r.test",
+      "expected": "r.test"
+    },
+    {
+      "check": "self <=3 fetch trace",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "support Acme Robotics investor Bluebird Capital.",
+      "ok": true,
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investor Bluebird Equity.",
+      "ok": true,
+      "actual": [
+        "Bluebird Equity"
+      ],
+      "expected": [
+        "Bluebird Equity"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investor Bluebird Fund.",
+      "ok": true,
+      "actual": [
+        "Bluebird Fund"
+      ],
+      "expected": [
+        "Bluebird Fund"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investor Bluebird Holdings.",
+      "ok": true,
+      "actual": [
+        "Bluebird Holdings"
+      ],
+      "expected": [
+        "Bluebird Holdings"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investor Bluebird Investments.",
+      "ok": true,
+      "actual": [
+        "Bluebird Investments"
+      ],
+      "expected": [
+        "Bluebird Investments"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investor Bluebird Partners.",
+      "ok": true,
+      "actual": [
+        "Bluebird Partners"
+      ],
+      "expected": [
+        "Bluebird Partners"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investor Bluebird Ventures.",
+      "ok": true,
+      "actual": [
+        "Bluebird Ventures"
+      ],
+      "expected": [
+        "Bluebird Ventures"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investors Bluebird Capital.",
+      "ok": true,
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investors Bluebird Equity.",
+      "ok": true,
+      "actual": [
+        "Bluebird Equity"
+      ],
+      "expected": [
+        "Bluebird Equity"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investors Bluebird Fund.",
+      "ok": true,
+      "actual": [
+        "Bluebird Fund"
+      ],
+      "expected": [
+        "Bluebird Fund"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investors Bluebird Holdings.",
+      "ok": true,
+      "actual": [
+        "Bluebird Holdings"
+      ],
+      "expected": [
+        "Bluebird Holdings"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investors Bluebird Investments.",
+      "ok": true,
+      "actual": [
+        "Bluebird Investments"
+      ],
+      "expected": [
+        "Bluebird Investments"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investors Bluebird Partners.",
+      "ok": true,
+      "actual": [
+        "Bluebird Partners"
+      ],
+      "expected": [
+        "Bluebird Partners"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investors Bluebird Ventures.",
+      "ok": true,
+      "actual": [
+        "Bluebird Ventures"
+      ],
+      "expected": [
+        "Bluebird Ventures"
+      ]
+    },
+    {
+      "check": "support Acme Robotics led by Bluebird Capital.",
+      "ok": true,
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ]
+    },
+    {
+      "check": "support Acme Robotics led by Bluebird Equity.",
+      "ok": true,
+      "actual": [
+        "Bluebird Equity"
+      ],
+      "expected": [
+        "Bluebird Equity"
+      ]
+    },
+    {
+      "check": "support Acme Robotics led by Bluebird Fund.",
+      "ok": true,
+      "actual": [
+        "Bluebird Fund"
+      ],
+      "expected": [
+        "Bluebird Fund"
+      ]
+    },
+    {
+      "check": "support Acme Robotics led by Bluebird Holdings.",
+      "ok": true,
+      "actual": [
+        "Bluebird Holdings"
+      ],
+      "expected": [
+        "Bluebird Holdings"
+      ]
+    },
+    {
+      "check": "support Acme Robotics led by Bluebird Investments.",
+      "ok": true,
+      "actual": [
+        "Bluebird Investments"
+      ],
+      "expected": [
+        "Bluebird Investments"
+      ]
+    },
+    {
+      "check": "support Acme Robotics led by Bluebird Partners.",
+      "ok": true,
+      "actual": [
+        "Bluebird Partners"
+      ],
+      "expected": [
+        "Bluebird Partners"
+      ]
+    },
+    {
+      "check": "support Acme Robotics led by Bluebird Ventures.",
+      "ok": true,
+      "actual": [
+        "Bluebird Ventures"
+      ],
+      "expected": [
+        "Bluebird Ventures"
+      ]
+    },
+    {
+      "check": "support Acme Robotics backed by Bluebird Capital.",
+      "ok": true,
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ]
+    },
+    {
+      "check": "support Acme Robotics backed by Bluebird Equity.",
+      "ok": true,
+      "actual": [
+        "Bluebird Equity"
+      ],
+      "expected": [
+        "Bluebird Equity"
+      ]
+    },
+    {
+      "check": "support Acme Robotics backed by Bluebird Fund.",
+      "ok": true,
+      "actual": [
+        "Bluebird Fund"
+      ],
+      "expected": [
+        "Bluebird Fund"
+      ]
+    },
+    {
+      "check": "support Acme Robotics backed by Bluebird Holdings.",
+      "ok": true,
+      "actual": [
+        "Bluebird Holdings"
+      ],
+      "expected": [
+        "Bluebird Holdings"
+      ]
+    },
+    {
+      "check": "support Acme Robotics backed by Bluebird Investments.",
+      "ok": true,
+      "actual": [
+        "Bluebird Investments"
+      ],
+      "expected": [
+        "Bluebird Investments"
+      ]
+    },
+    {
+      "check": "support Acme Robotics backed by Bluebird Partners.",
+      "ok": true,
+      "actual": [
+        "Bluebird Partners"
+      ],
+      "expected": [
+        "Bluebird Partners"
+      ]
+    },
+    {
+      "check": "support Acme Robotics backed by Bluebird Ventures.",
+      "ok": true,
+      "actual": [
+        "Bluebird Ventures"
+      ],
+      "expected": [
+        "Bluebird Ventures"
+      ]
+    },
+    {
+      "check": "support Acme Robotics participated Bluebird Capital.",
+      "ok": true,
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ]
+    },
+    {
+      "check": "support Acme Robotics participated Bluebird Equity.",
+      "ok": true,
+      "actual": [
+        "Bluebird Equity"
+      ],
+      "expected": [
+        "Bluebird Equity"
+      ]
+    },
+    {
+      "check": "support Acme Robotics participated Bluebird Fund.",
+      "ok": true,
+      "actual": [
+        "Bluebird Fund"
+      ],
+      "expected": [
+        "Bluebird Fund"
+      ]
+    },
+    {
+      "check": "support Acme Robotics participated Bluebird Holdings.",
+      "ok": true,
+      "actual": [
+        "Bluebird Holdings"
+      ],
+      "expected": [
+        "Bluebird Holdings"
+      ]
+    },
+    {
+      "check": "support Acme Robotics participated Bluebird Investments.",
+      "ok": true,
+      "actual": [
+        "Bluebird Investments"
+      ],
+      "expected": [
+        "Bluebird Investments"
+      ]
+    },
+    {
+      "check": "support Acme Robotics participated Bluebird Partners.",
+      "ok": true,
+      "actual": [
+        "Bluebird Partners"
+      ],
+      "expected": [
+        "Bluebird Partners"
+      ]
+    },
+    {
+      "check": "support Acme Robotics participated Bluebird Ventures.",
+      "ok": true,
+      "actual": [
+        "Bluebird Ventures"
+      ],
+      "expected": [
+        "Bluebird Ventures"
+      ]
+    },
+    {
+      "check": "support Acme Robotics raised $40M in a round led by General Atlantic.",
+      "ok": true,
+      "actual": [
+        "General Atlantic"
+      ],
+      "expected": [
+        "General Atlantic"
+      ]
+    },
+    {
+      "check": "support Acme Robotics raised 40 million dollars backed by Atlas.",
+      "ok": true,
+      "actual": [
+        "Atlas"
+      ],
+      "expected": [
+        "Atlas"
+      ]
+    },
+    {
+      "check": "support Acme Robotics raised \u20ac40M backed by Atlas.",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "support Acme Robotics is led by Dana Ruiz.",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "support Other Company investors include Bluebird Capital.",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "support Acme Robotics reportedly has investors Bluebird Capital.",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "support Acme Robotics investors include BLUEBIRD Capital.",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "support Acme Robotics investors include M\u00fcller Equity.",
+      "ok": true,
+      "actual": [
+        "M\u00fcller Equity"
+      ],
+      "expected": [
+        "M\u00fcller Equity"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investors include Bluebird Capital Advisors.",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "support Acme Robotics investors include Capital.",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "support Acme Robotics investors include Bluebird  Capital.",
+      "ok": true,
+      "actual": [
+        "Bluebird Capital"
+      ],
+      "expected": [
+        "Bluebird Capital"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investor Bluebird Capital investors Northwind Ventures.",
+      "ok": true,
+      "actual": [
+        "Bluebird Capital",
+        "Northwind Ventures"
+      ],
+      "expected": [
+        "Bluebird Capital",
+        "Northwind Ventures"
+      ]
+    },
+    {
+      "check": "support Acme Robotics investorx Bluebird Capital.",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "support Acme Robotics investors include Bluebird Capital. Dana Ruiz is CEO.",
+      "ok": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "member selection 0",
+      "ok": true,
+      "actual": {
+        "value": [
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "own",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "a.test"
+        ],
+        "corroborated": false
+      },
+      "expected": {
+        "value": [
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "own",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "a.test"
+        ],
+        "corroborated": false
+      }
+    },
+    {
+      "check": "member selection 1",
+      "ok": true,
+      "actual": {
+        "value": [
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "filing",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "a.test"
+        ],
+        "corroborated": false
+      },
+      "expected": {
+        "value": [
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "filing",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          }
+        ],
+        "true_from": "2025-01-01",
+        "origins": [
+          "a.test"
+        ],
+        "corroborated": false
+      }
+    },
+    {
+      "check": "member selection 2",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          }
+        ],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          }
+        ],
+        "citations": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false
+      }
+    },
+    {
+      "check": "member selection 3",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "aggregator",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          }
+        ],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "aggregator",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          }
+        ],
+        "citations": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false
+      }
+    },
+    {
+      "check": "member selection 4",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": null,
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          }
+        ],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": null,
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          }
+        ],
+        "citations": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false
+      }
+    },
+    {
+      "check": "member selection 5",
+      "ok": true,
+      "actual": {
+        "value": [
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://b.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          },
+          {
+            "value": "Bluebird Capital",
+            "origin": "b.test",
+            "kind": "news",
+            "true_from": "2024-01-01",
+            "url": "https://b.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          }
+        ],
+        "true_from": "2024-01-01",
+        "origins": [
+          "a.test",
+          "b.test"
+        ],
+        "corroborated": true
+      },
+      "expected": {
+        "value": [
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          },
+          {
+            "value": "Bluebird Capital",
+            "origin": "b.test",
+            "kind": "news",
+            "true_from": "2024-01-01",
+            "url": "https://b.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://b.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          }
+        ],
+        "true_from": "2024-01-01",
+        "origins": [
+          "a.test",
+          "b.test"
+        ],
+        "corroborated": true
+      }
+    },
+    {
+      "check": "member selection 6",
+      "ok": true,
+      "actual": {
+        "value": [
+          "Atlas Ventures",
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://b.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Atlas Ventures",
+            "origin": "a.test",
+            "kind": "filing",
+            "true_from": null,
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          },
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          },
+          {
+            "value": "Bluebird Capital",
+            "origin": "b.test",
+            "kind": "news",
+            "true_from": "2024-01-01",
+            "url": "https://b.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          }
+        ],
+        "true_from": null,
+        "origins": [
+          "a.test",
+          "b.test"
+        ],
+        "corroborated": false
+      },
+      "expected": {
+        "value": [
+          "Atlas Ventures",
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "candidates": [
+          {
+            "value": "Atlas Ventures",
+            "origin": "a.test",
+            "kind": "filing",
+            "true_from": null,
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          },
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          },
+          {
+            "value": "Bluebird Capital",
+            "origin": "b.test",
+            "kind": "news",
+            "true_from": "2024-01-01",
+            "url": "https://b.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://b.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          }
+        ],
+        "true_from": null,
+        "origins": [
+          "a.test",
+          "b.test"
+        ],
+        "corroborated": false
+      }
+    },
+    {
+      "check": "member selection 7",
+      "ok": true,
+      "actual": {
+        "value": [
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "citations": [
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://b.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          },
+          {
+            "value": "Nonmember Equity",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          },
+          {
+            "value": "Bluebird Capital",
+            "origin": "b.test",
+            "kind": "news",
+            "true_from": "2024-01-01",
+            "url": "https://b.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          }
+        ],
+        "true_from": "2024-01-01",
+        "origins": [
+          "a.test",
+          "b.test"
+        ],
+        "corroborated": true
+      },
+      "expected": {
+        "value": [
+          "Bluebird Capital"
+        ],
+        "status": "known",
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          },
+          {
+            "value": "Nonmember Equity",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          },
+          {
+            "value": "Bluebird Capital",
+            "origin": "b.test",
+            "kind": "news",
+            "true_from": "2024-01-01",
+            "url": "https://b.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": true
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://a.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://b.test/facts",
+            "excerpt": "Supported sentence.",
+            "provider": "nimble"
+          }
+        ],
+        "true_from": "2024-01-01",
+        "origins": [
+          "a.test",
+          "b.test"
+        ],
+        "corroborated": true
+      }
+    },
+    {
+      "check": "member selection 8",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          },
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://copy.test/a",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          }
+        ],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "candidates": [
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://a.test/facts",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          },
+          {
+            "value": "Bluebird Capital",
+            "origin": "a.test",
+            "kind": "news",
+            "true_from": "2025-01-01",
+            "url": "https://copy.test/a",
+            "provider": "nimble",
+            "published_at": null,
+            "excerpt": "Supported sentence.",
+            "selected": false
+          }
+        ],
+        "citations": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false
+      }
+    },
+    {
+      "check": "member selection 9",
+      "ok": true,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": [],
+        "candidates": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false
+      },
+      "expected": {
+        "value": null,
+        "status": "unknown",
+        "candidates": [],
+        "citations": [],
+        "true_from": null,
+        "origins": [],
+        "corroborated": false
+      }
+    },
+    {
+      "check": "change/correction 2025-02-01",
+      "ok": true,
+      "actual": "correction",
+      "expected": "correction"
+    },
+    {
+      "check": "change/correction 2025-03-01",
+      "ok": true,
+      "actual": "correction",
+      "expected": "correction"
+    },
+    {
+      "check": "change/correction 2025-04-01",
+      "ok": true,
+      "actual": "change",
+      "expected": "change"
+    },
+    {
+      "check": "change/correction None",
+      "ok": true,
+      "actual": "change",
+      "expected": "change"
+    }
+  ]
+}

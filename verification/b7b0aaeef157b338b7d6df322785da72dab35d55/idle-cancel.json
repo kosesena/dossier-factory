@@ -1,0 +1,434 @@
+{
+  "sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "checks": [
+    {
+      "clause": "§5",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0963
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0111
+    },
+    {
+      "clause": "§5",
+      "check": "GET /batches/b_972dbd524117e1caa6380510 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /batches/b_972dbd524117e1caa6380510 timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "restart healthy within60s",
+      "ok": true,
+      "actual": 1.2440183750586584
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test/history",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /changes?limit=200",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test?as_of=2026-03-01T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test?as_of=2026-03-04T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test?as_of=2026-03-07T09%3A00%3A00Z",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2024-01-01",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-01T09%3A00%3A00Z&true_at=2027-01-01",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-04T09%3A00%3A00Z&true_at=2024-01-01",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-04T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-04T09%3A00%3A00Z&true_at=2027-01-01",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-07T09%3A00%3A00Z&true_at=2024-01-01",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-07T09%3A00%3A00Z&true_at=2025-01-01",
+      "ok": true
+    },
+    {
+      "clause": "S3 Restarts/G9",
+      "check": "idle restart identical /dossiers/member-lab.test/values?as_of=2026-03-07T09%3A00%3A00Z&true_at=2027-01-01",
+      "ok": true
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "idle whole committed export identical",
+      "ok": true
+    },
+    {
+      "clause": "S4 Restarts",
+      "check": "idle batch identical",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0033
+    },
+    {
+      "clause": "§7",
+      "check": "idle original batch replay",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.063
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/clock status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§5",
+      "check": "/_test/clock error validation_failed",
+      "ok": true,
+      "actual": {
+        "error": {
+          "code": "validation_failed",
+          "message": "now is earlier than the current time."
+        }
+      }
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0024
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1439
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0057
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0406
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.004
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.0026
+    },
+    {
+      "clause": "S4 Cancellation",
+      "check": "first refusal wave observed reset",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0634
+    },
+    {
+      "clause": "S4 Cancellation",
+      "check": "no retries after replacement reset",
+      "ok": true
+    },
+    {
+      "clause": "S4 Cancellation",
+      "check": "no stale batches/dossiers reset",
+      "ok": true
+    },
+    {
+      "clause": "S4 Cancellation",
+      "check": "replacement survives restart reset",
+      "ok": true
+    },
+    {
+      "clause": "§9",
+      "check": "refused waves free reset",
+      "ok": true
+    },
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1697
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0052
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0454
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§5",
+      "check": "POST /batches status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /batches timeout",
+      "ok": true,
+      "actual": 0.003
+    },
+    {
+      "clause": "S4 Cancellation",
+      "check": "first refusal wave observed import",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0227
+    },
+    {
+      "clause": "S4 Cancellation",
+      "check": "no retries after replacement import",
+      "ok": true
+    },
+    {
+      "clause": "S4 Cancellation",
+      "check": "no stale batches/dossiers import",
+      "ok": true
+    },
+    {
+      "clause": "S4 Cancellation",
+      "check": "replacement survives restart import",
+      "ok": true
+    },
+    {
+      "clause": "§9",
+      "check": "refused waves free import",
+      "ok": true
+    }
+  ],
+  "artifacts": {
+    "idle": {
+      "container_id": "91706231d017b5108524bf3c96202592f9b7f6ed7d80bc251db541c636f3ea1c",
+      "healthy_seconds": 1.2440183750586584,
+      "answer_count": 16
+    }
+  }
+}

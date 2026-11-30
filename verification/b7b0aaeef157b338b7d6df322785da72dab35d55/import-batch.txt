@@ -1,0 +1,19 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /batches status 202
+OK POST /batches timeout
+OK GET /batches/b_7c7e80150b10b466c4190189 status 200
+OK GET /batches/b_7c7e80150b10b466c4190189 timeout
+OK valid one first build reconciled
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK valid roundtrip identical
+OK inconsistent batch spend rejected422
+OK inconsistent batch spend atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+{"checks": 18, "failed": []}

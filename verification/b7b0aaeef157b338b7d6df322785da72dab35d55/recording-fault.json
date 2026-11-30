@@ -1,0 +1,74 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "checks": [
+    {
+      "check": "engine derived expected https://news.test/ahttps://a\\b.test/x",
+      "ok": true,
+      "actual": "a\\b.test"
+    },
+    {
+      "check": "engine derived expected https://wire.test/bhttps://a\\b.test/x",
+      "ok": true,
+      "actual": "a\\b.test"
+    },
+    {
+      "check": "record exact source https://a\\b.test/x",
+      "ok": false,
+      "actual": {
+        "origins": [
+          "news.test",
+          "wire.test"
+        ],
+        "corroborated": true
+      }
+    },
+    {
+      "check": "disk exact source https://a\\b.test/x",
+      "ok": false,
+      "actual": [
+        "news.test",
+        "wire.test"
+      ]
+    },
+    {
+      "check": "export import exact https://a\\b.test/x",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "engine derived expected https://news.test/ahttps://o.test../x",
+      "ok": true,
+      "actual": "o.test"
+    },
+    {
+      "check": "engine derived expected https://wire.test/bhttps://o.test../x",
+      "ok": true,
+      "actual": "o.test"
+    },
+    {
+      "check": "record exact source https://o.test../x",
+      "ok": false,
+      "actual": {
+        "origins": [
+          "news.test",
+          "wire.test"
+        ],
+        "corroborated": true
+      }
+    },
+    {
+      "check": "disk exact source https://o.test../x",
+      "ok": false,
+      "actual": [
+        "news.test",
+        "wire.test"
+      ]
+    },
+    {
+      "check": "export import exact https://o.test../x",
+      "ok": true,
+      "actual": null
+    }
+  ],
+  "kind": "actual record/SQLite/import with synthetic versions and fake unserved original"
+}

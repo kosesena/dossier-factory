@@ -1,0 +1,222 @@
+{
+  "candidate_sha": "b7b0aaeef157b338b7d6df322785da72dab35d55",
+  "kind": "fake gateway; real engine reading/ranking; no HTTP or consumption claim",
+  "checks": [
+    {
+      "check": "bad input does not abort https://[/p",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "good evidence retained https://[/p",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "check": "unusable own URL never read https://[/p",
+      "ok": true,
+      "actual": [
+        "https://valid.test/facts"
+      ]
+    },
+    {
+      "check": "unusable Canonical ignored https://[/p",
+      "ok": true,
+      "actual": {
+        "origins": [
+          "valid.test"
+        ],
+        "original_fetches": []
+      }
+    },
+    {
+      "check": "bad input does not abort https://]/p",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "good evidence retained https://]/p",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "check": "unusable own URL never read https://]/p",
+      "ok": true,
+      "actual": [
+        "https://valid.test/facts"
+      ]
+    },
+    {
+      "check": "unusable Canonical ignored https://]/p",
+      "ok": true,
+      "actual": {
+        "origins": [
+          "valid.test"
+        ],
+        "original_fetches": []
+      }
+    },
+    {
+      "check": "bad input does not abort https://[bad]/p",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "good evidence retained https://[bad]/p",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "check": "unusable own URL never read https://[bad]/p",
+      "ok": true,
+      "actual": [
+        "https://valid.test/facts"
+      ]
+    },
+    {
+      "check": "unusable Canonical ignored https://[bad]/p",
+      "ok": true,
+      "actual": {
+        "origins": [
+          "valid.test"
+        ],
+        "original_fetches": []
+      }
+    },
+    {
+      "check": "bad input does not abort https://../p",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "good evidence retained https://../p",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "check": "unusable own URL never read https://../p",
+      "ok": true,
+      "actual": [
+        "https://valid.test/facts"
+      ]
+    },
+    {
+      "check": "unusable Canonical ignored https://../p",
+      "ok": true,
+      "actual": {
+        "origins": [
+          "valid.test"
+        ],
+        "original_fetches": []
+      }
+    },
+    {
+      "check": "bad input does not abort https://./p",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "good evidence retained https://./p",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "check": "unusable own URL never read https://./p",
+      "ok": true,
+      "actual": [
+        "https://valid.test/facts"
+      ]
+    },
+    {
+      "check": "unusable Canonical ignored https://./p",
+      "ok": true,
+      "actual": {
+        "origins": [
+          "valid.test"
+        ],
+        "original_fetches": []
+      }
+    },
+    {
+      "check": "bad input does not abort https://a]b/p",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "good evidence retained https://a]b/p",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "check": "unusable own URL never read https://a]b/p",
+      "ok": true,
+      "actual": [
+        "https://valid.test/facts"
+      ]
+    },
+    {
+      "check": "unusable Canonical ignored https://a]b/p",
+      "ok": true,
+      "actual": {
+        "origins": [
+          "valid.test"
+        ],
+        "original_fetches": []
+      }
+    },
+    {
+      "check": "bad input does not abort https://x[y]z/p",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "good evidence retained https://x[y]z/p",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "check": "unusable own URL never read https://x[y]z/p",
+      "ok": true,
+      "actual": [
+        "https://valid.test/facts"
+      ]
+    },
+    {
+      "check": "unusable Canonical ignored https://x[y]z/p",
+      "ok": true,
+      "actual": {
+        "origins": [
+          "valid.test"
+        ],
+        "original_fetches": []
+      }
+    },
+    {
+      "check": "bad input does not abort https:///p",
+      "ok": true,
+      "actual": null
+    },
+    {
+      "check": "good evidence retained https:///p",
+      "ok": true,
+      "actual": "Dana Ruiz"
+    },
+    {
+      "check": "unusable own URL never read https:///p",
+      "ok": true,
+      "actual": [
+        "https://valid.test/facts"
+      ]
+    },
+    {
+      "check": "unusable Canonical ignored https:///p",
+      "ok": true,
+      "actual": {
+        "origins": [
+          "valid.test"
+        ],
+        "original_fetches": []
+      }
+    }
+  ]
+}

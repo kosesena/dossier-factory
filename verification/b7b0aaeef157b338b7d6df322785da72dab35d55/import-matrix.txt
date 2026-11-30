@@ -1,0 +1,48 @@
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK real standing export identical control
+OK unknown candidate field422
+OK unknown candidate field atomic
+OK title on fact422
+OK title on fact atomic
+OK bad provider422
+OK bad provider atomic
+OK bad kind422
+OK bad kind atomic
+OK bad origin shape422
+OK bad origin shape atomic
+OK missing origin422
+OK missing origin atomic
+OK derived origins mismatch422
+OK derived origins mismatch atomic
+OK derived corroboration mismatch422
+OK derived corroboration mismatch atomic
+OK derived since mismatch422
+OK derived since mismatch atomic
+OK investor member omitted422
+OK investor member omitted atomic
+OK investor selected toggled422
+OK investor selected toggled atomic
+OK investor list wrong shape422
+OK investor list wrong shape atomic
+OK investor citations omitted422
+OK investor citations omitted atomic
+OK unknown outcome422
+OK unknown outcome atomic
+OK history bad shape422
+OK history bad shape atomic
+OK versions bad shape422
+OK versions bad shape atomic
+OK malformed envelope no5xx {
+OK malformed envelope atomic
+OK malformed envelope no5xx null
+OK malformed envelope atomic
+OK malformed envelope no5xx []
+OK malformed envelope atomic
+OK malformed envelope no5xx {}
+OK malformed envelope atomic
+OK malformed envelope no5xx true
+OK malformed envelope atomic
+OK malformed envelope no5xx 1
+OK malformed envelope atomic
+{"checks": 47, "failed": []}
