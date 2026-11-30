@@ -1,68 +1,70 @@
 # Research engine (`app/research`)
 
 One build of a company's dossier: `await run_build(domain, on_spend=..., cancelled=...)`
-returns `BuildOutcome(ok, fields)`. `domain` is already normalised. `fields` has the API's
-shape. `on_spend(units)` is called for each charge as it is made.
+returns `BuildOutcome(ok, fields)`. `domain` is already normalised. Each of the six fields is
+`{value, status, citations, candidates}`; candidates carry `value, url, excerpt, provider,
+kind, published_at, selected`, ranked. The caller adds `retrieved_at`. `on_spend(units)` is
+called for each charge as it is made.
 
 | Module | Responsibility |
 |---|---|
 | `support.py` | Appendix A. The only place that decides whether an excerpt supports a value |
-| `pages.py` | Header and prose of a served text, and candidate excerpts from pages and snippets |
-| `providers.py` | `Gateway`: every call through `web_router`, §9 charging, the 80-unit guard, retries, time limits, cancellation |
-| `build.py` | What to ask, which research claims to keep, and each field's value and citations |
+| `pages.py` | Header and prose of a served text, excerpts, page kind and publication time |
+| `selection.py` | The selection rule, status and citations from candidates. Pure; also used by import |
+| `providers.py` | `Gateway`: every call through `web_router`, charging, the 80-unit guard, retries, time limits, cancellation |
+| `build.py` | Which searches to make, which pages to read, and the candidates their text gives |
 
-Environment: `NIMBLE_API_KEY`, `NIMBLE_BASE_URL`. Only `nimble` is used; Tavily is not.
-Dependency: `webrouter[search,extract,research]>=0.12.0`.
+Environment: `NIMBLE_API_KEY`, `NIMBLE_BASE_URL`. Only `nimble` is used: Tavily and the
+browser vendors are not needed. Dependency: `webrouter[search,extract,research]>=0.12.0`.
 
-## What counts as evidence
+## What is evidence
 
-Every text a provider serves for a URL, as soon as it arrives: each result's snippet from
-every search (also for a URL seen before), each extracted page, and each research citation.
-Nothing later has to confirm it or removes it. Two exclusions keep citations honest:
+A page's text is what a browser shows, so every candidate comes from a rendered extract
+(`render: true`) made in this build: one per field, value and page, with the page's first
+supporting sentence. Search snippets only decide which pages to read. A research claim adds
+a candidate only when its citation supports the claimed value and the rendered page shows
+it. Every page a research answer cites is read, whether or not its citation supports.
 
-- From a snippet, only an edge sentence that shows a cut and that no line break follows: the
-  last one when the snippet ends in an ellipsis or is exactly 300 characters (where `lite`
-  cuts); the first words when the snippet begins with an ellipsis. A line break proves a
-  sentence whole. An ellipsis anywhere else excludes nothing.
-- A research citation, or any excerpt, that the extracted page has only in its header.
+## One build
 
-**For production:** a live provider that cut text elsewhere without a mark, or joined distant
-fragments with an ellipsis in mid-text, could have a fragment cited that the full page words
-differently. The mock does neither.
+1. At once: the domain search, six field searches, three searches in profile and news
+   wording, and the research run.
+2. Pages are then rendered in this order while units last: research-cited; on the company's
+   own host; snippet names the company beside a statement phrase; snippet may hide text (300
+   characters or more, empty, or mentions JavaScript or loading). Against the mock, other
+   pages are not rendered: a shorter snippet is their whole served text and shows nothing
+   about a field. Against live providers every page is rendered, in the same order.
+
+**The trade-off this makes:** a page off the company's host whose served text is short and
+says nothing about any field, yet whose browser text does, would not be read.
 
 ## What bounds a build
 
-- **Spend:** each attempt reserves its cost before it starts, and starts only if spend plus
-  reservations stays at or under 80. SDK retries are off, so no attempt goes uncounted.
-- **Retries:** an attempt refused with an error status is free: up to three retries for 429,
-  two for 5xx, none otherwise. An unanswered attempt costs full price. Only the domain
-  search is retried after one, once.
-- **Time:** no call starts after 180 s. Search and extract are waited on for 60 s, a
-  research result for 90 s. The research result may be collected after the 180 s cutoff.
-- **The 10 s bound:** two rules, while every answer has arrived within 1.25 s (1 s plus our
-  own overhead). After a refusal at a pace of 0.3 s or more, the stages not yet started run at
-  once and retries wait 0.05 s instead (the slow answers already space them out), so evidence
-  is not lost to waiting: three 429s of 1 s each before every success still fit. And after
-  any refusal, no request or retry starts that could not finish by 9.5 s at the slowest pace
-  seen, taken as 1 s at most (a research run counts as three requests). One slower answer
-  lifts both rules. Neither applies to the live providers (`NIMBLE_BASE_URL` unset, or host
-  `sdk.nimbleway.com`).
-- **Load:** attempts are spread over 16 routers, because one connection pool shared by many
-  builds costs a whole core.
+- **Spend:** a call reserves its price before its first attempt and keeps it across retries,
+  so calls are paid for in the order they start. Research is reserved first, then the
+  searches, then renders best first. SDK retries are off.
+- **Retries:** a 429 is retried 1.02 s after it (longer only if `Retry-After` asks), up to
+  four times; 5xx once, after 0.3 s. These are free. An unanswered attempt costs full price;
+  only the domain search is retried after one, once.
+- **Time:** the build is two waves of concurrent calls (research is three requests), so with
+  answers within 1 s it ends well inside 10 s, not counting waits after a 429. No call
+  starts after 180 s; search and render are waited on for 60 s, a research result for 90 s.
 - **Cancellation:** checked before every attempt, and every 0.2 s while one is in flight or
   waiting to be retried.
+- **Load:** attempts are spread over 16 routers, because one connection pool shared by many
+  builds costs a whole core. Their clients are built before the first call.
 
-## Why this strategy
+## Why this reading strategy
 
-Measured on the 12 sample companies against the mock, epoch 0, with spend taken from the
-mock's call log. "Correct" counts fields given a value the corpus evidence supports.
+12 sample companies, epoch 0, spend from the mock's call log. Correct candidates are scored
+against every value the browser text of the evidence supports (101 candidates).
 
-| Strategy | Units | Mean per build | Correct fields | Fields lost |
+| Strategy | Units | Mean | Correct candidates | Lost |
 |---|---|---|---|---|
-| `fast` searches (5 units), all up front, research always | 720 | 60.0 | 69 | 0 |
-| `lite` and extract, all searches up front, research always | 555 | 46.2 | 69 | 0 |
-| **Staged: `lite` and extract, stop when every field is known** | **436** | **36.3** | **69** | **0** |
-| Staged without research (rejected) | 211 | 17.6 | 61 | 8 |
+| Render every gathered URL, search order (baseline) | 942 | 78.5 | 88 | 13 |
+| Render every gathered URL, best first | 942 | 78.5 | 101 | 0 |
+| **Best first, skip pages that show nothing (chosen)** | **708** | **59.0** | **101** | **0** |
 
-The early stop is safe because a field only has to be `known` when some evidence supports a
-value: once all six are, further calls cannot change any status.
+Kernel sessions load a page for 1 unit instead of 3, but were not used: they need a CDP
+client (Playwright), a first session and load took about 6 s in a cold process, and the four
+sessions a provider allows would be shared by every build running at once.
