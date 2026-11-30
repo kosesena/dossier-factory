@@ -1,5 +1,5 @@
 """Pages: a served text's header and prose, the excerpts a citation may use, and the page's
-kind, publication time and the date from which it says its facts hold."""
+publication time and the date from which it says its facts hold."""
 
 import re
 from datetime import date, datetime
@@ -45,15 +45,6 @@ def headers_of(text):
         name, value = line.split(": ", 1)
         headers.setdefault(name, value.strip())
     return headers
-
-
-def kind_of(text, url, domain):
-    """The `Kind` header's value when it is a kind; else `own` on the company's own host
-    and `aggregator` anywhere else."""
-    kind = headers_of(text).get("Kind")
-    if kind in KINDS:
-        return kind
-    return "own" if normalised_host(url) == domain else "aggregator"
 
 
 def normalised_host(url):

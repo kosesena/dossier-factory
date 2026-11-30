@@ -1,13 +1,16 @@
 """Page versions: which of them hold on a date, and the values their candidates give.
 
 A page version is what one ready build gathered from one URL: `{url, true_from,
-candidates}`, each candidate naming its `field` (and `title`, for `executives`). Pure; the
+candidates}`, each candidate naming its `field` (and `title`, for `executives`) and its
+page's `origin`. Pure; the
 caller passes the versions its ready builds gathered, in build order.
 """
 
 from datetime import UTC, datetime
 
-from .selection import FIELD_ORDER, select, select_executives
+from .selection import FIELD_ORDER, select, select_executives, select_investors
+
+SELECTIONS = {"executives": select_executives, "investors": select_investors}
 
 
 def utc_date(published_at):
@@ -46,7 +49,6 @@ def values_at(versions, true_at):
                   for c in version["candidates"]]
     fields = {}
     for name in FIELD_ORDER:
-        choose = select_executives if name == "executives" else select
-        field = choose([c for c in candidates if c["field"] == name])
+        field = SELECTIONS.get(name, select)([c for c in candidates if c["field"] == name])
         fields[name] = {key: field[key] for key in ("value", "true_from", "citations")}
     return fields

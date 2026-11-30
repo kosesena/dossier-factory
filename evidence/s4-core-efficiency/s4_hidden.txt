@@ -1,0 +1,6 @@
+https://ferncliff-foods.test/team searchable len 208 NO HINT 'Meet the people who run Ferncliff Foods day to day.\nIngrid Brennan is the chief executive ' ["('ceo', 'Priya Castillo')"]
+https://ferncliff-foods.test/about/leadership searchable len 352 hinted 'The people steering ferncliff-foods.test are listed below.\nThe finance team at ferncliff-f' ["('cfo', 'Dmitri Garrow')"]
+https://larkspur-health.test/about searchable len 376 hinted 'Larkspur Health makes remote physiotherapy apps for outpatient clinics.\nLarkspur Health tr' ["('hq_city', 'Plzen')"]
+https://ostrava-mobility.test/company searchable len 434 hinted 'Ostrava Mobility makes shared cargo e-bikes for city delivery couriers.\nThe registered nam' ["('legal_name', 'Ostrava Mobility s.r.o.')"]
+https://quillmate.test/about searchable len 309 hinted 'Quillmate makes contract drafting tools for mid-sized law firms.\nThe registered name of Qu' ["('hq_city', 'Manchester')"]
+5 of 217 pages show support only in a browser
