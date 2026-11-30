@@ -14,14 +14,16 @@ candidates).
 - `on_spend(units)` is called with a call's price before the call is sent, and with its
   negative if the call is refused with an error status or never sent; the sum is the build's
   spending, and never less than what the provider has charged.
-- `may_spend(units)` is asked right before each paid attempt. `False` means the call is not
-  made and nothing is reported; `True` is followed, with no `await` between, by
-  `on_spend(units)`. A batch that must make no further call keeps answering `False`.
+- `may_spend(units)` is asked right before each attempt, with 0 for a free one (collecting a
+  research run). `True` for a paid one is followed, with no `await` between, by
+  `on_spend(units)`. The first `False` ends the build's calls: that one and every later one,
+  free or cheaper, is not made, and the build completes with what it has. Calls already
+  sent are still waited for.
 - `budget` is the most this build may spend (never over 80). A batch passes each build its
   share, so that the build can plan (below).
-- `ok` is false on cancellation, and when no call succeeded although one was sent, or none
-  was sent for any reason but a budget. A build the budget stopped before its first call is
-  `ok` with every field unknown.
+- `ok` is false on cancellation, and when no call succeeded and either one that was sent
+  failed or none could be sent for any reason but a budget. So a build that a budget stopped
+  before any call failed is `ok`, with every field unknown if it got nothing.
 
 | Module | Responsibility |
 |---|---|

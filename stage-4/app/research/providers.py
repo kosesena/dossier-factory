@@ -7,8 +7,9 @@ is never answered (the process may be killed while it waits) costs its price. A 
 report takes it back when the attempt is refused with an error status, or never sent. Each
 attempt is bounded in time and the number of attempts is bounded, so every method returns.
 
-Right before an attempt is sent, `may_spend` is asked for its price (a budget shared with
-other builds); when it refuses, the call is not made.
+Right before each attempt is sent, free ones included, `may_spend` is asked for its price (a
+budget shared with other builds). Its first refusal ends the gateway's calls: the attempt is
+not made, and neither is any later one.
 """
 
 import asyncio
@@ -117,8 +118,8 @@ class Gateway:
 
     def __init__(self, on_spend, cancelled, may_spend=lambda _units: True, budget=BUDGET):
         self._budget = min(budget, BUDGET)
-        self._attempted = False             # an attempt was sent
-        self._withheld = False              # `may_spend` refused one
+        self._errored = False               # an attempt that was sent came to nothing
+        self._closed = False                # `may_spend` has refused: no more calls
         self._on_spend = on_spend
         self._cancelled = cancelled
         self._may_spend = may_spend
@@ -131,10 +132,10 @@ class Gateway:
 
     @property
     def failed(self):
-        """Whether the build's calls came to nothing: none succeeded, although some were
-        sent, or none could be sent for any reason but its budget."""
-        stopped_by_budget = self._withheld or self._budget < SEARCH_COST
-        return not self.succeeded and (self._attempted or not stopped_by_budget)
+        """Whether the build's calls came to nothing: none succeeded, and either one that was
+        sent failed or something other than a budget kept them from being sent."""
+        stopped_by_budget = self._closed or self._budget < SEARCH_COST
+        return not self.succeeded and (self._errored or not stopped_by_budget)
 
     async def search(self, query, *, retry_unanswered=False):
         """The (URL, snippet) of each result of a lite search; none when it fails."""
@@ -207,17 +208,18 @@ class Gateway:
                 async with self._slots:
                     if not self._may_start(may_start_late):
                         return None
-                    if cost and not self._may_spend(cost):
-                        self._withheld = True
+                    if not self._may_spend(cost):
+                        self._closed = True
                         return None
                     self._spend(cost)       # before the request leaves
                     held = 0
-                    self._attempted = True
                     try:
                         answer = await self._watched(attempt(), timeout)
                     except ExtractFailedError:
+                        self._errored = True
                         return None         # answered with no page: not refused
                     except ProviderError as error:
+                        self._errored = True
                         if error.status_code is not None:
                             self._spend(-cost)
                             held = cost
@@ -236,14 +238,19 @@ class Gateway:
                             self._reserved += cost
                             held = cost
                             retry_unanswered, wait = False, 0
-                    except (_Cancelled, TimeoutError):
+                    except _Cancelled:
+                        return None
+                    except TimeoutError:
+                        self._errored = True
                         return None
                     except WebRouterError:
+                        self._errored = True
                         # A request never sent (or, free anyway, a run not finished in time).
                         self._spend(-cost)
                         held = cost
                         return None
                     except Exception:  # noqa: BLE001  an answer the SDK could not read
+                        self._errored = True
                         return None
                     else:
                         self.succeeded = self.succeeded or counts_as_success
@@ -254,7 +261,8 @@ class Gateway:
 
     def _may_start(self, may_start_late):
         age = asyncio.get_running_loop().time() - self._started
-        return not self._cancelled() and (may_start_late or age < START_CUTOFF)
+        stopped = self._closed or self._cancelled()
+        return not stopped and (may_start_late or age < START_CUTOFF)
 
     async def _pause(self, seconds):
         """Sleep, waking early on cancellation."""

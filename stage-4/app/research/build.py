@@ -201,8 +201,9 @@ async def run_build(domain, *, on_spend, cancelled, may_spend=lambda _units: Tru
     """Research a normalised domain, and return promptly once `cancelled()` is true. Every
     call's price goes to `on_spend` before the call is sent; a negative amount takes it
     back when the provider refuses the call. The amounts' sum is what the build spent. Right
-    before each paid call, `may_spend(units)` may refuse it, for a budget shared with other
-    builds; the build then goes on with what it has. `budget` is what the build may spend
+    before each call, `may_spend(units)` may refuse it (0 units for a free one), for a budget
+    shared with other builds; the build then makes no more calls and completes with what it
+    has. `budget` is what the build may spend
     at most, never over 80."""
     gateway = Gateway(on_spend, cancelled, may_spend, budget)
     async with asyncio.TaskGroup() as group:
