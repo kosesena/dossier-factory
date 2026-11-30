@@ -74,6 +74,12 @@ def recandidate(state, name, **changes):
     changed["citations"] = [{key: entry[key] for key in ("url", "excerpt", "provider")}]
 
 
+def add_candidate(state, name, **changes):
+    """Add a copy of a field's candidate, keeping the field as the rule would make it."""
+    candidates = field(state, name)["candidates"]
+    dossier(state)["fields"][name] = select([*candidates, {**candidates[0], **changes}])
+
+
 def record(state):
     return state["idempotency"][0]
 
@@ -94,6 +100,10 @@ INVALID = {
     "bad publication time": lambda s: recandidate(s, "ceo", published_at="yesterday"),
     "publication time the rule cannot read": lambda s: recandidate(
         s, "ceo", published_at="2026-01-01T00:00:00z"),
+    "one page twice for a value": lambda s: add_candidate(s, "ceo"),
+    "one page twice, other sentence": lambda s: add_candidate(s, "ceo", excerpt="another"),
+    "retrieved by another build": lambda s: recandidate(
+        s, "ceo", retrieved_at="2026-02-01T09:00:00+00:00"),
     "missing retrieval time": lambda s: recandidate(s, "ceo", retrieved_at=None),
     "value the rule did not select": lambda s: field(s, "ceo").update(value="Sam Ortiz"),
     "status the rule does not give": lambda s: field(s, "ceo").update(status="contested"),
@@ -128,6 +138,11 @@ class ImportTest(unittest.TestCase):
     def test_domain_still_starting_with_www_round_trips(self):
         # A request for `www.www.a.test` is stored as `www.a.test`.
         exported = document("www.a.test")
+        self.assertEqual(export_document(import_document(exported)), exported)
+
+    def test_one_page_may_support_two_values(self):
+        exported = document()
+        add_candidate(exported["state"], "ceo", value="Sam Ortiz")
         self.assertEqual(export_document(import_document(exported)), exported)
 
     def test_stage1_export_gains_one_candidate_per_cited_page(self):
