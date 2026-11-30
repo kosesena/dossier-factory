@@ -1,0 +1,51 @@
+{
+  "kind": "post-review read-only timing-condition audit; no withdrawn candidate execution",
+  "harness_reports": [
+    {
+      "path": "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/checks/s4-product-d412-6daced1/harness-report.json",
+      "sha256": "c3021cc625c09debc0e3f5437b63f96a83db526ad321a0f3b611331cf091251c",
+      "started_at": "2026-11-30T22:02:18.071509+00:00",
+      "finished_at": "2026-11-30T22:03:33.712321+00:00",
+      "claimed_stage": "4"
+    },
+    {
+      "path": "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/checks/s4-verify-r3/report.json",
+      "sha256": "a6f9a17bd9daa8a29cc18dc86fcb390ed1902629a48f0946c0f344a6026fe4dd",
+      "started_at": "2026-11-30T21:52:07.855833+00:00",
+      "finished_at": "2026-11-30T21:53:18.929109+00:00",
+      "claimed_stage": "4"
+    },
+    {
+      "path": "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/checks/s4-verify-all-r3/stage-4/report.json",
+      "sha256": "62ba642d5e5f36bb7cc4b5106197ce065ae33417cbcdf0f682f4d05b530ad80b",
+      "started_at": "2026-11-30T21:56:36.081973+00:00",
+      "finished_at": "2026-11-30T21:57:44.092430+00:00",
+      "claimed_stage": "4"
+    }
+  ],
+  "builder_api_artifact": {
+    "path": "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/checks/s4-product-d412-6daced1/api.txt",
+    "mtime_utc": "2026-11-30T21:52:33.256240+00:00",
+    "sha256": "7293a3f5150dc558dc7414e9bb6bf9d7a0df3fecc71721c9f5b3e5cc10d540d1",
+    "internal_absolute_timestamps": false
+  },
+  "verifier_load_window": {
+    "elapsed_seconds": 17.95167595904786,
+    "approx_start_utc": "2026-11-30T21:59:23.382973+00:00",
+    "approx_finish_utc": "2026-11-30T21:59:41.334649+00:00",
+    "basis": "commands-upgrades.json final-write mtime minus recorded monotonic duration; not a precision UTC event log"
+  },
+  "conclusion": "Harness report windows disjoint. Builder API artifact mtime suggests its suite finished before verifier load, but no precise API start/end event log is available. Potential shared-host contention for earlier verifier work cannot be excluded. Retain timings as observed under possible host contention, not uncontended baseline estimates.",
+  "offline_check": {
+    "workdir": "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026",
+    "command": "python -m harness check /Users/kosesena/Desktop/dossier-factory/band-work/run-4/result --track dossier",
+    "exit_code": 1,
+    "problems": [
+      "README.md missing",
+      "FACTORY.md missing",
+      "dossier-runway.com.json missing",
+      "room.json missing"
+    ],
+    "reviewer_correction": "Initial invocation from parent directory could not import harness; rerun from kickoff directory produced only the four known pending human artifacts."
+  }
+}

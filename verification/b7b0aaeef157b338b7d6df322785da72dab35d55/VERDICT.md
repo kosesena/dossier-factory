@@ -54,3 +54,5 @@ Unchanged provider retry/cost/timeout code and the completed R1 failure/rate/una
 REVIEWER-NOTES.md records the pre-execution table refinement and corrected preliminary harness-status update. No fixture or reviewer error is counted as a product failure. All owned containers/network and disposable fault sources are removed; cleanup.json and integrity.json record closure. Harness is free. Offline submission check before commit/closure reports only pending human README.md, FACTORY.md, room.json and dossier-runway.com.json. Those submission artifacts remain outstanding.
 
 Next integrated candidate: replay F5 first with lowercase IPv6 and engine-emission positive controls, then changed-origin/import/restart regressions. Prior fixes F1/F2/F4 pass on this exact candidate; later product commits are unreviewed.
+
+Post-review condition note: TIMING-ADDENDUM.md audits a delayed builder overlap report using saved timestamps only. Timings are observed under possible shared-host contention; no checks reran and this BLOCK is unchanged.
