@@ -1,5 +1,10 @@
-"""Lineage header lines: who publishes a page, what kind it counts as, and its origin."""
+"""Lineage header lines: who publishes a page, what kind it counts as, and its origin.
 
+An origin is exactly what is derived here; it is stored as it is. So every host taken from
+a URL goes through `url_host`, which has one form for it whichever page names it.
+"""
+
+import ipaddress
 import re
 
 from .pages import KINDS, headers_of, normalised_host
@@ -17,15 +22,33 @@ def _domain(written):
     return domain if valid else None
 
 
+def url_host(url):
+    """The URL's host as a registrant or an origin: normalised as §4, then in lower case
+    throughout and without any further trailing dot. "" when there is no usable host: the
+    URL cannot be parsed, nothing but dots is left, it holds whitespace, or it has a `:` and
+    is not an IPv6 address."""
+    try:
+        host = normalised_host(url).rstrip(".")
+    except ValueError:
+        return ""
+    if ":" in host:
+        try:
+            ipaddress.IPv6Address(host.partition("%")[0])
+        except ValueError:
+            return ""
+        return host
+    return "" if any(map(str.isspace, host)) else host.lower().rstrip(".")
+
+
 def registrant_of(text, url):
     """The `Registrant` header's domain, or the host of the page's own URL."""
-    return _domain(headers_of(text).get("Registrant", "")) or normalised_host(url)
+    return _domain(headers_of(text).get("Registrant", "")) or url_host(url)
 
 
 def is_lookalike(text, url):
     """A page that states `Kind: own` under a registrant other than its own host."""
     return headers_of(text).get("Kind") == "own" and (
-        registrant_of(text, url) != normalised_host(url))
+        registrant_of(text, url) != url_host(url))
 
 
 def kind_of(text, url, domain):
@@ -33,22 +56,19 @@ def kind_of(text, url, domain):
     `own` only when its registrant is the company; otherwise it is an `aggregator`."""
     stated = headers_of(text).get("Kind")
     kind = stated if stated in KINDS else (
-        "own" if normalised_host(url) == domain else "aggregator")
+        "own" if url_host(url) == domain else "aggregator")
     if kind == "own" and registrant_of(text, url) != domain:
         return "aggregator"
     return kind
 
 
 def _canonical(text, url):
-    """The URL of the original this page says it copies, or None. A line from which no host
-    can be read is ignored."""
+    """The URL of the original this page says it copies, or None. A line without a usable
+    host is ignored."""
     canonical = headers_of(text).get("Canonical", "")
-    if canonical == url or not URL.fullmatch(canonical):
+    if canonical == url or not URL.fullmatch(canonical) or not url_host(canonical):
         return None
-    try:
-        return canonical if normalised_host(canonical) else None
-    except ValueError:                  # not a URL after all
-        return None
+    return canonical
 
 
 async def origin_of(url, text, domain, obtain, steps=0):
@@ -62,6 +82,6 @@ async def origin_of(url, text, domain, obtain, steps=0):
     if canonical:
         original = await obtain(canonical) if steps < MAX_CANONICAL_STEPS else None
         if original is None:
-            return normalised_host(canonical)
+            return url_host(canonical)
         return await origin_of(canonical, original, domain, obtain, steps + 1)
     return domain if is_lookalike(text, url) else registrant_of(text, url)

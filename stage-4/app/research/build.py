@@ -30,8 +30,8 @@ from dataclasses import dataclass
 from itertools import chain, zip_longest
 from urllib.parse import urlsplit
 
-from .lineage import kind_of, origin_of
-from .pages import as_excerpt, excerpts, normalised_host, prose_of, published_at, true_from
+from .lineage import kind_of, origin_of, url_host
+from .pages import as_excerpt, excerpts, prose_of, published_at, true_from
 from .providers import BUDGET, PROVIDER, Gateway, Research
 from .selection import FIELD_ORDER, select, select_executives, select_investors
 from .support import (
@@ -142,7 +142,7 @@ def reading_class(url, snippets, domain, cited):
     """How soon a page is worth reading, from where it is and what its snippets show."""
     if url in cited:
         return CITED
-    if normalised_host(url) == domain:
+    if url_host(url) == domain:
         return OWN
     names = (domain, company_name(domain))
     if any(any(name in snippet.lower() for name in names)
@@ -170,11 +170,8 @@ def reading_order(searches, domain, cited):
 
 
 def _fetchable(url):
-    """Whether the URL can be parsed and is a web page's. Any other is never read."""
-    try:
-        return urlsplit(url).scheme in ("http", "https")
-    except ValueError:
-        return False
+    """Whether the URL is a web page's, with a usable host. Any other is never read."""
+    return bool(url_host(url)) and urlsplit(url).scheme in ("http", "https")
 
 
 def _queries(budget):
