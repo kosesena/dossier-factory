@@ -14,6 +14,17 @@ service that keeps a company profile where every value cites the page excerpt th
 | `@product` | Claude Sonnet | API, browser screens, container |
 | `@verify` | Codex (a different model family, to lower the risk of a blind spot shared with the builders) | writes its own checks from the spec before reading code; PASS or BLOCK on an exact commit |
 
+## For judges: each rubric line, the measured value, and where to check it
+
+| Rubric line | Measured | Where to check |
+|---|---|---|
+| **Factory (40 %)** | 4 of 4 stages accepted by the factory's own verifier; the kickoff harness `--all --mode isolated` claims stage 4 (`docs/checks/harness-all-summary.json`). Mandates are generic: no endpoint, field or test of this track. 21 spec violations found and fixed before acceptance. 6 h 22 min, $378 at list prices | `FACTORY.md` §0, §4, §6; `mandates/`; `verification/<sha>/VERDICT.md` for all 18 candidates; tags `s1-accepted` … `s4-accepted` |
+| **Agent teamwork (20 %)** | **1** human message (the dispatch) among 7,116 room events. 4 seats on 2 model families. Commits: lead 30 (merges), product 31, core 25, verify 17. 18 candidates, 14 withdrawn on a finding | `room.json`; `git log --format=%an \| sort \| uniq -c`; `FACTORY.md` §0 (the one infrastructure action, a seat restart after a quota outage, no message) |
+| **Independent review** | In every stage `@verify` posted its check plan **before** the first candidate existed: 19:06 → 19:15, 21:25 → 21:30, 22:08 → 22:14, 00:08 → 00:16. On the first candidate all 122 shipped checks were green and it was still blocked (a founding year of 1700 was imported) | `room.json` timestamps; `FACTORY.md` §7 |
+| **Research economy (20 %)** | 9.90 units per correct field on the stage-4 sample workload (12 companies × 2 epochs, 1,832 units, 185 correct fields); a cheaper variant (1,490 units) was rejected because it could not show nothing correct was lost | `evidence/s4-core-efficiency/`; `FACTORY.md` §6. A local proxy, not the official score |
+| **App (20 %)** | Built to a visual design brief (bento cards, a monogram per company, status always in words). The verifier ran 333 layout checks over 110 screen/state-width combinations in one stage-3 review | `docs/screens/` (screenshots taken by `@product` at stage 4); `verification/b6aafe5…/VERDICT.md`; `stage-4/RUN.md` |
+| **Live web** | `dossier-runway.com.json`, built once from `stage-4/`: 1 known, 1 contested, 6 unknown, 80 units. Our weakest result; both values are wrong for Runway | `FACTORY.md` §8 |
+
 ## Result of this run
 
 - **All four stages accepted** in 6 h 22 min from one dispatch (30 Nov 2026 19:02 → 1 Dec 01:25),
@@ -41,6 +52,7 @@ service that keeps a company profile where every value cites the page excerpt th
 | `room.json` | the full room, exported from Band; the only human message is the dispatch |
 | `stage-1/` … `stage-4/` | one complete, buildable service per stage; each later stage started as a copy of the accepted earlier one |
 | `verification/<sha>/` | `@verify`'s plan, evidence and `REPORT.md` for every reviewed candidate; tags `stage-N-accepted` point at the PASS |
+| `docs/` | screenshots of the stage-4 app taken by `@product` during the run, and the harness summary; copied here by the human after the run |
 | `dossier-runway.com.json` | `GET /dossiers/runway.com` from the highest accepted stage, built once against the live web on 1 Dec 2026 (see `FACTORY.md` §8) |
 
 Every commit's author is the seat that wrote it (`git log --format='%an' | sort | uniq -c`).
