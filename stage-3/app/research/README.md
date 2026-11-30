@@ -6,8 +6,10 @@ seven fields is `{value, status, citations, candidates, true_from}`; candidates 
 `value, url, excerpt, provider, kind, published_at, true_from, selected`, ranked, and an
 executive's also `title`. `versions` holds one `{url, true_from, candidates}` for each page
 whose browser text the build got, with or without candidates; each candidate names its
-`field`. The caller adds `retrieved_at` and `learned_at`. `on_spend(units)` is called for
-each charge as it is made.
+`field`. The caller adds `retrieved_at` and `learned_at`. `on_spend(units)` is called with a
+call's price before the call is sent, and with its negative if the call is refused with an
+error status or never sent; the sum is the build's spending, and never less than what the
+provider has charged.
 
 | Module | Responsibility |
 |---|---|
@@ -45,7 +47,9 @@ it. Every page a research answer cites is read, whether or not its citation supp
 
 - **Spend:** a call reserves its price before its first attempt and keeps it across retries,
   so calls are paid for in the order they start. Research is reserved first, then the
-  searches, then renders best first. SDK retries are off.
+  searches, then renders best first. Each attempt counts as spent from before it is sent,
+  since a call still unanswered when the process dies costs its price; a refusal gives the
+  units back. SDK retries are off.
 - **Retries:** a 429 is retried 1.02 s after it (longer only if `Retry-After` asks), up to
   four times; 5xx once, after 0.3 s. These are free. An unanswered attempt costs full price;
   only the domain search is retried after one, once.
