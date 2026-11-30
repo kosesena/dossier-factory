@@ -66,7 +66,7 @@ def _dossier(value: object, from_stage1: bool) -> Dossier:
     if from_stage1:
         fields = {name: stage1_field(name, stored[name], researched_at) for name in FIELD_NAMES}
     else:
-        fields = {name: stage2_field(name, stored[name]) for name in FIELD_NAMES}
+        fields = {name: stage2_field(name, stored[name], researched_at) for name in FIELD_NAMES}
     if researched_at is None:
         # No build ever completed ready.
         require(item["outcome"] == "failed" and fields == unknown_fields())

@@ -1,7 +1,7 @@
 """A dossier field as found in an export: of this stage, or of stage 1.
 
-A stage-2 field must equal what the selection rule makes of its candidates. A
-stage-1 export recorded only the citations of each field's value, so each cited
+A stage-2 field must hold candidates a build could have gathered and equal what
+the selection rule makes of them. A stage-1 export recorded only the citations of each field's value, so each cited
 page becomes one candidate of unrecorded kind and publication time.
 """
 
@@ -53,9 +53,12 @@ def _candidate(name: str, value: object) -> dict:
     return item
 
 
-def stage2_field(name: str, value: object) -> dict:
+def stage2_field(name: str, value: object, researched_at: str | None) -> dict:
     result = an_object(value, ("value", "status", "citations", "candidates"))
     candidates = [_candidate(name, item) for item in an_array(result["candidates"])]
+    # One candidate per value and page, all gathered by the last build that completed.
+    require(len({(item["value"], item["url"]) for item in candidates}) == len(candidates))
+    require(all(item["retrieved_at"] == researched_at for item in candidates))
     require(result == select(candidates))
     return result
 
