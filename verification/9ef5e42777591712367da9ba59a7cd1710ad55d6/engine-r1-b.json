@@ -1,0 +1,296 @@
+[
+  {
+    "check": "A.2 example: Dana Ruiz has led Acme Robotics as chief executive since 2021.",
+    "expected": "Dana Ruiz",
+    "actual": "Dana Ruiz",
+    "ok": true
+  },
+  {
+    "check": "A.2 example: Acme Robotics CEO: Sam Ortiz.",
+    "expected": "Sam Ortiz",
+    "actual": "Sam Ortiz",
+    "ok": true
+  },
+  {
+    "check": "A.2 wrong company: Acme Roboticsx CEO: Sam Ortiz.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.2 whole phrase: Acme Robotics CEOship: Sam Ortiz.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.2 whitespace: Acme  Robotics CEO: Sam\tOrtiz.",
+    "expected": "Sam Ortiz",
+    "actual": "Sam Ortiz",
+    "ok": true
+  },
+  {
+    "check": "A.3 negation: Acme Robotics is reportedly in talks to raise $40M.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.3 former: Acme Robotics former CEO: Dana Ruiz.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.3 no HQ phrase: Acme Robotics opened a sales office in Porto.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 Unicode: Acme Robotics is based in Z\u00fcrich.",
+    "expected": "Z\u00fcrich",
+    "actual": "Z\u00fcrich",
+    "ok": true
+  },
+  {
+    "check": "A.4 place hyphen: Acme Robotics is based in Baden-Baden.",
+    "expected": "Baden-Baden",
+    "actual": "Baden-Baden",
+    "ok": true
+  },
+  {
+    "check": "A.4 longest place: Acme Robotics is based in New York City.",
+    "expected": "New York City",
+    "actual": "New York City",
+    "ok": true
+  },
+  {
+    "check": "A.4 lowercase place: Acme Robotics is based in berlin.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 four names: Acme Robotics CEO Anna Maria Clara Ruiz.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 names Unicode: Acme Robotics CEO \u00c4nne M\u00fcller.",
+    "expected": "\u00c4nne M\u00fcller",
+    "actual": "\u00c4nne M\u00fcller",
+    "ok": true
+  },
+  {
+    "check": "A.4 amount year: Acme Robotics founded with $2014.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 year boundaries: Acme Robotics founded in 1799.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 year boundaries: Acme Robotics founded in 1800.",
+    "expected": 1800,
+    "actual": 1800,
+    "ok": true
+  },
+  {
+    "check": "A.4 year boundaries: Acme Robotics founded in 2099.",
+    "expected": 2099,
+    "actual": 2099,
+    "ok": true
+  },
+  {
+    "check": "A.4 year boundaries: Acme Robotics founded in 2100.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 ambiguous years: Acme Robotics founded in 2014 or 2015.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 range inside bin: Acme Robotics has 51-200 employees.",
+    "expected": "51-200",
+    "actual": "51-200",
+    "ok": true
+  },
+  {
+    "check": "A.4 range crosses bin: Acme Robotics has 50-200 employees.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 decimal count: Acme Robotics has 10.0 employees.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 bad grouping: Acme Robotics has 1,20 employees.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 zero count: Acme Robotics has 0 employees.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 attached number: Acme Robotics has a120 employees.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 amount exclusion: Acme Robotics employees invested $120.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 money same: Acme Robotics raised $12M and 12 million dollars.",
+    "expected": 12000000,
+    "actual": 12000000,
+    "ok": true
+  },
+  {
+    "check": "A.4 money conflict: Acme Robotics raised $12M and $13M.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 fractional dollars: Acme Robotics raised $12.5.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 decimal million: Acme Robotics raised USD 12.5 million.",
+    "expected": 12500000,
+    "actual": 12500000,
+    "ok": true
+  },
+  {
+    "check": "A.4 bad money grouping: Acme Robotics raised $12,34.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 no malformed suffix amount: Acme Robotics raised 12,34 dollars.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 legal shortest: Acme Robotics registered as Acme Robotics Pty Ltd.",
+    "expected": "Acme Robotics Pty Ltd",
+    "actual": "Acme Robotics Pty Ltd",
+    "ok": true
+  },
+  {
+    "check": "A.4 legal suffix exact: Acme Robotics legal name Acme Robotics inc.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "A.4 suffix no split: Acme Robotics, Inc. is its legal name.",
+    "expected": "Acme Robotics, Inc.",
+    "actual": "Acme Robotics, Inc.",
+    "ok": true
+  },
+  {
+    "check": "A.1 two sentences: Acme Robotics founded in 2014. It grew.",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  },
+  {
+    "check": "\u00a79 concurrent 81 one-unit calls stop exactly at 80",
+    "expected": 80,
+    "actual": 80,
+    "ok": true
+  },
+  {
+    "check": "\u00a79 no over-budget request started",
+    "expected": 80,
+    "actual": 80,
+    "ok": true
+  },
+  {
+    "check": "\u00a79 boundary initial=78 call=1",
+    "expected": 79,
+    "actual": 79,
+    "ok": true
+  },
+  {
+    "check": "\u00a79 boundary initial=79 call=1",
+    "expected": 80,
+    "actual": 80,
+    "ok": true
+  },
+  {
+    "check": "\u00a79 boundary initial=80 call=1",
+    "expected": 80,
+    "actual": 80,
+    "ok": true
+  },
+  {
+    "check": "\u00a79 boundary initial=54 call=25",
+    "expected": 79,
+    "actual": 79,
+    "ok": true
+  },
+  {
+    "check": "\u00a79 boundary initial=55 call=25",
+    "expected": 80,
+    "actual": 80,
+    "ok": true
+  },
+  {
+    "check": "\u00a79 boundary initial=56 call=25",
+    "expected": 56,
+    "actual": 56,
+    "ok": true
+  },
+  {
+    "check": "\u00a79 connection failure full cost",
+    "expected": 25,
+    "actual": 25,
+    "ok": true
+  },
+  {
+    "check": "\u00a79 refusal cost zero",
+    "expected": 0,
+    "actual": 0,
+    "ok": true
+  },
+  {
+    "check": "G3 cancellation returns without next call",
+    "expected": false,
+    "actual": false,
+    "ok": true
+  },
+  {
+    "check": "\u00a71.1 negation rejected",
+    "expected": null,
+    "actual": null,
+    "ok": true
+  }
+]

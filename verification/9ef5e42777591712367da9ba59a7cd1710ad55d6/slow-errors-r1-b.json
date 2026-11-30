@@ -1,0 +1,10 @@
+[
+  {
+    "check": "\u00a78 each error answer <=1s; entire build <=10s",
+    "elapsed_seconds": 11.323792797978967,
+    "ok": false,
+    "build_ok": false,
+    "charged_units": 0,
+    "simulation": true
+  }
+]
