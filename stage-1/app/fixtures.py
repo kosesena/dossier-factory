@@ -7,7 +7,7 @@ from app.clock import parse_timestamp
 from app.errors import invalid, malformed
 from app.passwords import hash_password
 from app.requests import string_field
-from app.state import State, User
+from app.state import ID_LIMIT, State, User
 
 USER_LIMIT = 1000
 
@@ -33,8 +33,8 @@ async def load_fixture(fixture: dict) -> tuple[State, datetime]:
     for unique in ("id", "email"):
         if len({user[unique] for user in users}) != len(users):
             raise invalid(f"Two users share an {unique}.")
-    if any(not 1 <= len(user["id"]) <= 64 for user in users):
-        raise invalid("A user id must be 1 to 64 characters.")
+    if any(not 1 <= len(user["id"]) <= ID_LIMIT for user in users):
+        raise invalid(f"A user id must be 1 to {ID_LIMIT} characters.")
     hashes = await asyncio.gather(*(hash_password(user["password"]) for user in users))
     state = State()
     for user, password_hash in zip(users, hashes):
