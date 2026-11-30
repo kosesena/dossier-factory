@@ -1,0 +1,42 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 283B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 64B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 122.41kB 0.0s done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/python:3.12-slim@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f
+#5 resolve docker.io/library/python:3.12-slim@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f 0.1s done
+#5 DONE 0.1s
+
+#6 [2/5] WORKDIR /srv
+#6 CACHED
+
+#7 [3/5] COPY requirements.txt .
+#7 CACHED
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [5/5] COPY app ./app
+#9 DONE 0.1s
+
+#10 exporting to image
+#10 exporting layers 0.1s done
+#10 exporting manifest sha256:92b9c7075ee292803654b1308243f82f6e9a9f6e0d04137d1a17928c687e86cf done
+#10 exporting config sha256:7ca5b8eac7daa191f4cfd67154055d4a86f9b0d234d90a98e66bc51cf0ccd2a7 done
+#10 exporting attestation manifest sha256:1764d2a9162e8e5d8f3d6594d47e2206808881abdb3946aa254cdeb28bbea908 done
+#10 exporting manifest list sha256:574ad70cb344f4b3bbf090ef34764a24be4b63d557d90c60d461d2540fc1367f done
+#10 naming to docker.io/library/s2-verify-r2:latest done
+#10 unpacking to docker.io/library/s2-verify-r2:latest 0.0s done
+#10 DONE 0.2s
