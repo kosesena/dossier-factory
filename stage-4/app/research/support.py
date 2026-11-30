@@ -21,7 +21,13 @@ STATEMENT_PHRASES = {
     "cfo": ("chief financial officer", "CFO"),
     "coo": ("chief operating officer", "COO"),
     "cto": ("chief technology officer", "CTO"),
+    "investors": ("investor", "investors", "led by", "backed by", "participated"),
 }
+# A run of two or more capitalised words ending in one of these names an investor.
+INVESTOR_ENDINGS = ("Ventures", "Capital", "Partners", "Fund", "Investments", "Holdings",
+                    "Equity")
+# Directly after these, in a sentence with an amount, any run is an investor's name.
+ROUND_LEADS = ("led by", "backed by")
 NEGATING_PHRASES = ("in talks to", "plans to", "planning to", "wants to", "expects to",
                     "hopes to", "aims to", "seeking", "could", "would", "might", "reportedly",
                     "rumoured", "former", "formerly", "will become", "not")
@@ -191,14 +197,37 @@ def _headcounts(sentence, _domain):
     return [headcount_range(int(n)) for n in counts if int(n) >= 1]
 
 
+def _investor_names(sentence, domain):
+    """Every investor name in the sentence, in order. Occurrences of the company's name and
+    of the statement phrases are blanked in place, so that they separate the words around
+    them."""
+    def blanked(text, pattern):
+        return pattern.sub(lambda match: "\0" * len(match.group()), text)
+
+    remaining = blanked(sentence, _phrase(company_name(domain)))
+    for pattern in STATEMENTS["investors"]:
+        remaining = blanked(remaining, pattern)
+    runs = _capitalised_runs(remaining, (" ",))
+    found = {start: remaining[start:end] for start, end, words in runs
+             if words >= 2 and remaining[start:end].split(" ")[-1] in INVESTOR_ENDINGS}
+    if _amount_matches(sentence):
+        starts = {start: remaining[start:end] for start, end, _ in runs}
+        for lead in ROUND_LEADS:
+            for match in _phrase(lead).finditer(sentence):
+                start = match.end() + 1
+                if sentence[match.end():start] == " " and start in starts:
+                    found[start] = starts[start]
+    return list(dict.fromkeys(found[start] for start in sorted(found)))
+
+
 VALUE_READERS = {"legal_name": _legal_names, "hq_city": _hq_cities,
                  "ceo": partial(_people, title="ceo"), "founded_year": _years,
                  "headcount_range": _headcounts, "funding_total": _amounts,
                  **{title: partial(_people, title=title) for title in EXECUTIVE_TITLES}}
 
 
-def supported_value(excerpt, domain, field):
-    """A.2: the one value the excerpt supports for the field of the company, or None."""
+def _statement(excerpt, domain, field):
+    """The excerpt, collapsed, when it satisfies A.2's rules 1 to 4 for the field."""
     text = collapse(excerpt)
     if len(sentences(text)) != 1:
         return None
@@ -208,5 +237,21 @@ def supported_value(excerpt, domain, field):
         return None
     if any(phrase.search(text) for phrase in NEGATIONS):
         return None
-    values = set(VALUE_READERS[field](text, domain))
+    return text
+
+
+def supported_value(excerpt, domain, field):
+    """A.2: the one value the excerpt supports for the field of the company, or None."""
+    text = _statement(excerpt, domain, field)
+    values = set(VALUE_READERS[field](text, domain)) if text else set()
     return values.pop() if len(values) == 1 else None
+
+
+def supported_values(excerpt, domain, field):
+    """Every value the excerpt supports for the field: for `investors`, each investor name
+    it contains, in place of A.2's fifth rule; for any other field, at most one."""
+    if field == "investors":
+        text = _statement(excerpt, domain, field)
+        return _investor_names(text, domain) if text else []
+    value = supported_value(excerpt, domain, field)
+    return [] if value is None else [value]

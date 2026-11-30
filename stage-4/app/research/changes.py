@@ -4,6 +4,8 @@ Pure. `before` and `after` are the stored fields (selection's shape) as they sto
 the build and as it leaves them. Every `change` and `correction` also goes to the feed.
 """
 
+from .selection import member_true_from
+
 
 def entry_type(name, before, after, *, first_ready):
     """`initial`, `change`, `correction`, or None when the build adds nothing for the
@@ -12,6 +14,8 @@ def entry_type(name, before, after, *, first_ready):
         return None if after["value"] is None else "initial"
     if name == "executives":
         return _executives_type(_members(before), _members(after))
+    if name == "investors":
+        return _investors_type(before, after)
     if _same(before["value"], after["value"]):
         return None
     corrected = (before["value"] is not None and after["value"] is not None
@@ -33,6 +37,22 @@ def _on_or_before(new, old):
 def _members(field):
     """Each title's selected candidate."""
     return {c["title"]: c for c in field["candidates"] if c["selected"]}
+
+
+def _investors_type(before, after):
+    """Typed by name: a name added is a correction when its date is on or before the
+    earlier value's; a name removed never is. The entry is a correction when every name in
+    one value alone is one."""
+    earlier = {name.strip() for name in before["value"] or ()}
+    later = {name.strip() for name in after["value"] or ()}
+    if earlier == later:
+        return None
+    corrected = not earlier - later and all(
+        _on_or_before(
+            member_true_from([c for c in after["candidates"] if c["value"].strip() == name]),
+            before["true_from"])
+        for name in later - earlier)
+    return "correction" if corrected else "change"
 
 
 def _executives_type(before, after):
