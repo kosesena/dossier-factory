@@ -34,14 +34,15 @@ async def create(request: Request) -> JsonResponse:
     body = await read_json_object(request)
     state, user = authenticate(request)
 
-    def operation() -> tuple[int, dict]:
+    def operation() -> tuple[int, dict, dict]:
         domain = normalise_domain(string_field(body, "domain"))
         dossier = state.dossiers.get(domain)
         if dossier is not None:
-            return 200, _handle(dossier)
+            return 200, _handle(dossier), {}
         dossier = state.dossiers[domain] = Dossier(new_id("d"), domain)
-        request.app.state.builds.start(state, dossier, request.app.state.clock.timestamp())
-        return 202, _handle(dossier)
+        started = request.app.state.builds.start(
+            state, dossier, request.app.state.clock.timestamp())
+        return 202, _handle(dossier), {"dossiers": [dossier], "started": started}
 
     meaningful = {"domain": body["domain"]} if "domain" in body else {}
     return run_once(request, state, user, key, meaningful, operation)
@@ -51,10 +52,11 @@ async def refresh(request: Request) -> JsonResponse:
     state, user = authenticate(request)
     key = idempotency_key(request)
 
-    def operation() -> tuple[int, dict]:
+    def operation() -> tuple[int, dict, dict]:
         dossier = _find(state, request.path_params["domain"])
-        request.app.state.builds.start(state, dossier, request.app.state.clock.timestamp())
-        return 202, _handle(dossier)
+        started = request.app.state.builds.start(
+            state, dossier, request.app.state.clock.timestamp())
+        return 202, _handle(dossier), {"started": started}
 
     return run_once(request, state, user, key, {}, operation)
 

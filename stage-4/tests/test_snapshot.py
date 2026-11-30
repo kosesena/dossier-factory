@@ -27,7 +27,8 @@ def candidate(value) -> dict:
 def stage2_selection(candidates) -> dict:
     """A field as stage 2 stored it: the selection without what stage 3 added."""
     result = select(candidates)
-    del result["true_from"]
+    for added_later in ("true_from", "origins", "corroborated"):
+        del result[added_later]
     return result
 
 
@@ -129,7 +130,7 @@ INVALID = {
     "value the rule did not select": lambda s: field(s, "ceo").update(value="Sam Ortiz"),
     "status the rule does not give": lambda s: field(s, "ceo").update(status="contested"),
     "known without citation": lambda s: field(s, "ceo").update(citations=[]),
-    "other schema": lambda s: s.update(schema=4),
+    "other schema": lambda s: s.update(schema=5),
     "long dossier id": lambda s: dossier(s).update(dossier_id="d" * 65),
     "empty dossier id": lambda s: dossier(s).update(dossier_id=""),
     "long user id": lambda s: s["users"][0].update(user_id="u" * 65),
@@ -158,7 +159,7 @@ def upgrade(exported: dict) -> dict:
 
 class ImportTest(unittest.TestCase):
     def assert_upgrade_is_stable(self, upgraded):
-        self.assertEqual(upgraded["state"]["schema"], 3)
+        self.assertEqual(upgraded["state"]["schema"], 4)
         self.assertEqual(upgrade(upgraded), upgraded)
 
     def test_stage2_export_becomes_one_ready_build(self):
@@ -172,6 +173,9 @@ class ImportTest(unittest.TestCase):
         self.assertEqual(build["fields"]["executives"]["status"], "unknown")
         self.assertEqual([e["type"] for e in record["history"]["ceo"]], ["initial"])
         self.assertEqual(record["history"]["executives"], [])
+        self.assertEqual(record["history"]["investors"], [])
+        self.assertEqual(build["fields"]["investors"]["status"], "unknown")
+        self.assertEqual(build["fields"]["ceo"]["origins"], ["a.test"])
         self.assertEqual(upgraded["state"]["changes"], [])
 
     def test_publication_date_in_utc_gives_true_from(self):

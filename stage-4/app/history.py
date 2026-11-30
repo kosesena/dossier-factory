@@ -8,15 +8,17 @@ from datetime import datetime
 
 from app.clock import parse_timestamp
 from app.research.changes import entry_type
-from app.research.selection import select, select_executives
-from app.state import ALL_FIELDS, EXECUTIVES, Build, Dossier, State
+from app.research.selection import select, select_executives, select_investors
+from app.standing import corroborated_since
+from app.state import ALL_FIELDS, EXECUTIVES, INVESTORS, Build, Dossier, State
 
 VERSION_CANDIDATE_KEYS = ("field", "value", "url", "excerpt", "provider", "kind",
-                          "published_at", "true_from")
+                          "published_at", "true_from", "origin")
+_SELECTIONS = {EXECUTIVES: select_executives, INVESTORS: select_investors}
 
 
 def selection_for(name: str):
-    return select_executives if name == EXECUTIVES else select
+    return _SELECTIONS.get(name, select)
 
 
 def identity(name: str, candidate: dict) -> tuple:
@@ -34,7 +36,8 @@ def _first_learned(dossier: Dossier) -> dict:
     return learned
 
 
-def _kept(candidate: dict) -> dict:
+def version_candidate(candidate: dict) -> dict:
+    """The parts of a candidate that a page version keeps."""
     keys = VERSION_CANDIDATE_KEYS + (("title",) if candidate["field"] == EXECUTIVES else ())
     return {key: candidate[key] for key in keys}
 
@@ -57,14 +60,9 @@ def history_entry(kind: str, result: dict, learned_at: str) -> dict:
 
 
 def record_failure(dossier: Dossier, time: str, spent_units: int) -> None:
+    """A build that leaves the fields as they were; only its spending is kept."""
     dossier.builds.append(Build(time, "failed", spent_units))
     dossier.outcome = "failed"
-
-
-def record_interrupted(dossier: Dossier, time: str, spent_units: int) -> None:
-    """Account for a build the process did not survive. Its spending counts from its
-    time on, but it never finished, so the dossier's state is left as it was."""
-    dossier.builds.append(Build(time, "failed", spent_units))
 
 
 def build_effects(dossier: Dossier, versions: list, time: str) -> tuple[dict, list]:
@@ -86,6 +84,7 @@ def build_effects(dossier: Dossier, versions: list, time: str) -> tuple[dict, li
             result["learned_at"] = previous[name]["learned_at"]
         else:
             result["learned_at"] = time
+        result["corroborated_since"] = corroborated_since(dossier, name, result, time)
         if kind is not None:
             before = None if previous is None else previous[name]["value"]
             entries.append((name, history_entry(kind, result, time), before))
@@ -105,7 +104,7 @@ def record_ready(state: State, dossier: Dossier, time: str, spent_units: int,
                  gathered: list) -> list[dict]:
     """Add a completed build and return the feed entries it adds."""
     versions = [{"url": version["url"], "true_from": version["true_from"],
-                 "candidates": [_kept(candidate) for candidate in version["candidates"]]}
+                 "candidates": [version_candidate(c) for c in version["candidates"]]}
                 for version in gathered]
     fields, entries = build_effects(dossier, versions, time)
     added = []

@@ -22,15 +22,20 @@ from app.storage import Store
 DAY = "2026-03-{:02d}T09:00:00+00:00"
 
 
-def version(url, true_from, **found):
-    """A page version; each keyword is a field or executive title and the name it states."""
+def version(url, true_from, origin=None, investor=None, **found):
+    """A page version; each keyword is a field or executive title and the name it states.
+    Its origin is its host unless given."""
+    shared = {"url": url, "excerpt": "", "provider": "nimble", "kind": "own",
+              "published_at": None, "true_from": true_from,
+              "origin": origin or url.split("/")[2]}
     candidates = []
     for name, value in found.items():
         label = {"title": name} if name in ("cfo", "coo", "cto") else {}
-        candidates.append({
-            "field": "executives" if label else name, **label, "value": value, "url": url,
-            "excerpt": f"a sentence stating {value}", "provider": "nimble", "kind": "own",
-            "published_at": None, "true_from": true_from})
+        candidates.append({**shared, "field": "executives" if label else name, **label,
+                           "value": value, "excerpt": f"a sentence stating {value}"})
+    if investor:
+        candidates.append({**shared, "field": "investors", "value": investor,
+                           "excerpt": f"a sentence naming {investor}"})
     return {"url": url, "true_from": true_from, "candidates": candidates}
 
 
@@ -136,6 +141,46 @@ INVALID = {
     "selected value the rule does not give": lambda s: s["dossiers"][0]["builds"][0]["fields"]
         ["ceo"].update(value="Someone Else"),
 }
+
+
+class CorroborationTest(unittest.TestCase):
+    def build(self, day, *versions):
+        record_ready(self.state, self.dossier, DAY.format(day), 1, list(versions))
+        return self.dossier.fields
+
+    def setUp(self):
+        self.state = State()
+        self.dossier = self.state.dossiers["a.test"] = Dossier("d_1", "a.test")
+
+    def test_standing_origins_gather_across_builds_while_the_value_holds(self):
+        first = self.build(1, version("https://a.test/", "2025-01-01", ceo="Dana Ruiz"))
+        self.assertIsNone(first["ceo"]["corroborated_since"])
+        # Only another origin is seen now; the first one still stands.
+        second = self.build(2, version("https://b.test/", "2025-01-01", ceo="Dana Ruiz"))
+        self.assertEqual((second["ceo"]["corroborated"], second["ceo"]["corroborated_since"]),
+                         (False, DAY.format(2)))
+        third = self.build(3, version("https://b.test/", "2025-01-01", ceo="Dana Ruiz"))
+        self.assertEqual(third["ceo"]["corroborated_since"], DAY.format(2))
+
+    def test_pages_of_one_origin_are_one_source(self):
+        fields = self.build(1, version("https://a.test/", None, ceo="Dana Ruiz"),
+                            version("https://copy.test/", None, origin="a.test",
+                                    ceo="Dana Ruiz"))
+        self.assertIsNone(fields["ceo"]["corroborated_since"])
+
+    def test_a_new_value_starts_with_no_standing_origin(self):
+        self.build(1, version("https://a.test/", "2025-01-01", ceo="Dana Ruiz"),
+                   version("https://b.test/", "2025-01-01", ceo="Dana Ruiz"))
+        self.build(2, version("https://a.test/", "2026-01-01", ceo="Lee Park"))
+        back = self.build(3, version("https://b.test/", "2027-01-01", ceo="Dana Ruiz"))
+        self.assertIsNone(back["ceo"]["corroborated_since"])
+
+    def test_every_executive_needs_two_origins(self):
+        pages = (version("https://a.test/", None, cfo="Ana Silva", cto="Ben Okafor"),
+                 version("https://b.test/", None, cfo="Ana Silva"))
+        self.assertIsNone(self.build(1, *pages)["executives"]["corroborated_since"])
+        later = self.build(2, *pages, version("https://c.test/", None, cto="Ben Okafor"))
+        self.assertEqual(later["executives"]["corroborated_since"], DAY.format(2))
 
 
 class SnapshotTest(unittest.TestCase):

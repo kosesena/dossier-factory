@@ -15,20 +15,26 @@ from app.checks import an_array, an_object, count, filled, require, text, timest
 from app.domains import is_host_name, normalise_domain
 from app.errors import invalid
 from app.history import build_effects, feed_entry
-from app.imported_fields import as_json, version
+from app.imported_fields import as_json, check_pages, version
 from app.passwords import is_password_hash
-from app.state import (ALL_FIELDS, ID_LIMIT, IDEMPOTENCY_KEY_LIMIT, Build, Dossier,
-                       IdempotencyKey, IdempotencyRecord, State, User)
-from app.upgrade import upgraded_dossier
+from app.state import (ALL_FIELDS, BATCH_BUDGET_LIMIT, BATCH_DOMAIN_LIMIT, ID_LIMIT,
+                       IDEMPOTENCY_KEY_LIMIT, Batch, Build, Dossier, IdempotencyKey,
+                       IdempotencyRecord, State, User)
+from app.upgrade import upgraded_dossier, upgraded_stage3_dossier
 
 log = logging.getLogger(__name__)
 
 TRACK = "dossier"
 FORMAT_VERSION = 1
-# The shape of `state`. Stage 1 exported none and stage 2 exported 2.
-SCHEMA = 3
+# The shape of `state`. Stage 1 exported none; stages 2 and 3 exported 2 and 3.
+SCHEMA = 4
 _STAGE2_SCHEMA = 2
+_STAGE3_SCHEMA = 3
 _PARTS = ("users", "tokens", "dossiers", "idempotency")
+# The parts a schema holds beyond those.
+_MORE_PARTS = {_STAGE2_SCHEMA: ("schema",), _STAGE3_SCHEMA: ("schema", "changes"),
+               SCHEMA: ("schema", "changes", "batches")}
+_BATCH_KEYS = ("batch_id", "user_id", "budget_units", "spent_units", "domains")
 _CHANGE_KEYS = ("seq", "domain", "field", "type", "from", "to", "true_from", "learned_at")
 
 
@@ -56,6 +62,12 @@ def change_record(change: dict) -> dict:
     return change
 
 
+def batch_record(batch: Batch, spent_units: int) -> dict:
+    return {"batch_id": batch.batch_id, "user_id": batch.user_id,
+            "budget_units": batch.budget_units, "spent_units": spent_units,
+            "domains": list(batch.domains)}
+
+
 def export_parts(state: State) -> dict:
     return {
         "users": [user_record(user) for user in state.users.values()],
@@ -64,6 +76,8 @@ def export_parts(state: State) -> dict:
         "idempotency": [idempotency_row(claim, record)
                         for claim, record in state.idempotency.items()],
         "changes": list(state.changes),
+        # As its dossiers are: without what builds still running have spent.
+        "batches": [batch_record(b, b.settled_units) for b in state.batches.values()],
     }
 
 
@@ -94,17 +108,6 @@ def _build(value: object) -> Build:
     return Build(time, "ready", spent_units, an_object(item["fields"], ALL_FIELDS), versions)
 
 
-def _check_pages(versions: list) -> None:
-    """One version for each page a build gathered, its candidates dated as the page is
-    and each stated once."""
-    require(len({entry["url"] for entry in versions}) == len(versions))
-    found = [(c["field"], c.get("title"), c["value"], c["url"], c)
-             for entry in versions for c in entry["candidates"]]
-    require(len({item[:4] for item in found}) == len(found))
-    require(all(c["true_from"] == entry["true_from"]
-                for entry in versions for c in entry["candidates"]))
-
-
 def _replay(dossier: Dossier) -> list[dict]:
     """Make the dossier again from its builds' times and page versions. Every stored
     field (with its selection and `learned_at`s) and the history must be exactly what
@@ -113,7 +116,7 @@ def _replay(dossier: Dossier) -> list[dict]:
     feed = []
     for build in dossier.builds:
         if build.outcome == "ready":
-            _check_pages(build.versions)
+            check_pages(build.versions)
             fields, entries = build_effects(again, build.versions, build.time)
             require(as_json(fields) == as_json(build.fields))
             for name, entry, before in entries:
@@ -163,6 +166,8 @@ def _add_dossiers(state: State, items: list, schema: int | None) -> dict[str, li
     for value in items:
         if schema == SCHEMA:
             dossier = _current_dossier(value)
+        elif schema == _STAGE3_SCHEMA:
+            dossier = upgraded_stage3_dossier(value)
         else:
             dossier = upgraded_dossier(value, from_stage1=schema is None)
         _domain(dossier.domain)
@@ -189,13 +194,53 @@ def _add_changes(state: State, items: list, feeds: dict[str, list]) -> None:
     require(as_json(found) == as_json(feeds))
 
 
-def _check_request(claim: IdempotencyKey, fingerprint: str, domain: str) -> None:
-    """The claimed request must be one of the two idempotent writes, for `domain`."""
+def _add_batches(state: State, items: list) -> None:
+    for value in items:
+        item = an_object(value, _BATCH_KEYS)
+        batch_id = filled(item["batch_id"], ID_LIMIT)
+        require(batch_id not in state.batches and text(item["user_id"]) in state.users)
+        budget = count(item["budget_units"])
+        require(1 <= budget <= BATCH_BUDGET_LIMIT and count(item["spent_units"]) <= budget)
+        domains = tuple(_domain(entry) for entry in an_array(item["domains"]))
+        require(1 <= len(domains) <= BATCH_DOMAIN_LIMIT and len(set(domains)) == len(domains))
+        require(all(domain in state.dossiers for domain in domains))
+        state.batches[batch_id] = Batch(batch_id, item["user_id"], budget, domains,
+                                        spent_units=item["spent_units"])
+
+
+def _claimed_body(claim: IdempotencyKey, fingerprint: str) -> object:
     try:
         body = json.loads(fingerprint)
     except (ValueError, RecursionError):
         require(False)
     require(claim.method == "POST")
+    return body
+
+
+def _check_batch_claim(state: State, claim: IdempotencyKey, fingerprint: str,
+                       value: object) -> dict:
+    """A completed `POST /batches`: its request and its original response."""
+    body = an_object(_claimed_body(claim, fingerprint), ("domains", "budget_units"))
+    response = an_object(value, ("batch_id", "state", "budget_units", "spent_units",
+                                 "dossiers"))
+    batch = state.batches.get(text(response["batch_id"]))
+    require(batch is not None and batch.user_id == claim.user_id)
+    require(count(body["budget_units"]) == batch.budget_units
+            == count(response["budget_units"]))
+    named = tuple(normalise_domain(text(entry)) for entry in an_array(body["domains"]))
+    require(named == batch.domains)
+    require(response["state"] in ("running", "done")
+            and count(response["spent_units"]) <= batch.budget_units)
+    listed = [an_object(entry, ("domain", "state")) for entry in
+              an_array(response["dossiers"])]
+    require(tuple(entry["domain"] for entry in listed) == batch.domains)
+    require(all(entry["state"] in ("building", "ready", "failed") for entry in listed))
+    return response
+
+
+def _check_request(claim: IdempotencyKey, fingerprint: str, domain: str) -> None:
+    """The claimed request must be one of the two dossier writes, for `domain`."""
+    body = _claimed_body(claim, fingerprint)
     if claim.path == "/dossiers":
         require(isinstance(body, dict) and set(body) == {"domain"})
         named = text(body["domain"])
@@ -212,17 +257,20 @@ def _add_idempotency(state: State, items: list) -> None:
         claim = IdempotencyKey(text(item["user_id"]), text(item["method"]),
                                text(item["path"]), filled(item["key"], IDEMPOTENCY_KEY_LIMIT))
         require(claim.user_id in state.users and claim not in state.idempotency)
-        response = an_object(item["response"], ("dossier_id", "domain", "state"))
-        dossier = state.dossiers.get(_domain(response["domain"]))
-        require(dossier is not None and response["dossier_id"] == dossier.dossier_id)
-        require(response["state"] in ("building", "ready", "failed"))
         fingerprint = text(item["fingerprint"])
-        _check_request(claim, fingerprint, dossier.domain)
+        if claim.path == "/batches":
+            response = _check_batch_claim(state, claim, fingerprint, item["response"])
+        else:
+            response = an_object(item["response"], ("dossier_id", "domain", "state"))
+            dossier = state.dossiers.get(_domain(response["domain"]))
+            require(dossier is not None and response["dossier_id"] == dossier.dossier_id)
+            require(response["state"] in ("building", "ready", "failed"))
+            _check_request(claim, fingerprint, dossier.domain)
         state.idempotency[claim] = IdempotencyRecord(fingerprint, response)
 
 
 def import_document(document: dict) -> State:
-    """The State an export describes: of this stage, of stage 2 or of stage 1."""
+    """The State an export of this stage or of any earlier one describes."""
     try:
         return read_document(document)
     except (ArithmeticError, AttributeError, LookupError, RecursionError, TypeError,
@@ -243,13 +291,13 @@ def read_document(document: dict) -> State:
     if "schema" not in content:
         content = an_object(content, _PARTS)
     else:
-        require(type(schema) is int and schema in (_STAGE2_SCHEMA, SCHEMA))
-        extra = ("schema", "changes") if schema == SCHEMA else ("schema",)
-        content = an_object(content, (*_PARTS, *extra))
+        require(type(schema) is int and schema in _MORE_PARTS)
+        content = an_object(content, (*_PARTS, *_MORE_PARTS[schema]))
     state = State()
     _add_users(state, an_array(content["users"]))
     _add_tokens(state, content["tokens"])
     feeds = _add_dossiers(state, an_array(content["dossiers"]), schema)
+    _add_batches(state, an_array(content.get("batches", [])))
     _add_idempotency(state, an_array(content["idempotency"]))
     _add_changes(state, an_array(content.get("changes", [])), feeds)
     return state

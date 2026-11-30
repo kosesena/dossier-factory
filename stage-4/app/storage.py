@@ -4,9 +4,10 @@ The current State lives in memory. Each change to it is written to SQLite in one
 transaction before the request or build that made it is finished, so a process
 killed at any moment restarts with every acknowledged change and no half of one.
 Rows are the same records an export holds; a dossier with a running build is
-written as it stood before that build. What that build has been charged so far is
-kept in a row of its own until it finishes, so a kill loses no spending: at the
-next start such a row becomes the record of an interrupted build.
+written as it stood before that build. Each running build has a row of its own,
+written when it starts, holding what it has reserved or been charged, in the same
+transaction as its batch's total. So a kill loses no spending and no budget: at
+the next start such a build is recorded as failed with those units.
 """
 
 import json
@@ -15,16 +16,20 @@ from collections.abc import Iterable
 from pathlib import Path
 
 from app.clock import Clock, parse_timestamp
-from app.history import record_interrupted
-from app.snapshot import (change_record, dossier_record, export_parts, idempotency_row,
-                          import_document, state_document, user_record)
-from app.state import Dossier, IdempotencyKey, State
+from app.history import record_failure
+from app.snapshot import (batch_record, change_record, dossier_record, export_parts,
+                          idempotency_row, import_document, state_document, user_record)
+from app.state import Batch, Dossier, IdempotencyKey, State
 
 Row = tuple[str, str, object]
 
 
 def _claim_id(claim: IdempotencyKey) -> str:
     return json.dumps([claim.user_id, claim.method, claim.path, claim.key])
+
+
+def _running_row(domain: str, build_time: str, spent_units: int) -> Row:
+    return "running", domain, {"time": build_time, "spent_units": spent_units}
 
 
 class Store:
@@ -55,25 +60,28 @@ class Store:
             tokens=rows.get("token", {}),
             dossiers=list(rows.get("dossier", {}).values()),
             idempotency=list(rows.get("idempotency", {}).values()),
-            changes=sorted(rows.get("change", {}).values(), key=lambda c: c["seq"])))
+            changes=sorted(rows.get("change", {}).values(), key=lambda c: c["seq"]),
+            batches=list(rows.get("batch", {}).values())))
 
     def _settle_interrupted(self) -> None:
-        """Turn the charges of builds that were running at the stop into build records."""
+        """End, as failed, every build that was running when the process stopped."""
         found = self._db.execute("SELECT id, body FROM records WHERE kind = 'running'").fetchall()
-        settled = []
+        ended = []
         for domain, body in found:
-            charged, dossier = json.loads(body), self.state.dossiers[domain]
-            record_interrupted(dossier, charged["time"], charged["spent_units"])
-            settled.append(dossier)
-        if settled:
-            self._write([("dossier", d.domain, dossier_record(d)) for d in settled],
-                        ended=settled)
+            running, dossier = json.loads(body), self.state.dossiers[domain]
+            record_failure(dossier, running["time"], running["spent_units"])
+            ended.append(dossier)
+        if ended:
+            self._write([("dossier", d.domain, dossier_record(d)) for d in ended], ended=ended)
 
-    def save_spending(self, state: State, dossier: Dossier, build_time: str) -> None:
-        """Keep what the dossier's running build has been charged so far."""
+    def save_spending(self, state: State, dossier: Dossier, build_time: str,
+                      batch: Batch | None) -> None:
+        """Keep what a running build, and its batch, have reserved or been charged."""
         assert state is self.state
-        self._write([("running", dossier.domain,
-                      {"time": build_time, "spent_units": dossier.running_units})])
+        rows = [_running_row(dossier.domain, build_time, dossier.running_units)]
+        if batch is not None:
+            rows.append(("batch", batch.batch_id, batch_record(batch, batch.spent_units)))
+        self._write(rows)
 
     def _write(self, rows: Iterable[Row], *, clear: bool = False,
                ended: Iterable[Dossier] = ()) -> None:
@@ -92,7 +100,7 @@ class Store:
             raise
 
     def commit(self, state: State, *, users=(), tokens=(), dossiers=(), claims=(),
-               changes=(), ended=()) -> None:
+               changes=(), batches=(), started=(), ended=()) -> None:
         """Write what was just changed in the current state, all or nothing."""
         assert state is self.state
         self._write([
@@ -102,6 +110,8 @@ class Store:
             *(("idempotency", _claim_id(c), idempotency_row(c, state.idempotency[c]))
               for c in claims),
             *(("change", str(c["seq"]), change_record(c)) for c in changes),
+            *(("batch", b.batch_id, batch_record(b, b.spent_units)) for b in batches),
+            *(_running_row(domain, build_time, 0) for domain, build_time in started),
         ], ended=ended)
 
     def replace(self, state: State, clock: str | None = None) -> None:
@@ -114,6 +124,7 @@ class Store:
             *(("idempotency", _claim_id(claim), idempotency_row(claim, record))
               for claim, record in state.idempotency.items()),
             *(("change", str(c["seq"]), c) for c in parts["changes"]),
+            *(("batch", b["batch_id"], b) for b in parts["batches"]),
         ]
         if clock is not None:
             rows.append(("meta", "clock", clock))

@@ -3,7 +3,7 @@
 A key is claimed per user, method and path, and only by a 2xx outcome. The
 lookup, the operation and the record are made without awaiting, so concurrent
 identical requests take effect exactly once. The record is written to disk with
-the dossier it answers for before the response is sent.
+what the operation changed before the response is sent.
 """
 
 import json
@@ -29,8 +29,12 @@ def idempotency_key(request: Request) -> str:
 
 
 def run_once(request: Request, state: State, user: User, key: str, meaningful_body: dict,
-             operation: Callable[[], tuple[int, dict]]) -> JsonResponse:
-    """Replay a claimed key, or run `operation` (raises on 4xx) and record it."""
+             operation: Callable[[], tuple[int, dict, dict]]) -> JsonResponse:
+    """Replay a claimed key, or run `operation` (raises on 4xx) and record it.
+
+    The operation returns the status, the response and what it changed, as the
+    arguments of `Store.commit`.
+    """
     claim = IdempotencyKey(user.user_id, request.method, request.url.path, key)
     fingerprint = json.dumps(meaningful_body, sort_keys=True)
     record = state.idempotency.get(claim)
@@ -39,8 +43,7 @@ def run_once(request: Request, state: State, user: User, key: str, meaningful_bo
             raise ApiError(409, "idempotency_key_reuse",
                            "This key was already used with a different body.")
         return JsonResponse(record.response, status_code=200)
-    status, response = operation()
+    status, response, changed = operation()
     state.idempotency[claim] = IdempotencyRecord(fingerprint, response)
-    request.app.state.store.commit(
-        state, claims=[claim], dossiers=[state.dossiers[response["domain"]]])
+    request.app.state.store.commit(state, claims=[claim], **changed)
     return JsonResponse(response, status_code=status)

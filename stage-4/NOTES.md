@@ -8,15 +8,16 @@ Docker: `pip install -r requirements.txt && PORT=8080 python -m app`.
 | Module | Responsibility |
 |---|---|
 | `__main__.py`, `application.py` | Server start; routes and error handlers |
-| `api/` | Endpoints: `auth`, `dossiers`, `changes`, `control`; shared `session` (bearer) and `idempotency` |
+| `api/` | Endpoints: `auth`, `dossiers`, `batches`, `changes`, `control`; shared `session` (bearer) and `idempotency` |
 | `requests.py`, `errors.py` | Bounded input parsing; the error envelope |
 | `state.py` | In-memory data model |
 | `storage.py` | The `Store` holding the current state and its copy on disk |
 | `history.py` | What a ready build adds: fields, `learned_at`, history and feed; `as_of` and versions |
-| `builds.py` | Background builds, one per dossier |
+| `builds.py` | Background builds, one per dossier; reserves a batch's budget |
+| `standing.py` | `corroborated_since`, from the standing origins of each value or member |
 | `fixtures.py` | Reset fixtures |
 | `snapshot.py`, `imported_fields.py`, `checks.py` | Export and import of this stage's state |
-| `upgrade.py` | Dossiers from stage-1 and stage-2 exports |
+| `upgrade.py` | Dossiers from exports of stages 1 to 3 |
 | `passwords.py`, `clock.py`, `domains.py` | scrypt hashing; service clock; domain rules |
 
 - **Atomicity:** state is only touched on the event loop, with no `await` inside a

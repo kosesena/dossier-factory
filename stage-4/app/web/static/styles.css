@@ -82,6 +82,9 @@ a { color: var(--info-ink); }
 .member dd { margin: 2px 0 0; font-size: 1.35rem; font-weight: 800; line-height: 1.2; }
 .member .disagreement { font-size: 0.9rem; font-weight: 600; }
 .dates { margin-top: 8px; }
+.support-by { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-top: 10px; }
+.investors { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0; padding: 0; list-style: none;
+  font-size: 1.35rem; font-weight: 800; line-height: 1.2; }
 .citations { display: grid; gap: 12px; margin-top: 16px; }
 .citation { margin: 0; display: grid; gap: 4px; font-size: 0.88rem; }
 blockquote { margin: 0; padding-left: 12px; border-left: 3px solid var(--line); color: #3f3c36; }

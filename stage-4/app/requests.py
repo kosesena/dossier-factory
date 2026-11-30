@@ -34,6 +34,11 @@ async def _read(request: Request, limit: int) -> bytes:
     return bytes(body)
 
 
+def _integer(digits: str) -> int:
+    """An absurdly long integer is still an integer, out of every range, not a parse error."""
+    return int(digits) if len(digits) <= 4000 else _HUGE * (-1 if digits[0] == "-" else 1)
+
+
 def _reject_constant(name: str):
     raise ValueError(f"{name} is not JSON")
 
@@ -45,7 +50,8 @@ async def read_json_object(request: Request, limit: int = API_BODY_LIMIT,
     except TimeoutError:
         raise malformed("The request body did not arrive in time.") from None
     try:
-        value = json.loads(raw.decode("utf-8"), parse_constant=_reject_constant)
+        value = json.loads(raw.decode("utf-8"), parse_constant=_reject_constant,
+                           parse_int=_integer)
     except (ValueError, RecursionError):
         raise malformed("The request body is not valid JSON.") from None
     if not isinstance(value, dict):
