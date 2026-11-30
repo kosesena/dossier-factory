@@ -164,13 +164,17 @@ def reading_order(searches, domain, cited):
             snippets.setdefault(result[0], []).append(result[1])
     for url in cited:
         snippets.setdefault(url, [])
-    classes = {url: reading_class(url, found, domain, cited) for url, found in snippets.items()}
-    return [(url, classes[url])
-            for url in sorted(filter(_fetchable, snippets), key=classes.get)]
+    classes = {url: reading_class(url, found, domain, cited)
+               for url, found in snippets.items() if _fetchable(url)}
+    return [(url, classes[url]) for url in sorted(classes, key=classes.get)]
 
 
 def _fetchable(url):
-    return urlsplit(url).scheme in ("http", "https")
+    """Whether the URL can be parsed and is a web page's. Any other is never read."""
+    try:
+        return urlsplit(url).scheme in ("http", "https")
+    except ValueError:
+        return False
 
 
 def _queries(budget):
