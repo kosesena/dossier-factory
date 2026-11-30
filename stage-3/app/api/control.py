@@ -27,7 +27,7 @@ async def health(_: Request) -> JsonResponse:
 async def reset(request: Request) -> Response:
     async with _LARGE_BODIES:
         state, now = await load_fixture(await _read_control_body(request))
-    request.app.state.store.state = state
+    request.app.state.store.replace(state, clock=now.isoformat())
     request.app.state.clock.set(now)
     return Response(status_code=204)
 
@@ -40,6 +40,7 @@ async def set_clock(request: Request) -> Response:
     clock = request.app.state.clock
     if now < clock.now():
         raise invalid("now is earlier than the current time.")
+    request.app.state.store.save_clock(now.isoformat())
     clock.set(now)
     return Response(status_code=204)
 
@@ -51,7 +52,7 @@ async def export(request: Request) -> JsonResponse:
 async def restore(request: Request) -> Response:
     async with _LARGE_BODIES:
         state = import_document(await _read_control_body(request))
-    request.app.state.store.state = state
+    request.app.state.store.replace(state)
     return Response(status_code=204)
 
 

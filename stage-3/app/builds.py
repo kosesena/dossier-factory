@@ -3,19 +3,12 @@
 import asyncio
 import logging
 
+from app.history import record_failure, record_ready
 from app.research import run_build
-from app.state import Dossier, State, Store
+from app.state import Dossier, State
+from app.storage import Store
 
 log = logging.getLogger(__name__)
-
-
-def _retrieved(fields: dict, build_time: str) -> dict:
-    """The engine's fields with each candidate stamped with the build's time."""
-    return {
-        name: {**result, "candidates": [{**candidate, "retrieved_at": build_time}
-                                        for candidate in result["candidates"]]}
-        for name, result in fields.items()
-    }
 
 
 class BuildRunner:
@@ -28,7 +21,6 @@ class BuildRunner:
         if dossier.building:
             return
         dossier.building = True
-        dossier.spent_before_build = dossier.spent_units
         task = asyncio.create_task(self._run(state, dossier, build_time))
         self._tasks.add(task)
         task.add_done_callback(self._tasks.discard)
@@ -38,23 +30,32 @@ class BuildRunner:
             return self._store.state is not state
 
         def on_spend(units: int) -> None:
-            dossier.spent_units += units
+            dossier.running_units += units
 
-        fields = None
+        versions = None
         try:
             # The task may first run after a reset already replaced the state.
             if not replaced():
                 outcome = await run_build(dossier.domain, on_spend=on_spend, cancelled=replaced)
                 if outcome.ok:
-                    fields = _retrieved(outcome.fields, build_time)
+                    versions = outcome.versions
         except Exception:
             log.exception("build failed unexpectedly for %s", dossier.domain)
-        finally:
-            # A replaced state is unreachable, so these writes cannot leak into the new one.
-            if fields is None:
-                dossier.outcome = "failed"
-            else:
-                dossier.outcome = "ready"
-                dossier.fields = fields
-                dossier.researched_at = build_time
-            dossier.building = False
+        # A build cancelled by reset or import leaves nothing behind.
+        if not replaced():
+            self._finish(state, dossier, build_time, versions)
+
+    def _finish(self, state: State, dossier: Dossier, build_time: str,
+                versions: list | None) -> None:
+        spent, dossier.running_units = dossier.running_units, 0
+        dossier.building = False
+        changes = []
+        if versions is None:
+            record_failure(dossier, build_time, spent)
+        else:
+            try:
+                changes = record_ready(state, dossier, build_time, spent, versions)
+            except Exception:
+                log.exception("build result could not be recorded for %s", dossier.domain)
+                record_failure(dossier, build_time, spent)
+        self._store.commit(state, dossiers=[dossier], changes=changes)

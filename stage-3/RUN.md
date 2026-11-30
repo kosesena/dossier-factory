@@ -1,6 +1,6 @@
 # Run
 
-From this folder:
+From this folder (without Docker, state goes to `./data`):
 
 ```sh
 docker build -t dossier . && docker run --rm -p 8080:8080 -e PORT=8080 \
@@ -13,6 +13,7 @@ docker build -t dossier . && docker run --rm -p 8080:8080 -e PORT=8080 \
 | Variable | Meaning |
 |---|---|
 | `PORT` | Listening port, default 8080 |
+| `DATA_DIR` | Where state is kept; the image uses `/srv/data`, on the container's filesystem. It survives a restart of the same container (add a volume to outlive the container) |
 | `NIMBLE_API_KEY` | Nimble credential (required for research) |
 | `NIMBLE_BASE_URL` | Nimble endpoint. Leave unset for the live API; never pass it empty |
 | `TAVILY_API_KEY`, `TAVILY_BASE_URL` | Optional second provider |

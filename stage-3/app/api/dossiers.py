@@ -1,14 +1,19 @@
 """Dossier endpoints (spec §8)."""
 
+from datetime import datetime
+
 from starlette.requests import Request
 from starlette.responses import Response
 
 from app.api import pages
 from app.api.idempotency import idempotency_key, run_once
 from app.api.session import authenticate
+from app.clock import is_date, parse_timestamp
 from app.domains import normalise_domain
 from app.errors import JsonResponse, invalid, not_found
-from app.requests import query_integer, read_json_object, string_field
+from app.history import snapshot_at, versions_at
+from app.requests import query_integer, raw_query_value, read_json_object, string_field
+from app.research.versions import values_at
 from app.state import Dossier, State, new_id
 
 
@@ -54,15 +59,66 @@ async def refresh(request: Request) -> JsonResponse:
     return run_once(request, state, user, key, {}, operation)
 
 
+def _moment(text: str) -> datetime:
+    moment = parse_timestamp(text)
+    if moment is None:
+        raise invalid("as_of must be an RFC 3339 timestamp with an offset.")
+    return moment
+
+
+def _detail(dossier: Dossier, state: str, researched_at: str | None, spent_units: int,
+            fields: dict) -> JsonResponse:
+    return JsonResponse(
+        {"dossier_id": dossier.dossier_id, "domain": dossier.domain, "state": state,
+         "researched_at": researched_at, "spent_units": spent_units, "fields": fields},
+        headers={"Cache-Control": "no-store", "Vary": "Accept"})
+
+
 async def read(request: Request) -> Response:
-    """The dossier screen for a browser, otherwise the dossier as JSON (shared route)."""
+    """The dossier screen for a browser, otherwise the dossier as JSON (shared route),
+    now or as this service had it at `as_of`."""
     if pages.wants_html(request):
         return pages.shell()
     state, _ = authenticate(request)
+    as_of = raw_query_value(request, "as_of")
+    moment = None if as_of is None else _moment(as_of)
     dossier = _find(state, request.path_params["domain"])
-    return JsonResponse({**_handle(dossier), "researched_at": dossier.researched_at,
-                         "spent_units": dossier.spent_units, "fields": dossier.fields},
-                        headers={"Cache-Control": "no-store", "Vary": "Accept"})
+    if moment is None:
+        return _detail(dossier, dossier.state, dossier.researched_at, dossier.spent_units,
+                       dossier.fields)
+    snapshot = snapshot_at(dossier, moment)
+    if snapshot is None:
+        raise not_found()
+    build, spent_units = snapshot
+    return _detail(dossier, "ready", build.time, spent_units, build.fields)
+
+
+def _date(text: str | None) -> str:
+    if text is None or not is_date(text):
+        raise invalid("true_at must be a date written YYYY-MM-DD.")
+    return text
+
+
+async def values(request: Request) -> JsonResponse:
+    """What the evidence held at `as_of` says was true on `true_at`."""
+    state, _ = authenticate(request)
+    true_at = _date(raw_query_value(request, "true_at"))
+    as_of = raw_query_value(request, "as_of")
+    if as_of is None:
+        as_of = request.app.state.clock.timestamp()
+    moment = _moment(as_of)
+    dossier = _find(state, request.path_params["domain"])
+    versions = versions_at(dossier, moment)
+    if versions is None:
+        raise not_found()
+    return JsonResponse({"domain": dossier.domain, "true_at": true_at, "as_of": as_of,
+                         "fields": values_at(versions, true_at)})
+
+
+async def history(request: Request) -> JsonResponse:
+    state, _ = authenticate(request)
+    dossier = _find(state, request.path_params["domain"])
+    return JsonResponse({"domain": dossier.domain, "fields": dossier.history})
 
 
 def _summary(dossier: Dossier) -> dict:
@@ -91,5 +147,7 @@ ROUTES = [
     ("POST", "/dossiers", create),
     ("GET", "/dossiers", listing),
     ("POST", "/dossiers/{domain:path}/refresh", refresh),
+    ("GET", "/dossiers/{domain:path}/values", values),
+    ("GET", "/dossiers/{domain:path}/history", history),
     ("GET", "/dossiers/{domain:path}", read),
 ]
