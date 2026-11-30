@@ -109,12 +109,22 @@ class Batch:
     domains: tuple[str, ...]
     # Reserved or billed by its builds; never more than the budget.
     spent_units: int = 0
+    # Set by the first call that did not fit the budget. Not kept on disk or in
+    # exports: it matters only while builds run, and none survives either.
+    closed: bool = False
     # The dossiers whose build by this batch is still running, by domain.
     running: dict[str, Dossier] = field(default_factory=dict)
 
     @property
     def state(self) -> str:
         return "running" if self.running else "done"
+
+    def admits(self, units: int) -> bool:
+        """Whether the batch may make a call costing `units`. The first that would
+        take it past its budget closes it to every later call (D4-7)."""
+        if self.spent_units + units > self.budget_units:
+            self.closed = True
+        return not self.closed
 
     @property
     def settled_units(self) -> int:

@@ -38,8 +38,7 @@ class BuildRunner:
         def may_spend(units: int) -> bool:
             """Whether a call costing `units` may be sent. The engine reserves it with
             `on_spend` at once, without awaiting, so the budget cannot be taken twice."""
-            return not replaced() and (
-                batch is None or batch.spent_units + units <= batch.budget_units)
+            return not replaced() and (batch is None or batch.admits(units))
 
         def on_spend(units: int) -> None:
             """Reserve units before a call, or release them (negative) when refused."""

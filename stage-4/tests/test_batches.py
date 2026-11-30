@@ -72,6 +72,15 @@ class BatchTest(unittest.IsolatedAsyncioTestCase):
         self.assertEqual((batch.state, batch.spent_units), ("done", 12))
         self.assertEqual({d.state for d in self.store.state.dossiers.values()}, {"ready"})
 
+    async def test_the_first_call_that_does_not_fit_closes_the_batch(self):
+        batch = Batch("b_2", "u_1", 20, ("a.test",))
+        self.assertTrue(batch.admits(15))
+        batch.spent_units = 15
+        self.assertFalse(batch.admits(6))
+        self.assertFalse(batch.admits(1))  # it would fit, but the batch is closed
+        batch.spent_units = 0              # a release does not reopen it
+        self.assertFalse(batch.admits(1))
+
     async def test_a_stop_keeps_reservations_and_ends_the_builds_as_failed(self):
         with mock.patch("app.builds.run_build", self.engine):
             self.start(budget=100)
