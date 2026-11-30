@@ -8,16 +8,20 @@ on disk.
 """
 
 import json
+import logging
 from dataclasses import asdict
 
 from app.checks import an_array, an_object, count, filled, require, text, timestamp
 from app.domains import is_host_name, normalise_domain
+from app.errors import invalid
 from app.history import build_effects, feed_entry
 from app.imported_fields import as_json, version
 from app.passwords import is_password_hash
 from app.state import (ALL_FIELDS, ID_LIMIT, IDEMPOTENCY_KEY_LIMIT, Build, Dossier,
                        IdempotencyKey, IdempotencyRecord, State, User)
 from app.upgrade import upgraded_dossier
+
+log = logging.getLogger(__name__)
 
 TRACK = "dossier"
 FORMAT_VERSION = 1
@@ -218,7 +222,18 @@ def _add_idempotency(state: State, items: list) -> None:
 
 
 def import_document(document: dict) -> State:
-    """Accepts an export of this stage, of stage 2 or of stage 1."""
+    """The State an export describes: of this stage, of stage 2 or of stage 1."""
+    try:
+        return read_document(document)
+    except (ArithmeticError, AttributeError, LookupError, RecursionError, TypeError,
+            ValueError):
+        # A backstop: the checks should reject first, so what lands here is a gap in them.
+        log.exception("import validation failed unexpectedly")
+        raise invalid("The state to import is not valid.") from None
+
+
+def read_document(document: dict) -> State:
+    """`import_document` without its backstop, so that tests can see a missing check."""
     require(document.get("track") == TRACK)
     require(type(document.get("format_version")) is int
             and document["format_version"] == FORMAT_VERSION)

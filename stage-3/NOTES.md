@@ -40,8 +40,10 @@ killed process restarts with all of that and none of the results of a build that
 still running: its dossier shows its last completed build, or `failed` if none. Each
 charge is also written as it is made, and at the next start the interrupted build is
 recorded as a failed one with its time and what it had been charged, so `spent_units`
-(also with `as_of`) keeps it. A call still unanswered at the kill has not been charged
-yet and is not counted. The rows are export records, checked on load like an import.
+(also with `as_of`) keeps it. The engine reports a call's price before sending it and
+takes it back only when the provider refuses the call with an error status, so calls
+still unanswered at the kill are counted too. The rows are export records, checked on
+load like an import.
 
 ## Screens (`app/web/`)
 
@@ -82,7 +84,7 @@ next build replaces the imported candidates. Executives start unknown.
 ## Tests
 
 `python -m unittest discover -s tests` checks history, the feed, `as_of`, `/values`,
-durability, which exported states import accepts and how earlier exports are upgraded.
+durability, that no replaced part of an export can crash an import, which exported states import accepts and how earlier exports are upgraded.
 
 ## Input limits
 

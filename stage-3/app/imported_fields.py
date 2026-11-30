@@ -10,7 +10,7 @@ import json
 from app.checks import an_array, an_object, count, filled, require, text, timestamp
 from app.clock import is_date, parse_timestamp
 from app.history import VERSION_CANDIDATE_KEYS
-from app.state import EXECUTIVE_TITLES, EXECUTIVES, HEADCOUNT_RANGES
+from app.state import ALL_FIELDS, EXECUTIVE_TITLES, EXECUTIVES, HEADCOUNT_RANGES
 
 EXCERPT_LIMIT = 500
 PROVIDERS = ("nimble", "tavily", "kernel", "browserbase")
@@ -83,7 +83,7 @@ def version(value: object) -> dict:
     for candidate in an_array(item["candidates"]):
         require(isinstance(candidate, dict) and "field" in candidate)
         name = candidate["field"]
-        require(isinstance(name, str))
+        require(name in ALL_FIELDS)
         an_object(candidate, _titled(name, VERSION_CANDIDATE_KEYS))
         check_page(name, candidate)
         check_date(candidate["true_from"])

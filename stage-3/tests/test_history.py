@@ -7,6 +7,7 @@ Run from the stage folder with the requirements installed:
 import copy
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 from app.clock import Clock, parse_timestamp
@@ -86,6 +87,17 @@ def first_candidate(state):
     return state["dossiers"][0]["builds"][0]["fields"]["ceo"]["candidates"][0]
 
 
+def first_version_candidate(state):
+    """The CEO candidate of the first build's page version."""
+    return next(c for c in state["dossiers"][0]["builds"][0]["versions"][0]["candidates"]
+                if c["field"] == "ceo")
+
+
+def executive_candidate(state):
+    return next(c for c in state["dossiers"][0]["builds"][0]["versions"][0]["candidates"]
+                if c["field"] == "executives")
+
+
 INVALID = {
     "change missing from the feed": lambda s: s["changes"].pop(),
     "change twice in the feed": lambda s: s["changes"].append({**s["changes"][-1], "seq": 9}),
@@ -97,6 +109,14 @@ INVALID = {
     "bad true_from": lambda s: first_candidate(s).update(true_from="2025-13-01"),
     "no learned_at": lambda s: first_candidate(s).update(learned_at=None),
     "retrieved by another build": lambda s: first_candidate(s).update(retrieved_at=DAY.format(9)),
+    "unknown candidate field": lambda s: first_version_candidate(s).update(field="bogus"),
+    "unknown executive title": lambda s: executive_candidate(s).update(title="ceo"),
+    "title on a company fact": lambda s: first_version_candidate(s).update(title="cfo"),
+    "unknown history field": lambda s: s["dossiers"][0]["history"].update(bogus=[]),
+    "unknown history type": lambda s: s["dossiers"][0]["history"]["ceo"][1].update(type="bogus"),
+    "unknown feed type": lambda s: s["changes"][0].update(type="bogus"),
+    "unknown feed field": lambda s: s["changes"][0].update(field="bogus"),
+    "unknown build outcome": lambda s: s["dossiers"][0]["builds"][1].update(outcome="bogus"),
     "bad build time": lambda s: s["dossiers"][0]["builds"][1].update(time="soon"),
     "feed from not the value before": lambda s: s["changes"][0].update({"from": "Bogus"}),
     "feed out of field order": lambda s: (
@@ -119,6 +139,14 @@ INVALID = {
 
 
 class SnapshotTest(unittest.TestCase):
+    def test_backstop_turns_an_unforeseen_error_into_a_rejection(self):
+        with mock.patch("app.snapshot.read_document", side_effect=KeyError("bogus")), \
+                self.assertLogs("app.snapshot", "ERROR"), \
+                self.assertRaises(ApiError) as caught:
+            import_document({})
+        self.assertEqual((caught.exception.status, caught.exception.code),
+                         (422, "validation_failed"))
+
     def test_own_export_imports_unchanged(self):
         exported = export_document(researched())
         self.assertEqual(export_document(import_document(copy.deepcopy(exported))), exported)
