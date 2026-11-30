@@ -5,13 +5,17 @@ Run from the stage folder with the requirements installed:
 """
 
 import copy
+import tempfile
 import unittest
+from pathlib import Path
 
+from app.clock import Clock
 from app.errors import ApiError
 from app.history import record_ready
 from app.origins import is_origin
-from app.research.lineage import origin_of
+from app.research.lineage import origin_of, url_host
 from app.snapshot import export_document, import_document
+from app.storage import Store
 from test_history import DAY, researched, version, with_a_batch
 
 PAGE = "https://copy.test/story"
@@ -25,7 +29,51 @@ async def origin_for(headers: str, url: str = PAGE) -> str:
     return await origin_of(url, f"{headers}\n\nText.", "a.test", unserved)
 
 
+# Core's shapes of a host, as an unserved Canonical's or as the page's own.
+HOSTS = ("o.test", "WWW.O.Test.", "www.www.o.test", "o.test..", "localhost", "a_b.test",
+         "127.0.0.1", "[::1]", "[fe80::1%25en0]", "user:pw@o.test:8443", "bücher.test",
+         "a%20b.test", "a|b.test", "a\\b.test", "a<b>.test", 'a"b.test', "-", "..", "[",
+         "a]b", "x[y]z")
+
+
+def restarted(state):
+    """The state as a service reads it again from disk after saving it."""
+    with tempfile.TemporaryDirectory() as directory:
+        Store(Path(directory), Clock()).replace(state)
+        return Store(Path(directory), Clock()).state
+
+
 class EngineOriginsTest(unittest.IsolatedAsyncioTestCase):
+    async def test_every_host_shape_the_engine_emits_is_stored_unchanged(self):
+        news = "https://news.test/a"
+        for host in HOSTS:
+            for url, headers in ((news, f"Canonical: https://{host}/x"),
+                                 (f"https://{host}/p", "Kind: news")):
+                if not url_host(url):  # research never reads such a page
+                    continue
+                with self.subTest(host=host, url=url):
+                    emitted = await origin_for(headers, url)
+                    state = researched()
+                    record_ready(state, state.dossiers["a.test"], DAY.format(4), 1,
+                                 [version(url, None, origin=emitted, ceo="Lee Park")])
+                    dossier = restarted(state).dossiers["a.test"]
+                    stored = dossier.fields["ceo"]["candidates"]
+                    self.assertEqual([c["origin"] for c in stored], [emitted])
+
+    async def test_copies_of_one_unserved_original_stay_one_source(self):
+        for original, host in (("https://a\\b.test/x", "a\\b.test"),
+                               ("https://o.test../x", "o.test")):
+            with self.subTest(original):
+                pages = ("https://news.test/a", "https://wire.test/b")
+                versions = [version(url, None, ceo="Lee Park",
+                                    origin=await origin_for(f"Canonical: {original}", url))
+                            for url in pages]
+                state = researched()
+                record_ready(state, state.dossiers["a.test"], DAY.format(4), 1, versions)
+                ceo = restarted(state).dossiers["a.test"].fields["ceo"]
+                self.assertEqual([c["origin"] for c in ceo["candidates"]], [host, host])
+                self.assertEqual((ceo["origins"], ceo["corroborated"]), ([host], False))
+
     async def test_every_origin_a_build_can_record_is_accepted(self):
         cases = [("Registrant: WWW.Owner.test.", PAGE), ("Kind: news", PAGE),
                  ("First-Published-By: first.test", PAGE), ("Kind: own", PAGE),
@@ -92,20 +140,6 @@ class ImportDerivedTest(unittest.TestCase):
                 with self.assertRaises(ApiError) as caught:
                     import_document(broken)
                 self.assertEqual(caught.exception.status, 422)
-
-
-class RecordedOriginTest(unittest.TestCase):
-    def test_whatever_page_text_leads_to_the_saved_state_still_loads(self):
-        # Hosts a hostile or broken Canonical line could give, and an empty one.
-        for engine_origin in ("a.test..", "bad\\host", "[v1.a:b]", "x:y", "..", ""):
-            with self.subTest(engine_origin):
-                state = researched()
-                record_ready(state, state.dossiers["a.test"], DAY.format(4), 1, [
-                    version("https://a.test/p", None, origin=engine_origin or ".",
-                            ceo="Lee Park")])
-                exported = export_document(state)
-                self.assertEqual(
-                    export_document(import_document(copy.deepcopy(exported))), exported)
 
 
 class ImportOriginTest(unittest.TestCase):

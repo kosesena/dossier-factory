@@ -14,7 +14,7 @@ Docker: `pip install -r requirements.txt && PORT=8080 python -m app`.
 | `storage.py` | The `Store` holding the current state and its copy on disk |
 | `history.py` | What a ready build adds: fields, `learned_at`, history and feed; `as_of` and versions |
 | `builds.py` | Background builds, one per dossier; reserves a batch's budget |
-| `origins.py` | Which origins an import accepts; what a build records so that its state loads again; the origin of an earlier stage's candidate |
+| `origins.py` | Which origins an import accepts (a build stores research's origin unchanged); the origin of an earlier stage's candidate |
 | `standing.py` | `corroborated_since`, from the standing origins of each value or member |
 | `fixtures.py` | Reset fixtures |
 | `snapshot.py`, `imported_fields.py`, `checks.py` | Export and import of this stage's state |
