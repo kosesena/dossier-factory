@@ -19,7 +19,7 @@ Docker: `pip install -r requirements.txt && PORT=8080 python -m app`.
   read-modify-write. Handlers that await (body read, hashing) look the state up again after.
 - **Reset and import** swap in a new `State`. A build started earlier sees `cancelled()`
   turn true, and whatever it still writes lands on the discarded objects.
-- **Research** is reached only through `app.research.build.run_build(domain, on_spend=,
+- **Research** is reached only through `app.research.run_build(domain, on_spend=,
   cancelled=)`.
 
 ## Input limits

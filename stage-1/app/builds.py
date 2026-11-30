@@ -3,7 +3,7 @@
 import asyncio
 import logging
 
-from app.research.build import run_build
+from app.research import run_build
 from app.state import Dossier, State, Store
 
 log = logging.getLogger(__name__)
