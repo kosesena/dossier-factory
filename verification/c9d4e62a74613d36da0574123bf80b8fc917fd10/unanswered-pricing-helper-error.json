@@ -1,0 +1,199 @@
+{
+  "sha": "c9d4e62a74613d36da0574123bf80b8fc917fd10",
+  "checks": [
+    {
+      "clause": "\u00a73.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.087
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0086
+    },
+    {
+      "clause": "\u00a76",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0388
+    },
+    {
+      "clause": "\u00a75",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "\u00a72",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0027
+    },
+    {
+      "clause": "\u00a78/C05",
+      "check": "unanswered terminates failed",
+      "ok": true,
+      "actual": "failed"
+    },
+    {
+      "clause": "\u00a78/C05",
+      "check": "waits at least30seconds",
+      "ok": true,
+      "actual": 62.66183058300521
+    },
+    {
+      "clause": "\u00a78/C05",
+      "check": "external watchdog90seconds",
+      "ok": true,
+      "actual": 62.66183058300521
+    },
+    {
+      "clause": "\u00a79/C05",
+      "check": "unanswered calls fully charged externally",
+      "ok": false,
+      "actual": {
+        "spent": 36,
+        "external": 12
+      }
+    },
+    {
+      "clause": "\u00a79/C05",
+      "check": "unanswered remains<=80",
+      "ok": true
+    }
+  ],
+  "artifacts": {
+    "elapsed": 62.66183058300521,
+    "calls": [
+      {
+        "path": "/nimble/v2/search",
+        "at": 553317.365192343,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 553317.365666676,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 553317.365703093,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 553317.366146343,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/agents/runs",
+        "at": 553317.366647093,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 553317.367435051,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 553317.367567009,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 553317.368170884,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 553317.368936468,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 553317.369823009,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 553317.370356468,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 553348.40729319,
+        "cost": 1
+      }
+    ],
+    "dossier": {
+      "dossier_id": "d_a7754c664f2e8af919f34090",
+      "domain": "budget-lab.test",
+      "state": "failed",
+      "researched_at": null,
+      "spent_units": 36,
+      "fields": {
+        "legal_name": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": []
+        },
+        "hq_city": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": []
+        },
+        "ceo": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": []
+        },
+        "founded_year": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": []
+        },
+        "headcount_range": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": []
+        },
+        "funding_total": {
+          "value": null,
+          "status": "unknown",
+          "citations": [],
+          "candidates": []
+        }
+      }
+    }
+  }
+}

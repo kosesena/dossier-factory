@@ -1,0 +1,154 @@
+{
+  "sha": "c9d4e62a74613d36da0574123bf80b8fc917fd10",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1006
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0156
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.04
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0023
+    },
+    {
+      "clause": "§8",
+      "check": "ashgrove-solar.test fast terminal <=10s",
+      "ok": true,
+      "actual": 0.2554
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "§8",
+      "check": "brightwater-labs.test fast terminal <=10s",
+      "ok": true,
+      "actual": 0.1862
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "§8",
+      "check": "mosaic-freight.test fast terminal <=10s",
+      "ok": true,
+      "actual": 0.1824
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.005
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0023
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0049
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.002
+    }
+  ],
+  "artifacts": {}
+}

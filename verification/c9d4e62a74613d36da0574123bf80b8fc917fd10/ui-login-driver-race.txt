@@ -1,0 +1,59 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ashgrove-solar.test fast terminal <=10s
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK brightwater-labs.test fast terminal <=10s
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK mosaic-freight.test fast terminal <=10s
+Traceback (most recent call last):
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s2/r3/ui_journey.py", line 79, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s2/r3/ui_journey.py", line 22, in main
+    await u.sign_in(page);dossier=await u.dossier(page,context,args.domain)
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s2/r3/ui_review.py", line 30, in sign_in
+    value=await (await response.value).json();self.token=value['token']
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/async_api/_generated.py", line 680, in json
+    return mapping.from_maybe_impl(await self._impl_obj.json())
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_network.py", line 909, in json
+    return json.loads(await self.text())
+                      ^^^^^^^^^^^^^^^^^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_network.py", line 905, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_network.py", line 898, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/kosesena/Desktop/dossier-factory/sf-buildathon-2026/.venv/lib/python3.14/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.json: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.

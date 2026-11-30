@@ -1,0 +1,144 @@
+{
+  "sha": "c9d4e62a74613d36da0574123bf80b8fc917fd10",
+  "checks": [
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0289
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/brightwater-labs.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/brightwater-labs.test timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "§10/S2 upgrade",
+      "check": "refresh snapshot keeps last ready build",
+      "ok": true
+    },
+    {
+      "clause": "D2-4",
+      "check": "legal_name refresh snapshot candidates",
+      "ok": true
+    },
+    {
+      "clause": "D2-4",
+      "check": "hq_city refresh snapshot candidates",
+      "ok": true
+    },
+    {
+      "clause": "D2-4",
+      "check": "ceo refresh snapshot candidates",
+      "ok": true
+    },
+    {
+      "clause": "D2-4",
+      "check": "founded_year refresh snapshot candidates",
+      "ok": true
+    },
+    {
+      "clause": "D2-4",
+      "check": "headcount_range refresh snapshot candidates",
+      "ok": true
+    },
+    {
+      "clause": "D2-4",
+      "check": "funding_total refresh snapshot candidates",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/mosaic-freight.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/mosaic-freight.test timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§10",
+      "check": "mosaic-freight.test failed/first-building imports failed unknown",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/windrush-bakery.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/windrush-bakery.test timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§10",
+      "check": "windrush-bakery.test failed/first-building imports failed unknown",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers/brightwater-labs.test/refresh status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers/brightwater-labs.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "§10",
+      "check": "active refresh original response replay",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§10",
+      "check": "active create original response replay",
+      "ok": true
+    },
+    {
+      "clause": "§10",
+      "check": "destination upgrade/replays no provider calls",
+      "ok": true
+    }
+  ],
+  "artifacts": {}
+}

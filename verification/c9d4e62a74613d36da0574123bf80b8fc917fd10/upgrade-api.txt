@@ -1,0 +1,39 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK brightwater-labs.test fast terminal <=10s
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/brightwater-labs.test status 200
+OK GET /dossiers/brightwater-labs.test timeout
+OK preserve dossier_id
+OK preserve domain
+OK preserve state
+OK preserve researched_at
+OK preserve spent_units
+OK legal_name candidates and independent reselection
+OK hq_city candidates and independent reselection
+OK ceo candidates and independent reselection
+OK founded_year candidates and independent reselection
+OK headcount_range candidates and independent reselection
+OK funding_total candidates and independent reselection
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK old lost-response retry exactly preserved
+OK import/read/replay no calls
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/brightwater-labs.test status 200
+OK GET /dossiers/brightwater-labs.test timeout
+OK stage2 export roundtrip preserves candidates

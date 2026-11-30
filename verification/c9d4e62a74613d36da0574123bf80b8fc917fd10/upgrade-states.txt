@@ -1,0 +1,54 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK brightwater-labs.test fast terminal <=10s
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK mosaic-freight.test fast terminal <=10s
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers/brightwater-labs.test/refresh status 202
+OK POST /dossiers/brightwater-labs.test/refresh timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /dossiers/brightwater-labs.test status 200
+OK GET /dossiers/brightwater-labs.test timeout
+OK refresh snapshot keeps last ready build
+OK legal_name refresh snapshot candidates
+OK hq_city refresh snapshot candidates
+OK ceo refresh snapshot candidates
+OK founded_year refresh snapshot candidates
+OK headcount_range refresh snapshot candidates
+OK funding_total refresh snapshot candidates
+OK GET /dossiers/mosaic-freight.test status 200
+OK GET /dossiers/mosaic-freight.test timeout
+OK mosaic-freight.test failed/first-building imports failed unknown
+OK GET /dossiers/windrush-bakery.test status 200
+OK GET /dossiers/windrush-bakery.test timeout
+OK windrush-bakery.test failed/first-building imports failed unknown
+OK POST /dossiers/brightwater-labs.test/refresh status 200
+OK POST /dossiers/brightwater-labs.test/refresh timeout
+OK active refresh original response replay
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK active create original response replay
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK destination upgrade/replays no provider calls

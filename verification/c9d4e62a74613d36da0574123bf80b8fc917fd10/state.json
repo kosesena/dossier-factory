@@ -1,0 +1,588 @@
+{
+  "sha": "c9d4e62a74613d36da0574123bf80b8fc917fd10",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0721
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0045
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0409
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§8",
+      "check": "quillmate.test fast terminal <=10s",
+      "ok": true,
+      "actual": 1.6086
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "authority valid independently-ranked import",
+      "ok": true,
+      "actual": 204
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "authority persisted exact independent selection",
+      "ok": true
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "recency-offset valid independently-ranked import",
+      "ok": true,
+      "actual": 204
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "recency-offset persisted exact independent selection",
+      "ok": true
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "missing-publication valid independently-ranked import",
+      "ok": true,
+      "actual": 204
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "missing-publication persisted exact independent selection",
+      "ok": true
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "equal-instant-url valid independently-ranked import",
+      "ok": true,
+      "actual": 204
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "equal-instant-url persisted exact independent selection",
+      "ok": true
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "provider valid independently-ranked import",
+      "ok": true,
+      "actual": 204
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "provider persisted exact independent selection",
+      "ok": true
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "string-value valid independently-ranked import",
+      "ok": true,
+      "actual": 204
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "string-value persisted exact independent selection",
+      "ok": true
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "equal-values valid independently-ranked import",
+      "ok": true,
+      "actual": 204
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "equal-values persisted exact independent selection",
+      "ok": true
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "imported-null-kind valid independently-ranked import",
+      "ok": true,
+      "actual": 204
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "imported-null-kind persisted exact independent selection",
+      "ok": true
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "none valid independently-ranked import",
+      "ok": true,
+      "actual": 204
+    },
+    {
+      "clause": "S2 selection/§10",
+      "check": "none persisted exact independent selection",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§10/S2 Candidates",
+      "check": "provider invalid rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "provider rejection atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "§10/S2 Candidates",
+      "check": "kind invalid rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "kind rejection atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§10/S2 Candidates",
+      "check": "empty-excerpt invalid rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "empty-excerpt rejection atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0014
+    },
+    {
+      "clause": "§10/S2 Candidates",
+      "check": "501-excerpt invalid rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "501-excerpt rejection atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§10/S2 Candidates",
+      "check": "bad-publication invalid rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "bad-publication rejection atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0017
+    },
+    {
+      "clause": "§10/S2 Candidates",
+      "check": "bad-retrieval invalid rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "bad-retrieval rejection atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§10/S2 Candidates",
+      "check": "other-build-retrieval invalid rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "other-build-retrieval rejection atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§10/S2 Candidates",
+      "check": "status-inconsistent invalid rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "status-inconsistent rejection atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§10/S2 Candidates",
+      "check": "value-inconsistent invalid rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "value-inconsistent rejection atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§10/S2 Candidates",
+      "check": "rank-inconsistent invalid rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "rank-inconsistent rejection atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§10/S2 Candidates/D2-2",
+      "check": "duplicate field/value/page rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "duplicate import atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0015
+    },
+    {
+      "clause": "§10/S2 imported kind",
+      "check": "kernel null-kind rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "kernel null-kind atomic",
+      "ok": true
+    },
+    {
+      "clause": "§10/S2 imported kind",
+      "check": "browserbase null-kind rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "browserbase null-kind atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§10/S1§4",
+      "check": "founded_year wrong JSON type rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "founded_year wrong JSON type atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§10/S1§4",
+      "check": "funding_total wrong JSON type rejected",
+      "ok": true,
+      "actual": 422
+    },
+    {
+      "clause": "§10",
+      "check": "funding_total wrong JSON type atomic",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0015
+    }
+  ],
+  "artifacts": {
+    "duplicate": {
+      "status": 422,
+      "field": {
+        "value": "Dana Ruiz",
+        "status": "contested",
+        "citations": [
+          {
+            "url": "https://quillmate.test/about",
+            "excerpt": "Quillmate CEO: Dana Ruiz.",
+            "provider": "nimble"
+          },
+          {
+            "url": "https://quillmate.test/about",
+            "excerpt": "Quillmate CEO: Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ],
+        "candidates": [
+          {
+            "value": "Dana Ruiz",
+            "url": "https://quillmate.test/about",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "excerpt": "Quillmate CEO: Dana Ruiz.",
+            "selected": true
+          },
+          {
+            "value": "Dana Ruiz",
+            "url": "https://quillmate.test/about",
+            "provider": "nimble",
+            "kind": "own",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "excerpt": "Quillmate CEO: Dana Ruiz.",
+            "selected": false
+          },
+          {
+            "value": "Sam Ortiz",
+            "url": "https://news.test/q",
+            "provider": "nimble",
+            "kind": "news",
+            "published_at": "2026-01-01T00:00:00+00:00",
+            "retrieved_at": "2026-03-01T09:00:00+00:00",
+            "excerpt": "Quillmate CEO: Sam Ortiz.",
+            "selected": false
+          }
+        ]
+      }
+    }
+  }
+}

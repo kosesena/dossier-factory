@@ -1,0 +1,317 @@
+{
+  "A": {
+    "rows": [
+      {
+        "domain": "ashgrove-solar.test",
+        "units": 80,
+        "correct_candidates": 7,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 5
+      },
+      {
+        "domain": "brightwater-labs.test",
+        "units": 80,
+        "correct_candidates": 6,
+        "missing": 2,
+        "unsupported": 0,
+        "correct_fields": 4
+      },
+      {
+        "domain": "corvid-security.test",
+        "units": 77,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "ferncliff-foods.test",
+        "units": 80,
+        "correct_candidates": 4,
+        "missing": 5,
+        "unsupported": 0,
+        "correct_fields": 2
+      },
+      {
+        "domain": "halvorsen-robotics.test",
+        "units": 80,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "larkspur-health.test",
+        "units": 80,
+        "correct_candidates": 7,
+        "missing": 3,
+        "unsupported": 0,
+        "correct_fields": 5
+      },
+      {
+        "domain": "mosaic-freight.test",
+        "units": 71,
+        "correct_candidates": 9,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "ostrava-mobility.test",
+        "units": 80,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "pemberton-analytics.test",
+        "units": 74,
+        "correct_candidates": 7,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "quillmate.test",
+        "units": 80,
+        "correct_candidates": 7,
+        "missing": 1,
+        "unsupported": 0,
+        "correct_fields": 4
+      },
+      {
+        "domain": "tidemark-energy.test",
+        "units": 80,
+        "correct_candidates": 8,
+        "missing": 2,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "windrush-bakery.test",
+        "units": 80,
+        "correct_candidates": 9,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      }
+    ],
+    "units": 942,
+    "correct_candidates": 88,
+    "missing": 13,
+    "unsupported": 0,
+    "correct_fields": 62
+  },
+  "B2": {
+    "rows": [
+      {
+        "domain": "ashgrove-solar.test",
+        "units": 80,
+        "correct_candidates": 7,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 5
+      },
+      {
+        "domain": "brightwater-labs.test",
+        "units": 80,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "corvid-security.test",
+        "units": 77,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "ferncliff-foods.test",
+        "units": 80,
+        "correct_candidates": 9,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 5
+      },
+      {
+        "domain": "halvorsen-robotics.test",
+        "units": 80,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "larkspur-health.test",
+        "units": 80,
+        "correct_candidates": 10,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "mosaic-freight.test",
+        "units": 71,
+        "correct_candidates": 9,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "ostrava-mobility.test",
+        "units": 80,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "pemberton-analytics.test",
+        "units": 74,
+        "correct_candidates": 7,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "quillmate.test",
+        "units": 80,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 5
+      },
+      {
+        "domain": "tidemark-energy.test",
+        "units": 80,
+        "correct_candidates": 10,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "windrush-bakery.test",
+        "units": 80,
+        "correct_candidates": 9,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      }
+    ],
+    "units": 942,
+    "correct_candidates": 101,
+    "missing": 0,
+    "unsupported": 0,
+    "correct_fields": 69
+  },
+  "C": {
+    "rows": [
+      {
+        "domain": "ashgrove-solar.test",
+        "units": 50,
+        "correct_candidates": 7,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 5
+      },
+      {
+        "domain": "brightwater-labs.test",
+        "units": 65,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "corvid-security.test",
+        "units": 53,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "ferncliff-foods.test",
+        "units": 59,
+        "correct_candidates": 9,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 5
+      },
+      {
+        "domain": "halvorsen-robotics.test",
+        "units": 68,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "larkspur-health.test",
+        "units": 65,
+        "correct_candidates": 10,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "mosaic-freight.test",
+        "units": 53,
+        "correct_candidates": 9,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "ostrava-mobility.test",
+        "units": 53,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "pemberton-analytics.test",
+        "units": 56,
+        "correct_candidates": 7,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "quillmate.test",
+        "units": 62,
+        "correct_candidates": 8,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 5
+      },
+      {
+        "domain": "tidemark-energy.test",
+        "units": 68,
+        "correct_candidates": 10,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      },
+      {
+        "domain": "windrush-bakery.test",
+        "units": 56,
+        "correct_candidates": 9,
+        "missing": 0,
+        "unsupported": 0,
+        "correct_fields": 6
+      }
+    ],
+    "units": 708,
+    "correct_candidates": 101,
+    "missing": 0,
+    "unsupported": 0,
+    "correct_fields": 69
+  }
+}

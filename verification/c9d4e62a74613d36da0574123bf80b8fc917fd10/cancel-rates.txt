@@ -1,0 +1,38 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK reset first refusal wave observed
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK reset no provider retries after cancellation
+OK reset no stale dossier writes
+OK reset refused attempts free
+OK reset bounded completion
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK import first refusal wave observed
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK import no provider retries after cancellation
+OK import no stale dossier writes
+OK import refused attempts free
+OK import bounded completion

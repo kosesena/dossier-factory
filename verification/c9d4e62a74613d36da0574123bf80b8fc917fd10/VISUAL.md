@@ -1,0 +1,9 @@
+# Visual review against the supplied run-4 brief
+
+Candidate c9d4e62a74613d36da0574123bf80b8fc917fd10. Actual container screenshots: `screens/{list,dossier,evidence,contested,login,signup}-{1280,375,768}.png`. Tests and viewport geometry: `screens/ui-results.json`, `screens/tablet-layouts.json`. Screens were inspected, not inferred solely from CSS.
+
+**BLOCK V1 — tablet two-column requirement.** At 768 CSS px, login and signup each have two 728px-wide cards at x=20, stacked vertically. Evidence has six full-width field sections instead of the brief's two-column tablet layout. The brief explicitly applies to every screen and calls for two columns at tablet / one on phone. `stage-2/app/web/static/styles.css:147–151` makes `.half` full-span and `.list` one-column through 960px; evidence sections are always `card full` at `app/web/static/js/screens/evidence.js:36`. Wide and phone positive controls are retained. This is a stated-requirement miss, not a preference about composition.
+
+Other reviewed requirements: warm #F4F2EE background; rounded 20px white cards without heavy outer borders; dark hero; company heading/domain/support where company-specific; deterministic colored initials; prominent legal-name/HQ cards and smaller remaining dossier fields; small field icons; green known, amber contested, lavender source/info chips; lime restricted to dark surfaces; system sans typography; list initials on left and chips on right on wide screens; quotes and spent units visible. These pass in the reviewed screenshots. All six routes have no horizontal scroll at 375 and 1280, and no external assets were requested. Authentication heroes appropriately use product copy rather than inventing a company.
+
+Behavior/state screenshots cover refused research, failed dossier, missing dossier and signed-in upgrade. UI state assertions are recorded separately; visual appearance is not used to prove backend correctness. No additional taste-only blocker is asserted.

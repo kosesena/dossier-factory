@@ -1,0 +1,114 @@
+[
+  {
+    "name": "body",
+    "foreground": "171614",
+    "background": "f4f2ee",
+    "ratio": 16.173368427681815,
+    "ok": true
+  },
+  {
+    "name": "muted",
+    "foreground": "57534b",
+    "background": "ffffff",
+    "ratio": 7.652643075394456,
+    "ok": true
+  },
+  {
+    "name": "hero",
+    "foreground": "ffffff",
+    "background": "111111",
+    "ratio": 18.883060964594996,
+    "ok": true
+  },
+  {
+    "name": "hero-muted",
+    "foreground": "bcb9b1",
+    "background": "111111",
+    "ratio": 9.63280952460732,
+    "ok": true
+  },
+  {
+    "name": "lime",
+    "foreground": "c8ff5a",
+    "background": "111111",
+    "ratio": 16.1023136176346,
+    "ok": true
+  },
+  {
+    "name": "known",
+    "foreground": "14532d",
+    "background": "ddf5e5",
+    "ratio": 7.925076883009903,
+    "ok": true
+  },
+  {
+    "name": "contested",
+    "foreground": "4a2c0a",
+    "background": "ffe7c2",
+    "ratio": 10.545422671952203,
+    "ok": true
+  },
+  {
+    "name": "info",
+    "foreground": "25206b",
+    "background": "e7e4ff",
+    "ratio": 11.311049739990061,
+    "ok": true
+  },
+  {
+    "name": "monogram-3730a3",
+    "foreground": "ffffff",
+    "background": "3730a3",
+    "ratio": 9.933329874512658,
+    "ok": true
+  },
+  {
+    "name": "monogram-9d174d",
+    "foreground": "ffffff",
+    "background": "9d174d",
+    "ratio": 7.88482877584797,
+    "ok": true
+  },
+  {
+    "name": "monogram-065f46",
+    "foreground": "ffffff",
+    "background": "065f46",
+    "ratio": 7.683677009324036,
+    "ok": true
+  },
+  {
+    "name": "monogram-9a3412",
+    "foreground": "ffffff",
+    "background": "9a3412",
+    "ratio": 7.3070519776298735,
+    "ok": true
+  },
+  {
+    "name": "monogram-1e40af",
+    "foreground": "ffffff",
+    "background": "1e40af",
+    "ratio": 8.722410784954462,
+    "ok": true
+  },
+  {
+    "name": "monogram-6b21a8",
+    "foreground": "ffffff",
+    "background": "6b21a8",
+    "ratio": 8.720447908771723,
+    "ok": true
+  },
+  {
+    "name": "monogram-115e59",
+    "foreground": "ffffff",
+    "background": "115e59",
+    "ratio": 7.583501565900062,
+    "ok": true
+  },
+  {
+    "name": "monogram-854d0e",
+    "foreground": "ffffff",
+    "background": "854d0e",
+    "ratio": 6.8511000196797465,
+    "ok": true
+  }
+]
