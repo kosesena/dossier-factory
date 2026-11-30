@@ -14,10 +14,21 @@ shape. `on_spend(units)` is called for each charge as it is made.
 Environment: `NIMBLE_API_KEY`, `NIMBLE_BASE_URL`. Only `nimble` is used; Tavily is not.
 Dependency: `webrouter[search,extract,research]>=0.12.0`.
 
-A page is read in full by extract. If that yields nothing (refused, unanswered, not made for
-lack of budget or time), the build still uses the snippet its search served, but only
-sentences that are certainly whole: not one touching an ellipsis, and not the last unless the
-snippet is under 300 characters and ends it.
+## What counts as evidence
+
+Every text a provider serves for a URL, as soon as it arrives: each result's snippet from
+every search (also for a URL seen before), each extracted page, and each research citation.
+Nothing later has to confirm it or removes it. Two exclusions keep citations honest:
+
+- From a snippet, only an edge sentence that shows a cut and that no line break follows: the
+  last one when the snippet ends in an ellipsis or is exactly 300 characters (where `lite`
+  cuts); the first words when the snippet begins with an ellipsis. A line break proves a
+  sentence whole. An ellipsis anywhere else excludes nothing.
+- A research citation, or any excerpt, that the extracted page has only in its header.
+
+**For production:** a live provider that cut text elsewhere without a mark, or joined distant
+fragments with an ellipsis in mid-text, could have a fragment cited that the full page words
+differently. The mock does neither.
 
 ## What bounds a build
 
@@ -28,13 +39,14 @@ snippet is under 300 characters and ends it.
   search is retried after one, once.
 - **Time:** no call starts after 180 s. Search and extract are waited on for 60 s, a
   research result for 90 s. The research result may be collected after the 180 s cutoff.
-- **The 10 s bound:** two rules, while every answer has arrived within 1.1 s. After a
-  refusal at a pace of 0.3 s or more, the stages not yet started run at once and retries wait
-  0.05 s instead (the slow answers already space them out), so evidence is not lost to
-  waiting: three 429s of 1 s each before every success still fit. And after any refusal, no
-  request or retry starts that could not finish by 9.5 s at the slowest pace seen (a research
-  run counts as three requests). One slower answer lifts both rules. Neither applies to the
-  live providers (`NIMBLE_BASE_URL` unset, or host `sdk.nimbleway.com`).
+- **The 10 s bound:** two rules, while every answer has arrived within 1.25 s (1 s plus our
+  own overhead). After a refusal at a pace of 0.3 s or more, the stages not yet started run at
+  once and retries wait 0.05 s instead (the slow answers already space them out), so evidence
+  is not lost to waiting: three 429s of 1 s each before every success still fit. And after
+  any refusal, no request or retry starts that could not finish by 9.5 s at the slowest pace
+  seen, taken as 1 s at most (a research run counts as three requests). One slower answer
+  lifts both rules. Neither applies to the live providers (`NIMBLE_BASE_URL` unset, or host
+  `sdk.nimbleway.com`).
 - **Load:** attempts are spread over 16 routers, because one connection pool shared by many
   builds costs a whole core.
 - **Cancellation:** checked before every attempt, and every 0.2 s while one is in flight or
