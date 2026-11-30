@@ -1,0 +1,254 @@
+{
+  "sha": "e6420afbf84d8d8462e99a1ef9796dc244e728f4",
+  "checks": [
+    {
+      "clause": "§5",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0703
+    },
+    {
+      "clause": "§5",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0374
+    },
+    {
+      "clause": "§5",
+      "check": "POST /configure status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /configure timeout",
+      "ok": true,
+      "actual": 0.0044
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0019
+    },
+    {
+      "clause": "§4/D4",
+      "check": "p5-research-same-extracted-url independent served value",
+      "ok": false,
+      "expected": 12000000
+    },
+    {
+      "clause": "§4/AppA",
+      "check": "p5-research-same-extracted-url supporting served citations",
+      "ok": false,
+      "actual": {
+        "value": null,
+        "status": "unknown",
+        "citations": []
+      }
+    },
+    {
+      "clause": "§4",
+      "check": "p5-research-same-extracted-url exactly one successful domain search",
+      "ok": true
+    },
+    {
+      "clause": "§8",
+      "check": "p5-research-same-extracted-url terminal<=10s",
+      "ok": true,
+      "actual": 1.5799054589588195
+    },
+    {
+      "clause": "§9",
+      "check": "p5-research-same-extracted-url external spend reconciled<=80",
+      "ok": true,
+      "actual": 33
+    }
+  ],
+  "artifacts": {
+    "p5-research-same-extracted-url": {
+      "config": {
+        "refusals": 0,
+        "delay": 0.05,
+        "mode": "research",
+        "snippet": "Company information unavailable.",
+        "extract_text": "Company information unavailable.",
+        "funding_url": "https://evidence-lab.test/team"
+      },
+      "field": "funding_total",
+      "expected": 12000000,
+      "dossier": {
+        "dossier_id": "d_0e88ca40a120de5551e7ca8c",
+        "domain": "evidence-lab.test",
+        "state": "ready",
+        "researched_at": "2026-03-01T09:00:00+00:00",
+        "spent_units": 33,
+        "fields": {
+          "legal_name": {
+            "value": null,
+            "status": "unknown",
+            "citations": []
+          },
+          "hq_city": {
+            "value": null,
+            "status": "unknown",
+            "citations": []
+          },
+          "ceo": {
+            "value": null,
+            "status": "unknown",
+            "citations": []
+          },
+          "founded_year": {
+            "value": null,
+            "status": "unknown",
+            "citations": []
+          },
+          "headcount_range": {
+            "value": null,
+            "status": "unknown",
+            "citations": []
+          },
+          "funding_total": {
+            "value": null,
+            "status": "unknown",
+            "citations": []
+          }
+        }
+      },
+      "calls": [
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.055484166950918734,
+          "cost": 1,
+          "served": [
+            {
+              "url": "https://evidence-lab.test/team",
+              "text": "Company information unavailable."
+            }
+          ]
+        },
+        {
+          "path": "/nimble/v2/extract",
+          "query": null,
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.05434575001709163,
+          "cost": 1,
+          "served": [
+            {
+              "url": "https://evidence-lab.test/team",
+              "text": "Company information unavailable."
+            }
+          ]
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test employees staff headcount people",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.05166112503502518,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test legal name registered name company register",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.05168379098176956,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test total funding raised investment",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.05138374993111938,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test founded established incorporated",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.05139762500766665,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test headquarters head office based in",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.05248025001492351,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/search",
+          "query": "evidence-lab.test chief executive CEO leadership team",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.05255879194010049,
+          "cost": 1,
+          "served": []
+        },
+        {
+          "path": "/nimble/v2/agents/runs",
+          "query": "Research the company at the domain evidence-lab.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+          "attempt": 1,
+          "status": 200,
+          "seconds": 0.055298457969911397,
+          "cost": 25,
+          "served": [
+            {
+              "url": "https://evidence-lab.test/team",
+              "text": "Evidence Lab raised $12M."
+            }
+          ]
+        },
+        {
+          "path": "/nimble/v2/agents/agent-test/runs/run1",
+          "status": 200,
+          "seconds": 0.05025345797184855,
+          "cost": 0
+        },
+        {
+          "path": "/nimble/v2/agents/agent-test/runs/run1/result",
+          "status": 200,
+          "seconds": 0.05214279203210026,
+          "cost": 0
+        }
+      ],
+      "elapsed_seconds": 1.5799054589588195
+    }
+  }
+}

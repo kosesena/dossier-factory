@@ -1,0 +1,30 @@
+# S1-R5 approved replay expectations
+
+Candidate: e6420afbf84d8d8462e99a1ef9796dc244e728f4, now authorized by TASK S1-R5. Expectations below were written before receiving the candidate. Reuse independent R4 drivers and oracle; unchanged product and fixed comparison baseline remain from earlier reviews.
+
+## Final D10, approved by lead
+
+Every A.1 sentence of served prose,1..500 characters, is evidence independently per served text regardless of extraction. A sentence followed by a line break is whole; check the line boundary BEFORE cut inference. Therefore299-character sentence plus newline (300total),300plusnewline and500plusnewline are positive cases. Without a following line break only, exclude the last sentence of an exactly300-character snippet, the last sentence when the snippet ends in ... or …, and the first sentence when the snippet begins with either. No other exclusion: an unterminated final sentence at another length is evidence; an ellipsis elsewhere is not itself disqualifying. Final lead decision supersedes earlier R4 cut-tail expectations; retain old results with their original interpretation rather than rewriting history.
+
+## First replays: existing §4/§8/Appendix A/D4 invariant
+
+- P1/R3-F1: successful targeted search serves sole CEO sentence; extraction permanently429. CEO Dana Ruiz known with the exact served supporting excerpt, correct URL and provider. P2 positive control: successful extract repeats the sentence. Refusal counts1and3 at0.95s remain timing regressions, not claimed failures on R3.
+- P4/R4-F1: successful extract contains only non-supporting prose; independently supported search sentence still known.
+- R4-F2: explicit final newline after an unpunctuated statement and after whole299/300/500-character sentences must preserve evidence. Earlier-line/sentence positives through500 and501-character exclusion remain. Update ambiguous-tail/ellipsis controls only as final D10 above requires.
+- P3 (lead-approved added coverage): exact-domain search returns a URL with non-supporting prose; a later successful targeted query returns the SAME URL with the sole supporting sentence `Evidence Lab CEO: Dana Ruiz.`. Its earlier extraction either permanently refuses or succeeds with non-supporting prose. Expected CEO known with a citation from that later served snippet; no requirement for another extraction. Positive control returns the same supporting snippet as the first encounter. This separates URL extraction deduplication from evidence retention. Capture successful queries, served texts and per-URL extract attempts.
+- P5 (lead-approved added coverage): an extracted URL's prose has no funding statement; the subsequent research answer for that SAME URL carries claimed funding12000000 and the supporting excerpt `Evidence Lab raised $12M.`. Expected funding known: the research answer is itself served evidence under D4. Positive control uses an otherwise unextracted URL for the same valid research claim. Keep claimed value equal to independent Appendix A value; do not weaken header/negation/value-match checks. Capture research schema, claimed value/citation, extracted prose and final field.
+
+## Conditions and measurements
+
+Real unchanged HTTP service in its container, real web_router, controlled local provider only. Fresh service fixture and provider counters before each case. Independently check each returned citation against all successfully served text for its URL and provider, plus Appendix A; preserve all valid alternatives rather than choosing builder output. Externally price calls using §9, including chargeable failures/retries; spent_units must reconcile and each build remain<=80. Every case has an external30-second terminal watchdog. Fast cases require terminal<=10s with actual provider durations recorded; do not confuse nominal sleep with measured end-to-end arrival. Do not overlap timing-sensitive runs with load/harness runs; preserve any outlier and conditions if rechecking.
+
+## Targeted regression and stop condition
+
+After the approved replays, run only lead's R5 handoff regressions appropriate to the changed rule: sample accuracy/economy on the frozen12companies, required load/timing/harness and changed-rule sensitivity. Agree any further extension only for a named finding or coverage gap. Do not restart unchanged broad API tests or baseline experiments. Inspect changed code while retaining R1's broad readability sweep. Stop after the finite handoff checks and consolidated exact-SHA verdict, or immediately package results if lead withdraws the candidate. Commit reproducible drivers/measurements/verdict under verification/<candidate-sha>/ after the offline check; no product edits.
+
+## Integrated handoff details
+Lead accepts edge reading(a): detached leading ellipsis marks the first CONTENT sentence, not a lone-ellipsis sentence; if ellipsis ends its own line, the next line is not excluded. Edge reading(b): in Intro. X. …, standalone final ellipsis does not suppress terminated X. Explicitly test attached/detached dots and Unicode, mid-text positives, and line-break precedence. Requested regressions are F1all500,50builds CPU2/mem3GiB delay0/.9,harnessstage1,sample436/69,changed-code inspection. New startup/pace/caching changes are inspected and bounded cold first-build timing is exercised by the serialized realHTTP checks.
+
+Named changed-rule coverage gap from inspection: pages.py:46 detects only LF in trailing whitespace, whereas A.1/D10 specify line breaks. Add two equivalent boundary probes,299-character whole sentence followed by CR and by CRLF, against the existing LF positive and exact300-without-linebreak negative. Expected known for all explicit line endings. This is existing A.1/D10 coverage, not a new gate.
+
+Changed-risk sensitivity: after P5 passes on unchanged candidate, run a separate same-image service with only Evidence._header_only replaced in memory by the obsolete requirement that every research excerpt appear in extracted prose; rerun P5. Expected valid funding is lost and the check fails. No candidate file changes. This refreshes sensitivity for the new research-evidence rule.
