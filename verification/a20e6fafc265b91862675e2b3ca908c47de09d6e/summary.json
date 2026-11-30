@@ -1,0 +1,330 @@
+{
+  "linebreaks": {
+    "checks": 247,
+    "failed": [],
+    "scenarios": {
+      "lf-299": {
+        "seconds": 2.7708310009911656,
+        "units": 32,
+        "max_provider_reply": 0.05613487493246794
+      },
+      "lf-exact300": {
+        "seconds": 2.1590334590291604,
+        "units": 32,
+        "max_provider_reply": 0.05416887497995049
+      },
+      "lf-ellipsis-end": {
+        "seconds": 2.1492360840784386,
+        "units": 32,
+        "max_provider_reply": 0.055962458020076156
+      },
+      "lf-leading-content": {
+        "seconds": 2.1574582919711247,
+        "units": 32,
+        "max_provider_reply": 0.055988125037401915
+      },
+      "cr-299": {
+        "seconds": 2.1680652919458225,
+        "units": 32,
+        "max_provider_reply": 0.0560653330758214
+      },
+      "cr-exact300": {
+        "seconds": 2.1230628760531545,
+        "units": 32,
+        "max_provider_reply": 0.056020707939751446
+      },
+      "cr-ellipsis-end": {
+        "seconds": 2.163718960015103,
+        "units": 32,
+        "max_provider_reply": 0.05650829093065113
+      },
+      "cr-leading-content": {
+        "seconds": 2.1519383350387216,
+        "units": 32,
+        "max_provider_reply": 0.056315834051929414
+      },
+      "crlf-299": {
+        "seconds": 2.172504959977232,
+        "units": 32,
+        "max_provider_reply": 0.055708208004944026
+      },
+      "crlf-exact300": {
+        "seconds": 2.17303416703362,
+        "units": 32,
+        "max_provider_reply": 0.05690391606185585
+      },
+      "crlf-ellipsis-end": {
+        "seconds": 2.103113667923026,
+        "units": 32,
+        "max_provider_reply": 0.053582917083986104
+      },
+      "crlf-leading-content": {
+        "seconds": 2.120511751039885,
+        "units": 32,
+        "max_provider_reply": 0.05696370906662196
+      },
+      "unicode-299": {
+        "seconds": 2.179705042974092,
+        "units": 32,
+        "max_provider_reply": 0.055814667022787035
+      },
+      "unicode-exact300": {
+        "seconds": 2.1703382089035586,
+        "units": 32,
+        "max_provider_reply": 0.055929374997504056
+      },
+      "unicode-ellipsis-end": {
+        "seconds": 2.1888278760015965,
+        "units": 32,
+        "max_provider_reply": 0.05631833290681243
+      },
+      "unicode-leading-content": {
+        "seconds": 2.1045589179266244,
+        "units": 32,
+        "max_provider_reply": 0.0559928750153631
+      },
+      "no-break-300": {
+        "seconds": 2.1453103340463713,
+        "units": 32,
+        "max_provider_reply": 0.05369570793118328
+      },
+      "spaces-not-break": {
+        "seconds": 2.177109251031652,
+        "units": 32,
+        "max_provider_reply": 0.05611491703893989
+      },
+      "ellipsis-spaces": {
+        "seconds": 2.118581251008436,
+        "units": 32,
+        "max_provider_reply": 0.0561001249589026
+      }
+    }
+  },
+  "controlled-http": {
+    "checks": 416,
+    "failed": [],
+    "scenarios": {
+      "extract-refused": {
+        "seconds": 5.997395795071498,
+        "units": 32,
+        "max_provider_reply": 0.9580466670449823
+      },
+      "control": {
+        "seconds": 5.8139746700180694,
+        "units": 33,
+        "max_provider_reply": 0.9558418759843335
+      },
+      "one": {
+        "seconds": 4.991506168968044,
+        "units": 33,
+        "max_provider_reply": 0.9562556250020862
+      },
+      "three": {
+        "seconds": 9.065884337062016,
+        "units": 33,
+        "max_provider_reply": 0.955811541993171
+      },
+      "successful-nonsupport-extract": {
+        "seconds": 0.3996770419180393,
+        "units": 33,
+        "max_provider_reply": 0.054644124931655824
+      },
+      "unpunctuated-explicit-final-newline": {
+        "seconds": 2.1627453349065036,
+        "units": 32,
+        "max_provider_reply": 0.05618087493348867
+      },
+      "unpunctuated-earlier-line": {
+        "seconds": 2.0765533349476755,
+        "units": 32,
+        "max_provider_reply": 0.05577941599767655
+      },
+      "cut-tail": {
+        "seconds": 2.2274255430093035,
+        "units": 32,
+        "max_provider_reply": 0.055514417006634176
+      },
+      "ellipsis": {
+        "seconds": 2.1391493340488523,
+        "units": 32,
+        "max_provider_reply": 0.05554324993863702
+      },
+      "ellipsis-with-full-extract": {
+        "seconds": 0.3840765419881791,
+        "units": 33,
+        "max_provider_reply": 0.054281292017549276
+      },
+      "header": {
+        "seconds": 2.168219626066275,
+        "units": 32,
+        "max_provider_reply": 0.05652870796620846
+      },
+      "earlier-sentence-299": {
+        "seconds": 2.1205203760182485,
+        "units": 32,
+        "max_provider_reply": 0.05606479197740555
+      },
+      "earlier-sentence-300": {
+        "seconds": 2.174468750017695,
+        "units": 32,
+        "max_provider_reply": 0.05621566693298519
+      },
+      "earlier-sentence-301": {
+        "seconds": 2.159585334942676,
+        "units": 32,
+        "max_provider_reply": 0.05788737500552088
+      },
+      "earlier-sentence-499": {
+        "seconds": 2.172256918041967,
+        "units": 32,
+        "max_provider_reply": 0.055634250049479306
+      },
+      "earlier-sentence-500": {
+        "seconds": 2.1636433760868385,
+        "units": 32,
+        "max_provider_reply": 0.05558370903600007
+      },
+      "earlier-sentence-501": {
+        "seconds": 2.1834487930173054,
+        "units": 32,
+        "max_provider_reply": 0.055792500032112
+      },
+      "explicit-final-newline-299": {
+        "seconds": 2.1579362930497155,
+        "units": 32,
+        "max_provider_reply": 0.05670770804863423
+      },
+      "explicit-final-newline-300": {
+        "seconds": 2.1665840840432793,
+        "units": 32,
+        "max_provider_reply": 0.05631000001449138
+      },
+      "explicit-final-newline-500": {
+        "seconds": 2.1904572919011116,
+        "units": 32,
+        "max_provider_reply": 0.056669874931685627
+      },
+      "mid-unicode": {
+        "seconds": 2.136669125990011,
+        "units": 32,
+        "max_provider_reply": 0.055851500015705824
+      },
+      "mid-dots": {
+        "seconds": 2.1873740010196343,
+        "units": 32,
+        "max_provider_reply": 0.05658520804718137
+      },
+      "leading-attached": {
+        "seconds": 2.1593237509950995,
+        "units": 32,
+        "max_provider_reply": 0.055985249928198755
+      },
+      "leading-detached": {
+        "seconds": 2.178672668058425,
+        "units": 32,
+        "max_provider_reply": 0.055031207972206175
+      },
+      "leading-unicode": {
+        "seconds": 2.1524234589887783,
+        "units": 32,
+        "max_provider_reply": 0.05641866708174348
+      },
+      "leading-own-line": {
+        "seconds": 2.10034591704607,
+        "units": 32,
+        "max_provider_reply": 0.055810292018577456
+      },
+      "leading-content-line-ended": {
+        "seconds": 2.120224043028429,
+        "units": 32,
+        "max_provider_reply": 0.0564370839856565
+      },
+      "trailing-line-ended": {
+        "seconds": 2.1599492089590058,
+        "units": 32,
+        "max_provider_reply": 0.05583679198753089
+      },
+      "trailing-standalone": {
+        "seconds": 2.178577334037982,
+        "units": 32,
+        "max_provider_reply": 0.05821420892607421
+      },
+      "leading-later-sentence": {
+        "seconds": 2.18022912601009,
+        "units": 32,
+        "max_provider_reply": 0.05589129205327481
+      },
+      "exact300-cut": {
+        "seconds": 2.1270914169726893,
+        "units": 32,
+        "max_provider_reply": 0.05575304105877876
+      },
+      "whole301-tail": {
+        "seconds": 2.172595917014405,
+        "units": 32,
+        "max_provider_reply": 0.05900491599459201
+      }
+    }
+  },
+  "independent-texts": {
+    "checks": 82,
+    "failed": [],
+    "scenarios": {
+      "p3-later-snippet-extract-success": {
+        "seconds": 0.37300187500659376,
+        "units": 33,
+        "max_provider_reply": 0.05550470796879381
+      },
+      "p3-later-snippet-extract-refused": {
+        "seconds": 2.1639900429872796,
+        "units": 32,
+        "max_provider_reply": 0.05822779203299433
+      },
+      "p3-first-snippet-control": {
+        "seconds": 0.39822145900689065,
+        "units": 32,
+        "max_provider_reply": 0.05419120809528977
+      },
+      "p5-research-same-extracted-url": {
+        "seconds": 0.381662999978289,
+        "units": 33,
+        "max_provider_reply": 0.05529962491709739
+      },
+      "p5-research-unextracted-control": {
+        "seconds": 0.3901738330023363,
+        "units": 33,
+        "max_provider_reply": 0.05426270898897201
+      },
+      "p5-header-only-negative": {
+        "seconds": 0.39819850004278123,
+        "units": 33,
+        "max_provider_reply": 0.05534574994817376
+      }
+    }
+  },
+  "sample": {
+    "checks": 792,
+    "failed": []
+  },
+  "boundary-fault": {
+    "checks": 13,
+    "failed": [
+      {
+        "clause": "\u00a74/\u00a78/D10",
+        "check": "cr-fault-sensitivity expected CEO",
+        "ok": false,
+        "expected": "Dana Ruiz"
+      },
+      {
+        "clause": "\u00a74/AppA",
+        "check": "cr-fault-sensitivity valid served supporting citation",
+        "ok": false,
+        "actual": {
+          "value": null,
+          "status": "unknown",
+          "citations": []
+        }
+      }
+    ]
+  }
+}
