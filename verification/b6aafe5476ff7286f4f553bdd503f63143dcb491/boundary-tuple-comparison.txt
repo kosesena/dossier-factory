@@ -1,0 +1,392 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK effective overrides CEO
+OK effective overrides candidates
+OK effective overrides dates
+OK effective overrides external spend
+OK effective overrides prompt build<=10
+OK effective overrides research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK invalid leap fallback UTC previous date CEO
+OK invalid leap fallback UTC previous date candidates
+OK invalid leap fallback UTC previous date dates
+OK invalid leap fallback UTC previous date external spend
+OK invalid leap fallback UTC previous date prompt build<=10
+OK invalid leap fallback UTC previous date research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK missing effective UTC next date CEO
+OK missing effective UTC next date candidates
+OK missing effective UTC next date dates
+OK missing effective UTC next date external spend
+OK missing effective UTC next date prompt build<=10
+OK missing effective UTC next date research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK invalid both null CEO
+OK invalid both null candidates
+OK invalid both null dates
+OK invalid both null external spend
+OK invalid both null prompt build<=10
+OK invalid both null research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK splitlines '\n' CEO
+FAIL splitlines '\n' candidates
+OK splitlines '\n' dates
+OK splitlines '\n' external spend
+OK splitlines '\n' prompt build<=10
+OK splitlines '\n' research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK splitlines '\r' CEO
+FAIL splitlines '\r' candidates
+OK splitlines '\r' dates
+OK splitlines '\r' external spend
+OK splitlines '\r' prompt build<=10
+OK splitlines '\r' research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK splitlines '\r\n' CEO
+FAIL splitlines '\r\n' candidates
+OK splitlines '\r\n' dates
+OK splitlines '\r\n' external spend
+OK splitlines '\r\n' prompt build<=10
+OK splitlines '\r\n' research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK splitlines '\u2028' CEO
+FAIL splitlines '\u2028' candidates
+OK splitlines '\u2028' dates
+OK splitlines '\u2028' external spend
+OK splitlines '\u2028' prompt build<=10
+OK splitlines '\u2028' research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK whole rendered length 299 CEO
+OK whole rendered length 299 candidates
+OK whole rendered length 299 dates
+OK whole rendered length 299 external spend
+OK whole rendered length 299 prompt build<=10
+OK whole rendered length 299 research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK whole rendered length 300 CEO
+OK whole rendered length 300 candidates
+OK whole rendered length 300 dates
+OK whole rendered length 300 external spend
+OK whole rendered length 300 prompt build<=10
+OK whole rendered length 300 research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK whole rendered length 500 CEO
+OK whole rendered length 500 candidates
+OK whole rendered length 500 dates
+OK whole rendered length 500 external spend
+OK whole rendered length 500 prompt build<=10
+OK whole rendered length 500 research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK whole rendered length 501 CEO
+OK whole rendered length 501 candidates
+OK whole rendered length 501 dates
+OK whole rendered length 501 external spend
+OK whole rendered length 501 prompt build<=10
+OK whole rendered length 501 research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK cfo long CEO
+FAIL cfo long candidates
+OK cfo long dates
+OK cfo long external spend
+OK cfo long prompt build<=10
+OK cfo long research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK cfo short CEO
+FAIL cfo short candidates
+OK cfo short dates
+OK cfo short external spend
+OK cfo short prompt build<=10
+OK cfo short research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK coo long CEO
+FAIL coo long candidates
+OK coo long dates
+OK coo long external spend
+OK coo long prompt build<=10
+OK coo long research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK coo short CEO
+FAIL coo short candidates
+OK coo short dates
+OK coo short external spend
+OK coo short prompt build<=10
+OK coo short research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK cto long CEO
+FAIL cto long candidates
+OK cto long dates
+OK cto long external spend
+OK cto long prompt build<=10
+OK cto long research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK cto short CEO
+FAIL cto short candidates
+OK cto short dates
+OK cto short external spend
+OK cto short prompt build<=10
+OK cto short research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK negation CEO
+OK negation candidates
+OK negation dates
+OK negation external spend
+OK negation prompt build<=10
+OK negation research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK ambiguous names CEO
+OK ambiguous names candidates
+OK ambiguous names dates
+OK ambiguous names external spend
+OK ambiguous names prompt build<=10
+OK ambiguous names research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK missing title CEO
+OK missing title candidates
+OK missing title dates
+OK missing title external spend
+OK missing title prompt build<=10
+OK missing title research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK title whole word CEO
+OK title whole word candidates
+OK title whole word dates
+OK title whole word external spend
+OK title whole word prompt build<=10
+OK title whole word research six fields
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK boundary-lab.test fast terminal <=10s
+OK executive-only contested CEO
+FAIL executive-only contested candidates
+OK executive-only contested dates
+OK executive-only contested external spend
+OK executive-only contested prompt build<=10
+OK executive-only contested research six fields
+{"checks": 391, "failed": [{"clause": "S3 Executives", "check": "splitlines '\\n' candidates", "ok": false, "actual": [["cfo", "Ana Silva"]], "expected": [["cfo", "Ana Silva"]]}, {"clause": "S3 Executives", "check": "splitlines '\\r' candidates", "ok": false, "actual": [["cfo", "Ana Silva"]], "expected": [["cfo", "Ana Silva"]]}, {"clause": "S3 Executives", "check": "splitlines '\\r\\n' candidates", "ok": false, "actual": [["cfo", "Ana Silva"]], "expected": [["cfo", "Ana Silva"]]}, {"clause": "S3 Executives", "check": "splitlines '\\u2028' candidates", "ok": false, "actual": [["cfo", "Ana Silva"]], "expected": [["cfo", "Ana Silva"]]}, {"clause": "S3 Executives", "check": "cfo long candidates", "ok": false, "actual": [["cfo", "Ana Silva"]], "expected": [["cfo", "Ana Silva"]]}, {"clause": "S3 Executives", "check": "cfo short candidates", "ok": false, "actual": [["cfo", "Ana Silva"]], "expected": [["cfo", "Ana Silva"]]}, {"clause": "S3 Executives", "check": "coo long candidates", "ok": false, "actual": [["coo", "Ana Silva"]], "expected": [["coo", "Ana Silva"]]}, {"clause": "S3 Executives", "check": "coo short candidates", "ok": false, "actual": [["coo", "Ana Silva"]], "expected": [["coo", "Ana Silva"]]}, {"clause": "S3 Executives", "check": "cto long candidates", "ok": false, "actual": [["cto", "Ana Silva"]], "expected": [["cto", "Ana Silva"]]}, {"clause": "S3 Executives", "check": "cto short candidates", "ok": false, "actual": [["cto", "Ana Silva"]], "expected": [["cto", "Ana Silva"]]}, {"clause": "S3 Executives", "check": "executive-only contested candidates", "ok": false, "actual": [["cfo", "Ana Silva"], ["cfo", "Dana Ruiz"]], "expected": [["cfo", "Ana Silva"], ["cfo", "Dana Ruiz"]]}]}

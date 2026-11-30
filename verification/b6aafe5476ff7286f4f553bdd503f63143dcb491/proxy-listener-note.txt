@@ -1,0 +1,1 @@
+Initial epoch1 stopped at ferncliff after12s watchdog. Completed audit replies<=0.015s but audit listener backlog was default5; unaccepted connection time is unobserved. No prompt-provider timing finding is inferred. Retain partial results/wire, enlarge reviewer listener to128, restart owned proxy/service and rerun sequentially. Candidate unchanged.

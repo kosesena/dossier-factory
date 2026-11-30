@@ -1,0 +1,26 @@
+{
+  "A/0": {
+    "units": 951,
+    "correct_candidates": 129,
+    "correct_fields": 81,
+    "unsupported_or_wrong_metadata": 0
+  },
+  "A/1": {
+    "units": 951,
+    "correct_candidates": 131,
+    "correct_fields": 80,
+    "unsupported_or_wrong_metadata": 0
+  },
+  "B/0": {
+    "units": 942,
+    "correct_candidates": 129,
+    "correct_fields": 81,
+    "unsupported_or_wrong_metadata": 0
+  },
+  "B/1": {
+    "units": 942,
+    "correct_candidates": 131,
+    "correct_fields": 80,
+    "unsupported_or_wrong_metadata": 0
+  }
+}

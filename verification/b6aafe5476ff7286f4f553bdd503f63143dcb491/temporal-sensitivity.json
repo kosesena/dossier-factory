@@ -1,0 +1,125 @@
+{
+  "candidate_sha": "b6aafe5476ff7286f4f553bdd503f63143dcb491",
+  "mode": "pure-module disposable-copy, not HTTP",
+  "control_pass": true,
+  "fault_detected": true,
+  "expected": {
+    "legal_name": {
+      "value": null,
+      "citations": [],
+      "true_from": null
+    },
+    "hq_city": {
+      "value": null,
+      "citations": [],
+      "true_from": null
+    },
+    "ceo": {
+      "value": null,
+      "citations": [],
+      "true_from": null
+    },
+    "founded_year": {
+      "value": null,
+      "citations": [],
+      "true_from": null
+    },
+    "headcount_range": {
+      "value": null,
+      "citations": [],
+      "true_from": null
+    },
+    "funding_total": {
+      "value": null,
+      "citations": [],
+      "true_from": null
+    },
+    "executives": {
+      "value": null,
+      "true_from": null,
+      "citations": []
+    }
+  },
+  "observed": {
+    "control": {
+      "legal_name": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "hq_city": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "ceo": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "founded_year": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "headcount_range": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "funding_total": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "executives": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      }
+    },
+    "fault": {
+      "legal_name": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "hq_city": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "ceo": {
+        "value": "Dana Ruiz",
+        "true_from": "2025-01-01",
+        "citations": [
+          {
+            "url": "https://temporal-check.test/a",
+            "excerpt": "Temporal Check CEO is Dana Ruiz.",
+            "provider": "nimble"
+          }
+        ]
+      },
+      "founded_year": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "headcount_range": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "funding_total": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      },
+      "executives": {
+        "value": null,
+        "true_from": null,
+        "citations": []
+      }
+    }
+  }
+}

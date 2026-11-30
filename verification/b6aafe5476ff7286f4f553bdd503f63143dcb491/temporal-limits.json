@@ -1,0 +1,1257 @@
+{
+  "sha": "b6aafe5476ff7286f4f553bdd503f63143dcb491",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.1061
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0103
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0489
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.003
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0029
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.0048
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0252
+    },
+    {
+      "clause": "S3 D3-2",
+      "check": "request time survives clock advance",
+      "ok": true,
+      "actual": "2026-03-01T09:00:00+00:00"
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/timeline-lab.test?as_of=2026-03-01T11:00:00+02:00 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/timeline-lab.test?as_of=2026-03-01T11:00:00+02:00 timeout",
+      "ok": true,
+      "actual": 0.0029
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/timeline-lab.test?as_of=2026-03-01T11%3A00%3A00%2B02%3A00 status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/timeline-lab.test?as_of=2026-03-01T11%3A00%3A00%2B02%3A00 timeout",
+      "ok": true,
+      "actual": 0.0062
+    },
+    {
+      "clause": "S3 as_of",
+      "check": "literal plus and encoded offset equivalent",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0044
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/timeline-lab.test/history status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/timeline-lab.test/history timeout",
+      "ok": true,
+      "actual": 0.003
+    },
+    {
+      "clause": "§5",
+      "check": "GET /changes status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /changes timeout",
+      "ok": true,
+      "actual": 0.0043
+    },
+    {
+      "clause": "S3 as_of/§8",
+      "check": "failed refresh adds external charge to current",
+      "ok": true,
+      "actual": {
+        "before": 41,
+        "after": 77,
+        "new_cost": 36
+      }
+    },
+    {
+      "clause": "S3 as_of",
+      "check": "failed refresh historical charges at boundary",
+      "ok": true
+    },
+    {
+      "clause": "S3 History/Changes",
+      "check": "failed build adds no history/feed",
+      "ok": true
+    },
+    {
+      "clause": "S3 as_of",
+      "check": "failed refresh retains ready fields",
+      "ok": true
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0365
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0045
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers/timeline-lab.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers/timeline-lab.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0066
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/timeline-lab.test?as_of=2026-03-01T09:00:00Z status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/timeline-lab.test?as_of=2026-03-01T09:00:00Z timeout",
+      "ok": true,
+      "actual": 0.0028
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/timeline-lab.test?as_of=2026-03-02T09:00:00Z status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/timeline-lab.test?as_of=2026-03-02T09:00:00Z timeout",
+      "ok": true,
+      "actual": 0.0025
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/timeline-lab.test/history status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/timeline-lab.test/history timeout",
+      "ok": true,
+      "actual": 0.0021
+    },
+    {
+      "clause": "§5",
+      "check": "GET /changes status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /changes timeout",
+      "ok": true,
+      "actual": 0.0049
+    }
+  ],
+  "artifacts": {
+    "ready": {
+      "dossier_id": "d_ca257794cce6622ab917d43c",
+      "domain": "timeline-lab.test",
+      "state": "ready",
+      "researched_at": "2026-03-01T09:00:00+00:00",
+      "spent_units": 41,
+      "fields": {
+        "legal_name": {
+          "value": "Timeline Lab, Inc.",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab registered as Timeline Lab, Inc.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Timeline Lab, Inc.",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab registered as Timeline Lab, Inc.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "hq_city": {
+          "value": "Oslo",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab headquartered in Oslo.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Oslo",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab headquartered in Oslo.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "founded_year": {
+          "value": 2014,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab founded in 2014.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 2014,
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab founded in 2014.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "headcount_range": {
+          "value": "51-200",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab employs 120 people.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "51-200",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab employs 120 people.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "funding_total": {
+          "value": 12000000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab raised $12M.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 12000000,
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab raised $12M.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CTO: Ben Okafor.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Ben Okafor",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CTO: Ben Okafor.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "title": "cto",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        }
+      }
+    },
+    "failed": {
+      "dossier_id": "d_ca257794cce6622ab917d43c",
+      "domain": "timeline-lab.test",
+      "state": "failed",
+      "researched_at": "2026-03-01T09:00:00+00:00",
+      "spent_units": 77,
+      "fields": {
+        "legal_name": {
+          "value": "Timeline Lab, Inc.",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab registered as Timeline Lab, Inc.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Timeline Lab, Inc.",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab registered as Timeline Lab, Inc.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "hq_city": {
+          "value": "Oslo",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab headquartered in Oslo.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Oslo",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab headquartered in Oslo.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "founded_year": {
+          "value": 2014,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab founded in 2014.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 2014,
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab founded in 2014.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "headcount_range": {
+          "value": "51-200",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab employs 120 people.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "51-200",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab employs 120 people.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "funding_total": {
+          "value": 12000000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab raised $12M.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 12000000,
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab raised $12M.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CTO: Ben Okafor.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Ben Okafor",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CTO: Ben Okafor.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "title": "cto",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        }
+      }
+    },
+    "before": {
+      "dossier_id": "d_ca257794cce6622ab917d43c",
+      "domain": "timeline-lab.test",
+      "state": "ready",
+      "researched_at": "2026-03-01T09:00:00+00:00",
+      "spent_units": 41,
+      "fields": {
+        "legal_name": {
+          "value": "Timeline Lab, Inc.",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab registered as Timeline Lab, Inc.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Timeline Lab, Inc.",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab registered as Timeline Lab, Inc.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "hq_city": {
+          "value": "Oslo",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab headquartered in Oslo.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Oslo",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab headquartered in Oslo.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "founded_year": {
+          "value": 2014,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab founded in 2014.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 2014,
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab founded in 2014.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "headcount_range": {
+          "value": "51-200",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab employs 120 people.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "51-200",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab employs 120 people.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "funding_total": {
+          "value": 12000000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab raised $12M.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 12000000,
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab raised $12M.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CTO: Ben Okafor.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Ben Okafor",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CTO: Ben Okafor.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "title": "cto",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        }
+      }
+    },
+    "after": {
+      "dossier_id": "d_ca257794cce6622ab917d43c",
+      "domain": "timeline-lab.test",
+      "state": "ready",
+      "researched_at": "2026-03-01T09:00:00+00:00",
+      "spent_units": 77,
+      "fields": {
+        "legal_name": {
+          "value": "Timeline Lab, Inc.",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab registered as Timeline Lab, Inc.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Timeline Lab, Inc.",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab registered as Timeline Lab, Inc.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "hq_city": {
+          "value": "Oslo",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab headquartered in Oslo.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Oslo",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab headquartered in Oslo.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "ceo": {
+          "value": "Dana Ruiz",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CEO: Dana Ruiz.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Dana Ruiz",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CEO: Dana Ruiz.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "founded_year": {
+          "value": 2014,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab founded in 2014.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 2014,
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab founded in 2014.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "headcount_range": {
+          "value": "51-200",
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab employs 120 people.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "51-200",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab employs 120 people.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "funding_total": {
+          "value": 12000000,
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab raised $12M.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": 12000000,
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab raised $12M.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        },
+        "executives": {
+          "value": [
+            {
+              "title": "cfo",
+              "name": "Ana Silva"
+            },
+            {
+              "title": "cto",
+              "name": "Ben Okafor"
+            }
+          ],
+          "status": "known",
+          "citations": [
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CFO: Ana Silva.",
+              "provider": "nimble"
+            },
+            {
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CTO: Ben Okafor.",
+              "provider": "nimble"
+            }
+          ],
+          "candidates": [
+            {
+              "value": "Ana Silva",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CFO: Ana Silva.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "title": "cfo",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            },
+            {
+              "value": "Ben Okafor",
+              "url": "https://timeline-lab.test/facts",
+              "excerpt": "Timeline Lab CTO: Ben Okafor.",
+              "provider": "nimble",
+              "kind": "own",
+              "published_at": "2026-01-01T00:00:00+00:00",
+              "true_from": "2025-01-01",
+              "title": "cto",
+              "retrieved_at": "2026-03-01T09:00:00+00:00",
+              "learned_at": "2026-03-01T09:00:00+00:00",
+              "selected": true
+            }
+          ],
+          "true_from": "2025-01-01",
+          "learned_at": "2026-03-01T09:00:00+00:00"
+        }
+      }
+    },
+    "new_calls": [
+      {
+        "path": "/nimble/v2/agents/runs",
+        "at": 555774.737064503,
+        "cost": 25
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555774.737720878,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555774.737755419,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555774.737788211,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555774.737815294,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555774.738167253,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555774.738489336,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555774.738524878,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555774.738889961,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555774.738940461,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555774.738981086,
+        "cost": 1
+      },
+      {
+        "path": "/nimble/v2/search",
+        "at": 555805.786757142,
+        "cost": 1
+      }
+    ],
+    "failed_elapsed": 62.16329195909202
+  }
+}

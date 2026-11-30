@@ -1,0 +1,138 @@
+[
+  {
+    "file": "empty-list-375.png",
+    "identical_prior": true
+  },
+  {
+    "file": "dossier-1280.png",
+    "identical_prior": false
+  },
+  {
+    "file": "list-768.png",
+    "identical_prior": true
+  },
+  {
+    "file": "failed-768.png",
+    "identical_prior": false
+  },
+  {
+    "file": "not-found-1280.png",
+    "identical_prior": true
+  },
+  {
+    "file": "old-css-login-768.png",
+    "identical_prior": true
+  },
+  {
+    "file": "not-found-375.png",
+    "identical_prior": true
+  },
+  {
+    "file": "contested-768.png",
+    "identical_prior": true
+  },
+  {
+    "file": "evidence-not-found-768.png",
+    "identical_prior": true
+  },
+  {
+    "file": "list-1280.png",
+    "identical_prior": true
+  },
+  {
+    "file": "login-1280.png",
+    "identical_prior": true
+  },
+  {
+    "file": "signup-1280.png",
+    "identical_prior": true
+  },
+  {
+    "file": "signup-768.png",
+    "identical_prior": true
+  },
+  {
+    "file": "dossier-375.png",
+    "identical_prior": false
+  },
+  {
+    "file": "empty-contested-768.png",
+    "identical_prior": true
+  },
+  {
+    "file": "login-375.png",
+    "identical_prior": true
+  },
+  {
+    "file": "evidence-768.png",
+    "identical_prior": false
+  },
+  {
+    "file": "evidence-375.png",
+    "identical_prior": false
+  },
+  {
+    "file": "login-768.png",
+    "identical_prior": true
+  },
+  {
+    "file": "empty-contested-375.png",
+    "identical_prior": true
+  },
+  {
+    "file": "contested-1280.png",
+    "identical_prior": true
+  },
+  {
+    "file": "dossier-768.png",
+    "identical_prior": false
+  },
+  {
+    "file": "failed-1280.png",
+    "identical_prior": false
+  },
+  {
+    "file": "signup-375.png",
+    "identical_prior": true
+  },
+  {
+    "file": "contested-375.png",
+    "identical_prior": true
+  },
+  {
+    "file": "evidence-not-found-375.png",
+    "identical_prior": true
+  },
+  {
+    "file": "not-found-768.png",
+    "identical_prior": true
+  },
+  {
+    "file": "evidence-1280.png",
+    "identical_prior": false
+  },
+  {
+    "file": "failed-375.png",
+    "identical_prior": false
+  },
+  {
+    "file": "list-375.png",
+    "identical_prior": true
+  },
+  {
+    "file": "empty-contested-1280.png",
+    "identical_prior": true
+  },
+  {
+    "file": "empty-list-1280.png",
+    "identical_prior": true
+  },
+  {
+    "file": "empty-list-768.png",
+    "identical_prior": true
+  },
+  {
+    "file": "evidence-not-found-1280.png",
+    "identical_prior": true
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "sha": "b6aafe5476ff7286f4f553bdd503f63143dcb491",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.164
+    }
+  ],
+  "artifacts": {}
+}

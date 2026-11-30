@@ -1,0 +1,233 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ashgrove-solar.test fast terminal <=10s
+OK ashgrove-solar.test ready
+OK ashgrove-solar.test researched_at clock
+OK ashgrove-solar.test seven fields in order
+OK ashgrove-solar.test/legal_name candidate coverage
+OK ashgrove-solar.test/legal_name supported browser candidate
+OK ashgrove-solar.test/legal_name metadata
+OK ashgrove-solar.test/legal_name first supporting sentence
+OK ashgrove-solar.test/legal_name initial learned/retrieved
+OK ashgrove-solar.test/legal_name independent rank/status/times/citations
+OK ashgrove-solar.test/hq_city candidate coverage
+OK ashgrove-solar.test/hq_city supported browser candidate
+OK ashgrove-solar.test/hq_city metadata
+OK ashgrove-solar.test/hq_city first supporting sentence
+OK ashgrove-solar.test/hq_city initial learned/retrieved
+OK ashgrove-solar.test/hq_city independent rank/status/times/citations
+OK ashgrove-solar.test/ceo candidate coverage
+OK ashgrove-solar.test/ceo supported browser candidate
+OK ashgrove-solar.test/ceo metadata
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo initial learned/retrieved
+OK ashgrove-solar.test/ceo supported browser candidate
+OK ashgrove-solar.test/ceo metadata
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo initial learned/retrieved
+OK ashgrove-solar.test/ceo independent rank/status/times/citations
+OK ashgrove-solar.test/founded_year candidate coverage
+OK ashgrove-solar.test/founded_year supported browser candidate
+OK ashgrove-solar.test/founded_year metadata
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year initial learned/retrieved
+OK ashgrove-solar.test/founded_year supported browser candidate
+OK ashgrove-solar.test/founded_year metadata
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year initial learned/retrieved
+OK ashgrove-solar.test/founded_year independent rank/status/times/citations
+OK ashgrove-solar.test/headcount_range candidate coverage
+OK ashgrove-solar.test/headcount_range supported browser candidate
+OK ashgrove-solar.test/headcount_range metadata
+OK ashgrove-solar.test/headcount_range first supporting sentence
+OK ashgrove-solar.test/headcount_range initial learned/retrieved
+OK ashgrove-solar.test/headcount_range independent rank/status/times/citations
+OK ashgrove-solar.test/funding_total candidate coverage
+OK ashgrove-solar.test/funding_total independent rank/status/times/citations
+OK ashgrove-solar.test/executives candidate coverage
+OK ashgrove-solar.test/executives supported browser candidate
+OK ashgrove-solar.test/executives metadata
+OK ashgrove-solar.test/executives first supporting sentence
+OK ashgrove-solar.test/executives initial learned/retrieved
+OK ashgrove-solar.test/executives supported browser candidate
+OK ashgrove-solar.test/executives metadata
+OK ashgrove-solar.test/executives first supporting sentence
+OK ashgrove-solar.test/executives initial learned/retrieved
+OK ashgrove-solar.test/executives independent rank/status/times/citations
+OK ashgrove-solar.test research asks only six
+OK ashgrove-solar.test wire-derived prices equal external log
+OK ashgrove-solar.test spend<=80
+OK ashgrove-solar.test cumulative spent matches one-build external log
+OK ashgrove-solar.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK brightwater-labs.test fast terminal <=10s
+OK brightwater-labs.test ready
+OK brightwater-labs.test researched_at clock
+OK brightwater-labs.test seven fields in order
+OK brightwater-labs.test/legal_name candidate coverage
+OK brightwater-labs.test/legal_name supported browser candidate
+OK brightwater-labs.test/legal_name metadata
+OK brightwater-labs.test/legal_name first supporting sentence
+OK brightwater-labs.test/legal_name initial learned/retrieved
+OK brightwater-labs.test/legal_name supported browser candidate
+OK brightwater-labs.test/legal_name metadata
+OK brightwater-labs.test/legal_name first supporting sentence
+OK brightwater-labs.test/legal_name initial learned/retrieved
+OK brightwater-labs.test/legal_name independent rank/status/times/citations
+OK brightwater-labs.test/hq_city candidate coverage
+OK brightwater-labs.test/hq_city supported browser candidate
+OK brightwater-labs.test/hq_city metadata
+OK brightwater-labs.test/hq_city first supporting sentence
+OK brightwater-labs.test/hq_city initial learned/retrieved
+OK brightwater-labs.test/hq_city independent rank/status/times/citations
+OK brightwater-labs.test/ceo candidate coverage
+OK brightwater-labs.test/ceo supported browser candidate
+OK brightwater-labs.test/ceo metadata
+OK brightwater-labs.test/ceo first supporting sentence
+OK brightwater-labs.test/ceo initial learned/retrieved
+OK brightwater-labs.test/ceo independent rank/status/times/citations
+OK brightwater-labs.test/founded_year candidate coverage
+OK brightwater-labs.test/founded_year supported browser candidate
+OK brightwater-labs.test/founded_year metadata
+OK brightwater-labs.test/founded_year first supporting sentence
+OK brightwater-labs.test/founded_year initial learned/retrieved
+OK brightwater-labs.test/founded_year supported browser candidate
+OK brightwater-labs.test/founded_year metadata
+OK brightwater-labs.test/founded_year first supporting sentence
+OK brightwater-labs.test/founded_year initial learned/retrieved
+OK brightwater-labs.test/founded_year independent rank/status/times/citations
+OK brightwater-labs.test/headcount_range candidate coverage
+OK brightwater-labs.test/headcount_range supported browser candidate
+OK brightwater-labs.test/headcount_range metadata
+OK brightwater-labs.test/headcount_range first supporting sentence
+OK brightwater-labs.test/headcount_range initial learned/retrieved
+OK brightwater-labs.test/headcount_range supported browser candidate
+OK brightwater-labs.test/headcount_range metadata
+OK brightwater-labs.test/headcount_range first supporting sentence
+OK brightwater-labs.test/headcount_range initial learned/retrieved
+OK brightwater-labs.test/headcount_range independent rank/status/times/citations
+FAIL brightwater-labs.test/funding_total candidate coverage
+OK brightwater-labs.test/funding_total independent rank/status/times/citations
+OK brightwater-labs.test/executives candidate coverage
+OK brightwater-labs.test/executives supported browser candidate
+OK brightwater-labs.test/executives metadata
+OK brightwater-labs.test/executives first supporting sentence
+OK brightwater-labs.test/executives initial learned/retrieved
+OK brightwater-labs.test/executives independent rank/status/times/citations
+OK brightwater-labs.test research asks only six
+OK brightwater-labs.test wire-derived prices equal external log
+OK brightwater-labs.test spend<=80
+OK brightwater-labs.test cumulative spent matches one-build external log
+OK brightwater-labs.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK corvid-security.test fast terminal <=10s
+OK corvid-security.test ready
+OK corvid-security.test researched_at clock
+OK corvid-security.test seven fields in order
+OK corvid-security.test/legal_name candidate coverage
+OK corvid-security.test/legal_name supported browser candidate
+OK corvid-security.test/legal_name metadata
+OK corvid-security.test/legal_name first supporting sentence
+OK corvid-security.test/legal_name initial learned/retrieved
+OK corvid-security.test/legal_name supported browser candidate
+OK corvid-security.test/legal_name metadata
+OK corvid-security.test/legal_name first supporting sentence
+OK corvid-security.test/legal_name initial learned/retrieved
+OK corvid-security.test/legal_name independent rank/status/times/citations
+OK corvid-security.test/hq_city candidate coverage
+OK corvid-security.test/hq_city supported browser candidate
+OK corvid-security.test/hq_city metadata
+OK corvid-security.test/hq_city first supporting sentence
+OK corvid-security.test/hq_city initial learned/retrieved
+OK corvid-security.test/hq_city independent rank/status/times/citations
+OK corvid-security.test/ceo candidate coverage
+OK corvid-security.test/ceo supported browser candidate
+OK corvid-security.test/ceo metadata
+OK corvid-security.test/ceo first supporting sentence
+OK corvid-security.test/ceo initial learned/retrieved
+OK corvid-security.test/ceo independent rank/status/times/citations
+OK corvid-security.test/founded_year candidate coverage
+OK corvid-security.test/founded_year supported browser candidate
+OK corvid-security.test/founded_year metadata
+OK corvid-security.test/founded_year first supporting sentence
+OK corvid-security.test/founded_year initial learned/retrieved
+OK corvid-security.test/founded_year supported browser candidate
+OK corvid-security.test/founded_year metadata
+OK corvid-security.test/founded_year first supporting sentence
+OK corvid-security.test/founded_year initial learned/retrieved
+OK corvid-security.test/founded_year independent rank/status/times/citations
+OK corvid-security.test/headcount_range candidate coverage
+OK corvid-security.test/headcount_range supported browser candidate
+OK corvid-security.test/headcount_range metadata
+OK corvid-security.test/headcount_range first supporting sentence
+OK corvid-security.test/headcount_range initial learned/retrieved
+OK corvid-security.test/headcount_range independent rank/status/times/citations
+OK corvid-security.test/funding_total candidate coverage
+OK corvid-security.test/funding_total supported browser candidate
+OK corvid-security.test/funding_total metadata
+OK corvid-security.test/funding_total first supporting sentence
+OK corvid-security.test/funding_total initial learned/retrieved
+OK corvid-security.test/funding_total independent rank/status/times/citations
+OK corvid-security.test/executives candidate coverage
+OK corvid-security.test/executives supported browser candidate
+OK corvid-security.test/executives metadata
+OK corvid-security.test/executives first supporting sentence
+OK corvid-security.test/executives initial learned/retrieved
+OK corvid-security.test/executives supported browser candidate
+OK corvid-security.test/executives metadata
+OK corvid-security.test/executives first supporting sentence
+OK corvid-security.test/executives initial learned/retrieved
+OK corvid-security.test/executives independent rank/status/times/citations
+OK corvid-security.test research asks only six
+OK corvid-security.test wire-derived prices equal external log
+OK corvid-security.test spend<=80
+OK corvid-security.test cumulative spent matches one-build external log
+OK corvid-security.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+Traceback (most recent call last):
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s3/r1/sample_review.py", line 56, in <module>
+    for section in args.sections.split(','):getattr(review,section)()
+                                            ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s3/r1/api_review.py", line 90, in corpus
+    self.reset();_,dossier,elapsed=self.build(domain);calls=self.calls()
+                                   ~~~~~~~~~~^^^^^^^^
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s3/r1/http_base.py", line 84, in build
+    dossier=self.terminal(domain)
+  File "/Users/kosesena/Desktop/dossier-factory/band-work/run-4/verify/s3/r1/http_base.py", line 96, in terminal
+    raise TimeoutError('Build did not terminate within externally bounded poll: '+domain)
+TimeoutError: Build did not terminate within externally bounded poll: ferncliff-foods.test

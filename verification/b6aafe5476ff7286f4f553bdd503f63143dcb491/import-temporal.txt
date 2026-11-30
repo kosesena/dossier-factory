@@ -1,0 +1,32 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_mock/epoch status 204
+OK POST /_mock/epoch timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK valid exported temporal state roundtrip
+FAIL feed from contradicts preceding selected value rejected
+FAIL feed from contradicts preceding selected value atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+FAIL page version date contradicts candidate date rejected
+FAIL page version date contradicts candidate date atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+FAIL candidate learned later than gathering build rejected
+FAIL candidate learned later than gathering build atomic
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+{"checks": 31, "failed": [{"clause": "\u00a710/S3 temporal model", "check": "feed from contradicts preceding selected value rejected", "ok": false, "actual": {"status": 204}, "expected": 422}, {"clause": "\u00a710", "check": "feed from contradicts preceding selected value atomic", "ok": false}, {"clause": "\u00a710/S3 temporal model", "check": "page version date contradicts candidate date rejected", "ok": false, "actual": {"status": 204}, "expected": 422}, {"clause": "\u00a710", "check": "page version date contradicts candidate date atomic", "ok": false}, {"clause": "\u00a710/S3 temporal model", "check": "candidate learned later than gathering build rejected", "ok": false, "actual": {"status": 204}, "expected": 422}, {"clause": "\u00a710", "check": "candidate learned later than gathering build atomic", "ok": false}]}

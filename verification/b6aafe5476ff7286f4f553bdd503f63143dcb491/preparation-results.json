@@ -1,0 +1,43 @@
+{
+  "candidate_tested": false,
+  "implementation_read": false,
+  "oracle_checks": 60,
+  "oracle_failures": 0,
+  "rate_checks": 6,
+  "epoch0": {
+    "companies": 12,
+    "candidates": 129,
+    "selected_fields": 81,
+    "contested_fields": 10,
+    "executive_members": 25
+  },
+  "epoch1": {
+    "companies": 12,
+    "candidates": 132,
+    "selected_fields": 81,
+    "contested_fields": 11,
+    "executive_members": 25
+  },
+  "pending_interpretation": null,
+  "files_sha256": {
+    "temporal_review.py": "1ef16e858f850d10b664462d766973ce00d2ae0e8b7b2e44f88a33bc8f47bd6c",
+    "expected-epoch0.json": "471a42b220769154b2e2b7c5fdf88c0e1e416cad429dfb3ece6ce9fb657e2194",
+    "oracle_checks.py": "db7c73e03ed09bcac76dbbe79d43b1297420f1982bb6dd332b4e936aa4e5a4ea",
+    "expected-epoch1.json": "d12cd3bec599f4dcc3cda2bb8f874c4592b96aa56a1e5fe9eccc05d54d412ac8",
+    "expected-temporal.json": "39354018f05c589c8452dc8dfe5f51a1817081b1f8580afd51b70696dacd970d",
+    "rate_oracle.py": "212832e6ab99e31d584b620b8cf1104a0a7b5b63eda2d1cc86bb9e2f4d8ed603",
+    "selection_oracle.py": "1c163ec8449abfcb2df000a55aa74ca235de6da42a0d0d3ee242d784d9346c62",
+    "README.md": "0131546e000f74e3961d643f9d7fdf3b6a2d7e34bae9c425d5441dc6db699ea3",
+    "http_base.py": "7903f3267f9c7fa57aefd8273b728363bb517ee303e8f928457fde6e4eaddacb",
+    "support_oracle.py": "75f01b8d05f368350e7507367e9aaf564b30c7dc9b25906ed4a63316533ce56c",
+    "temporal_oracle.py": "7d7104a77e7c5f832ea02a93a5a28d0e6a1892bfacb4651b3f6d2405e1ddd88d",
+    "plan.md": "d3228ef7a2c1708f19810894d0b7230445c5d209f4f51725b36d92b9f90fdc6e",
+    "oracle-selfchecks.json": "07b8180a0747bdcb4a60bfac012f9eaf1c0a6f60690a1635863623b49ab4530c",
+    "prepare.py": "cf0925b66a9fdd9acc0d61607a698dfea2778d07246070540c8f88cb64f65c8b",
+    "restart_review.py": "25e49283131ec27f121953e306a2e54f0d4fa032b41b243f19f8141c3eb28e06"
+  },
+  "decisions_applied": [
+    "D3-5",
+    "D3-6"
+  ]
+}

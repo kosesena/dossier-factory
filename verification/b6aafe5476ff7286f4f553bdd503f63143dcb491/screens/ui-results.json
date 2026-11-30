@@ -1,0 +1,981 @@
+{
+  "sha": "b6aafe5476ff7286f4f553bdd503f63143dcb491",
+  "checks": [
+    {
+      "check": "login/current-user Ada",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "normalized domain",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "state",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "spent data-units",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "six field order",
+      "ok": true,
+      "detail": [
+        "field-legal_name",
+        "field-hq_city",
+        "field-ceo",
+        "field-founded_year",
+        "field-headcount_range",
+        "field-funding_total"
+      ]
+    },
+    {
+      "check": "legal_name status",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name value presence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name contested marker",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name citation container",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name citation 1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name citation 2",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city status",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city value presence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city contested marker",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city citation container",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city citation 1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo status",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo value presence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo contested marker",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo citation container",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo citation 1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year status",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year value presence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year contested marker",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year citation container",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year citation 1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range status",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range value presence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range contested marker",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range citation container",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range citation 1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total status",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total value presence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total contested marker",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total citation container",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total citation 1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "executives card visible",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "executive selected members visible",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "executive citations visible",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "executives has no contract testids",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name empty evidence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/1 data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/1 data-provider",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/1 data-url",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/1 data-published-at",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/1 data-selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/1 data-kind",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/1 excerpt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/2 data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/2 data-provider",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/2 data-url",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/2 data-published-at",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/2 data-selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/2 data-kind",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name/2 excerpt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city empty evidence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city/1 data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city/1 data-provider",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city/1 data-url",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city/1 data-published-at",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city/1 data-selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city/1 data-kind",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city/1 excerpt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo empty evidence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo/1 data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo/1 data-provider",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo/1 data-url",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo/1 data-published-at",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo/1 data-selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo/1 data-kind",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo/1 excerpt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year empty evidence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year/1 data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year/1 data-provider",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year/1 data-url",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year/1 data-published-at",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year/1 data-selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year/1 data-kind",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year/1 excerpt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range empty evidence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/1 data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/1 data-provider",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/1 data-url",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/1 data-published-at",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/1 data-selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/1 data-kind",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/1 excerpt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/2 data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/2 data-provider",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/2 data-url",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/2 data-published-at",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/2 data-selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/2 data-kind",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range/2 excerpt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total empty evidence",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total/1 data-value",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total/1 data-provider",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total/1 data-url",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total/1 data-published-at",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total/1 data-selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total/1 data-kind",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total/1 excerpt",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ashgrove-solar.test list state",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ashgrove-solar.test list selected name",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "brightwater-labs.test list state",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "brightwater-labs.test list selected name",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "mosaic-freight.test list state",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "mosaic-freight.test list selected name",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "list domain order",
+      "ok": true,
+      "detail": [
+        "ashgrove-solar.test",
+        "brightwater-labs.test",
+        "mosaic-freight.test"
+      ]
+    },
+    {
+      "check": "no-match empty list",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "contested-item-brightwater-labs.test-headcount_range selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "contested-item-brightwater-labs.test-headcount_range evidence link",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "contested-item-mosaic-freight.test-funding_total selected",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "contested-item-mosaic-freight.test-funding_total evidence link",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "all contested domain/field order",
+      "ok": true,
+      "detail": [
+        "contested-item-brightwater-labs.test-headcount_range",
+        "contested-item-mosaic-freight.test-funding_total"
+      ]
+    },
+    {
+      "check": "list/1280 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 1280,
+        "width": 1280,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "list/1280 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "list/1280 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "dossier/1280 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 1280,
+        "width": 1280,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "dossier/1280 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "dossier/1280 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "evidence/1280 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 1280,
+        "width": 1280,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "evidence/1280 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "evidence/1280 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "contested/1280 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 1280,
+        "width": 1280,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "contested/1280 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "contested/1280 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "login/1280 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 1280,
+        "width": 1280,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "login/1280 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "login/1280 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "signup/1280 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 1280,
+        "width": 1280,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "signup/1280 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "signup/1280 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "list/375 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 375,
+        "width": 375,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "list/375 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "list/375 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "dossier/375 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 375,
+        "width": 375,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "dossier/375 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "dossier/375 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "evidence/375 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 375,
+        "width": 375,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "evidence/375 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "evidence/375 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "contested/375 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 375,
+        "width": 375,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "contested/375 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "contested/375 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "login/375 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 375,
+        "width": 375,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "login/375 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "login/375 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "signup/375 no horizontal scroll",
+      "ok": true,
+      "detail": {
+        "scroll": 375,
+        "width": 375,
+        "background": "rgb(244, 242, 238)",
+        "external": []
+      }
+    },
+    {
+      "check": "signup/375 local assets",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "signup/375 current user",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "all executive evidence candidates visible",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "executive evidence no contract testids",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "refused research is error not uncertain",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "research lost is uncertain",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "research identical retry key/body",
+      "ok": true,
+      "detail": [
+        {
+          "key": "9e6a9374cd2a328748c6b47c8415e295",
+          "body": "{\"domain\":\"windrush-bakery.test\"}"
+        },
+        {
+          "key": "9e6a9374cd2a328748c6b47c8415e295",
+          "body": "{\"domain\":\"windrush-bakery.test\"}"
+        }
+      ]
+    },
+    {
+      "check": "research uncertainty cleared",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "lost create only one build",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "refresh lost is uncertain",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "refresh identical retry key/body",
+      "ok": true,
+      "detail": [
+        {
+          "key": "5f1d3ec3f27cf1275290d6c1dae3c9b5",
+          "body": null
+        },
+        {
+          "key": "5f1d3ec3f27cf1275290d6c1dae3c9b5",
+          "body": null
+        }
+      ]
+    },
+    {
+      "check": "refresh uncertainty cleared",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "lost refresh one build cost",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "latest read wins spent marker",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "latest read wins state",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "poll latest-read wins",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "building poll<=2s",
+      "ok": true,
+      "detail": [
+        1.5009859999408945,
+        1.4996402090182528,
+        1.5006412910297513
+      ]
+    },
+    {
+      "check": "failed state shown",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "not found hides fields",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "login error visible",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "no unhandled script errors",
+      "ok": true,
+      "detail": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Screenshot and UI review
+
+Exact candidate b6aafe5476ff7286f4f553bdd503f63143dcb491. Independent Playwright capture, not builder screenshots. `layout_review.py` checks eleven screens/states at 375/599/600/601/768/960/961/1023/1280/1366: 333 assertions pass, no observed overflow or clipping. `layout-matrix.json` records geometry. Main and state images at 375/768/1280 are in `layout-screens/`.
+
+Compared with the inspected accepted S2-R5 images, only dossier/evidence/failed at all three captured widths differ; all nine changed images were visually inspected. `visual-comparison.json` records byte equality for the unchanged images; those prior visual conclusions are reused. Login768, signup375, list1280 and contested768 were additionally opened in this review.
+
+Brief checklist: warm off-white background; rounded cards with visible gaps; large dark identity hero and deterministic monogram; larger legal-name/headquarters cards; local icons; green/amber/lavender status chips with words; lime on dark surfaces; system sans-serif; full excerpts, sources and spending retained. The new executive card follows the same visual language. At phone width dates and links wrap within cards. No new stated-requirement miss observed. Contrast assessment reuses unchanged accepted CSS; this review did not perform a new exhaustive pixel/contrast audit.
+
+UI journey: 176 assertions pass, including executive values/citations and absence of new executive testids; inherited latest-read/poll races, <=2s polling, same-key uncertain retries, error states and local assets. Same open browser upgrade from the real accepted S2 service: 16 assertions pass, same token/key/original response and no extra provider work. A UI-only intercepted response using the actually gathered executive-only-contested dossier passes four checks: executives remain outside the six-field contested view and show their own contested state. That last path is explicitly a browser-response simulation, not another backend test.
+
+Old CSS sensitivity is reused as a mechanism and rerun here: after the passing new768px control, substituting only old R3 CSS produces one column and is detected. The newer temporal sensitivity test separately passes intact null-version replacement and detects a disposable retained-old-version fault.

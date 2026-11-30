@@ -1,0 +1,1017 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK GET /dossiers/ashgrove-solar.test status 200
+OK GET /dossiers/ashgrove-solar.test timeout
+OK S1 import ashgrove-solar.test fields
+OK S1 preserve ashgrove-solar.test dossier_id
+OK S1 preserve ashgrove-solar.test researched_at
+OK S1 preserve ashgrove-solar.test spent_units
+OK GET /dossiers/ashgrove-solar.test/history status 200
+OK GET /dossiers/ashgrove-solar.test/history timeout
+OK S1 initial history ashgrove-solar.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/brightwater-labs.test status 200
+OK GET /dossiers/brightwater-labs.test timeout
+OK S1 import brightwater-labs.test fields
+OK S1 preserve brightwater-labs.test dossier_id
+OK S1 preserve brightwater-labs.test researched_at
+OK S1 preserve brightwater-labs.test spent_units
+OK GET /dossiers/brightwater-labs.test/history status 200
+OK GET /dossiers/brightwater-labs.test/history timeout
+OK S1 initial history brightwater-labs.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/corvid-security.test status 200
+OK GET /dossiers/corvid-security.test timeout
+OK S1 import corvid-security.test fields
+OK S1 preserve corvid-security.test dossier_id
+OK S1 preserve corvid-security.test researched_at
+OK S1 preserve corvid-security.test spent_units
+OK GET /dossiers/corvid-security.test/history status 200
+OK GET /dossiers/corvid-security.test/history timeout
+OK S1 initial history corvid-security.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry corvid-security.test
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields corvid-security.test
+OK GET /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/ferncliff-foods.test status 200
+OK GET /dossiers/ferncliff-foods.test timeout
+OK S1 import ferncliff-foods.test fields
+OK S1 preserve ferncliff-foods.test dossier_id
+OK S1 preserve ferncliff-foods.test researched_at
+OK S1 preserve ferncliff-foods.test spent_units
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S1 initial history ferncliff-foods.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/halvorsen-robotics.test status 200
+OK GET /dossiers/halvorsen-robotics.test timeout
+OK S1 import halvorsen-robotics.test fields
+OK S1 preserve halvorsen-robotics.test dossier_id
+OK S1 preserve halvorsen-robotics.test researched_at
+OK S1 preserve halvorsen-robotics.test spent_units
+OK GET /dossiers/halvorsen-robotics.test/history status 200
+OK GET /dossiers/halvorsen-robotics.test/history timeout
+OK S1 initial history halvorsen-robotics.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/larkspur-health.test status 200
+OK GET /dossiers/larkspur-health.test timeout
+OK S1 import larkspur-health.test fields
+OK S1 preserve larkspur-health.test dossier_id
+OK S1 preserve larkspur-health.test researched_at
+OK S1 preserve larkspur-health.test spent_units
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S1 initial history larkspur-health.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/mosaic-freight.test status 200
+OK GET /dossiers/mosaic-freight.test timeout
+OK S1 import mosaic-freight.test fields
+OK S1 preserve mosaic-freight.test dossier_id
+OK S1 preserve mosaic-freight.test researched_at
+OK S1 preserve mosaic-freight.test spent_units
+OK GET /dossiers/mosaic-freight.test/history status 200
+OK GET /dossiers/mosaic-freight.test/history timeout
+OK S1 initial history mosaic-freight.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/ostrava-mobility.test status 200
+OK GET /dossiers/ostrava-mobility.test timeout
+OK S1 import ostrava-mobility.test fields
+OK S1 preserve ostrava-mobility.test dossier_id
+OK S1 preserve ostrava-mobility.test researched_at
+OK S1 preserve ostrava-mobility.test spent_units
+OK GET /dossiers/ostrava-mobility.test/history status 200
+OK GET /dossiers/ostrava-mobility.test/history timeout
+OK S1 initial history ostrava-mobility.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/pemberton-analytics.test status 200
+OK GET /dossiers/pemberton-analytics.test timeout
+OK S1 import pemberton-analytics.test fields
+OK S1 preserve pemberton-analytics.test dossier_id
+OK S1 preserve pemberton-analytics.test researched_at
+OK S1 preserve pemberton-analytics.test spent_units
+OK GET /dossiers/pemberton-analytics.test/history status 200
+OK GET /dossiers/pemberton-analytics.test/history timeout
+OK S1 initial history pemberton-analytics.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/quillmate.test status 200
+OK GET /dossiers/quillmate.test timeout
+OK S1 import quillmate.test fields
+OK S1 preserve quillmate.test dossier_id
+OK S1 preserve quillmate.test researched_at
+OK S1 preserve quillmate.test spent_units
+OK GET /dossiers/quillmate.test/history status 200
+OK GET /dossiers/quillmate.test/history timeout
+OK S1 initial history quillmate.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry quillmate.test
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields quillmate.test
+OK GET /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/tidemark-energy.test status 200
+OK GET /dossiers/tidemark-energy.test timeout
+OK S1 import tidemark-energy.test fields
+OK S1 preserve tidemark-energy.test dossier_id
+OK S1 preserve tidemark-energy.test researched_at
+OK S1 preserve tidemark-energy.test spent_units
+OK GET /dossiers/tidemark-energy.test/history status 200
+OK GET /dossiers/tidemark-energy.test/history timeout
+OK S1 initial history tidemark-energy.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/windrush-bakery.test status 200
+OK GET /dossiers/windrush-bakery.test timeout
+OK S1 import windrush-bakery.test fields
+OK S1 preserve windrush-bakery.test dossier_id
+OK S1 preserve windrush-bakery.test researched_at
+OK S1 preserve windrush-bakery.test spent_units
+OK GET /dossiers/windrush-bakery.test/history status 200
+OK GET /dossiers/windrush-bakery.test/history timeout
+OK S1 initial history windrush-bakery.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /changes status 200
+OK GET /changes timeout
+OK S1 imported feed empty
+OK S1 import/read/replay no provider calls
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/ashgrove-solar.test/refresh status 202
+OK POST /dossiers/ashgrove-solar.test/refresh timeout
+OK S1 refresh fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test/history status 200
+OK GET /dossiers/ashgrove-solar.test/history timeout
+OK S1 refresh history ashgrove-solar.test
+OK POST /dossiers/brightwater-labs.test/refresh status 202
+OK POST /dossiers/brightwater-labs.test/refresh timeout
+OK S1 refresh fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test/history status 200
+OK GET /dossiers/brightwater-labs.test/history timeout
+OK S1 refresh history brightwater-labs.test
+OK POST /dossiers/corvid-security.test/refresh status 202
+OK POST /dossiers/corvid-security.test/refresh timeout
+OK S1 refresh fields corvid-security.test
+OK GET /dossiers/corvid-security.test/history status 200
+OK GET /dossiers/corvid-security.test/history timeout
+OK S1 refresh history corvid-security.test
+OK POST /dossiers/ferncliff-foods.test/refresh status 202
+OK POST /dossiers/ferncliff-foods.test/refresh timeout
+OK S1 refresh fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S1 refresh history ferncliff-foods.test
+OK POST /dossiers/halvorsen-robotics.test/refresh status 202
+OK POST /dossiers/halvorsen-robotics.test/refresh timeout
+OK S1 refresh fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test/history status 200
+OK GET /dossiers/halvorsen-robotics.test/history timeout
+OK S1 refresh history halvorsen-robotics.test
+OK POST /dossiers/larkspur-health.test/refresh status 202
+OK POST /dossiers/larkspur-health.test/refresh timeout
+OK S1 refresh fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S1 refresh history larkspur-health.test
+OK POST /dossiers/mosaic-freight.test/refresh status 202
+OK POST /dossiers/mosaic-freight.test/refresh timeout
+OK S1 refresh fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test/history status 200
+OK GET /dossiers/mosaic-freight.test/history timeout
+OK S1 refresh history mosaic-freight.test
+OK POST /dossiers/ostrava-mobility.test/refresh status 202
+OK POST /dossiers/ostrava-mobility.test/refresh timeout
+OK S1 refresh fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test/history status 200
+OK GET /dossiers/ostrava-mobility.test/history timeout
+OK S1 refresh history ostrava-mobility.test
+OK POST /dossiers/pemberton-analytics.test/refresh status 202
+OK POST /dossiers/pemberton-analytics.test/refresh timeout
+OK S1 refresh fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test/history status 200
+OK GET /dossiers/pemberton-analytics.test/history timeout
+OK S1 refresh history pemberton-analytics.test
+OK POST /dossiers/quillmate.test/refresh status 202
+OK POST /dossiers/quillmate.test/refresh timeout
+OK S1 refresh fields quillmate.test
+OK GET /dossiers/quillmate.test/history status 200
+OK GET /dossiers/quillmate.test/history timeout
+OK S1 refresh history quillmate.test
+OK POST /dossiers/tidemark-energy.test/refresh status 202
+OK POST /dossiers/tidemark-energy.test/refresh timeout
+OK S1 refresh fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test/history status 200
+OK GET /dossiers/tidemark-energy.test/history timeout
+OK S1 refresh history tidemark-energy.test
+OK POST /dossiers/windrush-bakery.test/refresh status 202
+OK POST /dossiers/windrush-bakery.test/refresh timeout
+OK S1 refresh fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test/history status 200
+OK GET /dossiers/windrush-bakery.test/history timeout
+OK S1 refresh history windrush-bakery.test
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S1 every selected change exactly once round0
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S3 export/import feed identical
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2020-01-01
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2025-06-01
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2027-01-01
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values brightwater-labs.test2020-01-01
+OK GET /dossiers/brightwater-labs.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values brightwater-labs.test2025-06-01
+OK GET /dossiers/brightwater-labs.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values brightwater-labs.test2027-01-01
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields corvid-security.test
+OK GET /dossiers/corvid-security.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values corvid-security.test2020-01-01
+OK GET /dossiers/corvid-security.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values corvid-security.test2025-06-01
+OK GET /dossiers/corvid-security.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values corvid-security.test2027-01-01
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2020-01-01
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2025-06-01
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2027-01-01
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2020-01-01
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2025-06-01
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2027-01-01
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2020-01-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values larkspur-health.test2025-06-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2027-01-01
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values mosaic-freight.test2020-01-01
+OK GET /dossiers/mosaic-freight.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values mosaic-freight.test2025-06-01
+OK GET /dossiers/mosaic-freight.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values mosaic-freight.test2027-01-01
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2020-01-01
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2025-06-01
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2027-01-01
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2020-01-01
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2025-06-01
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2027-01-01
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields quillmate.test
+OK GET /dossiers/quillmate.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values quillmate.test2020-01-01
+OK GET /dossiers/quillmate.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values quillmate.test2025-06-01
+OK GET /dossiers/quillmate.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values quillmate.test2027-01-01
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values tidemark-energy.test2020-01-01
+OK GET /dossiers/tidemark-energy.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values tidemark-energy.test2025-06-01
+OK GET /dossiers/tidemark-energy.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values tidemark-energy.test2027-01-01
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values windrush-bakery.test2020-01-01
+OK GET /dossiers/windrush-bakery.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values windrush-bakery.test2025-06-01
+OK GET /dossiers/windrush-bakery.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values windrush-bakery.test2027-01-01
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK GET /dossiers/ashgrove-solar.test status 200
+OK GET /dossiers/ashgrove-solar.test timeout
+OK S1 import ashgrove-solar.test fields
+OK S1 preserve ashgrove-solar.test dossier_id
+OK S1 preserve ashgrove-solar.test researched_at
+OK S1 preserve ashgrove-solar.test spent_units
+OK GET /dossiers/ashgrove-solar.test/history status 200
+OK GET /dossiers/ashgrove-solar.test/history timeout
+OK S1 initial history ashgrove-solar.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/brightwater-labs.test status 200
+OK GET /dossiers/brightwater-labs.test timeout
+OK S1 import brightwater-labs.test fields
+OK S1 preserve brightwater-labs.test dossier_id
+OK S1 preserve brightwater-labs.test researched_at
+OK S1 preserve brightwater-labs.test spent_units
+OK GET /dossiers/brightwater-labs.test/history status 200
+OK GET /dossiers/brightwater-labs.test/history timeout
+OK S1 initial history brightwater-labs.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/brightwater-labs.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/corvid-security.test status 200
+OK GET /dossiers/corvid-security.test timeout
+OK S1 import corvid-security.test fields
+OK S1 preserve corvid-security.test dossier_id
+OK S1 preserve corvid-security.test researched_at
+OK S1 preserve corvid-security.test spent_units
+OK GET /dossiers/corvid-security.test/history status 200
+OK GET /dossiers/corvid-security.test/history timeout
+OK S1 initial history corvid-security.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry corvid-security.test
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields corvid-security.test
+OK GET /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/corvid-security.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/ferncliff-foods.test status 200
+OK GET /dossiers/ferncliff-foods.test timeout
+OK S1 import ferncliff-foods.test fields
+OK S1 preserve ferncliff-foods.test dossier_id
+OK S1 preserve ferncliff-foods.test researched_at
+OK S1 preserve ferncliff-foods.test spent_units
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S1 initial history ferncliff-foods.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/halvorsen-robotics.test status 200
+OK GET /dossiers/halvorsen-robotics.test timeout
+OK S1 import halvorsen-robotics.test fields
+OK S1 preserve halvorsen-robotics.test dossier_id
+OK S1 preserve halvorsen-robotics.test researched_at
+OK S1 preserve halvorsen-robotics.test spent_units
+OK GET /dossiers/halvorsen-robotics.test/history status 200
+OK GET /dossiers/halvorsen-robotics.test/history timeout
+OK S1 initial history halvorsen-robotics.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/larkspur-health.test status 200
+OK GET /dossiers/larkspur-health.test timeout
+OK S1 import larkspur-health.test fields
+OK S1 preserve larkspur-health.test dossier_id
+OK S1 preserve larkspur-health.test researched_at
+OK S1 preserve larkspur-health.test spent_units
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S1 initial history larkspur-health.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/mosaic-freight.test status 200
+OK GET /dossiers/mosaic-freight.test timeout
+OK S1 import mosaic-freight.test fields
+OK S1 preserve mosaic-freight.test dossier_id
+OK S1 preserve mosaic-freight.test researched_at
+OK S1 preserve mosaic-freight.test spent_units
+OK GET /dossiers/mosaic-freight.test/history status 200
+OK GET /dossiers/mosaic-freight.test/history timeout
+OK S1 initial history mosaic-freight.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/mosaic-freight.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/ostrava-mobility.test status 200
+OK GET /dossiers/ostrava-mobility.test timeout
+OK S1 import ostrava-mobility.test fields
+OK S1 preserve ostrava-mobility.test dossier_id
+OK S1 preserve ostrava-mobility.test researched_at
+OK S1 preserve ostrava-mobility.test spent_units
+OK GET /dossiers/ostrava-mobility.test/history status 200
+OK GET /dossiers/ostrava-mobility.test/history timeout
+OK S1 initial history ostrava-mobility.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/pemberton-analytics.test status 200
+OK GET /dossiers/pemberton-analytics.test timeout
+OK S1 import pemberton-analytics.test fields
+OK S1 preserve pemberton-analytics.test dossier_id
+OK S1 preserve pemberton-analytics.test researched_at
+OK S1 preserve pemberton-analytics.test spent_units
+OK GET /dossiers/pemberton-analytics.test/history status 200
+OK GET /dossiers/pemberton-analytics.test/history timeout
+OK S1 initial history pemberton-analytics.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/quillmate.test status 200
+OK GET /dossiers/quillmate.test timeout
+OK S1 import quillmate.test fields
+OK S1 preserve quillmate.test dossier_id
+OK S1 preserve quillmate.test researched_at
+OK S1 preserve quillmate.test spent_units
+OK GET /dossiers/quillmate.test/history status 200
+OK GET /dossiers/quillmate.test/history timeout
+OK S1 initial history quillmate.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry quillmate.test
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields quillmate.test
+OK GET /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/quillmate.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/tidemark-energy.test status 200
+OK GET /dossiers/tidemark-energy.test timeout
+OK S1 import tidemark-energy.test fields
+OK S1 preserve tidemark-energy.test dossier_id
+OK S1 preserve tidemark-energy.test researched_at
+OK S1 preserve tidemark-energy.test spent_units
+OK GET /dossiers/tidemark-energy.test/history status 200
+OK GET /dossiers/tidemark-energy.test/history timeout
+OK S1 initial history tidemark-energy.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/tidemark-energy.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /dossiers/windrush-bakery.test status 200
+OK GET /dossiers/windrush-bakery.test timeout
+OK S1 import windrush-bakery.test fields
+OK S1 preserve windrush-bakery.test dossier_id
+OK S1 preserve windrush-bakery.test researched_at
+OK S1 preserve windrush-bakery.test spent_units
+OK GET /dossiers/windrush-bakery.test/history status 200
+OK GET /dossiers/windrush-bakery.test/history timeout
+OK S1 initial history windrush-bakery.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S1 retry windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S1 snapshot fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/windrush-bakery.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /changes status 200
+OK GET /changes timeout
+OK S1 imported feed empty
+OK S1 import/read/replay no provider calls
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/ashgrove-solar.test/refresh status 202
+OK POST /dossiers/ashgrove-solar.test/refresh timeout
+OK S1 refresh fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test/history status 200
+OK GET /dossiers/ashgrove-solar.test/history timeout
+OK S1 refresh history ashgrove-solar.test
+OK POST /dossiers/brightwater-labs.test/refresh status 202
+OK POST /dossiers/brightwater-labs.test/refresh timeout
+OK S1 refresh fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test/history status 200
+OK GET /dossiers/brightwater-labs.test/history timeout
+OK S1 refresh history brightwater-labs.test
+OK POST /dossiers/corvid-security.test/refresh status 202
+OK POST /dossiers/corvid-security.test/refresh timeout
+OK S1 refresh fields corvid-security.test
+OK GET /dossiers/corvid-security.test/history status 200
+OK GET /dossiers/corvid-security.test/history timeout
+OK S1 refresh history corvid-security.test
+OK POST /dossiers/ferncliff-foods.test/refresh status 202
+OK POST /dossiers/ferncliff-foods.test/refresh timeout
+OK S1 refresh fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/history status 200
+OK GET /dossiers/ferncliff-foods.test/history timeout
+OK S1 refresh history ferncliff-foods.test
+OK POST /dossiers/halvorsen-robotics.test/refresh status 202
+OK POST /dossiers/halvorsen-robotics.test/refresh timeout
+OK S1 refresh fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test/history status 200
+OK GET /dossiers/halvorsen-robotics.test/history timeout
+OK S1 refresh history halvorsen-robotics.test
+OK POST /dossiers/larkspur-health.test/refresh status 202
+OK POST /dossiers/larkspur-health.test/refresh timeout
+OK S1 refresh fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S1 refresh history larkspur-health.test
+OK POST /dossiers/mosaic-freight.test/refresh status 202
+OK POST /dossiers/mosaic-freight.test/refresh timeout
+OK S1 refresh fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test/history status 200
+OK GET /dossiers/mosaic-freight.test/history timeout
+OK S1 refresh history mosaic-freight.test
+OK POST /dossiers/ostrava-mobility.test/refresh status 202
+OK POST /dossiers/ostrava-mobility.test/refresh timeout
+OK S1 refresh fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test/history status 200
+OK GET /dossiers/ostrava-mobility.test/history timeout
+OK S1 refresh history ostrava-mobility.test
+OK POST /dossiers/pemberton-analytics.test/refresh status 202
+OK POST /dossiers/pemberton-analytics.test/refresh timeout
+OK S1 refresh fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test/history status 200
+OK GET /dossiers/pemberton-analytics.test/history timeout
+OK S1 refresh history pemberton-analytics.test
+OK POST /dossiers/quillmate.test/refresh status 202
+OK POST /dossiers/quillmate.test/refresh timeout
+OK S1 refresh fields quillmate.test
+OK GET /dossiers/quillmate.test/history status 200
+OK GET /dossiers/quillmate.test/history timeout
+OK S1 refresh history quillmate.test
+OK POST /dossiers/tidemark-energy.test/refresh status 202
+OK POST /dossiers/tidemark-energy.test/refresh timeout
+OK S1 refresh fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test/history status 200
+OK GET /dossiers/tidemark-energy.test/history timeout
+OK S1 refresh history tidemark-energy.test
+OK POST /dossiers/windrush-bakery.test/refresh status 202
+OK POST /dossiers/windrush-bakery.test/refresh timeout
+OK S1 refresh fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test/history status 200
+OK GET /dossiers/windrush-bakery.test/history timeout
+OK S1 refresh history windrush-bakery.test
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S1 every selected change exactly once round1
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S3 export/import feed identical
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ashgrove-solar.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ashgrove-solar.test
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2020-01-01
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2025-06-01
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ashgrove-solar.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ashgrove-solar.test2027-01-01
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/brightwater-labs.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields brightwater-labs.test
+OK GET /dossiers/brightwater-labs.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values brightwater-labs.test2020-01-01
+OK GET /dossiers/brightwater-labs.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values brightwater-labs.test2025-06-01
+OK GET /dossiers/brightwater-labs.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/brightwater-labs.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values brightwater-labs.test2027-01-01
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/corvid-security.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields corvid-security.test
+OK GET /dossiers/corvid-security.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values corvid-security.test2020-01-01
+OK GET /dossiers/corvid-security.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values corvid-security.test2025-06-01
+OK GET /dossiers/corvid-security.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/corvid-security.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values corvid-security.test2027-01-01
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ferncliff-foods.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ferncliff-foods.test
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2020-01-01
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2025-06-01
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ferncliff-foods.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ferncliff-foods.test2027-01-01
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/halvorsen-robotics.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields halvorsen-robotics.test
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2020-01-01
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2025-06-01
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/halvorsen-robotics.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values halvorsen-robotics.test2027-01-01
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2020-01-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values larkspur-health.test2025-06-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2027-01-01
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/mosaic-freight.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields mosaic-freight.test
+OK GET /dossiers/mosaic-freight.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values mosaic-freight.test2020-01-01
+OK GET /dossiers/mosaic-freight.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values mosaic-freight.test2025-06-01
+OK GET /dossiers/mosaic-freight.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/mosaic-freight.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values mosaic-freight.test2027-01-01
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/ostrava-mobility.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields ostrava-mobility.test
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2020-01-01
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2025-06-01
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/ostrava-mobility.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values ostrava-mobility.test2027-01-01
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/pemberton-analytics.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields pemberton-analytics.test
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2020-01-01
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2025-06-01
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/pemberton-analytics.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values pemberton-analytics.test2027-01-01
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/quillmate.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields quillmate.test
+OK GET /dossiers/quillmate.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values quillmate.test2020-01-01
+OK GET /dossiers/quillmate.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values quillmate.test2025-06-01
+OK GET /dossiers/quillmate.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/quillmate.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values quillmate.test2027-01-01
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/tidemark-energy.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields tidemark-energy.test
+OK GET /dossiers/tidemark-energy.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values tidemark-energy.test2020-01-01
+OK GET /dossiers/tidemark-energy.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values tidemark-energy.test2025-06-01
+OK GET /dossiers/tidemark-energy.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/tidemark-energy.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values tidemark-energy.test2027-01-01
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/windrush-bakery.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields windrush-bakery.test
+OK GET /dossiers/windrush-bakery.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values windrush-bakery.test2020-01-01
+OK GET /dossiers/windrush-bakery.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values windrush-bakery.test2025-06-01
+OK GET /dossiers/windrush-bakery.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/windrush-bakery.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values windrush-bakery.test2027-01-01
+FAIL fixed S1 source export served page sets repeat
+OK fixed S1 source export feed repeat
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK GET /dossiers/larkspur-health.test status 200
+OK GET /dossiers/larkspur-health.test timeout
+OK S2 import larkspur-health.test fields
+OK S2 preserve larkspur-health.test dossier_id
+OK S2 preserve larkspur-health.test researched_at
+OK S2 preserve larkspur-health.test spent_units
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S2 initial history larkspur-health.test
+OK POST /dossiers status 200
+OK POST /dossiers timeout
+OK S2 retry larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09%3A00%3A00%2B00%3A00 timeout
+OK S2 snapshot fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z status 404
+OK /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z error not_found
+OK GET /dossiers/larkspur-health.test?as_of=2026-02-28T00:00:00Z timeout
+OK GET /changes status 200
+OK GET /changes timeout
+OK S2 imported feed empty
+OK S2 import/read/replay no provider calls
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/larkspur-health.test/refresh status 202
+OK POST /dossiers/larkspur-health.test/refresh timeout
+OK S2 refresh fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/history status 200
+OK GET /dossiers/larkspur-health.test/history timeout
+OK S2 refresh history larkspur-health.test
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S2 every selected change exactly once round0
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK S3 export/import feed identical
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/larkspur-health.test?as_of=2026-03-01T09:00:00Z timeout
+OK S3 roundtrip historical fields larkspur-health.test
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2020-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2020-01-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2025-06-01 timeout
+OK S3 roundtrip values larkspur-health.test2025-06-01
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 status 200
+OK GET /dossiers/larkspur-health.test/values?true_at=2027-01-01 timeout
+OK S3 roundtrip values larkspur-health.test2027-01-01
+{"checks": 974, "failed": [{"clause": "S3 Upgrades / \u00a710", "check": "fixed S1 source export served page sets repeat", "ok": false, "actual": {"ashgrove-solar.test": [{"url": "https://startupindex.test/companies/ashgrove-solar", "true_from": "2025-07-25", "candidates": [{"field": "founded_year", "value": 2019, "url": "https://startupindex.test/companies/ashgrove-solar", "excerpt": "Year established for Ashgrove Solar is 2019.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-07-25T19:30:00Z", "true_from": "2025-07-25"}, {"field": "headcount_range", "value": "11-50", "url": "https://startupindex.test/companies/ashgrove-solar", "excerpt": "Ashgrove Solar reports a headcount of 25.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-07-25T19:30:00Z", "true_from": "2025-07-25"}]}, {"url": "https://ashgrove-solar.test/executive-team", "true_from": "2024-02-06", "candidates": [{"field": "executives", "value": "Tobias Garrow", "url": "https://ashgrove-solar.test/executive-team", "excerpt": "ashgrove-solar.test COO Tobias Garrow looks after daily operations.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-02-06", "title": "coo"}, {"field": "executives", "value": "Anika Jessop", "url": "https://ashgrove-solar.test/executive-team", "excerpt": "Anika Jessop serves as ashgrove-solar.test chief technology officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-02-06", "title": "cto"}]}, {"url": "https://tradepress-online.test/2025/12/ashgrove-solar-on-show", "true_from": "2025-12-04", "candidates": []}, {"url": "https://the-weekly-roundup.test/2026/01/a-closer-look-at-ashgrove-solar", "true_from": "2026-01-15", "candidates": []}, {"url": "https://ashgrove-solar.test/about", "true_from": "2026-03-14", "candidates": [{"field": "legal_name", "value": "Ashgrove Solar GmbH", "url": "https://ashgrove-solar.test/about", "excerpt": "Ashgrove Solar trades under the registered name Ashgrove Solar GmbH in all of its markets.", "provider": "nimble", "kind": "own", "published_at": "2026-03-14T19:00:00Z", "true_from": "2026-03-14"}, {"field": "hq_city", "value": "Cork", "url": "https://ashgrove-solar.test/about", "excerpt": "Ashgrove Solar is headquartered in Cork.", "provider": "nimble", "kind": "own", "published_at": "2026-03-14T19:00:00Z", "true_from": "2026-03-14"}, {"field": "founded_year", "value": 2019, "url": "https://ashgrove-solar.test/about", "excerpt": "Ashgrove Solar was established in 2019 as a two-person project.", "provider": "nimble", "kind": "own", "published_at": "2026-03-14T19:00:00Z", "true_from": "2026-03-14"}]}, {"url": "https://companies-register.test/entity/60955721/shareholders", "true_from": "2025-11-15", "candidates": []}, {"url": "https://b2b-catalogue.test/ashgrove-solar", "true_from": "2026-01-23", "candidates": []}, {"url": "https://companyhub-directory.test/ashgrove-solar", "true_from": "2025-06-19", "candidates": []}, {"url": "https://bizlistings.test/ashgrove-solar", "true_from": "2025-11-28", "candidates": []}, {"url": "https://ashgrove-solar.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Marcus Mensah", "url": "https://ashgrove-solar.test/team", "excerpt": "Marcus Mensah serves as CEO of Ashgrove Solar.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://businessbeat.test/2025/09/ashgrove-solar-eyes-new-markets", "true_from": "2026-04-01", "candidates": [{"field": "ceo", "value": "Marcus Mensah", "url": "https://businessbeat.test/2025/09/ashgrove-solar-eyes-new-markets", "excerpt": "\"Our customers asked for this,\" said Ashgrove Solar CEO Marcus Mensah.", "provider": "nimble", "kind": "news", "published_at": "2026-04-01T08:45:00Z", "true_from": "2026-04-01"}]}, {"url": "https://marketwatcher-news.test/2025/05/ashgrove-solar-in-brief", "true_from": "2025-05-24", "candidates": []}, {"url": "https://vendorlist.test/ashgrove-solar", "true_from": "2025-05-19", "candidates": []}, {"url": "https://supplierfinder.test/ashgrove-solar", "true_from": "2025-10-18", "candidates": []}, {"url": "https://cityfeed.test/2025/11/what-is-new-at-ashgrove-solar", "true_from": "2025-11-26", "candidates": []}], "brightwater-labs.test": [{"url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs", "true_from": "2025-06-08", "candidates": []}, {"url": "https://companyhub-directory.test/brightwater-labs", "true_from": "2025-10-25", "candidates": []}, {"url": "https://brightwater-labs.test/company", "true_from": null, "candidates": [{"field": "legal_name", "value": "Brightwater Labs Inc.", "url": "https://brightwater-labs.test/company", "excerpt": "Brightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://companies-register.test/entity/70797957/shareholders", "true_from": "2025-12-22", "candidates": []}, {"url": "https://companyfile.test/companies/brightwater-labs", "true_from": "2025-06-28", "candidates": [{"field": "headcount_range", "value": "51-200", "url": "https://companyfile.test/companies/brightwater-labs", "excerpt": "Estimated staff at Brightwater Labs: 130 employees.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-06-28T17:15:00Z", "true_from": "2025-06-28"}, {"field": "founded_year", "value": 2010, "url": "https://companyfile.test/companies/brightwater-labs", "excerpt": "Year established for Brightwater Labs is 2010.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-06-28T17:15:00Z", "true_from": "2025-06-28"}]}, {"url": "https://b2b-catalogue.test/brightwater-labs", "true_from": "2025-05-01", "candidates": []}, {"url": "https://cityfeed.test/2025/11/brightwater-labs-in-the-community", "true_from": "2025-11-10", "candidates": []}, {"url": "https://companies-register.test/entity/70797957/officers", "true_from": "2025-06-09", "candidates": [{"field": "legal_name", "value": "Brightwater Labs Inc.", "url": "https://companies-register.test/entity/70797957/officers", "excerpt": "The register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.", "provider": "nimble", "kind": "filing", "published_at": "2025-06-09T13:15:00Z", "true_from": "2025-06-09"}]}, {"url": "https://techcurrent.test/2026/04/brightwater-labs-widens-its-reach", "true_from": "2026-04-11", "candidates": [{"field": "founded_year", "value": 2010, "url": "https://techcurrent.test/2026/04/brightwater-labs-widens-its-reach", "excerpt": "Brightwater Labs was established in 2010 as a two-person project.", "provider": "nimble", "kind": "news", "published_at": "2026-04-11T11:15:00Z", "true_from": "2026-04-11"}]}, {"url": "https://industrynotes.test/2025/10/brightwater-labs-at-the-trade-fair", "true_from": "2025-10-13", "candidates": []}, {"url": "https://firmographics.test/companies/brightwater-labs", "true_from": "2026-01-03", "candidates": [{"field": "headcount_range", "value": "1001-5000", "url": "https://firmographics.test/companies/brightwater-labs", "excerpt": "Brightwater Labs reports a headcount of 3,722.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-01-03T09:30:00Z", "true_from": "2026-01-03"}]}, {"url": "https://brightwater-labs.test/leadership", "true_from": null, "candidates": [{"field": "ceo", "value": "Felix Kowalski", "url": "https://brightwater-labs.test/leadership", "excerpt": "Felix Kowalski is the chief executive of Brightwater Labs.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://companies-register.test/entity/70797957", "true_from": "2025-11-01", "candidates": [{"field": "hq_city", "value": "Columbus", "url": "https://companies-register.test/entity/70797957", "excerpt": "Brightwater Labs has its registered office in Columbus.", "provider": "nimble", "kind": "filing", "published_at": "2025-11-01T08:00:00Z", "true_from": "2025-11-01"}]}, {"url": "https://brightwater-labs.test/about/leadership", "true_from": "2022-10-03", "candidates": [{"field": "executives", "value": "Idris Jessop", "url": "https://brightwater-labs.test/about/leadership", "excerpt": "Idris Jessop is the chief technology officer of brightwater-labs.test.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-10-03", "title": "cto"}]}, {"url": "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets", "true_from": "2025-11-12", "candidates": []}], "corvid-security.test": [{"url": "https://businessbeat.test/2025/11/corvid-security-eyes-new-markets", "true_from": "2025-11-09", "candidates": [{"field": "funding_total", "value": 84000000, "url": "https://businessbeat.test/2025/11/corvid-security-eyes-new-markets", "excerpt": "Corvid Security has raised US$84 million from investors to date.", "provider": "nimble", "kind": "news", "published_at": "2025-11-09T11:00:00Z", "true_from": "2025-11-09"}]}, {"url": "https://corvid-security.test/careers", "true_from": null, "candidates": [{"field": "headcount_range", "value": "1001-5000", "url": "https://corvid-security.test/careers", "excerpt": "Corvid Security employs about 1,575 people.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://corvid-security.test/company", "true_from": null, "candidates": [{"field": "legal_name", "value": "Corvid Security Inc.", "url": "https://corvid-security.test/company", "excerpt": "Corvid Security Inc. is the registered company behind the Corvid Security brand.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Austin", "url": "https://corvid-security.test/company", "excerpt": "The Corvid Security team works from its headquarters in Austin.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "founded_year", "value": 2003, "url": "https://corvid-security.test/company", "excerpt": "Founded in 2003, Corvid Security now sells inbox threat filtering in several countries.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://corvid-security.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Marcus Dalton", "url": "https://corvid-security.test/team", "excerpt": "Marcus Dalton serves as CEO of Corvid Security.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://companyfile.test/companies/corvid-security", "true_from": "2025-08-04", "candidates": [{"field": "legal_name", "value": "Corvid Security Holdings Inc.", "url": "https://companyfile.test/companies/corvid-security", "excerpt": "Corvid Security Holdings Inc. is listed as the legal entity for Corvid Security.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-08-04T08:15:00Z", "true_from": "2025-08-04"}, {"field": "founded_year", "value": 2003, "url": "https://companyfile.test/companies/corvid-security", "excerpt": "Corvid Security was established in 2003.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-08-04T08:15:00Z", "true_from": "2025-08-04"}]}, {"url": "https://cityfeed.test/2026/02/what-is-new-at-corvid-security", "true_from": "2026-02-13", "candidates": []}, {"url": "https://the-weekly-roundup.test/2025/04/corvid-security-updates-its-inbox-threat-filtering", "true_from": "2025-04-06", "candidates": []}, {"url": "https://tradepress-online.test/2025/11/supplier-roundup-corvid-security", "true_from": "2025-11-19", "candidates": []}, {"url": "https://vendorlist.test/corvid-security", "true_from": "2025-11-10", "candidates": []}, {"url": "https://companyhub-directory.test/corvid-security", "true_from": "2025-10-03", "candidates": []}, {"url": "https://b2b-catalogue.test/corvid-security", "true_from": "2025-12-27", "candidates": []}, {"url": "https://corvid-security.test/about/leadership", "true_from": "2023-12-25", "candidates": [{"field": "executives", "value": "Rowan Ellery", "url": "https://corvid-security.test/about/leadership", "excerpt": "The finance team at corvid-security.test reports to CFO Rowan Ellery.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-12-25", "title": "cfo"}, {"field": "executives", "value": "Tobias Aldridge", "url": "https://corvid-security.test/about/leadership", "excerpt": "corvid-security.test COO Tobias Aldridge looks after daily operations.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-12-25", "title": "coo"}]}, {"url": "https://supplierfinder.test/corvid-security", "true_from": "2026-02-08", "candidates": []}, {"url": "https://localwire-daily.test/2025/10/spotlight-corvid-security", "true_from": "2025-10-21", "candidates": []}], "ferncliff-foods.test": [{"url": "https://ferncliff-foods.test/company", "true_from": null, "candidates": []}, {"url": "https://firmographics.test/companies/ferncliff-foods/people", "true_from": "2026-01-08", "candidates": [{"field": "executives", "value": "Dmitri Garrow", "url": "https://firmographics.test/companies/ferncliff-foods/people", "excerpt": "ferncliff-foods.test CFO: Dmitri Garrow.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-01-08T06:15:00Z", "true_from": "2026-01-08", "title": "cfo"}]}, {"url": "https://ferncliff-foods.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Priya Castillo", "url": "https://ferncliff-foods.test/team", "excerpt": "Priya Castillo is the chief executive of Ferncliff Foods.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://marketwatcher-news.test/2025/06/ferncliff-foods-in-the-community", "true_from": "2025-06-07", "candidates": []}, {"url": "https://metroherald.test/2025/07/ferncliff-foods-bets-on-oat-based-ready-meals", "true_from": "2025-07-19", "candidates": [{"field": "founded_year", "value": 2013, "url": "https://metroherald.test/2025/07/ferncliff-foods-bets-on-oat-based-ready-meals", "excerpt": "Ferncliff Foods was established in 2013 as a two-person project.", "provider": "nimble", "kind": "news", "published_at": "2025-07-19T14:30:00Z", "true_from": "2025-07-19"}, {"field": "ceo", "value": "Priya Castillo", "url": "https://metroherald.test/2025/07/ferncliff-foods-bets-on-oat-based-ready-meals", "excerpt": "\"Our customers asked for this,\" said Ferncliff Foods CEO Priya Castillo.", "provider": "nimble", "kind": "news", "published_at": "2025-07-19T14:30:00Z", "true_from": "2025-07-19"}, {"field": "funding_total", "value": 19500000, "url": "https://metroherald.test/2025/07/ferncliff-foods-bets-on-oat-based-ready-meals", "excerpt": "All told, Ferncliff Foods has raised $19.5M since launch.", "provider": "nimble", "kind": "news", "published_at": "2025-07-19T14:30:00Z", "true_from": "2025-07-19"}]}, {"url": "https://getferncliff-foods.test/about-us", "true_from": "2026-01-13", "candidates": [{"field": "founded_year", "value": 2015, "url": "https://getferncliff-foods.test/about-us", "excerpt": "Ferncliff Foods has been operating since it was founded in 2015.", "provider": "nimble", "kind": "own", "published_at": "2026-01-13T15:45:00Z", "true_from": "2026-01-13"}]}, {"url": "https://companies-register.test/entity/22077300", "true_from": "2025-06-14", "candidates": [{"field": "legal_name", "value": "Ferncliff Foods Ltd", "url": "https://companies-register.test/entity/22077300", "excerpt": "Ferncliff Foods Ltd is the registered name entered under number 22077300.", "provider": "nimble", "kind": "filing", "published_at": "2025-06-14T20:45:00Z", "true_from": "2025-06-14"}]}, {"url": "https://ferncliff-foods.test/about/leadership", "true_from": "2024-02-15", "candidates": [{"field": "executives", "value": "Dmitri Garrow", "url": "https://ferncliff-foods.test/about/leadership", "excerpt": "The finance team at ferncliff-foods.test reports to CFO Dmitri Garrow.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-02-15", "title": "cfo"}, {"field": "executives", "value": "Mirela Ellery", "url": "https://ferncliff-foods.test/about/leadership", "excerpt": "Operations at ferncliff-foods.test are run by COO Mirela Ellery.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-02-15", "title": "coo"}, {"field": "executives", "value": "Lucas Beaumont", "url": "https://ferncliff-foods.test/about/leadership", "excerpt": "ferncliff-foods.test CTO Lucas Beaumont leads product engineering.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-02-15", "title": "cto"}]}, {"url": "https://startupindex.test/companies/ferncliff-foods", "true_from": "2026-01-19", "candidates": [{"field": "headcount_range", "value": "501-1000", "url": "https://startupindex.test/companies/ferncliff-foods", "excerpt": "Ferncliff Foods reports a headcount of 667.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-01-19T12:00:00Z", "true_from": "2026-01-19"}, {"field": "funding_total", "value": 19500000, "url": "https://startupindex.test/companies/ferncliff-foods", "excerpt": "Capital raised by Ferncliff Foods to date is $19.5 million.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-01-19T12:00:00Z", "true_from": "2026-01-19"}]}, {"url": "https://pressline.test/2025/05/new-backer-for-ferncliff-foods", "true_from": "2025-05-11", "candidates": []}, {"url": "https://harbourdaily.test/2025/05/new-backer-for-ferncliff-foods", "true_from": "2025-05-11", "candidates": []}, {"url": "https://b2b-catalogue.test/ferncliff-foods", "true_from": "2025-06-13", "candidates": []}, {"url": "https://companyhub-directory.test/ferncliff-foods", "true_from": "2026-02-13", "candidates": []}, {"url": "https://businessbeat.test/2025/05/new-backer-for-ferncliff-foods", "true_from": "2025-05-12", "candidates": []}, {"url": "https://industrynotes.test/2025/10/ferncliff-foods-talks-to-supermarket-chains", "true_from": "2025-10-27", "candidates": []}], "halvorsen-robotics.test": [{"url": "https://the-weekly-roundup.test/2025/12/halvorsen-robotics-in-brief", "true_from": "2025-12-18", "candidates": []}, {"url": "https://halvorsen-robotics.test/company", "true_from": null, "candidates": [{"field": "hq_city", "value": "Valencia", "url": "https://halvorsen-robotics.test/company", "excerpt": "Based in Valencia, Halvorsen Robotics serves customers across the region.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "legal_name", "value": "Halvorsen Robotics AS", "url": "https://halvorsen-robotics.test/company", "excerpt": "Halvorsen Robotics trades under the registered name Halvorsen Robotics AS in all of its markets.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://b2b-catalogue.test/halvorsen-robotics", "true_from": "2025-11-19", "candidates": []}, {"url": "https://companies-register.test/entity/84134936", "true_from": "2025-04-14", "candidates": [{"field": "founded_year", "value": 2019, "url": "https://companies-register.test/entity/84134936", "excerpt": "Halvorsen Robotics was incorporated in 2019.", "provider": "nimble", "kind": "filing", "published_at": "2025-04-14T09:30:00Z", "true_from": "2025-04-14"}]}, {"url": "https://halvorsen-robotics.test/leadership", "true_from": "2026-03-17", "candidates": [{"field": "ceo", "value": "Marcus Abbott", "url": "https://halvorsen-robotics.test/leadership", "excerpt": "Halvorsen Robotics is led by chief executive Marcus Abbott.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-03-17"}]}, {"url": "https://cityfeed.test/2025/07/halvorsen-robotics-in-the-community", "true_from": "2025-07-22", "candidates": []}, {"url": "https://metroherald.test/2026/03/halvorsen-robotics-names-new-chief-executive", "true_from": "2026-03-18", "candidates": [{"field": "ceo", "value": "Marcus Abbott", "url": "https://metroherald.test/2026/03/halvorsen-robotics-names-new-chief-executive", "excerpt": "Marcus Abbott took over as chief executive of Halvorsen Robotics this month.", "provider": "nimble", "kind": "news", "published_at": "2026-03-18T13:15:00Z", "true_from": "2026-03-18"}]}, {"url": "https://halvorsen-robotics.test/executive-team", "true_from": "2023-10-06", "candidates": [{"field": "executives", "value": "Dmitri Fenwick", "url": "https://halvorsen-robotics.test/executive-team", "excerpt": "Dmitri Fenwick is the chief technology officer of halvorsen-robotics.test.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-10-06", "title": "cto"}]}, {"url": "https://techcurrent.test/2025/04/halvorsen-robotics-eyes-new-markets", "true_from": "2025-04-17", "candidates": [{"field": "funding_total", "value": 75000000, "url": "https://techcurrent.test/2025/04/halvorsen-robotics-eyes-new-markets", "excerpt": "Investors have put US$75 million of investment into Halvorsen Robotics so far.", "provider": "nimble", "kind": "news", "published_at": "2025-04-17T15:30:00Z", "true_from": "2025-04-17"}]}, {"url": "https://industrynotes.test/2025/07/a-closer-look-at-halvorsen-robotics", "true_from": "2025-07-04", "candidates": []}, {"url": "https://tradepress-online.test/2025/12/halvorsen-robotics-talks-to-regional-logistics-firms", "true_from": "2025-12-21", "candidates": []}, {"url": "https://vendorlist.test/halvorsen-robotics", "true_from": "2025-06-13", "candidates": []}, {"url": "https://companies-register.test/entity/84134936/officers", "true_from": "2025-07-27", "candidates": [{"field": "legal_name", "value": "Halvorsen Robotics AS", "url": "https://companies-register.test/entity/84134936/officers", "excerpt": "The register records Halvorsen Robotics AS as the registered name of the company trading as Halvorsen Robotics.", "provider": "nimble", "kind": "filing", "published_at": "2025-07-27T17:45:00Z", "true_from": "2025-07-27"}]}, {"url": "https://supplierfinder.test/halvorsen-robotics", "true_from": "2025-05-17", "candidates": []}, {"url": "https://startupindex.test/companies/halvorsen-robotics", "true_from": "2025-11-08", "candidates": [{"field": "hq_city", "value": "Utrecht", "url": "https://startupindex.test/companies/halvorsen-robotics", "excerpt": "Halvorsen Robotics is headquartered in Utrecht.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-11-08T08:00:00Z", "true_from": "2025-11-08"}, {"field": "headcount_range", "value": "1001-5000", "url": "https://startupindex.test/companies/halvorsen-robotics", "excerpt": "Estimated staff at Halvorsen Robotics: 3,148 employees.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-11-08T08:00:00Z", "true_from": "2025-11-08"}]}], "larkspur-health.test": [{"url": "https://larkspur-health.test/about", "true_from": null, "candidates": [{"field": "legal_name", "value": "Larkspur Health B.V.", "url": "https://larkspur-health.test/about", "excerpt": "Larkspur Health trades through its registered company, Larkspur Health B.V., which issues every invoice.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Plzen", "url": "https://larkspur-health.test/about", "excerpt": "Larkspur Health is based in Plzen.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "founded_year", "value": 2018, "url": "https://larkspur-health.test/about", "excerpt": "Larkspur Health was established in 2018 as a two-person project.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://companies-register.test/entity/28330914", "true_from": "2025-08-25", "candidates": [{"field": "ceo", "value": "Amara Iyer", "url": "https://companies-register.test/entity/28330914", "excerpt": "Amara Iyer is recorded as chief executive and director of Larkspur Health.", "provider": "nimble", "kind": "filing", "published_at": "2025-08-25T16:15:00Z", "true_from": "2025-08-25"}]}, {"url": "https://b2b-catalogue.test/larkspur-health", "true_from": "2026-01-18", "candidates": []}, {"url": "https://the-ledger-post.test/2025/04/larkspur-health-bets-on-remote-physiotherapy-apps", "true_from": "2025-04-10", "candidates": [{"field": "headcount_range", "value": "501-1000", "url": "https://the-ledger-post.test/2025/04/larkspur-health-bets-on-remote-physiotherapy-apps", "excerpt": "Larkspur Health employs about 742 people.", "provider": "nimble", "kind": "news", "published_at": "2025-04-10T20:30:00Z", "true_from": "2025-04-10"}]}, {"url": "https://pressline.test/2025/04/larkspur-health-bets-on-remote-physiotherapy-apps", "true_from": "2025-04-09", "candidates": [{"field": "headcount_range", "value": "501-1000", "url": "https://pressline.test/2025/04/larkspur-health-bets-on-remote-physiotherapy-apps", "excerpt": "Larkspur Health employs about 742 people.", "provider": "nimble", "kind": "news", "published_at": "2025-04-09T20:30:00Z", "true_from": "2025-04-09"}]}, {"url": "https://companies-register.test/entity/28330914/allotments", "true_from": "2020-10-01", "candidates": []}, {"url": "https://larkspur-health.test/executive-team", "true_from": "2024-04-24", "candidates": [{"field": "executives", "value": "Selma Garrow", "url": "https://larkspur-health.test/executive-team", "excerpt": "The finance team at larkspur-health.test reports to CFO Selma Garrow.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-04-24", "title": "cfo"}, {"field": "executives", "value": "Rowan Lowther", "url": "https://larkspur-health.test/executive-team", "excerpt": "Rowan Lowther serves as larkspur-health.test chief technology officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-04-24", "title": "cto"}]}, {"url": "https://tradepress-online.test/2025/07/larkspur-health-updates-its-remote-physiotherapy-apps", "true_from": "2025-07-02", "candidates": []}, {"url": "https://startupindex.test/companies/larkspur-health", "true_from": "2025-09-19", "candidates": [{"field": "hq_city", "value": "Plzen", "url": "https://startupindex.test/companies/larkspur-health", "excerpt": "Larkspur Health is headquartered in Plzen.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-09-19T20:00:00Z", "true_from": "2025-09-19"}]}, {"url": "https://the-weekly-roundup.test/2025/04/a-closer-look-at-larkspur-health", "true_from": "2025-04-22", "candidates": []}, {"url": "https://companies-register.test/entity/28330914/officers", "true_from": "2025-06-07", "candidates": [{"field": "legal_name", "value": "Larkspur Health B.V.", "url": "https://companies-register.test/entity/28330914/officers", "excerpt": "The register records Larkspur Health B.V. as the registered name of the company trading as Larkspur Health.", "provider": "nimble", "kind": "filing", "published_at": "2025-06-07T12:45:00Z", "true_from": "2025-06-07"}]}, {"url": "https://eveningpost.test/2025/08/larkspur-health-eyes-new-markets", "true_from": "2025-08-17", "candidates": [{"field": "funding_total", "value": 28000000, "url": "https://eveningpost.test/2025/08/larkspur-health-eyes-new-markets", "excerpt": "Larkspur Health has raised US$28 million from investors to date.", "provider": "nimble", "kind": "news", "published_at": "2025-08-17T14:30:00Z", "true_from": "2025-08-17"}]}, {"url": "https://larkspur-health.test/operations", "true_from": null, "candidates": [{"field": "executives", "value": "Anika Drummond", "url": "https://larkspur-health.test/operations", "excerpt": "Anika Drummond serves as larkspur-health.test chief operating officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null, "title": "coo"}]}, {"url": "https://bizlistings.test/larkspur-health", "true_from": "2026-01-22", "candidates": []}, {"url": "https://weekendpost.test/2025/04/inside-the-rise-of-larkspur-health", "true_from": "2025-04-17", "candidates": [{"field": "funding_total", "value": 28000000, "url": "https://weekendpost.test/2025/04/inside-the-rise-of-larkspur-health", "excerpt": "Larkspur Health has raised US$28 million in total equity funding.", "provider": "nimble", "kind": "news", "published_at": "2025-04-17T08:30:00Z", "true_from": "2025-04-17"}]}], "mosaic-freight.test": [{"url": "https://mosaic-freight.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Leila Moreau", "url": "https://mosaic-freight.test/team", "excerpt": "Mosaic Freight chief executive Leila Moreau oversees a leadership group of six.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://bizlistings.test/mosaic-freight", "true_from": "2025-08-15", "candidates": []}, {"url": "https://tradepress-online.test/2025/08/a-closer-look-at-mosaic-freight", "true_from": "2025-08-02", "candidates": []}, {"url": "https://metroherald.test/2026/01/mosaic-freight-bets-on-freight-load-matching-software", "true_from": "2026-01-28", "candidates": [{"field": "funding_total", "value": 27000000, "url": "https://metroherald.test/2026/01/mosaic-freight-bets-on-freight-load-matching-software", "excerpt": "Mosaic Freight has raised $27M in total equity funding.", "provider": "nimble", "kind": "news", "published_at": "2026-01-28T10:00:00Z", "true_from": "2026-01-28"}]}, {"url": "https://localwire-daily.test/2026/01/spotlight-mosaic-freight", "true_from": "2026-01-16", "candidates": []}, {"url": "https://businessbeat.test/2025/06/mosaic-freight-widens-its-reach", "true_from": "2025-06-25", "candidates": [{"field": "funding_total", "value": 30000000, "url": "https://businessbeat.test/2025/06/mosaic-freight-widens-its-reach", "excerpt": "All told, Mosaic Freight has raised $30 million since launch.", "provider": "nimble", "kind": "news", "published_at": "2025-06-25T15:45:00Z", "true_from": "2025-06-25"}]}, {"url": "https://companyfile.test/companies/mosaic-freight", "true_from": "2026-04-11", "candidates": [{"field": "headcount_range", "value": "11-50", "url": "https://companyfile.test/companies/mosaic-freight", "excerpt": "Mosaic Freight reports a headcount of 47.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-04-11T08:00:00Z", "true_from": "2026-04-11"}, {"field": "hq_city", "value": "Brno", "url": "https://companyfile.test/companies/mosaic-freight", "excerpt": "Mosaic Freight is headquartered in Brno.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-04-11T08:00:00Z", "true_from": "2026-04-11"}, {"field": "founded_year", "value": 2017, "url": "https://companyfile.test/companies/mosaic-freight", "excerpt": "Mosaic Freight was established in 2017.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-04-11T08:00:00Z", "true_from": "2026-04-11"}]}, {"url": "https://b2b-catalogue.test/mosaic-freight", "true_from": "2025-10-12", "candidates": []}, {"url": "https://marketwatcher-news.test/2025/08/mosaic-freight-in-brief", "true_from": "2025-08-17", "candidates": []}, {"url": "https://vendorlist.test/mosaic-freight", "true_from": "2025-08-04", "candidates": []}, {"url": "https://mosaic-freight.test/executive-team", "true_from": "2022-04-16", "candidates": [{"field": "executives", "value": "Dmitri Aldridge", "url": "https://mosaic-freight.test/executive-team", "excerpt": "Dmitri Aldridge serves as mosaic-freight.test chief operating officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-04-16", "title": "coo"}]}, {"url": "https://mosaic-freight.test/company", "true_from": null, "candidates": [{"field": "legal_name", "value": "Mosaic Freight Pty Ltd", "url": "https://mosaic-freight.test/company", "excerpt": "Mosaic Freight Pty Ltd is listed as the legal entity for Mosaic Freight.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Brno", "url": "https://mosaic-freight.test/company", "excerpt": "Mosaic Freight has its head office in Brno, where most of its engineers sit.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "founded_year", "value": 2017, "url": "https://mosaic-freight.test/company", "excerpt": "Mosaic Freight was established in 2017 as a two-person project.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}], "ostrava-mobility.test": [{"url": "https://startupindex.test/companies/ostrava-mobility", "true_from": "2025-10-16", "candidates": [{"field": "headcount_range", "value": "1001-5000", "url": "https://startupindex.test/companies/ostrava-mobility", "excerpt": "Estimated staff at Ostrava Mobility: 4,084 employees.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-10-16T20:15:00Z", "true_from": "2025-10-16"}, {"field": "legal_name", "value": "Ostrava Mobility s.r.o.", "url": "https://startupindex.test/companies/ostrava-mobility", "excerpt": "Ostrava Mobility s.r.o. is the registered company behind the Ostrava Mobility brand.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-10-16T20:15:00Z", "true_from": "2025-10-16"}]}, {"url": "https://bizlistings.test/ostrava-mobility", "true_from": "2025-12-23", "candidates": []}, {"url": "https://ostrava-mobility.test/company", "true_from": null, "candidates": [{"field": "legal_name", "value": "Ostrava Mobility s.r.o.", "url": "https://ostrava-mobility.test/company", "excerpt": "The registered name of Ostrava Mobility is Ostrava Mobility s.r.o., and that name is on every contract.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Dayton", "url": "https://ostrava-mobility.test/company", "excerpt": "Based in Dayton, Ostrava Mobility serves customers across the region.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "founded_year", "value": 2019, "url": "https://ostrava-mobility.test/company", "excerpt": "Ostrava Mobility has been operating since it was founded in 2019.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://companyhub-directory.test/ostrava-mobility", "true_from": "2025-09-15", "candidates": []}, {"url": "https://vendorlist.test/ostrava-mobility", "true_from": "2025-10-21", "candidates": []}, {"url": "https://metroherald.test/2025/12/new-backer-for-ostrava-mobility", "true_from": "2025-12-12", "candidates": []}, {"url": "https://companyfile.test/companies/ostrava-mobility/people", "true_from": "2020-12-21", "candidates": [{"field": "executives", "value": "Petra Kerrigan", "url": "https://companyfile.test/companies/ostrava-mobility/people", "excerpt": "ostrava-mobility.test COO: Petra Kerrigan.", "provider": "nimble", "kind": "aggregator", "published_at": "2020-12-21T20:15:00Z", "true_from": "2020-12-21", "title": "coo"}]}, {"url": "https://the-ledger-post.test/2026/03/ostrava-mobility-eyes-new-markets", "true_from": "2026-03-07", "candidates": [{"field": "funding_total", "value": 76500000, "url": "https://the-ledger-post.test/2026/03/ostrava-mobility-eyes-new-markets", "excerpt": "Total funding for Ostrava Mobility now stands at US$76.5 million.", "provider": "nimble", "kind": "news", "published_at": "2026-03-07T14:00:00Z", "true_from": "2026-03-07"}]}, {"url": "https://ostrava-mobility.test/about/leadership", "true_from": "2022-03-23", "candidates": [{"field": "executives", "value": "Anika Ellery", "url": "https://ostrava-mobility.test/about/leadership", "excerpt": "The finance team at ostrava-mobility.test reports to CFO Anika Ellery.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-03-23", "title": "cfo"}, {"field": "executives", "value": "Petra Beaumont", "url": "https://ostrava-mobility.test/about/leadership", "excerpt": "Petra Beaumont serves as ostrava-mobility.test chief operating officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-03-23", "title": "coo"}]}, {"url": "https://techcurrent.test/2025/06/who-is-behind-ostrava-mobility", "true_from": "2025-06-17", "candidates": []}, {"url": "https://ostrava-mobility.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Leila Varga", "url": "https://ostrava-mobility.test/team", "excerpt": "Leila Varga is the chief executive of Ostrava Mobility.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://tradepress-online.test/2025/11/ostrava-mobility-at-the-trade-fair", "true_from": "2025-11-22", "candidates": []}, {"url": "https://ostrava-mobility-group.test/about-us", "true_from": "2026-01-17", "candidates": [{"field": "ceo", "value": "Elena Brennan", "url": "https://ostrava-mobility-group.test/about-us", "excerpt": "Elena Brennan serves as CEO of Ostrava Mobility.", "provider": "nimble", "kind": "own", "published_at": "2026-01-17T15:45:00Z", "true_from": "2026-01-17"}]}, {"url": "https://harbourdaily.test/2025/04/ostrava-mobility-bets-on-shared-cargo-e-bikes", "true_from": "2025-04-04", "candidates": [{"field": "funding_total", "value": 71500000, "url": "https://harbourdaily.test/2025/04/ostrava-mobility-bets-on-shared-cargo-e-bikes", "excerpt": "Ostrava Mobility has raised $71.5M in total equity funding.", "provider": "nimble", "kind": "news", "published_at": "2025-04-04T19:00:00Z", "true_from": "2025-04-04"}]}, {"url": "https://supplierfinder.test/ostrava-mobility", "true_from": "2025-04-11", "candidates": []}], "pemberton-analytics.test": [{"url": "https://companyhub-directory.test/pemberton-analytics", "true_from": "2025-12-06", "candidates": []}, {"url": "https://businessbeat.test/2026/01/pemberton-analytics-profile", "true_from": "2026-01-28", "candidates": [{"field": "funding_total", "value": 83000000, "url": "https://businessbeat.test/2026/01/pemberton-analytics-profile", "excerpt": "Pemberton Analytics has raised $83M in total equity funding.", "provider": "nimble", "kind": "news", "published_at": "2026-01-28T10:00:00Z", "true_from": "2026-01-28"}]}, {"url": "https://pemberton-analytics.test/executive-team", "true_from": "2022-07-07", "candidates": [{"field": "executives", "value": "Dmitri Beaumont", "url": "https://pemberton-analytics.test/executive-team", "excerpt": "Dmitri Beaumont serves as pemberton-analytics.test chief financial officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-07-07", "title": "cfo"}, {"field": "executives", "value": "Selma Lowther", "url": "https://pemberton-analytics.test/executive-team", "excerpt": "Selma Lowther is the chief operating officer of pemberton-analytics.test.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-07-07", "title": "coo"}, {"field": "executives", "value": "Anika Ingram", "url": "https://pemberton-analytics.test/executive-team", "excerpt": "Engineering at pemberton-analytics.test answers to CTO Anika Ingram.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-07-07", "title": "cto"}]}, {"url": "https://pemberton-analytics.test/company", "true_from": "2026-04-18", "candidates": [{"field": "hq_city", "value": "Leeds", "url": "https://pemberton-analytics.test/company", "excerpt": "Pemberton Analytics has its head office in Leeds, where most of its engineers sit.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-04-18"}, {"field": "legal_name", "value": "Pemberton Analytics LLC", "url": "https://pemberton-analytics.test/company", "excerpt": "The registered name of Pemberton Analytics is Pemberton Analytics LLC, and that name is on every contract.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-04-18"}]}, {"url": "https://tradepress-online.test/2025/04/pemberton-analytics-in-brief", "true_from": "2025-04-10", "candidates": []}, {"url": "https://marketwatcher-news.test/2025/04/pemberton-analytics-at-the-trade-fair", "true_from": "2025-04-10", "candidates": []}, {"url": "https://pemberton-analytics.test/leadership", "true_from": null, "candidates": [{"field": "ceo", "value": "Nadia Varga", "url": "https://pemberton-analytics.test/leadership", "excerpt": "Nadia Varga is the chief executive of Pemberton Analytics.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://techcurrent.test/2025/05/pemberton-analytics-bets-on-shelf-level-demand-forecasts", "true_from": "2025-05-13", "candidates": [{"field": "ceo", "value": "Priya Mensah", "url": "https://techcurrent.test/2025/05/pemberton-analytics-bets-on-shelf-level-demand-forecasts", "excerpt": "\"Our customers asked for this,\" said Pemberton Analytics CEO Priya Mensah.", "provider": "nimble", "kind": "news", "published_at": "2025-05-13T07:15:00Z", "true_from": "2025-05-13"}]}, {"url": "https://companyfile.test/companies/pemberton-analytics", "true_from": "2026-02-12", "candidates": [{"field": "founded_year", "value": 2011, "url": "https://companyfile.test/companies/pemberton-analytics", "excerpt": "Year established for Pemberton Analytics is 2011.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-02-12T13:15:00Z", "true_from": "2026-02-12"}, {"field": "headcount_range", "value": "501-1000", "url": "https://companyfile.test/companies/pemberton-analytics", "excerpt": "Pemberton Analytics has 669 employees on record.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-02-12T13:15:00Z", "true_from": "2026-02-12"}]}, {"url": "https://cityfeed.test/2026/02/pemberton-analytics-updates-its-shelf-level-demand-forecasts", "true_from": "2026-02-10", "candidates": []}, {"url": "https://b2b-catalogue.test/pemberton-analytics", "true_from": "2025-07-15", "candidates": []}, {"url": "https://supplierfinder.test/pemberton-analytics", "true_from": "2025-05-11", "candidates": []}, {"url": "https://vendorlist.test/pemberton-analytics", "true_from": "2025-12-14", "candidates": []}], "quillmate.test": [{"url": "https://quillmate.test/executive-team", "true_from": "2026-04-24", "candidates": [{"field": "executives", "value": "Tobias Carrick", "url": "https://quillmate.test/executive-team", "excerpt": "Tobias Carrick is the chief financial officer of quillmate.test.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-04-24", "title": "cfo"}, {"field": "executives", "value": "Rowan Carrick", "url": "https://quillmate.test/executive-team", "excerpt": "Rowan Carrick serves as quillmate.test chief operating officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-04-24", "title": "coo"}, {"field": "executives", "value": "Selma Ingram", "url": "https://quillmate.test/executive-team", "excerpt": "quillmate.test CTO Selma Ingram leads product engineering.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-04-24", "title": "cto"}]}, {"url": "https://the-ledger-post.test/2025/06/inside-the-rise-of-quillmate", "true_from": "2025-06-24", "candidates": []}, {"url": "https://companies-register.test/entity/35771382/officers", "true_from": "2025-06-14", "candidates": [{"field": "legal_name", "value": "Quillmate Ltd", "url": "https://companies-register.test/entity/35771382/officers", "excerpt": "Quillmate Ltd is the registered name entered under number 35771382.", "provider": "nimble", "kind": "filing", "published_at": "2025-06-14T17:00:00Z", "true_from": "2025-06-14"}]}, {"url": "https://quillmate.test/about", "true_from": null, "candidates": [{"field": "legal_name", "value": "Quillmate Ltd", "url": "https://quillmate.test/about", "excerpt": "The registered name of Quillmate is Quillmate Ltd, and that name is on every contract.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Manchester", "url": "https://quillmate.test/about", "excerpt": "Quillmate has its head office in Manchester, where most of its engineers sit.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://quillmate.test/careers", "true_from": null, "candidates": [{"field": "headcount_range", "value": "201-500", "url": "https://quillmate.test/careers", "excerpt": "Quillmate has a team of roughly 416 employees.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://metroherald.test/2026/03/quillmate-widens-its-reach", "true_from": "2026-03-27", "candidates": [{"field": "founded_year", "value": 2013, "url": "https://metroherald.test/2026/03/quillmate-widens-its-reach", "excerpt": "Quillmate was established in 2013 as a two-person project.", "provider": "nimble", "kind": "news", "published_at": "2026-03-27T11:45:00Z", "true_from": "2026-03-27"}]}, {"url": "https://harbourdaily.test/2025/06/quillmate-eyes-new-markets", "true_from": "2025-06-07", "candidates": [{"field": "funding_total", "value": 28500000, "url": "https://harbourdaily.test/2025/06/quillmate-eyes-new-markets", "excerpt": "Investors have put $28.5 million of investment into Quillmate so far.", "provider": "nimble", "kind": "news", "published_at": "2025-06-07T00:00:00Z", "true_from": "2025-06-07"}]}, {"url": "https://pressline.test/2025/06/quillmate-eyes-new-markets", "true_from": "2025-06-06", "candidates": [{"field": "funding_total", "value": 28500000, "url": "https://pressline.test/2025/06/quillmate-eyes-new-markets", "excerpt": "Investors have put $28.5 million of investment into Quillmate so far.", "provider": "nimble", "kind": "news", "published_at": "2025-06-06T19:00:00Z", "true_from": "2025-06-06"}]}, {"url": "https://vendorlist.test/quillmate", "true_from": "2025-12-22", "candidates": []}, {"url": "https://businessbeat.test/2025/06/quillmate-eyes-new-markets", "true_from": "2025-06-07", "candidates": [{"field": "funding_total", "value": 28500000, "url": "https://businessbeat.test/2025/06/quillmate-eyes-new-markets", "excerpt": "Investors have put $28.5 million of investment into Quillmate so far.", "provider": "nimble", "kind": "news", "published_at": "2025-06-07T19:00:00Z", "true_from": "2025-06-07"}]}, {"url": "https://the-weekly-roundup.test/2025/11/quillmate-in-the-community", "true_from": "2025-11-08", "candidates": []}, {"url": "https://supplierfinder.test/quillmate", "true_from": "2025-06-11", "candidates": []}, {"url": "https://bizlistings.test/quillmate", "true_from": "2025-04-19", "candidates": []}, {"url": "https://startupindex.test/companies/quillmate", "true_from": "2026-01-18", "candidates": [{"field": "founded_year", "value": 2013, "url": "https://startupindex.test/companies/quillmate", "excerpt": "Quillmate was established in 2013.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-01-18T16:45:00Z", "true_from": "2026-01-18"}]}, {"url": "https://localwire-daily.test/2025/07/quillmate-at-the-trade-fair", "true_from": "2025-07-19", "candidates": []}], "tidemark-energy.test": [{"url": "https://tidemark-energy.test/operations", "true_from": "2022-02-04", "candidates": [{"field": "executives", "value": "Anika Aldridge", "url": "https://tidemark-energy.test/operations", "excerpt": "Anika Aldridge serves as tidemark-energy.test chief financial officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-02-04", "title": "cfo"}]}, {"url": "https://metroherald.test/2025/06/inside-the-rise-of-tidemark-energy", "true_from": "2025-06-22", "candidates": [{"field": "ceo", "value": "Priya Haddad", "url": "https://metroherald.test/2025/06/inside-the-rise-of-tidemark-energy", "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.", "provider": "nimble", "kind": "news", "published_at": "2025-06-22T01:00:00Z", "true_from": "2025-06-22"}]}, {"url": "https://tidemark-energy.test/news/tidemark-energy-widens-its-reach", "true_from": "2025-03-14", "candidates": [{"field": "headcount_range", "value": "501-1000", "url": "https://tidemark-energy.test/news/tidemark-energy-widens-its-reach", "excerpt": "Tidemark Energy has a team of roughly 630 employees.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2025-03-14"}]}, {"url": "https://the-weekly-roundup.test/2025/08/a-closer-look-at-tidemark-energy", "true_from": "2025-08-28", "candidates": []}, {"url": "https://companyfile.test/companies/tidemark-energy", "true_from": "2024-04-03", "candidates": [{"field": "headcount_range", "value": "201-500", "url": "https://companyfile.test/companies/tidemark-energy", "excerpt": "Estimated staff at Tidemark Energy: 276 employees.", "provider": "nimble", "kind": "aggregator", "published_at": "2024-04-03T06:00:00Z", "true_from": "2024-04-03"}]}, {"url": "https://tidemark-energy.test/news/tidemark-energy-bets-on-home-battery-systems", "true_from": "2026-04-08", "candidates": []}, {"url": "https://tidemark-energy.test/about/leadership", "true_from": "2023-02-23", "candidates": [{"field": "executives", "value": "Mirela Beaumont", "url": "https://tidemark-energy.test/about/leadership", "excerpt": "Operations at tidemark-energy.test are run by COO Mirela Beaumont.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-02-23", "title": "coo"}, {"field": "executives", "value": "Rowan Kerrigan", "url": "https://tidemark-energy.test/about/leadership", "excerpt": "tidemark-energy.test CTO Rowan Kerrigan leads product engineering.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-02-23", "title": "cto"}]}, {"url": "https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy", "true_from": "2025-06-21", "candidates": [{"field": "ceo", "value": "Priya Haddad", "url": "https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy", "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.", "provider": "nimble", "kind": "news", "published_at": "2025-06-21T20:00:00Z", "true_from": "2025-06-21"}]}, {"url": "https://startupindex.test/companies/tidemark-energy/people", "true_from": "2025-06-07", "candidates": [{"field": "executives", "value": "Mirela Drummond", "url": "https://startupindex.test/companies/tidemark-energy/people", "excerpt": "tidemark-energy.test CTO: Mirela Drummond.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-06-07T20:00:00Z", "true_from": "2025-06-07", "title": "cto"}]}, {"url": "https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy", "true_from": "2025-06-22", "candidates": [{"field": "ceo", "value": "Priya Haddad", "url": "https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy", "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.", "provider": "nimble", "kind": "news", "published_at": "2025-06-22T20:00:00Z", "true_from": "2025-06-22"}]}, {"url": "https://techcurrent.test/2025/12/tidemark-energy-eyes-new-markets", "true_from": "2025-12-04", "candidates": [{"field": "funding_total", "value": 11500000, "url": "https://techcurrent.test/2025/12/tidemark-energy-eyes-new-markets", "excerpt": "Total funding for Tidemark Energy now stands at $11.5M.", "provider": "nimble", "kind": "news", "published_at": "2025-12-04T12:45:00Z", "true_from": "2025-12-04"}]}, {"url": "https://tradepress-online.test/2026/01/what-is-new-at-tidemark-energy", "true_from": "2026-01-22", "candidates": []}, {"url": "https://tidemark-energy.test/about", "true_from": null, "candidates": [{"field": "legal_name", "value": "Tidemark Energy GmbH", "url": "https://tidemark-energy.test/about", "excerpt": "Tidemark Energy trades under the registered name Tidemark Energy GmbH in all of its markets.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Freiburg", "url": "https://tidemark-energy.test/about", "excerpt": "Tidemark Energy is headquartered in Freiburg.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://startupindex.test/companies/tidemark-energy", "true_from": "2025-08-02", "candidates": [{"field": "founded_year", "value": 2017, "url": "https://startupindex.test/companies/tidemark-energy", "excerpt": "Year established for Tidemark Energy is 2017.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-08-02T08:45:00Z", "true_from": "2025-08-02"}]}, {"url": "https://tidemark-energy.test/leadership", "true_from": null, "candidates": [{"field": "ceo", "value": "Priya Haddad", "url": "https://tidemark-energy.test/leadership", "excerpt": "Priya Haddad is the chief executive of Tidemark Energy.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}], "windrush-bakery.test": [{"url": "https://vendorlist.test/windrush-bakery", "true_from": "2025-05-25", "candidates": []}, {"url": "https://companies-register.test/entity/11933459/officers", "true_from": "2025-10-13", "candidates": [{"field": "legal_name", "value": "Windrush Bakery Ltd", "url": "https://companies-register.test/entity/11933459/officers", "excerpt": "Windrush Bakery Ltd is the registered name entered under number 11933459.", "provider": "nimble", "kind": "filing", "published_at": "2025-10-13T09:30:00Z", "true_from": "2025-10-13"}]}, {"url": "https://companies-register.test/entity/11933459", "true_from": "2025-10-23", "candidates": [{"field": "founded_year", "value": 2008, "url": "https://companies-register.test/entity/11933459", "excerpt": "Windrush Bakery was incorporated in 2008.", "provider": "nimble", "kind": "filing", "published_at": "2025-10-23T11:15:00Z", "true_from": "2025-10-23"}]}, {"url": "https://windrush-bakery.test/executive-team", "true_from": "2023-09-20", "candidates": [{"field": "executives", "value": "Tobias Lowther", "url": "https://windrush-bakery.test/executive-team", "excerpt": "Tobias Lowther serves as windrush-bakery.test chief financial officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-09-20", "title": "cfo"}]}, {"url": "https://companyhub-directory.test/windrush-bakery", "true_from": "2025-07-02", "candidates": []}, {"url": "https://metroherald.test/2025/04/windrush-bakery-eyes-new-markets", "true_from": "2025-04-20", "candidates": [{"field": "ceo", "value": "Ingrid Dalton", "url": "https://metroherald.test/2025/04/windrush-bakery-eyes-new-markets", "excerpt": "\"We are building sourdough loaves for the long run,\" said Ingrid Dalton, chief executive of Windrush Bakery.", "provider": "nimble", "kind": "news", "published_at": "2025-04-20T18:00:00Z", "true_from": "2025-04-20"}, {"field": "funding_total", "value": 53500000, "url": "https://metroherald.test/2025/04/windrush-bakery-eyes-new-markets", "excerpt": "All told, Windrush Bakery has raised $53.5 million since launch.", "provider": "nimble", "kind": "news", "published_at": "2025-04-20T18:00:00Z", "true_from": "2025-04-20"}]}, {"url": "https://startupindex.test/companies/windrush-bakery", "true_from": "2025-05-09", "candidates": [{"field": "hq_city", "value": "Stavanger", "url": "https://startupindex.test/companies/windrush-bakery", "excerpt": "The Windrush Bakery team works from its headquarters in Stavanger.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-05-09T07:45:00Z", "true_from": "2025-05-09"}, {"field": "headcount_range", "value": "51-200", "url": "https://startupindex.test/companies/windrush-bakery", "excerpt": "Windrush Bakery has 103 employees on record.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-05-09T07:45:00Z", "true_from": "2025-05-09"}]}, {"url": "https://b2b-catalogue.test/windrush-bakery", "true_from": "2025-10-13", "candidates": []}, {"url": "https://tradepress-online.test/2025/08/windrush-bakery-on-show", "true_from": "2025-08-19", "candidates": []}, {"url": "https://industrynotes.test/2025/09/what-is-new-at-windrush-bakery", "true_from": "2025-09-07", "candidates": []}, {"url": "https://supplierfinder.test/windrush-bakery", "true_from": "2025-11-09", "candidates": []}, {"url": "https://marketwatcher-news.test/2025/05/windrush-bakery-updates-its-sourdough-loaves", "true_from": "2025-05-14", "candidates": []}, {"url": "https://windrush-bakery.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Ingrid Dalton", "url": "https://windrush-bakery.test/team", "excerpt": "Windrush Bakery chief executive Ingrid Dalton oversees a leadership group of six.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://bizlistings.test/windrush-bakery", "true_from": "2025-10-25", "candidates": []}, {"url": "https://windrush-bakery.test/about", "true_from": null, "candidates": [{"field": "legal_name", "value": "Windrush Bakery Ltd", "url": "https://windrush-bakery.test/about", "excerpt": "Windrush Bakery trades through its registered company, Windrush Bakery Ltd, which issues every invoice.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Stavanger", "url": "https://windrush-bakery.test/about", "excerpt": "Windrush Bakery has its head office in Stavanger, where most of its engineers sit.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}]}, "expected": {"ashgrove-solar.test": [{"url": "https://ashgrove-solar.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Marcus Mensah", "url": "https://ashgrove-solar.test/team", "excerpt": "Marcus Mensah serves as CEO of Ashgrove Solar.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://startupindex.test/companies/ashgrove-solar", "true_from": "2025-07-25", "candidates": [{"field": "founded_year", "value": 2019, "url": "https://startupindex.test/companies/ashgrove-solar", "excerpt": "Year established for Ashgrove Solar is 2019.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-07-25T19:30:00Z", "true_from": "2025-07-25"}, {"field": "headcount_range", "value": "11-50", "url": "https://startupindex.test/companies/ashgrove-solar", "excerpt": "Ashgrove Solar reports a headcount of 25.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-07-25T19:30:00Z", "true_from": "2025-07-25"}]}, {"url": "https://businessbeat.test/2025/09/ashgrove-solar-eyes-new-markets", "true_from": "2026-04-01", "candidates": [{"field": "ceo", "value": "Marcus Mensah", "url": "https://businessbeat.test/2025/09/ashgrove-solar-eyes-new-markets", "excerpt": "\"Our customers asked for this,\" said Ashgrove Solar CEO Marcus Mensah.", "provider": "nimble", "kind": "news", "published_at": "2026-04-01T08:45:00Z", "true_from": "2026-04-01"}]}, {"url": "https://ashgrove-solar.test/executive-team", "true_from": "2024-02-06", "candidates": [{"field": "executives", "value": "Tobias Garrow", "url": "https://ashgrove-solar.test/executive-team", "excerpt": "ashgrove-solar.test COO Tobias Garrow looks after daily operations.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-02-06", "title": "coo"}, {"field": "executives", "value": "Anika Jessop", "url": "https://ashgrove-solar.test/executive-team", "excerpt": "Anika Jessop serves as ashgrove-solar.test chief technology officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-02-06", "title": "cto"}]}, {"url": "https://ashgrove-solar.test/about", "true_from": "2026-03-14", "candidates": [{"field": "legal_name", "value": "Ashgrove Solar GmbH", "url": "https://ashgrove-solar.test/about", "excerpt": "Ashgrove Solar trades under the registered name Ashgrove Solar GmbH in all of its markets.", "provider": "nimble", "kind": "own", "published_at": "2026-03-14T19:00:00Z", "true_from": "2026-03-14"}, {"field": "hq_city", "value": "Cork", "url": "https://ashgrove-solar.test/about", "excerpt": "Ashgrove Solar is headquartered in Cork.", "provider": "nimble", "kind": "own", "published_at": "2026-03-14T19:00:00Z", "true_from": "2026-03-14"}, {"field": "founded_year", "value": 2019, "url": "https://ashgrove-solar.test/about", "excerpt": "Ashgrove Solar was established in 2019 as a two-person project.", "provider": "nimble", "kind": "own", "published_at": "2026-03-14T19:00:00Z", "true_from": "2026-03-14"}]}, {"url": "https://companies-register.test/entity/60955721/shareholders", "true_from": "2025-11-15", "candidates": []}, {"url": "https://cityfeed.test/2025/11/what-is-new-at-ashgrove-solar", "true_from": "2025-11-26", "candidates": []}, {"url": "https://supplierfinder.test/ashgrove-solar", "true_from": "2025-10-18", "candidates": []}, {"url": "https://companyhub-directory.test/ashgrove-solar", "true_from": "2025-06-19", "candidates": []}, {"url": "https://marketwatcher-news.test/2025/05/ashgrove-solar-in-brief", "true_from": "2025-05-24", "candidates": []}, {"url": "https://tradepress-online.test/2025/12/ashgrove-solar-on-show", "true_from": "2025-12-04", "candidates": []}, {"url": "https://bizlistings.test/ashgrove-solar", "true_from": "2025-11-28", "candidates": []}, {"url": "https://vendorlist.test/ashgrove-solar", "true_from": "2025-05-19", "candidates": []}, {"url": "https://the-weekly-roundup.test/2026/01/a-closer-look-at-ashgrove-solar", "true_from": "2026-01-15", "candidates": []}, {"url": "https://b2b-catalogue.test/ashgrove-solar", "true_from": "2026-01-23", "candidates": []}], "brightwater-labs.test": [{"url": "https://companies-register.test/entity/70797957", "true_from": "2025-11-01", "candidates": [{"field": "hq_city", "value": "Columbus", "url": "https://companies-register.test/entity/70797957", "excerpt": "Brightwater Labs has its registered office in Columbus.", "provider": "nimble", "kind": "filing", "published_at": "2025-11-01T08:00:00Z", "true_from": "2025-11-01"}]}, {"url": "https://firmographics.test/companies/brightwater-labs", "true_from": "2026-01-03", "candidates": [{"field": "headcount_range", "value": "1001-5000", "url": "https://firmographics.test/companies/brightwater-labs", "excerpt": "Brightwater Labs reports a headcount of 3,722.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-01-03T09:30:00Z", "true_from": "2026-01-03"}]}, {"url": "https://industrynotes.test/2025/10/brightwater-labs-at-the-trade-fair", "true_from": "2025-10-13", "candidates": []}, {"url": "https://companies-register.test/entity/70797957/officers", "true_from": "2025-06-09", "candidates": [{"field": "legal_name", "value": "Brightwater Labs Inc.", "url": "https://companies-register.test/entity/70797957/officers", "excerpt": "The register records Brightwater Labs Inc. as the registered name of the company trading as Brightwater Labs.", "provider": "nimble", "kind": "filing", "published_at": "2025-06-09T13:15:00Z", "true_from": "2025-06-09"}]}, {"url": "https://brightwater-labs.test/about/leadership", "true_from": "2022-10-03", "candidates": [{"field": "executives", "value": "Idris Jessop", "url": "https://brightwater-labs.test/about/leadership", "excerpt": "Idris Jessop is the chief technology officer of brightwater-labs.test.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-10-03", "title": "cto"}]}, {"url": "https://cityfeed.test/2025/11/brightwater-labs-in-the-community", "true_from": "2025-11-10", "candidates": []}, {"url": "https://companyhub-directory.test/brightwater-labs", "true_from": "2025-10-25", "candidates": []}, {"url": "https://techcurrent.test/2026/04/brightwater-labs-widens-its-reach", "true_from": "2026-04-11", "candidates": [{"field": "founded_year", "value": 2010, "url": "https://techcurrent.test/2026/04/brightwater-labs-widens-its-reach", "excerpt": "Brightwater Labs was established in 2010 as a two-person project.", "provider": "nimble", "kind": "news", "published_at": "2026-04-11T11:15:00Z", "true_from": "2026-04-11"}]}, {"url": "https://companies-register.test/entity/70797957/shareholders", "true_from": "2025-12-22", "candidates": []}, {"url": "https://businessbeat.test/2025/11/brightwater-labs-eyes-new-markets", "true_from": "2025-11-12", "candidates": []}, {"url": "https://brightwater-labs.test/company", "true_from": null, "candidates": [{"field": "legal_name", "value": "Brightwater Labs Inc.", "url": "https://brightwater-labs.test/company", "excerpt": "Brightwater Labs trades through its registered company, Brightwater Labs Inc., which issues every invoice.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://companyfile.test/companies/brightwater-labs", "true_from": "2025-06-28", "candidates": [{"field": "headcount_range", "value": "51-200", "url": "https://companyfile.test/companies/brightwater-labs", "excerpt": "Estimated staff at Brightwater Labs: 130 employees.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-06-28T17:15:00Z", "true_from": "2025-06-28"}, {"field": "founded_year", "value": 2010, "url": "https://companyfile.test/companies/brightwater-labs", "excerpt": "Year established for Brightwater Labs is 2010.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-06-28T17:15:00Z", "true_from": "2025-06-28"}]}, {"url": "https://b2b-catalogue.test/brightwater-labs", "true_from": "2025-05-01", "candidates": []}, {"url": "https://marketwatcher-news.test/2025/06/what-is-new-at-brightwater-labs", "true_from": "2025-06-08", "candidates": []}, {"url": "https://brightwater-labs.test/leadership", "true_from": null, "candidates": [{"field": "ceo", "value": "Felix Kowalski", "url": "https://brightwater-labs.test/leadership", "excerpt": "Felix Kowalski is the chief executive of Brightwater Labs.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}], "corvid-security.test": [{"url": "https://businessbeat.test/2025/11/corvid-security-eyes-new-markets", "true_from": "2025-11-09", "candidates": [{"field": "funding_total", "value": 84000000, "url": "https://businessbeat.test/2025/11/corvid-security-eyes-new-markets", "excerpt": "Corvid Security has raised US$84 million from investors to date.", "provider": "nimble", "kind": "news", "published_at": "2025-11-09T11:00:00Z", "true_from": "2025-11-09"}]}, {"url": "https://companyhub-directory.test/corvid-security", "true_from": "2025-10-03", "candidates": []}, {"url": "https://corvid-security.test/company", "true_from": null, "candidates": [{"field": "legal_name", "value": "Corvid Security Inc.", "url": "https://corvid-security.test/company", "excerpt": "Corvid Security Inc. is the registered company behind the Corvid Security brand.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Austin", "url": "https://corvid-security.test/company", "excerpt": "The Corvid Security team works from its headquarters in Austin.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "founded_year", "value": 2003, "url": "https://corvid-security.test/company", "excerpt": "Founded in 2003, Corvid Security now sells inbox threat filtering in several countries.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://companyfile.test/companies/corvid-security", "true_from": "2025-08-04", "candidates": [{"field": "legal_name", "value": "Corvid Security Holdings Inc.", "url": "https://companyfile.test/companies/corvid-security", "excerpt": "Corvid Security Holdings Inc. is listed as the legal entity for Corvid Security.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-08-04T08:15:00Z", "true_from": "2025-08-04"}, {"field": "founded_year", "value": 2003, "url": "https://companyfile.test/companies/corvid-security", "excerpt": "Corvid Security was established in 2003.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-08-04T08:15:00Z", "true_from": "2025-08-04"}]}, {"url": "https://the-weekly-roundup.test/2025/04/corvid-security-updates-its-inbox-threat-filtering", "true_from": "2025-04-06", "candidates": []}, {"url": "https://localwire-daily.test/2025/10/spotlight-corvid-security", "true_from": "2025-10-21", "candidates": []}, {"url": "https://corvid-security.test/careers", "true_from": null, "candidates": [{"field": "headcount_range", "value": "1001-5000", "url": "https://corvid-security.test/careers", "excerpt": "Corvid Security employs about 1,575 people.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://supplierfinder.test/corvid-security", "true_from": "2026-02-08", "candidates": []}, {"url": "https://vendorlist.test/corvid-security", "true_from": "2025-11-10", "candidates": []}, {"url": "https://tradepress-online.test/2025/11/supplier-roundup-corvid-security", "true_from": "2025-11-19", "candidates": []}, {"url": "https://corvid-security.test/about/leadership", "true_from": "2023-12-25", "candidates": [{"field": "executives", "value": "Rowan Ellery", "url": "https://corvid-security.test/about/leadership", "excerpt": "The finance team at corvid-security.test reports to CFO Rowan Ellery.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-12-25", "title": "cfo"}, {"field": "executives", "value": "Tobias Aldridge", "url": "https://corvid-security.test/about/leadership", "excerpt": "corvid-security.test COO Tobias Aldridge looks after daily operations.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-12-25", "title": "coo"}]}, {"url": "https://cityfeed.test/2026/02/what-is-new-at-corvid-security", "true_from": "2026-02-13", "candidates": []}, {"url": "https://corvid-security.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Marcus Dalton", "url": "https://corvid-security.test/team", "excerpt": "Marcus Dalton serves as CEO of Corvid Security.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://b2b-catalogue.test/corvid-security", "true_from": "2025-12-27", "candidates": []}], "ferncliff-foods.test": [{"url": "https://startupindex.test/companies/ferncliff-foods", "true_from": "2026-01-19", "candidates": [{"field": "headcount_range", "value": "501-1000", "url": "https://startupindex.test/companies/ferncliff-foods", "excerpt": "Ferncliff Foods reports a headcount of 667.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-01-19T12:00:00Z", "true_from": "2026-01-19"}, {"field": "funding_total", "value": 19500000, "url": "https://startupindex.test/companies/ferncliff-foods", "excerpt": "Capital raised by Ferncliff Foods to date is $19.5 million.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-01-19T12:00:00Z", "true_from": "2026-01-19"}]}, {"url": "https://ferncliff-foods.test/about/leadership", "true_from": "2024-02-15", "candidates": [{"field": "executives", "value": "Dmitri Garrow", "url": "https://ferncliff-foods.test/about/leadership", "excerpt": "The finance team at ferncliff-foods.test reports to CFO Dmitri Garrow.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-02-15", "title": "cfo"}, {"field": "executives", "value": "Mirela Ellery", "url": "https://ferncliff-foods.test/about/leadership", "excerpt": "Operations at ferncliff-foods.test are run by COO Mirela Ellery.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-02-15", "title": "coo"}, {"field": "executives", "value": "Lucas Beaumont", "url": "https://ferncliff-foods.test/about/leadership", "excerpt": "ferncliff-foods.test CTO Lucas Beaumont leads product engineering.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-02-15", "title": "cto"}]}, {"url": "https://metroherald.test/2025/07/ferncliff-foods-bets-on-oat-based-ready-meals", "true_from": "2025-07-19", "candidates": [{"field": "founded_year", "value": 2013, "url": "https://metroherald.test/2025/07/ferncliff-foods-bets-on-oat-based-ready-meals", "excerpt": "Ferncliff Foods was established in 2013 as a two-person project.", "provider": "nimble", "kind": "news", "published_at": "2025-07-19T14:30:00Z", "true_from": "2025-07-19"}, {"field": "ceo", "value": "Priya Castillo", "url": "https://metroherald.test/2025/07/ferncliff-foods-bets-on-oat-based-ready-meals", "excerpt": "\"Our customers asked for this,\" said Ferncliff Foods CEO Priya Castillo.", "provider": "nimble", "kind": "news", "published_at": "2025-07-19T14:30:00Z", "true_from": "2025-07-19"}, {"field": "funding_total", "value": 19500000, "url": "https://metroherald.test/2025/07/ferncliff-foods-bets-on-oat-based-ready-meals", "excerpt": "All told, Ferncliff Foods has raised $19.5M since launch.", "provider": "nimble", "kind": "news", "published_at": "2025-07-19T14:30:00Z", "true_from": "2025-07-19"}]}, {"url": "https://ferncliff-foods.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Priya Castillo", "url": "https://ferncliff-foods.test/team", "excerpt": "Priya Castillo is the chief executive of Ferncliff Foods.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://marketwatcher-news.test/2025/06/ferncliff-foods-in-the-community", "true_from": "2025-06-07", "candidates": []}, {"url": "https://getferncliff-foods.test/about-us", "true_from": "2026-01-13", "candidates": [{"field": "founded_year", "value": 2015, "url": "https://getferncliff-foods.test/about-us", "excerpt": "Ferncliff Foods has been operating since it was founded in 2015.", "provider": "nimble", "kind": "own", "published_at": "2026-01-13T15:45:00Z", "true_from": "2026-01-13"}]}, {"url": "https://harbourdaily.test/2025/05/new-backer-for-ferncliff-foods", "true_from": "2025-05-11", "candidates": []}, {"url": "https://firmographics.test/companies/ferncliff-foods/people", "true_from": "2026-01-08", "candidates": [{"field": "executives", "value": "Dmitri Garrow", "url": "https://firmographics.test/companies/ferncliff-foods/people", "excerpt": "ferncliff-foods.test CFO: Dmitri Garrow.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-01-08T06:15:00Z", "true_from": "2026-01-08", "title": "cfo"}]}, {"url": "https://pressline.test/2025/05/new-backer-for-ferncliff-foods", "true_from": "2025-05-11", "candidates": []}, {"url": "https://b2b-catalogue.test/ferncliff-foods", "true_from": "2025-06-13", "candidates": []}, {"url": "https://industrynotes.test/2025/10/ferncliff-foods-talks-to-supermarket-chains", "true_from": "2025-10-27", "candidates": []}, {"url": "https://companyhub-directory.test/ferncliff-foods", "true_from": "2026-02-13", "candidates": []}, {"url": "https://ferncliff-foods.test/company", "true_from": null, "candidates": []}, {"url": "https://companies-register.test/entity/22077300", "true_from": "2025-06-14", "candidates": [{"field": "legal_name", "value": "Ferncliff Foods Ltd", "url": "https://companies-register.test/entity/22077300", "excerpt": "Ferncliff Foods Ltd is the registered name entered under number 22077300.", "provider": "nimble", "kind": "filing", "published_at": "2025-06-14T20:45:00Z", "true_from": "2025-06-14"}]}, {"url": "https://businessbeat.test/2025/05/new-backer-for-ferncliff-foods", "true_from": "2025-05-12", "candidates": []}], "halvorsen-robotics.test": [{"url": "https://halvorsen-robotics.test/company", "true_from": null, "candidates": [{"field": "hq_city", "value": "Valencia", "url": "https://halvorsen-robotics.test/company", "excerpt": "Based in Valencia, Halvorsen Robotics serves customers across the region.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "legal_name", "value": "Halvorsen Robotics AS", "url": "https://halvorsen-robotics.test/company", "excerpt": "Halvorsen Robotics trades under the registered name Halvorsen Robotics AS in all of its markets.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://metroherald.test/2026/03/halvorsen-robotics-names-new-chief-executive", "true_from": "2026-03-18", "candidates": [{"field": "ceo", "value": "Marcus Abbott", "url": "https://metroherald.test/2026/03/halvorsen-robotics-names-new-chief-executive", "excerpt": "Marcus Abbott took over as chief executive of Halvorsen Robotics this month.", "provider": "nimble", "kind": "news", "published_at": "2026-03-18T13:15:00Z", "true_from": "2026-03-18"}]}, {"url": "https://startupindex.test/companies/halvorsen-robotics", "true_from": "2025-11-08", "candidates": [{"field": "hq_city", "value": "Utrecht", "url": "https://startupindex.test/companies/halvorsen-robotics", "excerpt": "Halvorsen Robotics is headquartered in Utrecht.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-11-08T08:00:00Z", "true_from": "2025-11-08"}, {"field": "headcount_range", "value": "1001-5000", "url": "https://startupindex.test/companies/halvorsen-robotics", "excerpt": "Estimated staff at Halvorsen Robotics: 3,148 employees.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-11-08T08:00:00Z", "true_from": "2025-11-08"}]}, {"url": "https://halvorsen-robotics.test/executive-team", "true_from": "2023-10-06", "candidates": [{"field": "executives", "value": "Dmitri Fenwick", "url": "https://halvorsen-robotics.test/executive-team", "excerpt": "Dmitri Fenwick is the chief technology officer of halvorsen-robotics.test.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-10-06", "title": "cto"}]}, {"url": "https://halvorsen-robotics.test/leadership", "true_from": "2026-03-17", "candidates": [{"field": "ceo", "value": "Marcus Abbott", "url": "https://halvorsen-robotics.test/leadership", "excerpt": "Halvorsen Robotics is led by chief executive Marcus Abbott.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-03-17"}]}, {"url": "https://the-weekly-roundup.test/2025/12/halvorsen-robotics-in-brief", "true_from": "2025-12-18", "candidates": []}, {"url": "https://companies-register.test/entity/84134936", "true_from": "2025-04-14", "candidates": [{"field": "founded_year", "value": 2019, "url": "https://companies-register.test/entity/84134936", "excerpt": "Halvorsen Robotics was incorporated in 2019.", "provider": "nimble", "kind": "filing", "published_at": "2025-04-14T09:30:00Z", "true_from": "2025-04-14"}]}, {"url": "https://supplierfinder.test/halvorsen-robotics", "true_from": "2025-05-17", "candidates": []}, {"url": "https://techcurrent.test/2025/04/halvorsen-robotics-eyes-new-markets", "true_from": "2025-04-17", "candidates": [{"field": "funding_total", "value": 75000000, "url": "https://techcurrent.test/2025/04/halvorsen-robotics-eyes-new-markets", "excerpt": "Investors have put US$75 million of investment into Halvorsen Robotics so far.", "provider": "nimble", "kind": "news", "published_at": "2025-04-17T15:30:00Z", "true_from": "2025-04-17"}]}, {"url": "https://companies-register.test/entity/84134936/officers", "true_from": "2025-07-27", "candidates": [{"field": "legal_name", "value": "Halvorsen Robotics AS", "url": "https://companies-register.test/entity/84134936/officers", "excerpt": "The register records Halvorsen Robotics AS as the registered name of the company trading as Halvorsen Robotics.", "provider": "nimble", "kind": "filing", "published_at": "2025-07-27T17:45:00Z", "true_from": "2025-07-27"}]}, {"url": "https://b2b-catalogue.test/halvorsen-robotics", "true_from": "2025-11-19", "candidates": []}, {"url": "https://cityfeed.test/2025/07/halvorsen-robotics-in-the-community", "true_from": "2025-07-22", "candidates": []}, {"url": "https://industrynotes.test/2025/07/a-closer-look-at-halvorsen-robotics", "true_from": "2025-07-04", "candidates": []}, {"url": "https://tradepress-online.test/2025/12/halvorsen-robotics-talks-to-regional-logistics-firms", "true_from": "2025-12-21", "candidates": []}, {"url": "https://vendorlist.test/halvorsen-robotics", "true_from": "2025-06-13", "candidates": []}], "larkspur-health.test": [{"url": "https://the-ledger-post.test/2025/04/larkspur-health-bets-on-remote-physiotherapy-apps", "true_from": "2025-04-10", "candidates": [{"field": "headcount_range", "value": "501-1000", "url": "https://the-ledger-post.test/2025/04/larkspur-health-bets-on-remote-physiotherapy-apps", "excerpt": "Larkspur Health employs about 742 people.", "provider": "nimble", "kind": "news", "published_at": "2025-04-10T20:30:00Z", "true_from": "2025-04-10"}]}, {"url": "https://pressline.test/2025/04/larkspur-health-bets-on-remote-physiotherapy-apps", "true_from": "2025-04-09", "candidates": [{"field": "headcount_range", "value": "501-1000", "url": "https://pressline.test/2025/04/larkspur-health-bets-on-remote-physiotherapy-apps", "excerpt": "Larkspur Health employs about 742 people.", "provider": "nimble", "kind": "news", "published_at": "2025-04-09T20:30:00Z", "true_from": "2025-04-09"}]}, {"url": "https://companies-register.test/entity/28330914", "true_from": "2025-08-25", "candidates": [{"field": "ceo", "value": "Amara Iyer", "url": "https://companies-register.test/entity/28330914", "excerpt": "Amara Iyer is recorded as chief executive and director of Larkspur Health.", "provider": "nimble", "kind": "filing", "published_at": "2025-08-25T16:15:00Z", "true_from": "2025-08-25"}]}, {"url": "https://larkspur-health.test/executive-team", "true_from": "2024-04-24", "candidates": [{"field": "executives", "value": "Selma Garrow", "url": "https://larkspur-health.test/executive-team", "excerpt": "The finance team at larkspur-health.test reports to CFO Selma Garrow.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-04-24", "title": "cfo"}, {"field": "executives", "value": "Rowan Lowther", "url": "https://larkspur-health.test/executive-team", "excerpt": "Rowan Lowther serves as larkspur-health.test chief technology officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2024-04-24", "title": "cto"}]}, {"url": "https://startupindex.test/companies/larkspur-health", "true_from": "2025-09-19", "candidates": [{"field": "hq_city", "value": "Plzen", "url": "https://startupindex.test/companies/larkspur-health", "excerpt": "Larkspur Health is headquartered in Plzen.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-09-19T20:00:00Z", "true_from": "2025-09-19"}]}, {"url": "https://tradepress-online.test/2025/07/larkspur-health-updates-its-remote-physiotherapy-apps", "true_from": "2025-07-02", "candidates": []}, {"url": "https://eveningpost.test/2025/08/larkspur-health-eyes-new-markets", "true_from": "2025-08-17", "candidates": [{"field": "funding_total", "value": 28000000, "url": "https://eveningpost.test/2025/08/larkspur-health-eyes-new-markets", "excerpt": "Larkspur Health has raised US$28 million from investors to date.", "provider": "nimble", "kind": "news", "published_at": "2025-08-17T14:30:00Z", "true_from": "2025-08-17"}]}, {"url": "https://the-weekly-roundup.test/2025/04/a-closer-look-at-larkspur-health", "true_from": "2025-04-22", "candidates": []}, {"url": "https://b2b-catalogue.test/larkspur-health", "true_from": "2026-01-18", "candidates": []}, {"url": "https://companies-register.test/entity/28330914/officers", "true_from": "2025-06-07", "candidates": [{"field": "legal_name", "value": "Larkspur Health B.V.", "url": "https://companies-register.test/entity/28330914/officers", "excerpt": "The register records Larkspur Health B.V. as the registered name of the company trading as Larkspur Health.", "provider": "nimble", "kind": "filing", "published_at": "2025-06-07T12:45:00Z", "true_from": "2025-06-07"}]}, {"url": "https://larkspur-health.test/about", "true_from": null, "candidates": [{"field": "legal_name", "value": "Larkspur Health B.V.", "url": "https://larkspur-health.test/about", "excerpt": "Larkspur Health trades through its registered company, Larkspur Health B.V., which issues every invoice.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Plzen", "url": "https://larkspur-health.test/about", "excerpt": "Larkspur Health is based in Plzen.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "founded_year", "value": 2018, "url": "https://larkspur-health.test/about", "excerpt": "Larkspur Health was established in 2018 as a two-person project.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://larkspur-health.test/operations", "true_from": null, "candidates": [{"field": "executives", "value": "Anika Drummond", "url": "https://larkspur-health.test/operations", "excerpt": "Anika Drummond serves as larkspur-health.test chief operating officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null, "title": "coo"}]}, {"url": "https://bizlistings.test/larkspur-health", "true_from": "2026-01-22", "candidates": []}, {"url": "https://weekendpost.test/2025/04/inside-the-rise-of-larkspur-health", "true_from": "2025-04-17", "candidates": [{"field": "funding_total", "value": 28000000, "url": "https://weekendpost.test/2025/04/inside-the-rise-of-larkspur-health", "excerpt": "Larkspur Health has raised US$28 million in total equity funding.", "provider": "nimble", "kind": "news", "published_at": "2025-04-17T08:30:00Z", "true_from": "2025-04-17"}]}, {"url": "https://companies-register.test/entity/28330914/allotments", "true_from": "2020-10-01", "candidates": []}], "mosaic-freight.test": [{"url": "https://mosaic-freight.test/executive-team", "true_from": "2022-04-16", "candidates": [{"field": "executives", "value": "Dmitri Aldridge", "url": "https://mosaic-freight.test/executive-team", "excerpt": "Dmitri Aldridge serves as mosaic-freight.test chief operating officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-04-16", "title": "coo"}]}, {"url": "https://tradepress-online.test/2025/08/a-closer-look-at-mosaic-freight", "true_from": "2025-08-02", "candidates": []}, {"url": "https://vendorlist.test/mosaic-freight", "true_from": "2025-08-04", "candidates": []}, {"url": "https://localwire-daily.test/2026/01/spotlight-mosaic-freight", "true_from": "2026-01-16", "candidates": []}, {"url": "https://b2b-catalogue.test/mosaic-freight", "true_from": "2025-10-12", "candidates": []}, {"url": "https://companyfile.test/companies/mosaic-freight", "true_from": "2026-04-11", "candidates": [{"field": "headcount_range", "value": "11-50", "url": "https://companyfile.test/companies/mosaic-freight", "excerpt": "Mosaic Freight reports a headcount of 47.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-04-11T08:00:00Z", "true_from": "2026-04-11"}, {"field": "hq_city", "value": "Brno", "url": "https://companyfile.test/companies/mosaic-freight", "excerpt": "Mosaic Freight is headquartered in Brno.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-04-11T08:00:00Z", "true_from": "2026-04-11"}, {"field": "founded_year", "value": 2017, "url": "https://companyfile.test/companies/mosaic-freight", "excerpt": "Mosaic Freight was established in 2017.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-04-11T08:00:00Z", "true_from": "2026-04-11"}]}, {"url": "https://mosaic-freight.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Leila Moreau", "url": "https://mosaic-freight.test/team", "excerpt": "Mosaic Freight chief executive Leila Moreau oversees a leadership group of six.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://marketwatcher-news.test/2025/08/mosaic-freight-in-brief", "true_from": "2025-08-17", "candidates": []}, {"url": "https://businessbeat.test/2025/06/mosaic-freight-widens-its-reach", "true_from": "2025-06-25", "candidates": [{"field": "funding_total", "value": 30000000, "url": "https://businessbeat.test/2025/06/mosaic-freight-widens-its-reach", "excerpt": "All told, Mosaic Freight has raised $30 million since launch.", "provider": "nimble", "kind": "news", "published_at": "2025-06-25T15:45:00Z", "true_from": "2025-06-25"}]}, {"url": "https://mosaic-freight.test/company", "true_from": null, "candidates": [{"field": "legal_name", "value": "Mosaic Freight Pty Ltd", "url": "https://mosaic-freight.test/company", "excerpt": "Mosaic Freight Pty Ltd is listed as the legal entity for Mosaic Freight.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Brno", "url": "https://mosaic-freight.test/company", "excerpt": "Mosaic Freight has its head office in Brno, where most of its engineers sit.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "founded_year", "value": 2017, "url": "https://mosaic-freight.test/company", "excerpt": "Mosaic Freight was established in 2017 as a two-person project.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://metroherald.test/2026/01/mosaic-freight-bets-on-freight-load-matching-software", "true_from": "2026-01-28", "candidates": [{"field": "funding_total", "value": 27000000, "url": "https://metroherald.test/2026/01/mosaic-freight-bets-on-freight-load-matching-software", "excerpt": "Mosaic Freight has raised $27M in total equity funding.", "provider": "nimble", "kind": "news", "published_at": "2026-01-28T10:00:00Z", "true_from": "2026-01-28"}]}, {"url": "https://bizlistings.test/mosaic-freight", "true_from": "2025-08-15", "candidates": []}], "ostrava-mobility.test": [{"url": "https://the-ledger-post.test/2026/03/ostrava-mobility-eyes-new-markets", "true_from": "2026-03-07", "candidates": [{"field": "funding_total", "value": 76500000, "url": "https://the-ledger-post.test/2026/03/ostrava-mobility-eyes-new-markets", "excerpt": "Total funding for Ostrava Mobility now stands at US$76.5 million.", "provider": "nimble", "kind": "news", "published_at": "2026-03-07T14:00:00Z", "true_from": "2026-03-07"}]}, {"url": "https://ostrava-mobility.test/company", "true_from": null, "candidates": [{"field": "legal_name", "value": "Ostrava Mobility s.r.o.", "url": "https://ostrava-mobility.test/company", "excerpt": "The registered name of Ostrava Mobility is Ostrava Mobility s.r.o., and that name is on every contract.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Dayton", "url": "https://ostrava-mobility.test/company", "excerpt": "Based in Dayton, Ostrava Mobility serves customers across the region.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "founded_year", "value": 2019, "url": "https://ostrava-mobility.test/company", "excerpt": "Ostrava Mobility has been operating since it was founded in 2019.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://companyhub-directory.test/ostrava-mobility", "true_from": "2025-09-15", "candidates": []}, {"url": "https://companyfile.test/companies/ostrava-mobility/people", "true_from": "2020-12-21", "candidates": [{"field": "executives", "value": "Petra Kerrigan", "url": "https://companyfile.test/companies/ostrava-mobility/people", "excerpt": "ostrava-mobility.test COO: Petra Kerrigan.", "provider": "nimble", "kind": "aggregator", "published_at": "2020-12-21T20:15:00Z", "true_from": "2020-12-21", "title": "coo"}]}, {"url": "https://startupindex.test/companies/ostrava-mobility", "true_from": "2025-10-16", "candidates": [{"field": "headcount_range", "value": "1001-5000", "url": "https://startupindex.test/companies/ostrava-mobility", "excerpt": "Estimated staff at Ostrava Mobility: 4,084 employees.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-10-16T20:15:00Z", "true_from": "2025-10-16"}, {"field": "legal_name", "value": "Ostrava Mobility s.r.o.", "url": "https://startupindex.test/companies/ostrava-mobility", "excerpt": "Ostrava Mobility s.r.o. is the registered company behind the Ostrava Mobility brand.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-10-16T20:15:00Z", "true_from": "2025-10-16"}]}, {"url": "https://ostrava-mobility.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Leila Varga", "url": "https://ostrava-mobility.test/team", "excerpt": "Leila Varga is the chief executive of Ostrava Mobility.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://metroherald.test/2025/12/new-backer-for-ostrava-mobility", "true_from": "2025-12-12", "candidates": []}, {"url": "https://techcurrent.test/2025/06/who-is-behind-ostrava-mobility", "true_from": "2025-06-17", "candidates": []}, {"url": "https://ostrava-mobility-group.test/about-us", "true_from": "2026-01-17", "candidates": [{"field": "ceo", "value": "Elena Brennan", "url": "https://ostrava-mobility-group.test/about-us", "excerpt": "Elena Brennan serves as CEO of Ostrava Mobility.", "provider": "nimble", "kind": "own", "published_at": "2026-01-17T15:45:00Z", "true_from": "2026-01-17"}]}, {"url": "https://vendorlist.test/ostrava-mobility", "true_from": "2025-10-21", "candidates": []}, {"url": "https://harbourdaily.test/2025/04/ostrava-mobility-bets-on-shared-cargo-e-bikes", "true_from": "2025-04-04", "candidates": [{"field": "funding_total", "value": 71500000, "url": "https://harbourdaily.test/2025/04/ostrava-mobility-bets-on-shared-cargo-e-bikes", "excerpt": "Ostrava Mobility has raised $71.5M in total equity funding.", "provider": "nimble", "kind": "news", "published_at": "2025-04-04T19:00:00Z", "true_from": "2025-04-04"}]}, {"url": "https://bizlistings.test/ostrava-mobility", "true_from": "2025-12-23", "candidates": []}, {"url": "https://tradepress-online.test/2025/11/ostrava-mobility-at-the-trade-fair", "true_from": "2025-11-22", "candidates": []}, {"url": "https://ostrava-mobility.test/about/leadership", "true_from": "2022-03-23", "candidates": [{"field": "executives", "value": "Anika Ellery", "url": "https://ostrava-mobility.test/about/leadership", "excerpt": "The finance team at ostrava-mobility.test reports to CFO Anika Ellery.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-03-23", "title": "cfo"}, {"field": "executives", "value": "Petra Beaumont", "url": "https://ostrava-mobility.test/about/leadership", "excerpt": "Petra Beaumont serves as ostrava-mobility.test chief operating officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-03-23", "title": "coo"}]}, {"url": "https://supplierfinder.test/ostrava-mobility", "true_from": "2025-04-11", "candidates": []}], "pemberton-analytics.test": [{"url": "https://businessbeat.test/2026/01/pemberton-analytics-profile", "true_from": "2026-01-28", "candidates": [{"field": "funding_total", "value": 83000000, "url": "https://businessbeat.test/2026/01/pemberton-analytics-profile", "excerpt": "Pemberton Analytics has raised $83M in total equity funding.", "provider": "nimble", "kind": "news", "published_at": "2026-01-28T10:00:00Z", "true_from": "2026-01-28"}]}, {"url": "https://vendorlist.test/pemberton-analytics", "true_from": "2025-12-14", "candidates": []}, {"url": "https://pemberton-analytics.test/executive-team", "true_from": "2022-07-07", "candidates": [{"field": "executives", "value": "Dmitri Beaumont", "url": "https://pemberton-analytics.test/executive-team", "excerpt": "Dmitri Beaumont serves as pemberton-analytics.test chief financial officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-07-07", "title": "cfo"}, {"field": "executives", "value": "Selma Lowther", "url": "https://pemberton-analytics.test/executive-team", "excerpt": "Selma Lowther is the chief operating officer of pemberton-analytics.test.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-07-07", "title": "coo"}, {"field": "executives", "value": "Anika Ingram", "url": "https://pemberton-analytics.test/executive-team", "excerpt": "Engineering at pemberton-analytics.test answers to CTO Anika Ingram.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-07-07", "title": "cto"}]}, {"url": "https://pemberton-analytics.test/leadership", "true_from": null, "candidates": [{"field": "ceo", "value": "Nadia Varga", "url": "https://pemberton-analytics.test/leadership", "excerpt": "Nadia Varga is the chief executive of Pemberton Analytics.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://marketwatcher-news.test/2025/04/pemberton-analytics-at-the-trade-fair", "true_from": "2025-04-10", "candidates": []}, {"url": "https://companyhub-directory.test/pemberton-analytics", "true_from": "2025-12-06", "candidates": []}, {"url": "https://techcurrent.test/2025/05/pemberton-analytics-bets-on-shelf-level-demand-forecasts", "true_from": "2025-05-13", "candidates": [{"field": "ceo", "value": "Priya Mensah", "url": "https://techcurrent.test/2025/05/pemberton-analytics-bets-on-shelf-level-demand-forecasts", "excerpt": "\"Our customers asked for this,\" said Pemberton Analytics CEO Priya Mensah.", "provider": "nimble", "kind": "news", "published_at": "2025-05-13T07:15:00Z", "true_from": "2025-05-13"}]}, {"url": "https://pemberton-analytics.test/company", "true_from": "2026-04-18", "candidates": [{"field": "hq_city", "value": "Leeds", "url": "https://pemberton-analytics.test/company", "excerpt": "Pemberton Analytics has its head office in Leeds, where most of its engineers sit.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-04-18"}, {"field": "legal_name", "value": "Pemberton Analytics LLC", "url": "https://pemberton-analytics.test/company", "excerpt": "The registered name of Pemberton Analytics is Pemberton Analytics LLC, and that name is on every contract.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-04-18"}]}, {"url": "https://tradepress-online.test/2025/04/pemberton-analytics-in-brief", "true_from": "2025-04-10", "candidates": []}, {"url": "https://b2b-catalogue.test/pemberton-analytics", "true_from": "2025-07-15", "candidates": []}, {"url": "https://cityfeed.test/2026/02/pemberton-analytics-updates-its-shelf-level-demand-forecasts", "true_from": "2026-02-10", "candidates": []}, {"url": "https://companyfile.test/companies/pemberton-analytics", "true_from": "2026-02-12", "candidates": [{"field": "founded_year", "value": 2011, "url": "https://companyfile.test/companies/pemberton-analytics", "excerpt": "Year established for Pemberton Analytics is 2011.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-02-12T13:15:00Z", "true_from": "2026-02-12"}, {"field": "headcount_range", "value": "501-1000", "url": "https://companyfile.test/companies/pemberton-analytics", "excerpt": "Pemberton Analytics has 669 employees on record.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-02-12T13:15:00Z", "true_from": "2026-02-12"}]}, {"url": "https://supplierfinder.test/pemberton-analytics", "true_from": "2025-05-11", "candidates": []}], "quillmate.test": [{"url": "https://quillmate.test/careers", "true_from": null, "candidates": [{"field": "headcount_range", "value": "201-500", "url": "https://quillmate.test/careers", "excerpt": "Quillmate has a team of roughly 416 employees.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://quillmate.test/executive-team", "true_from": "2026-04-24", "candidates": [{"field": "executives", "value": "Tobias Carrick", "url": "https://quillmate.test/executive-team", "excerpt": "Tobias Carrick is the chief financial officer of quillmate.test.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-04-24", "title": "cfo"}, {"field": "executives", "value": "Rowan Carrick", "url": "https://quillmate.test/executive-team", "excerpt": "Rowan Carrick serves as quillmate.test chief operating officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-04-24", "title": "coo"}, {"field": "executives", "value": "Selma Ingram", "url": "https://quillmate.test/executive-team", "excerpt": "quillmate.test CTO Selma Ingram leads product engineering.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2026-04-24", "title": "cto"}]}, {"url": "https://startupindex.test/companies/quillmate", "true_from": "2026-01-18", "candidates": [{"field": "founded_year", "value": 2013, "url": "https://startupindex.test/companies/quillmate", "excerpt": "Quillmate was established in 2013.", "provider": "nimble", "kind": "aggregator", "published_at": "2026-01-18T16:45:00Z", "true_from": "2026-01-18"}]}, {"url": "https://harbourdaily.test/2025/06/quillmate-eyes-new-markets", "true_from": "2025-06-07", "candidates": [{"field": "funding_total", "value": 28500000, "url": "https://harbourdaily.test/2025/06/quillmate-eyes-new-markets", "excerpt": "Investors have put $28.5 million of investment into Quillmate so far.", "provider": "nimble", "kind": "news", "published_at": "2025-06-07T00:00:00Z", "true_from": "2025-06-07"}]}, {"url": "https://the-ledger-post.test/2025/06/inside-the-rise-of-quillmate", "true_from": "2025-06-24", "candidates": []}, {"url": "https://metroherald.test/2026/03/quillmate-widens-its-reach", "true_from": "2026-03-27", "candidates": [{"field": "founded_year", "value": 2013, "url": "https://metroherald.test/2026/03/quillmate-widens-its-reach", "excerpt": "Quillmate was established in 2013 as a two-person project.", "provider": "nimble", "kind": "news", "published_at": "2026-03-27T11:45:00Z", "true_from": "2026-03-27"}]}, {"url": "https://bizlistings.test/quillmate", "true_from": "2025-04-19", "candidates": []}, {"url": "https://the-weekly-roundup.test/2025/11/quillmate-in-the-community", "true_from": "2025-11-08", "candidates": []}, {"url": "https://quillmate.test/about", "true_from": null, "candidates": [{"field": "legal_name", "value": "Quillmate Ltd", "url": "https://quillmate.test/about", "excerpt": "The registered name of Quillmate is Quillmate Ltd, and that name is on every contract.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Manchester", "url": "https://quillmate.test/about", "excerpt": "Quillmate has its head office in Manchester, where most of its engineers sit.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://pressline.test/2025/06/quillmate-eyes-new-markets", "true_from": "2025-06-06", "candidates": [{"field": "funding_total", "value": 28500000, "url": "https://pressline.test/2025/06/quillmate-eyes-new-markets", "excerpt": "Investors have put $28.5 million of investment into Quillmate so far.", "provider": "nimble", "kind": "news", "published_at": "2025-06-06T19:00:00Z", "true_from": "2025-06-06"}]}, {"url": "https://companies-register.test/entity/35771382/officers", "true_from": "2025-06-14", "candidates": [{"field": "legal_name", "value": "Quillmate Ltd", "url": "https://companies-register.test/entity/35771382/officers", "excerpt": "Quillmate Ltd is the registered name entered under number 35771382.", "provider": "nimble", "kind": "filing", "published_at": "2025-06-14T17:00:00Z", "true_from": "2025-06-14"}]}, {"url": "https://vendorlist.test/quillmate", "true_from": "2025-12-22", "candidates": []}, {"url": "https://localwire-daily.test/2025/07/quillmate-at-the-trade-fair", "true_from": "2025-07-19", "candidates": []}, {"url": "https://businessbeat.test/2025/06/quillmate-eyes-new-markets", "true_from": "2025-06-07", "candidates": [{"field": "funding_total", "value": 28500000, "url": "https://businessbeat.test/2025/06/quillmate-eyes-new-markets", "excerpt": "Investors have put $28.5 million of investment into Quillmate so far.", "provider": "nimble", "kind": "news", "published_at": "2025-06-07T19:00:00Z", "true_from": "2025-06-07"}]}, {"url": "https://supplierfinder.test/quillmate", "true_from": "2025-06-11", "candidates": []}], "tidemark-energy.test": [{"url": "https://companyfile.test/companies/tidemark-energy", "true_from": "2024-04-03", "candidates": [{"field": "headcount_range", "value": "201-500", "url": "https://companyfile.test/companies/tidemark-energy", "excerpt": "Estimated staff at Tidemark Energy: 276 employees.", "provider": "nimble", "kind": "aggregator", "published_at": "2024-04-03T06:00:00Z", "true_from": "2024-04-03"}]}, {"url": "https://tidemark-energy.test/about/leadership", "true_from": "2023-02-23", "candidates": [{"field": "executives", "value": "Mirela Beaumont", "url": "https://tidemark-energy.test/about/leadership", "excerpt": "Operations at tidemark-energy.test are run by COO Mirela Beaumont.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-02-23", "title": "coo"}, {"field": "executives", "value": "Rowan Kerrigan", "url": "https://tidemark-energy.test/about/leadership", "excerpt": "tidemark-energy.test CTO Rowan Kerrigan leads product engineering.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-02-23", "title": "cto"}]}, {"url": "https://metroherald.test/2025/06/inside-the-rise-of-tidemark-energy", "true_from": "2025-06-22", "candidates": [{"field": "ceo", "value": "Priya Haddad", "url": "https://metroherald.test/2025/06/inside-the-rise-of-tidemark-energy", "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.", "provider": "nimble", "kind": "news", "published_at": "2025-06-22T01:00:00Z", "true_from": "2025-06-22"}]}, {"url": "https://techcurrent.test/2025/12/tidemark-energy-eyes-new-markets", "true_from": "2025-12-04", "candidates": [{"field": "funding_total", "value": 11500000, "url": "https://techcurrent.test/2025/12/tidemark-energy-eyes-new-markets", "excerpt": "Total funding for Tidemark Energy now stands at $11.5M.", "provider": "nimble", "kind": "news", "published_at": "2025-12-04T12:45:00Z", "true_from": "2025-12-04"}]}, {"url": "https://tidemark-energy.test/leadership", "true_from": null, "candidates": [{"field": "ceo", "value": "Priya Haddad", "url": "https://tidemark-energy.test/leadership", "excerpt": "Priya Haddad is the chief executive of Tidemark Energy.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy", "true_from": "2025-06-21", "candidates": [{"field": "ceo", "value": "Priya Haddad", "url": "https://pressline.test/2025/06/inside-the-rise-of-tidemark-energy", "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.", "provider": "nimble", "kind": "news", "published_at": "2025-06-21T20:00:00Z", "true_from": "2025-06-21"}]}, {"url": "https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy", "true_from": "2025-06-22", "candidates": [{"field": "ceo", "value": "Priya Haddad", "url": "https://harbourdaily.test/2025/06/inside-the-rise-of-tidemark-energy", "excerpt": "\"Our customers asked for this,\" said Tidemark Energy CEO Priya Haddad.", "provider": "nimble", "kind": "news", "published_at": "2025-06-22T20:00:00Z", "true_from": "2025-06-22"}]}, {"url": "https://the-weekly-roundup.test/2025/08/a-closer-look-at-tidemark-energy", "true_from": "2025-08-28", "candidates": []}, {"url": "https://tradepress-online.test/2026/01/what-is-new-at-tidemark-energy", "true_from": "2026-01-22", "candidates": []}, {"url": "https://tidemark-energy.test/about", "true_from": null, "candidates": [{"field": "legal_name", "value": "Tidemark Energy GmbH", "url": "https://tidemark-energy.test/about", "excerpt": "Tidemark Energy trades under the registered name Tidemark Energy GmbH in all of its markets.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Freiburg", "url": "https://tidemark-energy.test/about", "excerpt": "Tidemark Energy is headquartered in Freiburg.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://tidemark-energy.test/operations", "true_from": "2022-02-04", "candidates": [{"field": "executives", "value": "Anika Aldridge", "url": "https://tidemark-energy.test/operations", "excerpt": "Anika Aldridge serves as tidemark-energy.test chief financial officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2022-02-04", "title": "cfo"}]}, {"url": "https://tidemark-energy.test/news/tidemark-energy-widens-its-reach", "true_from": "2025-03-14", "candidates": [{"field": "headcount_range", "value": "501-1000", "url": "https://tidemark-energy.test/news/tidemark-energy-widens-its-reach", "excerpt": "Tidemark Energy has a team of roughly 630 employees.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2025-03-14"}]}, {"url": "https://startupindex.test/companies/tidemark-energy", "true_from": "2025-08-02", "candidates": [{"field": "founded_year", "value": 2017, "url": "https://startupindex.test/companies/tidemark-energy", "excerpt": "Year established for Tidemark Energy is 2017.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-08-02T08:45:00Z", "true_from": "2025-08-02"}]}, {"url": "https://tidemark-energy.test/news/tidemark-energy-bets-on-home-battery-systems", "true_from": "2026-04-08", "candidates": []}, {"url": "https://startupindex.test/companies/tidemark-energy/people", "true_from": "2025-06-07", "candidates": [{"field": "executives", "value": "Mirela Drummond", "url": "https://startupindex.test/companies/tidemark-energy/people", "excerpt": "tidemark-energy.test CTO: Mirela Drummond.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-06-07T20:00:00Z", "true_from": "2025-06-07", "title": "cto"}]}], "windrush-bakery.test": [{"url": "https://tradepress-online.test/2025/08/windrush-bakery-on-show", "true_from": "2025-08-19", "candidates": []}, {"url": "https://b2b-catalogue.test/windrush-bakery", "true_from": "2025-10-13", "candidates": []}, {"url": "https://industrynotes.test/2025/09/what-is-new-at-windrush-bakery", "true_from": "2025-09-07", "candidates": []}, {"url": "https://windrush-bakery.test/team", "true_from": null, "candidates": [{"field": "ceo", "value": "Ingrid Dalton", "url": "https://windrush-bakery.test/team", "excerpt": "Windrush Bakery chief executive Ingrid Dalton oversees a leadership group of six.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://companies-register.test/entity/11933459", "true_from": "2025-10-23", "candidates": [{"field": "founded_year", "value": 2008, "url": "https://companies-register.test/entity/11933459", "excerpt": "Windrush Bakery was incorporated in 2008.", "provider": "nimble", "kind": "filing", "published_at": "2025-10-23T11:15:00Z", "true_from": "2025-10-23"}]}, {"url": "https://metroherald.test/2025/04/windrush-bakery-eyes-new-markets", "true_from": "2025-04-20", "candidates": [{"field": "ceo", "value": "Ingrid Dalton", "url": "https://metroherald.test/2025/04/windrush-bakery-eyes-new-markets", "excerpt": "\"We are building sourdough loaves for the long run,\" said Ingrid Dalton, chief executive of Windrush Bakery.", "provider": "nimble", "kind": "news", "published_at": "2025-04-20T18:00:00Z", "true_from": "2025-04-20"}, {"field": "funding_total", "value": 53500000, "url": "https://metroherald.test/2025/04/windrush-bakery-eyes-new-markets", "excerpt": "All told, Windrush Bakery has raised $53.5 million since launch.", "provider": "nimble", "kind": "news", "published_at": "2025-04-20T18:00:00Z", "true_from": "2025-04-20"}]}, {"url": "https://marketwatcher-news.test/2025/05/windrush-bakery-updates-its-sourdough-loaves", "true_from": "2025-05-14", "candidates": []}, {"url": "https://companies-register.test/entity/11933459/officers", "true_from": "2025-10-13", "candidates": [{"field": "legal_name", "value": "Windrush Bakery Ltd", "url": "https://companies-register.test/entity/11933459/officers", "excerpt": "Windrush Bakery Ltd is the registered name entered under number 11933459.", "provider": "nimble", "kind": "filing", "published_at": "2025-10-13T09:30:00Z", "true_from": "2025-10-13"}]}, {"url": "https://windrush-bakery.test/executive-team", "true_from": "2023-09-20", "candidates": [{"field": "executives", "value": "Tobias Lowther", "url": "https://windrush-bakery.test/executive-team", "excerpt": "Tobias Lowther serves as windrush-bakery.test chief financial officer.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": "2023-09-20", "title": "cfo"}]}, {"url": "https://startupindex.test/companies/windrush-bakery", "true_from": "2025-05-09", "candidates": [{"field": "hq_city", "value": "Stavanger", "url": "https://startupindex.test/companies/windrush-bakery", "excerpt": "The Windrush Bakery team works from its headquarters in Stavanger.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-05-09T07:45:00Z", "true_from": "2025-05-09"}, {"field": "headcount_range", "value": "51-200", "url": "https://startupindex.test/companies/windrush-bakery", "excerpt": "Windrush Bakery has 103 employees on record.", "provider": "nimble", "kind": "aggregator", "published_at": "2025-05-09T07:45:00Z", "true_from": "2025-05-09"}]}, {"url": "https://windrush-bakery.test/about", "true_from": null, "candidates": [{"field": "legal_name", "value": "Windrush Bakery Ltd", "url": "https://windrush-bakery.test/about", "excerpt": "Windrush Bakery trades through its registered company, Windrush Bakery Ltd, which issues every invoice.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}, {"field": "hq_city", "value": "Stavanger", "url": "https://windrush-bakery.test/about", "excerpt": "Windrush Bakery has its head office in Stavanger, where most of its engineers sit.", "provider": "nimble", "kind": "own", "published_at": null, "true_from": null}]}, {"url": "https://vendorlist.test/windrush-bakery", "true_from": "2025-05-25", "candidates": []}, {"url": "https://companyhub-directory.test/windrush-bakery", "true_from": "2025-07-02", "candidates": []}, {"url": "https://bizlistings.test/windrush-bakery", "true_from": "2025-10-25", "candidates": []}, {"url": "https://supplierfinder.test/windrush-bakery", "true_from": "2025-11-09", "candidates": []}]}}]}

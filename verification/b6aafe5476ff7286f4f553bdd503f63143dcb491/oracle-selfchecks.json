@@ -1,0 +1,368 @@
+[
+  {
+    "check": "effective 2024-02-292026-01-01T00:00:00Z",
+    "ok": true,
+    "actual": "2024-02-29",
+    "expected": "2024-02-29"
+  },
+  {
+    "check": "effective 2025-02-292026-01-01T00:30:00+01:00",
+    "ok": true,
+    "actual": "2025-12-31",
+    "expected": "2025-12-31"
+  },
+  {
+    "check": "effective None2026-01-01T23:30:00-02:00",
+    "ok": true,
+    "actual": "2026-01-02",
+    "expected": "2026-01-02"
+  },
+  {
+    "check": "effective 2025-2-01None",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "effective NoneNone",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "executive CFO",
+    "ok": true,
+    "actual": "Ana Silva",
+    "expected": "Ana Silva"
+  },
+  {
+    "check": "executive chief financial officer",
+    "ok": true,
+    "actual": "Ana Silva",
+    "expected": "Ana Silva"
+  },
+  {
+    "check": "executive negated cfo",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "executive ambiguous cfo",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "executive COO",
+    "ok": true,
+    "actual": "Ana Silva",
+    "expected": "Ana Silva"
+  },
+  {
+    "check": "executive chief operating officer",
+    "ok": true,
+    "actual": "Ana Silva",
+    "expected": "Ana Silva"
+  },
+  {
+    "check": "executive negated coo",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "executive ambiguous coo",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "executive CTO",
+    "ok": true,
+    "actual": "Ana Silva",
+    "expected": "Ana Silva"
+  },
+  {
+    "check": "executive chief technology officer",
+    "ok": true,
+    "actual": "Ana Silva",
+    "expected": "Ana Silva"
+  },
+  {
+    "check": "executive negated cto",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "executive ambiguous cto",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "first history initial",
+    "ok": true,
+    "actual": "initial",
+    "expected": "initial"
+  },
+  {
+    "check": "first no feed",
+    "ok": true,
+    "actual": 0,
+    "expected": 0
+  },
+  {
+    "check": "asof beforefirst",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "values before effective",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "values at effective",
+    "ok": true,
+    "actual": "Dana Ruiz",
+    "expected": "Dana Ruiz"
+  },
+  {
+    "check": "forward change",
+    "ok": true,
+    "actual": "change",
+    "expected": "change"
+  },
+  {
+    "check": "backdated correction",
+    "ok": true,
+    "actual": "correction",
+    "expected": "correction"
+  },
+  {
+    "check": "equivalent instant last build",
+    "ok": true,
+    "actual": "Sam Ortiz",
+    "expected": "Sam Ortiz"
+  },
+  {
+    "check": "backdated removed future version",
+    "ok": true,
+    "actual": "Sam Ortiz",
+    "expected": "Sam Ortiz"
+  },
+  {
+    "check": "earlier version retained",
+    "ok": true,
+    "actual": "Dana Ruiz",
+    "expected": "Dana Ruiz"
+  },
+  {
+    "check": "historical no future correction",
+    "ok": true,
+    "actual": "Dana Ruiz",
+    "expected": "Dana Ruiz"
+  },
+  {
+    "check": "same timestamp total spending",
+    "ok": true,
+    "actual": 33,
+    "expected": 33
+  },
+  {
+    "check": "failed spend included",
+    "ok": true,
+    "actual": 38,
+    "expected": 38
+  },
+  {
+    "check": "failed fields unchanged",
+    "ok": true,
+    "actual": "Sam Ortiz",
+    "expected": "Sam Ortiz"
+  },
+  {
+    "check": "failed no feed",
+    "ok": true,
+    "actual": 2,
+    "expected": 2
+  },
+  {
+    "check": "empty ends version",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "empty prior date unaffected",
+    "ok": true,
+    "actual": "Sam Ortiz",
+    "expected": "Sam Ortiz"
+  },
+  {
+    "check": "unknown times null",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "D3-6 null history build time",
+    "ok": true,
+    "actual": "2026-03-04T09:00:00Z",
+    "expected": "2026-03-04T09:00:00Z"
+  },
+  {
+    "check": "null feed build time",
+    "ok": true,
+    "actual": "2026-03-04T09:00:00Z",
+    "expected": "2026-03-04T09:00:00Z"
+  },
+  {
+    "check": "removal change",
+    "ok": true,
+    "actual": "change",
+    "expected": "change"
+  },
+  {
+    "check": "null replaces all history versions",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "candidate first seen survives return",
+    "ok": true,
+    "actual": "2026-03-01T09:00:00Z",
+    "expected": "2026-03-01T09:00:00Z"
+  },
+  {
+    "check": "selected return learned now",
+    "ok": true,
+    "actual": "2026-03-05T09:00:00Z",
+    "expected": "2026-03-05T09:00:00Z"
+  },
+  {
+    "check": "same value metadata no feed",
+    "ok": true,
+    "actual": 4,
+    "expected": 4
+  },
+  {
+    "check": "same selected learned preserved",
+    "ok": true,
+    "actual": "2026-03-05T09:00:00Z",
+    "expected": "2026-03-05T09:00:00Z"
+  },
+  {
+    "check": "candidate retrieved updated",
+    "ok": true,
+    "actual": "2026-03-06T09:00:00Z",
+    "expected": "2026-03-06T09:00:00Z"
+  },
+  {
+    "check": "omitted URL retained in values",
+    "ok": true,
+    "actual": "Dana Ruiz",
+    "expected": "Dana Ruiz"
+  },
+  {
+    "check": "omitted URL absent current",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "executive correction",
+    "ok": true,
+    "actual": "correction",
+    "expected": "correction"
+  },
+  {
+    "check": "executive added title change",
+    "ok": true,
+    "actual": "change",
+    "expected": "change"
+  },
+  {
+    "check": "executive member order",
+    "ok": true,
+    "actual": [
+      "cfo",
+      "coo"
+    ],
+    "expected": [
+      "cfo",
+      "coo"
+    ]
+  },
+  {
+    "check": "executive latest date",
+    "ok": true,
+    "actual": "2025-01-01",
+    "expected": "2025-01-01"
+  },
+  {
+    "check": "executive any null ->null",
+    "ok": true,
+    "actual": null,
+    "expected": null
+  },
+  {
+    "check": "executive exactly one selected per title",
+    "ok": true,
+    "actual": 2,
+    "expected": 2
+  },
+  {
+    "check": "executive equal date correction",
+    "ok": true,
+    "actual": "correction",
+    "expected": "correction"
+  },
+  {
+    "check": "executive removal change",
+    "ok": true,
+    "actual": "change",
+    "expected": "change"
+  },
+  {
+    "check": "first ready unknown later change",
+    "ok": true,
+    "actual": "change",
+    "expected": "change"
+  },
+  {
+    "check": "first ready unknown later feed",
+    "ok": true,
+    "actual": 1,
+    "expected": 1
+  },
+  {
+    "check": "provider change new candidate learned",
+    "ok": true,
+    "actual": "2026-03-03T09:00:00Z",
+    "expected": "2026-03-03T09:00:00Z"
+  },
+  {
+    "check": "provider change same selected learned",
+    "ok": true,
+    "actual": "2026-03-02T09:00:00Z",
+    "expected": "2026-03-02T09:00:00Z"
+  },
+  {
+    "check": "provider change no selected feed",
+    "ok": true,
+    "actual": 1,
+    "expected": 1
+  },
+  {
+    "check": "URL change new candidate learned",
+    "ok": true,
+    "actual": "2026-03-04T09:00:00Z",
+    "expected": "2026-03-04T09:00:00Z"
+  }
+]

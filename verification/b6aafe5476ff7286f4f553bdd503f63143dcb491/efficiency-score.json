@@ -1,0 +1,365 @@
+{
+  "candidate_sha": "b6aafe5476ff7286f4f553bdd503f63143dcb491",
+  "summary": {
+    "A/0": {
+      "units": 951,
+      "correct_candidates": 129,
+      "correct_fields": 81,
+      "lost": [],
+      "unsupported_or_wrong_metadata": 0,
+      "version_date_mismatches": 0,
+      "units_per_correct_field_local_proxy": 11.74074074074074,
+      "units_per_correct_candidate_local_proxy": 7.372093023255814,
+      "companies": [
+        {
+          "domain": "ashgrove-solar.test",
+          "units": 80,
+          "correct_candidates": 9,
+          "expected_candidates": 9
+        },
+        {
+          "domain": "brightwater-labs.test",
+          "units": 80,
+          "correct_candidates": 9,
+          "expected_candidates": 9
+        },
+        {
+          "domain": "corvid-security.test",
+          "units": 80,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "ferncliff-foods.test",
+          "units": 80,
+          "correct_candidates": 13,
+          "expected_candidates": 13
+        },
+        {
+          "domain": "halvorsen-robotics.test",
+          "units": 80,
+          "correct_candidates": 9,
+          "expected_candidates": 9
+        },
+        {
+          "domain": "larkspur-health.test",
+          "units": 80,
+          "correct_candidates": 13,
+          "expected_candidates": 13
+        },
+        {
+          "domain": "mosaic-freight.test",
+          "units": 74,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "ostrava-mobility.test",
+          "units": 80,
+          "correct_candidates": 11,
+          "expected_candidates": 11
+        },
+        {
+          "domain": "pemberton-analytics.test",
+          "units": 77,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "quillmate.test",
+          "units": 80,
+          "correct_candidates": 11,
+          "expected_candidates": 11
+        },
+        {
+          "domain": "tidemark-energy.test",
+          "units": 80,
+          "correct_candidates": 14,
+          "expected_candidates": 14
+        },
+        {
+          "domain": "windrush-bakery.test",
+          "units": 80,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        }
+      ]
+    },
+    "A/1": {
+      "units": 951,
+      "correct_candidates": 131,
+      "correct_fields": 80,
+      "lost": [
+        [
+          "brightwater-labs.test",
+          [
+            "funding_total",
+            null,
+            "42500000",
+            "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units"
+          ]
+        ]
+      ],
+      "unsupported_or_wrong_metadata": 0,
+      "version_date_mismatches": 0,
+      "units_per_correct_field_local_proxy": 11.8875,
+      "units_per_correct_candidate_local_proxy": 7.259541984732825,
+      "companies": [
+        {
+          "domain": "ashgrove-solar.test",
+          "units": 80,
+          "correct_candidates": 9,
+          "expected_candidates": 9
+        },
+        {
+          "domain": "brightwater-labs.test",
+          "units": 80,
+          "correct_candidates": 9,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "corvid-security.test",
+          "units": 80,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "ferncliff-foods.test",
+          "units": 80,
+          "correct_candidates": 12,
+          "expected_candidates": 12
+        },
+        {
+          "domain": "halvorsen-robotics.test",
+          "units": 80,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "larkspur-health.test",
+          "units": 80,
+          "correct_candidates": 13,
+          "expected_candidates": 13
+        },
+        {
+          "domain": "mosaic-freight.test",
+          "units": 74,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "ostrava-mobility.test",
+          "units": 80,
+          "correct_candidates": 12,
+          "expected_candidates": 12
+        },
+        {
+          "domain": "pemberton-analytics.test",
+          "units": 77,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "quillmate.test",
+          "units": 80,
+          "correct_candidates": 12,
+          "expected_candidates": 12
+        },
+        {
+          "domain": "tidemark-energy.test",
+          "units": 80,
+          "correct_candidates": 14,
+          "expected_candidates": 14
+        },
+        {
+          "domain": "windrush-bakery.test",
+          "units": 80,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        }
+      ]
+    },
+    "B/0": {
+      "units": 942,
+      "correct_candidates": 129,
+      "correct_fields": 81,
+      "lost": [],
+      "unsupported_or_wrong_metadata": 0,
+      "version_date_mismatches": 0,
+      "units_per_correct_field_local_proxy": 11.62962962962963,
+      "units_per_correct_candidate_local_proxy": 7.3023255813953485,
+      "companies": [
+        {
+          "domain": "ashgrove-solar.test",
+          "units": 80,
+          "correct_candidates": 9,
+          "expected_candidates": 9
+        },
+        {
+          "domain": "brightwater-labs.test",
+          "units": 80,
+          "correct_candidates": 9,
+          "expected_candidates": 9
+        },
+        {
+          "domain": "corvid-security.test",
+          "units": 77,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "ferncliff-foods.test",
+          "units": 80,
+          "correct_candidates": 13,
+          "expected_candidates": 13
+        },
+        {
+          "domain": "halvorsen-robotics.test",
+          "units": 80,
+          "correct_candidates": 9,
+          "expected_candidates": 9
+        },
+        {
+          "domain": "larkspur-health.test",
+          "units": 80,
+          "correct_candidates": 13,
+          "expected_candidates": 13
+        },
+        {
+          "domain": "mosaic-freight.test",
+          "units": 71,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "ostrava-mobility.test",
+          "units": 80,
+          "correct_candidates": 11,
+          "expected_candidates": 11
+        },
+        {
+          "domain": "pemberton-analytics.test",
+          "units": 74,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "quillmate.test",
+          "units": 80,
+          "correct_candidates": 11,
+          "expected_candidates": 11
+        },
+        {
+          "domain": "tidemark-energy.test",
+          "units": 80,
+          "correct_candidates": 14,
+          "expected_candidates": 14
+        },
+        {
+          "domain": "windrush-bakery.test",
+          "units": 80,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        }
+      ]
+    },
+    "B/1": {
+      "units": 942,
+      "correct_candidates": 131,
+      "correct_fields": 80,
+      "lost": [
+        [
+          "brightwater-labs.test",
+          [
+            "funding_total",
+            null,
+            "42500000",
+            "https://harbourdaily.test/2025/10/brightwater-labs-bets-on-low-energy-desalination-units"
+          ]
+        ]
+      ],
+      "unsupported_or_wrong_metadata": 0,
+      "version_date_mismatches": 0,
+      "units_per_correct_field_local_proxy": 11.775,
+      "units_per_correct_candidate_local_proxy": 7.190839694656488,
+      "companies": [
+        {
+          "domain": "ashgrove-solar.test",
+          "units": 80,
+          "correct_candidates": 9,
+          "expected_candidates": 9
+        },
+        {
+          "domain": "brightwater-labs.test",
+          "units": 80,
+          "correct_candidates": 9,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "corvid-security.test",
+          "units": 77,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "ferncliff-foods.test",
+          "units": 80,
+          "correct_candidates": 12,
+          "expected_candidates": 12
+        },
+        {
+          "domain": "halvorsen-robotics.test",
+          "units": 80,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "larkspur-health.test",
+          "units": 80,
+          "correct_candidates": 13,
+          "expected_candidates": 13
+        },
+        {
+          "domain": "mosaic-freight.test",
+          "units": 71,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "ostrava-mobility.test",
+          "units": 80,
+          "correct_candidates": 12,
+          "expected_candidates": 12
+        },
+        {
+          "domain": "pemberton-analytics.test",
+          "units": 74,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        },
+        {
+          "domain": "quillmate.test",
+          "units": 80,
+          "correct_candidates": 12,
+          "expected_candidates": 12
+        },
+        {
+          "domain": "tidemark-energy.test",
+          "units": 80,
+          "correct_candidates": 14,
+          "expected_candidates": 14
+        },
+        {
+          "domain": "windrush-bakery.test",
+          "units": 80,
+          "correct_candidates": 10,
+          "expected_candidates": 10
+        }
+      ]
+    }
+  },
+  "no_baseline_outcome_loss": {
+    "0": true,
+    "1": true
+  }
+}

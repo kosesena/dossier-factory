@@ -1,0 +1,44 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK request time survives clock advance
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T11:00:00+02:00 status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T11:00:00+02:00 timeout
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T11%3A00%3A00%2B02%3A00 status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T11%3A00%3A00%2B02%3A00 timeout
+OK literal plus and encoded offset equivalent
+OK GET /_test/export status 200
+OK GET /_test/export timeout
+OK GET /dossiers/timeline-lab.test/history status 200
+OK GET /dossiers/timeline-lab.test/history timeout
+OK GET /changes status 200
+OK GET /changes timeout
+OK POST /_test/import status 204
+OK POST /_test/import timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK POST /dossiers/timeline-lab.test/refresh status 202
+OK POST /dossiers/timeline-lab.test/refresh timeout
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09:00:00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-01T09:00:00Z timeout
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09:00:00Z status 200
+OK GET /dossiers/timeline-lab.test?as_of=2026-03-02T09:00:00Z timeout
+OK failed refresh adds external charge to current
+OK failed refresh historical charges at boundary
+OK GET /dossiers/timeline-lab.test/history status 200
+OK GET /dossiers/timeline-lab.test/history timeout
+OK GET /changes status 200
+OK GET /changes timeout
+OK failed build adds no history/feed
+OK failed refresh retains ready fields

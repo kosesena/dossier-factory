@@ -1,0 +1,96 @@
+{
+  "sha": "b6aafe5476ff7286f4f553bdd503f63143dcb491",
+  "checks": [
+    {
+      "check": "login/current-user Ada",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "real acceptedS2 import204",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "upgrade retry original body",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "same open browser remains signed in",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "same key/body/token across upgrade",
+      "ok": true,
+      "detail": [
+        {
+          "key": "bb1bd2fe64e2fc99b87447d99d9f3652",
+          "body": "{\"domain\":\"brightwater-labs.test\"}",
+          "same_token": true
+        },
+        {
+          "key": "bb1bd2fe64e2fc99b87447d99d9f3652",
+          "body": "{\"domain\":\"brightwater-labs.test\"}",
+          "same_token": true
+        }
+      ]
+    },
+    {
+      "check": "uncertainty cleared",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "legal_name upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "hq_city upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "ceo upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "founded_year upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "headcount_range upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "funding_total upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "executives upgraded candidates and timestamps",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "no provider work after import/retry",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "one old build only",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "check": "next build replaces imported candidates",
+      "ok": true,
+      "detail": null
+    }
+  ]
+}

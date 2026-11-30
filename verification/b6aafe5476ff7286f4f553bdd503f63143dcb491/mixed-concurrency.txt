@@ -1,0 +1,19 @@
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK GET /dossiers/corvid-security.test status 200
+OK GET /dossiers/corvid-security.test timeout
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_mock/faults status 204
+OK POST /_mock/faults timeout
+OK POST /_test/clock status 204
+OK POST /_test/clock timeout
+OK GET /changes?limit=200 status 200
+OK GET /changes?limit=200 timeout
+OK 50 mixed valid within5s
+OK feed once/ordered after mixed requests
+OK one build under50mixed

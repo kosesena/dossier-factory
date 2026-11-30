@@ -1,0 +1,206 @@
+[
+  {
+    "name": "effective overrides",
+    "text": "Boundary Lab CEO: Dana Ruiz.",
+    "true_from": "2024-02-29",
+    "published_at": "2025-01-02T00:30:00+02:00",
+    "date": "2024-02-29",
+    "ceo": "Dana Ruiz"
+  },
+  {
+    "name": "invalid leap fallback UTC previous date",
+    "text": "Boundary Lab CEO: Dana Ruiz.",
+    "true_from": "2023-02-29",
+    "published_at": "2025-01-02T00:30:00+02:00",
+    "date": "2025-01-01",
+    "ceo": "Dana Ruiz"
+  },
+  {
+    "name": "missing effective UTC next date",
+    "text": "Boundary Lab CEO: Dana Ruiz.",
+    "published_at": "2025-01-01T23:30:00-02:00",
+    "date": "2025-01-02",
+    "ceo": "Dana Ruiz"
+  },
+  {
+    "name": "invalid both null",
+    "text": "Boundary Lab CEO: Dana Ruiz.",
+    "true_from": "2025-13-01",
+    "published_at": "invalid",
+    "date": null,
+    "ceo": "Dana Ruiz"
+  },
+  {
+    "name": "splitlines '\\n'",
+    "text": "Boundary Lab CEO: Dana Ruiz.\nBoundary Lab CFO: Ana Silva.",
+    "date": null,
+    "ceo": "Dana Ruiz",
+    "exec": [
+      [
+        "cfo",
+        "Ana Silva"
+      ]
+    ]
+  },
+  {
+    "name": "splitlines '\\r'",
+    "text": "Boundary Lab CEO: Dana Ruiz.\rBoundary Lab CFO: Ana Silva.",
+    "date": null,
+    "ceo": "Dana Ruiz",
+    "exec": [
+      [
+        "cfo",
+        "Ana Silva"
+      ]
+    ]
+  },
+  {
+    "name": "splitlines '\\r\\n'",
+    "text": "Boundary Lab CEO: Dana Ruiz.\r\nBoundary Lab CFO: Ana Silva.",
+    "date": null,
+    "ceo": "Dana Ruiz",
+    "exec": [
+      [
+        "cfo",
+        "Ana Silva"
+      ]
+    ]
+  },
+  {
+    "name": "splitlines '\\u2028'",
+    "text": "Boundary Lab CEO: Dana Ruiz.\u2028Boundary Lab CFO: Ana Silva.",
+    "date": null,
+    "ceo": "Dana Ruiz",
+    "exec": [
+      [
+        "cfo",
+        "Ana Silva"
+      ]
+    ]
+  },
+  {
+    "name": "whole rendered length 299",
+    "text": "Boundary Lab CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    "date": null,
+    "ceo": "Dana Ruiz"
+  },
+  {
+    "name": "whole rendered length 300",
+    "text": "Boundary Lab CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    "date": null,
+    "ceo": "Dana Ruiz"
+  },
+  {
+    "name": "whole rendered length 500",
+    "text": "Boundary Lab CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    "date": null,
+    "ceo": "Dana Ruiz"
+  },
+  {
+    "name": "whole rendered length 501",
+    "text": "Boundary Lab CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+    "date": null,
+    "ceo": null
+  },
+  {
+    "name": "cfo long",
+    "text": "Boundary Lab chief financial officer: Ana Silva.",
+    "date": null,
+    "exec": [
+      [
+        "cfo",
+        "Ana Silva"
+      ]
+    ]
+  },
+  {
+    "name": "cfo short",
+    "text": "Boundary Lab CFO: Ana Silva.",
+    "date": null,
+    "exec": [
+      [
+        "cfo",
+        "Ana Silva"
+      ]
+    ]
+  },
+  {
+    "name": "coo long",
+    "text": "Boundary Lab chief operating officer: Ana Silva.",
+    "date": null,
+    "exec": [
+      [
+        "coo",
+        "Ana Silva"
+      ]
+    ]
+  },
+  {
+    "name": "coo short",
+    "text": "Boundary Lab COO: Ana Silva.",
+    "date": null,
+    "exec": [
+      [
+        "coo",
+        "Ana Silva"
+      ]
+    ]
+  },
+  {
+    "name": "cto long",
+    "text": "Boundary Lab chief technology officer: Ana Silva.",
+    "date": null,
+    "exec": [
+      [
+        "cto",
+        "Ana Silva"
+      ]
+    ]
+  },
+  {
+    "name": "cto short",
+    "text": "Boundary Lab CTO: Ana Silva.",
+    "date": null,
+    "exec": [
+      [
+        "cto",
+        "Ana Silva"
+      ]
+    ]
+  },
+  {
+    "name": "negation",
+    "text": "Boundary Lab CFO is not Ana Silva.",
+    "date": null
+  },
+  {
+    "name": "ambiguous names",
+    "text": "Boundary Lab CFO Ana Silva and Dana Ruiz.",
+    "date": null
+  },
+  {
+    "name": "missing title",
+    "text": "Boundary Lab works with Ana Silva.",
+    "date": null
+  },
+  {
+    "name": "title whole word",
+    "text": "Boundary Lab CFOship belongs to Ana Silva.",
+    "date": null
+  },
+  {
+    "name": "executive-only contested",
+    "text": "Boundary Lab CFO: Ana Silva.\nBoundary Lab CFO: Dana Ruiz.",
+    "date": null,
+    "exec": [
+      [
+        "cfo",
+        "Ana Silva"
+      ],
+      [
+        "cfo",
+        "Dana Ruiz"
+      ]
+    ]
+  }
+]

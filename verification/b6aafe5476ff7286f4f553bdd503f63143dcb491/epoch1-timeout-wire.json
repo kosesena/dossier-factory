@@ -1,0 +1,509 @@
+{
+  "calls": [
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "ferncliff-foods.test legal name registered name company register",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 555121.350703331,
+      "answered": 555121.359218748,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/agents/runs",
+      "method": "POST",
+      "body": {
+        "input": "Research the company at the domain ferncliff-foods.test and report: legal_name, hq_city, ceo, founded_year, headcount_range, funding_total",
+        "agent_name": "web-router-research",
+        "output_schema": {
+          "type": "object",
+          "properties": {
+            "legal_name": {
+              "type": "string"
+            },
+            "hq_city": {
+              "type": "string"
+            },
+            "ceo": {
+              "type": "string"
+            },
+            "founded_year": {
+              "type": "integer"
+            },
+            "headcount_range": {
+              "type": "string"
+            },
+            "funding_total": {
+              "type": "integer"
+            }
+          }
+        },
+        "use_case": "research"
+      },
+      "started": 555121.349450331,
+      "answered": 555121.360105831,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "ferncliff-foods.test total funding raised investment",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 555121.350926248,
+      "answered": 555121.361965456,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "ferncliff-foods.test said CEO",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 555121.351889248,
+      "answered": 555121.36327104,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "ferncliff-foods.test chief executive CEO leadership team",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 555121.35111679,
+      "answered": 555121.365829706,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "ferncliff-foods.test headquarters head office based in",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 555121.352103123,
+      "answered": 555121.366205665,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "ferncliff-foods.test founded established incorporated",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 555121.354713998,
+      "answered": 555121.367223123,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "ferncliff-foods.test headquartered in",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 555121.355844665,
+      "answered": 555121.36845604,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/agents/agent-web-router-research/runs/run-16",
+      "method": "GET",
+      "body": null,
+      "started": 555121.365413748,
+      "answered": 555121.370522956,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "ferncliff-foods.test employees staff headcount people",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 555121.357830748,
+      "answered": 555121.370571998,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/agents/agent-web-router-research/runs/run-16/result",
+      "method": "GET",
+      "body": null,
+      "started": 555121.373493706,
+      "answered": 555121.376977456,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "ferncliff-foods.test",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 555122.400984457,
+      "answered": 555122.409821249,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/search",
+      "method": "POST",
+      "body": {
+        "query": "ferncliff-foods.test people work at",
+        "max_results": 10,
+        "search_depth": "lite"
+      },
+      "started": 555122.400429665,
+      "answered": 555122.411720415,
+      "status": 200,
+      "retry_after": null
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://ferncliff-foods.test/company",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.434334582,
+      "answered": 555122.442714499,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://ferncliff-foods.test/company",
+          "text": "Kind: own\nRegistrant: ferncliff-foods.test\n\nFerncliff Foods makes oat-based ready meals for supermarket chains.\nFerncliff Foods plans to hold its customer conference in Brisbane next year.\nFerncliff Foods ships an update to its oat-based ready meals every two weeks."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://companies-register.test/entity/22077300",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.434465249,
+      "answered": 555122.44340504,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://companies-register.test/entity/22077300",
+          "text": "Kind: filing\nPublished: 2025-06-14T20:45:00Z\nRegistrant: companies-register.test\nFacts: {\"legal_name\": \"Ferncliff Foods Ltd\"}\n\nCurrent particulars held on file for Ferncliff Foods.\nFerncliff Foods Ltd is the registered name entered under number 22077300.\nThe next confirmation statement for Ferncliff Foods is due within twelve months."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://harbourdaily.test/2025/05/new-backer-for-ferncliff-foods",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.437036415,
+      "answered": 555122.444670832,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://harbourdaily.test/2025/05/new-backer-for-ferncliff-foods",
+          "text": "Kind: news\nPublished: 2025-05-11T16:45:00Z\nRegistrant: harbourdaily.test\nCanonical: https://pressline.test/2025/05/new-backer-for-ferncliff-foods\n\nNorthwind Ventures joined the investors in ferncliff-foods.test this year."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://firmographics.test/companies/ferncliff-foods/people",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.436313165,
+      "answered": 555122.446592499,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://firmographics.test/companies/ferncliff-foods/people",
+          "text": "Kind: aggregator\nPublished: 2026-01-08T06:15:00Z\nRegistrant: firmographics.test\n\nferncliff-foods.test CFO: Dmitri Garrow."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://ferncliff-foods.test/about/leadership",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.435449415,
+      "answered": 555122.447502665,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://ferncliff-foods.test/about/leadership",
+          "text": "Kind: own\nEffective: 2024-02-15\nRegistrant: ferncliff-foods.test\n\nThe people steering ferncliff-foods.test are listed below.\nThe finance team at ferncliff-foods.test reports to CFO Dmitri Garrow. Operations at ferncliff-foods.test are run by COO Mirela Ellery. ferncliff-foods.test CTO Lucas Beaumont leads product engineering. Greyfriars Holdings is an investor in ferncliff-foods.test."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://ferncliff-foods.test/team",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.437324707,
+      "answered": 555122.449826832,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://ferncliff-foods.test/team",
+          "text": "Kind: own\nRegistrant: ferncliff-foods.test\n\nMeet the people who run Ferncliff Foods day to day.\nPriya Castillo is the chief executive of Ferncliff Foods.\nThe Ferncliff Foods leaders visit customers every quarter."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://metroherald.test/2025/07/ferncliff-foods-bets-on-oat-based-ready-meals",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.436033957,
+      "answered": 555122.449912082,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://metroherald.test/2025/07/ferncliff-foods-bets-on-oat-based-ready-meals",
+          "text": "Kind: news\nPublished: 2025-07-19T14:30:00Z\nRegistrant: metroherald.test\nFacts: {\"founded_year\": \"2013\", \"ceo\": \"Priya Castillo\", \"funding_total\": \"$19.5M\"}\n\nFerncliff Foods is one of the faster-growing names in food production.\nFerncliff Foods was established in 2013 as a two-person project. \"Our customers asked for this,\" said Ferncliff Foods CEO Priya Castillo. All told, Ferncliff Foods has raised $19.5M since launch.\nFerncliff Foods plans to open two new markets before the end of the year."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://industrynotes.test/2025/10/ferncliff-foods-talks-to-supermarket-chains",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.43809479,
+      "answered": 555122.450518582,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://industrynotes.test/2025/10/ferncliff-foods-talks-to-supermarket-chains",
+          "text": "Kind: news\nPublished: 2025-10-27T08:45:00Z\nRegistrant: industrynotes.test\n\nFerncliff Foods, reachable at ferncliff-foods.test, appears in our roundup of food production suppliers. Our directory files the oat-based ready meals under food production. The design of the oat-based ready meals was refreshed this year."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://b2b-catalogue.test/ferncliff-foods",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.437673624,
+      "answered": 555122.45104079,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://b2b-catalogue.test/ferncliff-foods",
+          "text": "Kind: aggregator\nPublished: 2025-06-13T16:15:00Z\nRegistrant: b2b-catalogue.test\n\nFerncliff Foods (ferncliff-foods.test) showed its oat-based ready meals to visitors at a regional trade fair. A regional distributor now carries the oat-based ready meals. The oat-based ready meals will be on display at an upcoming conference."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://marketwatcher-news.test/2025/06/ferncliff-foods-in-the-community",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.438866374,
+      "answered": 555122.45176079,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://marketwatcher-news.test/2025/06/ferncliff-foods-in-the-community",
+          "text": "Kind: news\nPublished: 2025-06-07T16:00:00Z\nRegistrant: marketwatcher-news.test\n\nThe ferncliff-foods.test site of Ferncliff Foods now carries a page for supermarket chains. Questions from supermarket chains about the oat-based ready meals were answered in a live webinar. The oat-based ready meals was shortlisted for an industry award."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://startupindex.test/companies/ferncliff-foods",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555122.439959499,
+      "answered": 555122.452383457,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://startupindex.test/companies/ferncliff-foods",
+          "text": "Kind: aggregator\nPublished: 2026-01-19T12:00:00Z\nRegistrant: startupindex.test\nFacts: {\"headcount_range\": \"667\", \"funding_total\": \"$19.5 million\"}\n\nKey data about Ferncliff Foods at a glance.\nFerncliff Foods reports a headcount of 667. Capital raised by Ferncliff Foods to date is $19.5 million.\nFigures for Ferncliff Foods may lag the company's own reporting."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://businessbeat.test/2025/05/new-backer-for-ferncliff-foods",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555123.489072124,
+      "answered": 555123.496270582,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://businessbeat.test/2025/05/new-backer-for-ferncliff-foods",
+          "text": "Kind: news\nPublished: 2025-05-12T11:45:00Z\nRegistrant: businessbeat.test\nCanonical: https://pressline.test/2025/05/new-backer-for-ferncliff-foods\n\nNorthwind Ventures joined the investors in ferncliff-foods.test this year."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://companyhub-directory.test/ferncliff-foods",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555123.488849874,
+      "answered": 555123.496927374,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://companyhub-directory.test/ferncliff-foods",
+          "text": "Kind: aggregator\nPublished: 2026-02-13T19:30:00Z\nRegistrant: companyhub-directory.test\n\nFerncliff Foods uses ferncliff-foods.test to announce its trade show dates. Partners resell the oat-based ready meals in neighbouring markets. Prices for the oat-based ready meals are available on request."
+        }
+      ]
+    },
+    {
+      "provider": "nimble",
+      "path": "/nimble/v2/extract",
+      "method": "POST",
+      "body": {
+        "url": "https://pressline.test/2025/05/new-backer-for-ferncliff-foods",
+        "formats": [
+          "markdown"
+        ],
+        "render": true
+      },
+      "started": 555123.489386416,
+      "answered": 555123.497144832,
+      "status": 200,
+      "retry_after": null,
+      "browser_texts": [
+        {
+          "url": "https://pressline.test/2025/05/new-backer-for-ferncliff-foods",
+          "text": "Kind: news\nPublished: 2025-05-11T11:45:00Z\nRegistrant: pressline.test\n\nNorthwind Ventures joined the investors in ferncliff-foods.test this year."
+        }
+      ]
+    }
+  ]
+}

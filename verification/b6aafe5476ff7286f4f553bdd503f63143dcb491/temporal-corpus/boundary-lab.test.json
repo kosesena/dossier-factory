@@ -1,0 +1,425 @@
+{
+  "domain": "boundary-lab.test",
+  "names": [
+    "Boundary Lab"
+  ],
+  "pages": [
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz.",
+      "kind": "own",
+      "published_at": "2025-01-02T00:30:00+02:00",
+      "true_from": "2024-02-29",
+      "epochs": [
+        0
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz.",
+      "kind": "own",
+      "published_at": "2025-01-02T00:30:00+02:00",
+      "true_from": "2023-02-29",
+      "epochs": [
+        1
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz.",
+      "kind": "own",
+      "published_at": "2025-01-01T23:30:00-02:00",
+      "true_from": null,
+      "epochs": [
+        2
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz.",
+      "kind": "own",
+      "published_at": "invalid",
+      "true_from": "2025-13-01",
+      "epochs": [
+        3
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz.\nBoundary Lab CFO: Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        4
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz.\rBoundary Lab CFO: Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        5
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz.\r\nBoundary Lab CFO: Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        6
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz.\u2028Boundary Lab CFO: Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        7
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        8
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        9
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        10
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CEO: Dana Ruiz xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        11
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab chief financial officer: Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        12
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CFO: Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        13
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab chief operating officer: Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        14
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab COO: Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        15
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab chief technology officer: Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        16
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CTO: Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        17
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CFO is not Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        18
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CFO Ana Silva and Dana Ruiz.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        19
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab works with Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        20
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CFOship belongs to Ana Silva.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        21
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    },
+    {
+      "url": "https://boundary-lab.test/facts",
+      "title": "Boundary Lab company leadership",
+      "text": "Boundary Lab CFO: Ana Silva.\nBoundary Lab CFO: Dana Ruiz.",
+      "kind": "own",
+      "published_at": null,
+      "true_from": null,
+      "epochs": [
+        22
+      ],
+      "facts": {},
+      "searchable": true,
+      "lineage": {
+        "registrant": "boundary-lab.test",
+        "canonical": null,
+        "first_published_by": null
+      }
+    }
+  ],
+  "research": {
+    "nimble": {}
+  }
+}

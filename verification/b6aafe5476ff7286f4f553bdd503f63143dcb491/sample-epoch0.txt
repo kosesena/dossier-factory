@@ -1,0 +1,888 @@
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ashgrove-solar.test fast terminal <=10s
+OK ashgrove-solar.test ready
+OK ashgrove-solar.test researched_at clock
+OK ashgrove-solar.test seven fields in order
+OK ashgrove-solar.test/legal_name candidate coverage
+OK ashgrove-solar.test/legal_name supported browser candidate
+OK ashgrove-solar.test/legal_name metadata
+OK ashgrove-solar.test/legal_name first supporting sentence
+OK ashgrove-solar.test/legal_name initial learned/retrieved
+OK ashgrove-solar.test/legal_name independent rank/status/times/citations
+OK ashgrove-solar.test/hq_city candidate coverage
+OK ashgrove-solar.test/hq_city independent rank/status/times/citations
+OK ashgrove-solar.test/ceo candidate coverage
+OK ashgrove-solar.test/ceo supported browser candidate
+OK ashgrove-solar.test/ceo metadata
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo initial learned/retrieved
+OK ashgrove-solar.test/ceo supported browser candidate
+OK ashgrove-solar.test/ceo metadata
+OK ashgrove-solar.test/ceo first supporting sentence
+OK ashgrove-solar.test/ceo initial learned/retrieved
+OK ashgrove-solar.test/ceo independent rank/status/times/citations
+OK ashgrove-solar.test/founded_year candidate coverage
+OK ashgrove-solar.test/founded_year supported browser candidate
+OK ashgrove-solar.test/founded_year metadata
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year initial learned/retrieved
+OK ashgrove-solar.test/founded_year supported browser candidate
+OK ashgrove-solar.test/founded_year metadata
+OK ashgrove-solar.test/founded_year first supporting sentence
+OK ashgrove-solar.test/founded_year initial learned/retrieved
+OK ashgrove-solar.test/founded_year independent rank/status/times/citations
+OK ashgrove-solar.test/headcount_range candidate coverage
+OK ashgrove-solar.test/headcount_range supported browser candidate
+OK ashgrove-solar.test/headcount_range metadata
+OK ashgrove-solar.test/headcount_range first supporting sentence
+OK ashgrove-solar.test/headcount_range initial learned/retrieved
+OK ashgrove-solar.test/headcount_range independent rank/status/times/citations
+OK ashgrove-solar.test/funding_total candidate coverage
+OK ashgrove-solar.test/funding_total supported browser candidate
+OK ashgrove-solar.test/funding_total metadata
+OK ashgrove-solar.test/funding_total first supporting sentence
+OK ashgrove-solar.test/funding_total initial learned/retrieved
+OK ashgrove-solar.test/funding_total independent rank/status/times/citations
+OK ashgrove-solar.test/executives candidate coverage
+OK ashgrove-solar.test/executives supported browser candidate
+OK ashgrove-solar.test/executives metadata
+OK ashgrove-solar.test/executives first supporting sentence
+OK ashgrove-solar.test/executives initial learned/retrieved
+OK ashgrove-solar.test/executives supported browser candidate
+OK ashgrove-solar.test/executives metadata
+OK ashgrove-solar.test/executives first supporting sentence
+OK ashgrove-solar.test/executives initial learned/retrieved
+OK ashgrove-solar.test/executives independent rank/status/times/citations
+OK ashgrove-solar.test research asks only six
+OK ashgrove-solar.test wire-derived prices equal external log
+OK ashgrove-solar.test spend<=80
+OK ashgrove-solar.test cumulative spent matches one-build external log
+OK ashgrove-solar.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK brightwater-labs.test fast terminal <=10s
+OK brightwater-labs.test ready
+OK brightwater-labs.test researched_at clock
+OK brightwater-labs.test seven fields in order
+OK brightwater-labs.test/legal_name candidate coverage
+OK brightwater-labs.test/legal_name supported browser candidate
+OK brightwater-labs.test/legal_name metadata
+OK brightwater-labs.test/legal_name first supporting sentence
+OK brightwater-labs.test/legal_name initial learned/retrieved
+OK brightwater-labs.test/legal_name supported browser candidate
+OK brightwater-labs.test/legal_name metadata
+OK brightwater-labs.test/legal_name first supporting sentence
+OK brightwater-labs.test/legal_name initial learned/retrieved
+OK brightwater-labs.test/legal_name independent rank/status/times/citations
+OK brightwater-labs.test/hq_city candidate coverage
+OK brightwater-labs.test/hq_city supported browser candidate
+OK brightwater-labs.test/hq_city metadata
+OK brightwater-labs.test/hq_city first supporting sentence
+OK brightwater-labs.test/hq_city initial learned/retrieved
+OK brightwater-labs.test/hq_city independent rank/status/times/citations
+OK brightwater-labs.test/ceo candidate coverage
+OK brightwater-labs.test/ceo supported browser candidate
+OK brightwater-labs.test/ceo metadata
+OK brightwater-labs.test/ceo first supporting sentence
+OK brightwater-labs.test/ceo initial learned/retrieved
+OK brightwater-labs.test/ceo independent rank/status/times/citations
+OK brightwater-labs.test/founded_year candidate coverage
+OK brightwater-labs.test/founded_year supported browser candidate
+OK brightwater-labs.test/founded_year metadata
+OK brightwater-labs.test/founded_year first supporting sentence
+OK brightwater-labs.test/founded_year initial learned/retrieved
+OK brightwater-labs.test/founded_year independent rank/status/times/citations
+OK brightwater-labs.test/headcount_range candidate coverage
+OK brightwater-labs.test/headcount_range supported browser candidate
+OK brightwater-labs.test/headcount_range metadata
+OK brightwater-labs.test/headcount_range first supporting sentence
+OK brightwater-labs.test/headcount_range initial learned/retrieved
+OK brightwater-labs.test/headcount_range supported browser candidate
+OK brightwater-labs.test/headcount_range metadata
+OK brightwater-labs.test/headcount_range first supporting sentence
+OK brightwater-labs.test/headcount_range initial learned/retrieved
+OK brightwater-labs.test/headcount_range independent rank/status/times/citations
+OK brightwater-labs.test/funding_total candidate coverage
+OK brightwater-labs.test/funding_total supported browser candidate
+OK brightwater-labs.test/funding_total metadata
+OK brightwater-labs.test/funding_total first supporting sentence
+OK brightwater-labs.test/funding_total initial learned/retrieved
+OK brightwater-labs.test/funding_total independent rank/status/times/citations
+OK brightwater-labs.test/executives candidate coverage
+OK brightwater-labs.test/executives supported browser candidate
+OK brightwater-labs.test/executives metadata
+OK brightwater-labs.test/executives first supporting sentence
+OK brightwater-labs.test/executives initial learned/retrieved
+OK brightwater-labs.test/executives independent rank/status/times/citations
+OK brightwater-labs.test research asks only six
+OK brightwater-labs.test wire-derived prices equal external log
+OK brightwater-labs.test spend<=80
+OK brightwater-labs.test cumulative spent matches one-build external log
+OK brightwater-labs.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK corvid-security.test fast terminal <=10s
+OK corvid-security.test ready
+OK corvid-security.test researched_at clock
+OK corvid-security.test seven fields in order
+OK corvid-security.test/legal_name candidate coverage
+OK corvid-security.test/legal_name supported browser candidate
+OK corvid-security.test/legal_name metadata
+OK corvid-security.test/legal_name first supporting sentence
+OK corvid-security.test/legal_name initial learned/retrieved
+OK corvid-security.test/legal_name supported browser candidate
+OK corvid-security.test/legal_name metadata
+OK corvid-security.test/legal_name first supporting sentence
+OK corvid-security.test/legal_name initial learned/retrieved
+OK corvid-security.test/legal_name independent rank/status/times/citations
+OK corvid-security.test/hq_city candidate coverage
+OK corvid-security.test/hq_city supported browser candidate
+OK corvid-security.test/hq_city metadata
+OK corvid-security.test/hq_city first supporting sentence
+OK corvid-security.test/hq_city initial learned/retrieved
+OK corvid-security.test/hq_city independent rank/status/times/citations
+OK corvid-security.test/ceo candidate coverage
+OK corvid-security.test/ceo supported browser candidate
+OK corvid-security.test/ceo metadata
+OK corvid-security.test/ceo first supporting sentence
+OK corvid-security.test/ceo initial learned/retrieved
+OK corvid-security.test/ceo independent rank/status/times/citations
+OK corvid-security.test/founded_year candidate coverage
+OK corvid-security.test/founded_year supported browser candidate
+OK corvid-security.test/founded_year metadata
+OK corvid-security.test/founded_year first supporting sentence
+OK corvid-security.test/founded_year initial learned/retrieved
+OK corvid-security.test/founded_year supported browser candidate
+OK corvid-security.test/founded_year metadata
+OK corvid-security.test/founded_year first supporting sentence
+OK corvid-security.test/founded_year initial learned/retrieved
+OK corvid-security.test/founded_year independent rank/status/times/citations
+OK corvid-security.test/headcount_range candidate coverage
+OK corvid-security.test/headcount_range supported browser candidate
+OK corvid-security.test/headcount_range metadata
+OK corvid-security.test/headcount_range first supporting sentence
+OK corvid-security.test/headcount_range initial learned/retrieved
+OK corvid-security.test/headcount_range independent rank/status/times/citations
+OK corvid-security.test/funding_total candidate coverage
+OK corvid-security.test/funding_total supported browser candidate
+OK corvid-security.test/funding_total metadata
+OK corvid-security.test/funding_total first supporting sentence
+OK corvid-security.test/funding_total initial learned/retrieved
+OK corvid-security.test/funding_total independent rank/status/times/citations
+OK corvid-security.test/executives candidate coverage
+OK corvid-security.test/executives supported browser candidate
+OK corvid-security.test/executives metadata
+OK corvid-security.test/executives first supporting sentence
+OK corvid-security.test/executives initial learned/retrieved
+OK corvid-security.test/executives supported browser candidate
+OK corvid-security.test/executives metadata
+OK corvid-security.test/executives first supporting sentence
+OK corvid-security.test/executives initial learned/retrieved
+OK corvid-security.test/executives independent rank/status/times/citations
+OK corvid-security.test research asks only six
+OK corvid-security.test wire-derived prices equal external log
+OK corvid-security.test spend<=80
+OK corvid-security.test cumulative spent matches one-build external log
+OK corvid-security.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ferncliff-foods.test fast terminal <=10s
+OK ferncliff-foods.test ready
+OK ferncliff-foods.test researched_at clock
+OK ferncliff-foods.test seven fields in order
+OK ferncliff-foods.test/legal_name candidate coverage
+OK ferncliff-foods.test/legal_name supported browser candidate
+OK ferncliff-foods.test/legal_name metadata
+OK ferncliff-foods.test/legal_name first supporting sentence
+OK ferncliff-foods.test/legal_name initial learned/retrieved
+OK ferncliff-foods.test/legal_name independent rank/status/times/citations
+OK ferncliff-foods.test/hq_city candidate coverage
+OK ferncliff-foods.test/hq_city independent rank/status/times/citations
+OK ferncliff-foods.test/ceo candidate coverage
+OK ferncliff-foods.test/ceo supported browser candidate
+OK ferncliff-foods.test/ceo metadata
+OK ferncliff-foods.test/ceo first supporting sentence
+OK ferncliff-foods.test/ceo initial learned/retrieved
+OK ferncliff-foods.test/ceo supported browser candidate
+OK ferncliff-foods.test/ceo metadata
+OK ferncliff-foods.test/ceo first supporting sentence
+OK ferncliff-foods.test/ceo initial learned/retrieved
+OK ferncliff-foods.test/ceo independent rank/status/times/citations
+OK ferncliff-foods.test/founded_year candidate coverage
+OK ferncliff-foods.test/founded_year supported browser candidate
+OK ferncliff-foods.test/founded_year metadata
+OK ferncliff-foods.test/founded_year first supporting sentence
+OK ferncliff-foods.test/founded_year initial learned/retrieved
+OK ferncliff-foods.test/founded_year supported browser candidate
+OK ferncliff-foods.test/founded_year metadata
+OK ferncliff-foods.test/founded_year first supporting sentence
+OK ferncliff-foods.test/founded_year initial learned/retrieved
+OK ferncliff-foods.test/founded_year independent rank/status/times/citations
+OK ferncliff-foods.test/headcount_range candidate coverage
+OK ferncliff-foods.test/headcount_range supported browser candidate
+OK ferncliff-foods.test/headcount_range metadata
+OK ferncliff-foods.test/headcount_range first supporting sentence
+OK ferncliff-foods.test/headcount_range initial learned/retrieved
+OK ferncliff-foods.test/headcount_range supported browser candidate
+OK ferncliff-foods.test/headcount_range metadata
+OK ferncliff-foods.test/headcount_range first supporting sentence
+OK ferncliff-foods.test/headcount_range initial learned/retrieved
+OK ferncliff-foods.test/headcount_range independent rank/status/times/citations
+OK ferncliff-foods.test/funding_total candidate coverage
+OK ferncliff-foods.test/funding_total supported browser candidate
+OK ferncliff-foods.test/funding_total metadata
+OK ferncliff-foods.test/funding_total first supporting sentence
+OK ferncliff-foods.test/funding_total initial learned/retrieved
+OK ferncliff-foods.test/funding_total supported browser candidate
+OK ferncliff-foods.test/funding_total metadata
+OK ferncliff-foods.test/funding_total first supporting sentence
+OK ferncliff-foods.test/funding_total initial learned/retrieved
+OK ferncliff-foods.test/funding_total independent rank/status/times/citations
+OK ferncliff-foods.test/executives candidate coverage
+OK ferncliff-foods.test/executives supported browser candidate
+OK ferncliff-foods.test/executives metadata
+OK ferncliff-foods.test/executives first supporting sentence
+OK ferncliff-foods.test/executives initial learned/retrieved
+OK ferncliff-foods.test/executives supported browser candidate
+OK ferncliff-foods.test/executives metadata
+OK ferncliff-foods.test/executives first supporting sentence
+OK ferncliff-foods.test/executives initial learned/retrieved
+OK ferncliff-foods.test/executives supported browser candidate
+OK ferncliff-foods.test/executives metadata
+OK ferncliff-foods.test/executives first supporting sentence
+OK ferncliff-foods.test/executives initial learned/retrieved
+OK ferncliff-foods.test/executives supported browser candidate
+OK ferncliff-foods.test/executives metadata
+OK ferncliff-foods.test/executives first supporting sentence
+OK ferncliff-foods.test/executives initial learned/retrieved
+OK ferncliff-foods.test/executives independent rank/status/times/citations
+OK ferncliff-foods.test research asks only six
+OK ferncliff-foods.test wire-derived prices equal external log
+OK ferncliff-foods.test spend<=80
+OK ferncliff-foods.test cumulative spent matches one-build external log
+OK ferncliff-foods.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK halvorsen-robotics.test fast terminal <=10s
+OK halvorsen-robotics.test ready
+OK halvorsen-robotics.test researched_at clock
+OK halvorsen-robotics.test seven fields in order
+OK halvorsen-robotics.test/legal_name candidate coverage
+OK halvorsen-robotics.test/legal_name supported browser candidate
+OK halvorsen-robotics.test/legal_name metadata
+OK halvorsen-robotics.test/legal_name first supporting sentence
+OK halvorsen-robotics.test/legal_name initial learned/retrieved
+OK halvorsen-robotics.test/legal_name supported browser candidate
+OK halvorsen-robotics.test/legal_name metadata
+OK halvorsen-robotics.test/legal_name first supporting sentence
+OK halvorsen-robotics.test/legal_name initial learned/retrieved
+OK halvorsen-robotics.test/legal_name independent rank/status/times/citations
+OK halvorsen-robotics.test/hq_city candidate coverage
+OK halvorsen-robotics.test/hq_city supported browser candidate
+OK halvorsen-robotics.test/hq_city metadata
+OK halvorsen-robotics.test/hq_city first supporting sentence
+OK halvorsen-robotics.test/hq_city initial learned/retrieved
+OK halvorsen-robotics.test/hq_city supported browser candidate
+OK halvorsen-robotics.test/hq_city metadata
+OK halvorsen-robotics.test/hq_city first supporting sentence
+OK halvorsen-robotics.test/hq_city initial learned/retrieved
+OK halvorsen-robotics.test/hq_city independent rank/status/times/citations
+OK halvorsen-robotics.test/ceo candidate coverage
+OK halvorsen-robotics.test/ceo supported browser candidate
+OK halvorsen-robotics.test/ceo metadata
+OK halvorsen-robotics.test/ceo first supporting sentence
+OK halvorsen-robotics.test/ceo initial learned/retrieved
+OK halvorsen-robotics.test/ceo independent rank/status/times/citations
+OK halvorsen-robotics.test/founded_year candidate coverage
+OK halvorsen-robotics.test/founded_year supported browser candidate
+OK halvorsen-robotics.test/founded_year metadata
+OK halvorsen-robotics.test/founded_year first supporting sentence
+OK halvorsen-robotics.test/founded_year initial learned/retrieved
+OK halvorsen-robotics.test/founded_year independent rank/status/times/citations
+OK halvorsen-robotics.test/headcount_range candidate coverage
+OK halvorsen-robotics.test/headcount_range supported browser candidate
+OK halvorsen-robotics.test/headcount_range metadata
+OK halvorsen-robotics.test/headcount_range first supporting sentence
+OK halvorsen-robotics.test/headcount_range initial learned/retrieved
+OK halvorsen-robotics.test/headcount_range independent rank/status/times/citations
+OK halvorsen-robotics.test/funding_total candidate coverage
+OK halvorsen-robotics.test/funding_total supported browser candidate
+OK halvorsen-robotics.test/funding_total metadata
+OK halvorsen-robotics.test/funding_total first supporting sentence
+OK halvorsen-robotics.test/funding_total initial learned/retrieved
+OK halvorsen-robotics.test/funding_total independent rank/status/times/citations
+OK halvorsen-robotics.test/executives candidate coverage
+OK halvorsen-robotics.test/executives supported browser candidate
+OK halvorsen-robotics.test/executives metadata
+OK halvorsen-robotics.test/executives first supporting sentence
+OK halvorsen-robotics.test/executives initial learned/retrieved
+OK halvorsen-robotics.test/executives independent rank/status/times/citations
+OK halvorsen-robotics.test research asks only six
+OK halvorsen-robotics.test wire-derived prices equal external log
+OK halvorsen-robotics.test spend<=80
+OK halvorsen-robotics.test cumulative spent matches one-build external log
+OK halvorsen-robotics.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK larkspur-health.test fast terminal <=10s
+OK larkspur-health.test ready
+OK larkspur-health.test researched_at clock
+OK larkspur-health.test seven fields in order
+OK larkspur-health.test/legal_name candidate coverage
+OK larkspur-health.test/legal_name supported browser candidate
+OK larkspur-health.test/legal_name metadata
+OK larkspur-health.test/legal_name first supporting sentence
+OK larkspur-health.test/legal_name initial learned/retrieved
+OK larkspur-health.test/legal_name supported browser candidate
+OK larkspur-health.test/legal_name metadata
+OK larkspur-health.test/legal_name first supporting sentence
+OK larkspur-health.test/legal_name initial learned/retrieved
+OK larkspur-health.test/legal_name independent rank/status/times/citations
+OK larkspur-health.test/hq_city candidate coverage
+OK larkspur-health.test/hq_city supported browser candidate
+OK larkspur-health.test/hq_city metadata
+OK larkspur-health.test/hq_city first supporting sentence
+OK larkspur-health.test/hq_city initial learned/retrieved
+OK larkspur-health.test/hq_city supported browser candidate
+OK larkspur-health.test/hq_city metadata
+OK larkspur-health.test/hq_city first supporting sentence
+OK larkspur-health.test/hq_city initial learned/retrieved
+OK larkspur-health.test/hq_city independent rank/status/times/citations
+OK larkspur-health.test/ceo candidate coverage
+OK larkspur-health.test/ceo supported browser candidate
+OK larkspur-health.test/ceo metadata
+OK larkspur-health.test/ceo first supporting sentence
+OK larkspur-health.test/ceo initial learned/retrieved
+OK larkspur-health.test/ceo independent rank/status/times/citations
+OK larkspur-health.test/founded_year candidate coverage
+OK larkspur-health.test/founded_year supported browser candidate
+OK larkspur-health.test/founded_year metadata
+OK larkspur-health.test/founded_year first supporting sentence
+OK larkspur-health.test/founded_year initial learned/retrieved
+OK larkspur-health.test/founded_year independent rank/status/times/citations
+OK larkspur-health.test/headcount_range candidate coverage
+OK larkspur-health.test/headcount_range supported browser candidate
+OK larkspur-health.test/headcount_range metadata
+OK larkspur-health.test/headcount_range first supporting sentence
+OK larkspur-health.test/headcount_range initial learned/retrieved
+OK larkspur-health.test/headcount_range supported browser candidate
+OK larkspur-health.test/headcount_range metadata
+OK larkspur-health.test/headcount_range first supporting sentence
+OK larkspur-health.test/headcount_range initial learned/retrieved
+OK larkspur-health.test/headcount_range independent rank/status/times/citations
+OK larkspur-health.test/funding_total candidate coverage
+OK larkspur-health.test/funding_total supported browser candidate
+OK larkspur-health.test/funding_total metadata
+OK larkspur-health.test/funding_total first supporting sentence
+OK larkspur-health.test/funding_total initial learned/retrieved
+OK larkspur-health.test/funding_total supported browser candidate
+OK larkspur-health.test/funding_total metadata
+OK larkspur-health.test/funding_total first supporting sentence
+OK larkspur-health.test/funding_total initial learned/retrieved
+OK larkspur-health.test/funding_total independent rank/status/times/citations
+OK larkspur-health.test/executives candidate coverage
+OK larkspur-health.test/executives supported browser candidate
+OK larkspur-health.test/executives metadata
+OK larkspur-health.test/executives first supporting sentence
+OK larkspur-health.test/executives initial learned/retrieved
+OK larkspur-health.test/executives supported browser candidate
+OK larkspur-health.test/executives metadata
+OK larkspur-health.test/executives first supporting sentence
+OK larkspur-health.test/executives initial learned/retrieved
+OK larkspur-health.test/executives supported browser candidate
+OK larkspur-health.test/executives metadata
+OK larkspur-health.test/executives first supporting sentence
+OK larkspur-health.test/executives initial learned/retrieved
+OK larkspur-health.test/executives independent rank/status/times/citations
+OK larkspur-health.test research asks only six
+OK larkspur-health.test wire-derived prices equal external log
+OK larkspur-health.test spend<=80
+OK larkspur-health.test cumulative spent matches one-build external log
+OK larkspur-health.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK mosaic-freight.test fast terminal <=10s
+OK mosaic-freight.test ready
+OK mosaic-freight.test researched_at clock
+OK mosaic-freight.test seven fields in order
+OK mosaic-freight.test/legal_name candidate coverage
+OK mosaic-freight.test/legal_name supported browser candidate
+OK mosaic-freight.test/legal_name metadata
+OK mosaic-freight.test/legal_name first supporting sentence
+OK mosaic-freight.test/legal_name initial learned/retrieved
+OK mosaic-freight.test/legal_name independent rank/status/times/citations
+OK mosaic-freight.test/hq_city candidate coverage
+OK mosaic-freight.test/hq_city supported browser candidate
+OK mosaic-freight.test/hq_city metadata
+OK mosaic-freight.test/hq_city first supporting sentence
+OK mosaic-freight.test/hq_city initial learned/retrieved
+OK mosaic-freight.test/hq_city supported browser candidate
+OK mosaic-freight.test/hq_city metadata
+OK mosaic-freight.test/hq_city first supporting sentence
+OK mosaic-freight.test/hq_city initial learned/retrieved
+OK mosaic-freight.test/hq_city independent rank/status/times/citations
+OK mosaic-freight.test/ceo candidate coverage
+OK mosaic-freight.test/ceo supported browser candidate
+OK mosaic-freight.test/ceo metadata
+OK mosaic-freight.test/ceo first supporting sentence
+OK mosaic-freight.test/ceo initial learned/retrieved
+OK mosaic-freight.test/ceo independent rank/status/times/citations
+OK mosaic-freight.test/founded_year candidate coverage
+OK mosaic-freight.test/founded_year supported browser candidate
+OK mosaic-freight.test/founded_year metadata
+OK mosaic-freight.test/founded_year first supporting sentence
+OK mosaic-freight.test/founded_year initial learned/retrieved
+OK mosaic-freight.test/founded_year supported browser candidate
+OK mosaic-freight.test/founded_year metadata
+OK mosaic-freight.test/founded_year first supporting sentence
+OK mosaic-freight.test/founded_year initial learned/retrieved
+OK mosaic-freight.test/founded_year independent rank/status/times/citations
+OK mosaic-freight.test/headcount_range candidate coverage
+OK mosaic-freight.test/headcount_range supported browser candidate
+OK mosaic-freight.test/headcount_range metadata
+OK mosaic-freight.test/headcount_range first supporting sentence
+OK mosaic-freight.test/headcount_range initial learned/retrieved
+OK mosaic-freight.test/headcount_range independent rank/status/times/citations
+OK mosaic-freight.test/funding_total candidate coverage
+OK mosaic-freight.test/funding_total supported browser candidate
+OK mosaic-freight.test/funding_total metadata
+OK mosaic-freight.test/funding_total first supporting sentence
+OK mosaic-freight.test/funding_total initial learned/retrieved
+OK mosaic-freight.test/funding_total supported browser candidate
+OK mosaic-freight.test/funding_total metadata
+OK mosaic-freight.test/funding_total first supporting sentence
+OK mosaic-freight.test/funding_total initial learned/retrieved
+OK mosaic-freight.test/funding_total independent rank/status/times/citations
+OK mosaic-freight.test/executives candidate coverage
+OK mosaic-freight.test/executives supported browser candidate
+OK mosaic-freight.test/executives metadata
+OK mosaic-freight.test/executives first supporting sentence
+OK mosaic-freight.test/executives initial learned/retrieved
+OK mosaic-freight.test/executives independent rank/status/times/citations
+OK mosaic-freight.test research asks only six
+OK mosaic-freight.test wire-derived prices equal external log
+OK mosaic-freight.test spend<=80
+OK mosaic-freight.test cumulative spent matches one-build external log
+OK mosaic-freight.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK ostrava-mobility.test fast terminal <=10s
+OK ostrava-mobility.test ready
+OK ostrava-mobility.test researched_at clock
+OK ostrava-mobility.test seven fields in order
+OK ostrava-mobility.test/legal_name candidate coverage
+OK ostrava-mobility.test/legal_name supported browser candidate
+OK ostrava-mobility.test/legal_name metadata
+OK ostrava-mobility.test/legal_name first supporting sentence
+OK ostrava-mobility.test/legal_name initial learned/retrieved
+OK ostrava-mobility.test/legal_name supported browser candidate
+OK ostrava-mobility.test/legal_name metadata
+OK ostrava-mobility.test/legal_name first supporting sentence
+OK ostrava-mobility.test/legal_name initial learned/retrieved
+OK ostrava-mobility.test/legal_name independent rank/status/times/citations
+OK ostrava-mobility.test/hq_city candidate coverage
+OK ostrava-mobility.test/hq_city supported browser candidate
+OK ostrava-mobility.test/hq_city metadata
+OK ostrava-mobility.test/hq_city first supporting sentence
+OK ostrava-mobility.test/hq_city initial learned/retrieved
+OK ostrava-mobility.test/hq_city independent rank/status/times/citations
+OK ostrava-mobility.test/ceo candidate coverage
+OK ostrava-mobility.test/ceo supported browser candidate
+OK ostrava-mobility.test/ceo metadata
+OK ostrava-mobility.test/ceo first supporting sentence
+OK ostrava-mobility.test/ceo initial learned/retrieved
+OK ostrava-mobility.test/ceo supported browser candidate
+OK ostrava-mobility.test/ceo metadata
+OK ostrava-mobility.test/ceo first supporting sentence
+OK ostrava-mobility.test/ceo initial learned/retrieved
+OK ostrava-mobility.test/ceo independent rank/status/times/citations
+OK ostrava-mobility.test/founded_year candidate coverage
+OK ostrava-mobility.test/founded_year supported browser candidate
+OK ostrava-mobility.test/founded_year metadata
+OK ostrava-mobility.test/founded_year first supporting sentence
+OK ostrava-mobility.test/founded_year initial learned/retrieved
+OK ostrava-mobility.test/founded_year independent rank/status/times/citations
+OK ostrava-mobility.test/headcount_range candidate coverage
+OK ostrava-mobility.test/headcount_range supported browser candidate
+OK ostrava-mobility.test/headcount_range metadata
+OK ostrava-mobility.test/headcount_range first supporting sentence
+OK ostrava-mobility.test/headcount_range initial learned/retrieved
+OK ostrava-mobility.test/headcount_range independent rank/status/times/citations
+OK ostrava-mobility.test/funding_total candidate coverage
+OK ostrava-mobility.test/funding_total supported browser candidate
+OK ostrava-mobility.test/funding_total metadata
+OK ostrava-mobility.test/funding_total first supporting sentence
+OK ostrava-mobility.test/funding_total initial learned/retrieved
+OK ostrava-mobility.test/funding_total independent rank/status/times/citations
+OK ostrava-mobility.test/executives candidate coverage
+OK ostrava-mobility.test/executives supported browser candidate
+OK ostrava-mobility.test/executives metadata
+OK ostrava-mobility.test/executives first supporting sentence
+OK ostrava-mobility.test/executives initial learned/retrieved
+OK ostrava-mobility.test/executives supported browser candidate
+OK ostrava-mobility.test/executives metadata
+OK ostrava-mobility.test/executives first supporting sentence
+OK ostrava-mobility.test/executives initial learned/retrieved
+OK ostrava-mobility.test/executives supported browser candidate
+OK ostrava-mobility.test/executives metadata
+OK ostrava-mobility.test/executives first supporting sentence
+OK ostrava-mobility.test/executives initial learned/retrieved
+OK ostrava-mobility.test/executives independent rank/status/times/citations
+OK ostrava-mobility.test research asks only six
+OK ostrava-mobility.test wire-derived prices equal external log
+OK ostrava-mobility.test spend<=80
+OK ostrava-mobility.test cumulative spent matches one-build external log
+OK ostrava-mobility.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK pemberton-analytics.test fast terminal <=10s
+OK pemberton-analytics.test ready
+OK pemberton-analytics.test researched_at clock
+OK pemberton-analytics.test seven fields in order
+OK pemberton-analytics.test/legal_name candidate coverage
+OK pemberton-analytics.test/legal_name supported browser candidate
+OK pemberton-analytics.test/legal_name metadata
+OK pemberton-analytics.test/legal_name first supporting sentence
+OK pemberton-analytics.test/legal_name initial learned/retrieved
+OK pemberton-analytics.test/legal_name independent rank/status/times/citations
+OK pemberton-analytics.test/hq_city candidate coverage
+OK pemberton-analytics.test/hq_city supported browser candidate
+OK pemberton-analytics.test/hq_city metadata
+OK pemberton-analytics.test/hq_city first supporting sentence
+OK pemberton-analytics.test/hq_city initial learned/retrieved
+OK pemberton-analytics.test/hq_city independent rank/status/times/citations
+OK pemberton-analytics.test/ceo candidate coverage
+OK pemberton-analytics.test/ceo supported browser candidate
+OK pemberton-analytics.test/ceo metadata
+OK pemberton-analytics.test/ceo first supporting sentence
+OK pemberton-analytics.test/ceo initial learned/retrieved
+OK pemberton-analytics.test/ceo supported browser candidate
+OK pemberton-analytics.test/ceo metadata
+OK pemberton-analytics.test/ceo first supporting sentence
+OK pemberton-analytics.test/ceo initial learned/retrieved
+OK pemberton-analytics.test/ceo independent rank/status/times/citations
+OK pemberton-analytics.test/founded_year candidate coverage
+OK pemberton-analytics.test/founded_year supported browser candidate
+OK pemberton-analytics.test/founded_year metadata
+OK pemberton-analytics.test/founded_year first supporting sentence
+OK pemberton-analytics.test/founded_year initial learned/retrieved
+OK pemberton-analytics.test/founded_year independent rank/status/times/citations
+OK pemberton-analytics.test/headcount_range candidate coverage
+OK pemberton-analytics.test/headcount_range supported browser candidate
+OK pemberton-analytics.test/headcount_range metadata
+OK pemberton-analytics.test/headcount_range first supporting sentence
+OK pemberton-analytics.test/headcount_range initial learned/retrieved
+OK pemberton-analytics.test/headcount_range independent rank/status/times/citations
+OK pemberton-analytics.test/funding_total candidate coverage
+OK pemberton-analytics.test/funding_total supported browser candidate
+OK pemberton-analytics.test/funding_total metadata
+OK pemberton-analytics.test/funding_total first supporting sentence
+OK pemberton-analytics.test/funding_total initial learned/retrieved
+OK pemberton-analytics.test/funding_total independent rank/status/times/citations
+OK pemberton-analytics.test/executives candidate coverage
+OK pemberton-analytics.test/executives supported browser candidate
+OK pemberton-analytics.test/executives metadata
+OK pemberton-analytics.test/executives first supporting sentence
+OK pemberton-analytics.test/executives initial learned/retrieved
+OK pemberton-analytics.test/executives supported browser candidate
+OK pemberton-analytics.test/executives metadata
+OK pemberton-analytics.test/executives first supporting sentence
+OK pemberton-analytics.test/executives initial learned/retrieved
+OK pemberton-analytics.test/executives supported browser candidate
+OK pemberton-analytics.test/executives metadata
+OK pemberton-analytics.test/executives first supporting sentence
+OK pemberton-analytics.test/executives initial learned/retrieved
+OK pemberton-analytics.test/executives independent rank/status/times/citations
+OK pemberton-analytics.test research asks only six
+OK pemberton-analytics.test wire-derived prices equal external log
+OK pemberton-analytics.test spend<=80
+OK pemberton-analytics.test cumulative spent matches one-build external log
+OK pemberton-analytics.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK quillmate.test fast terminal <=10s
+OK quillmate.test ready
+OK quillmate.test researched_at clock
+OK quillmate.test seven fields in order
+OK quillmate.test/legal_name candidate coverage
+OK quillmate.test/legal_name supported browser candidate
+OK quillmate.test/legal_name metadata
+OK quillmate.test/legal_name first supporting sentence
+OK quillmate.test/legal_name initial learned/retrieved
+OK quillmate.test/legal_name supported browser candidate
+OK quillmate.test/legal_name metadata
+OK quillmate.test/legal_name first supporting sentence
+OK quillmate.test/legal_name initial learned/retrieved
+OK quillmate.test/legal_name independent rank/status/times/citations
+OK quillmate.test/hq_city candidate coverage
+OK quillmate.test/hq_city supported browser candidate
+OK quillmate.test/hq_city metadata
+OK quillmate.test/hq_city first supporting sentence
+OK quillmate.test/hq_city initial learned/retrieved
+OK quillmate.test/hq_city independent rank/status/times/citations
+OK quillmate.test/ceo candidate coverage
+OK quillmate.test/ceo independent rank/status/times/citations
+OK quillmate.test/founded_year candidate coverage
+OK quillmate.test/founded_year supported browser candidate
+OK quillmate.test/founded_year metadata
+OK quillmate.test/founded_year first supporting sentence
+OK quillmate.test/founded_year initial learned/retrieved
+OK quillmate.test/founded_year independent rank/status/times/citations
+OK quillmate.test/headcount_range candidate coverage
+OK quillmate.test/headcount_range supported browser candidate
+OK quillmate.test/headcount_range metadata
+OK quillmate.test/headcount_range first supporting sentence
+OK quillmate.test/headcount_range initial learned/retrieved
+OK quillmate.test/headcount_range independent rank/status/times/citations
+OK quillmate.test/funding_total candidate coverage
+OK quillmate.test/funding_total supported browser candidate
+OK quillmate.test/funding_total metadata
+OK quillmate.test/funding_total first supporting sentence
+OK quillmate.test/funding_total initial learned/retrieved
+OK quillmate.test/funding_total supported browser candidate
+OK quillmate.test/funding_total metadata
+OK quillmate.test/funding_total first supporting sentence
+OK quillmate.test/funding_total initial learned/retrieved
+OK quillmate.test/funding_total supported browser candidate
+OK quillmate.test/funding_total metadata
+OK quillmate.test/funding_total first supporting sentence
+OK quillmate.test/funding_total initial learned/retrieved
+OK quillmate.test/funding_total independent rank/status/times/citations
+OK quillmate.test/executives candidate coverage
+OK quillmate.test/executives supported browser candidate
+OK quillmate.test/executives metadata
+OK quillmate.test/executives first supporting sentence
+OK quillmate.test/executives initial learned/retrieved
+OK quillmate.test/executives supported browser candidate
+OK quillmate.test/executives metadata
+OK quillmate.test/executives first supporting sentence
+OK quillmate.test/executives initial learned/retrieved
+OK quillmate.test/executives supported browser candidate
+OK quillmate.test/executives metadata
+OK quillmate.test/executives first supporting sentence
+OK quillmate.test/executives initial learned/retrieved
+OK quillmate.test/executives independent rank/status/times/citations
+OK quillmate.test research asks only six
+OK quillmate.test wire-derived prices equal external log
+OK quillmate.test spend<=80
+OK quillmate.test cumulative spent matches one-build external log
+OK quillmate.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK tidemark-energy.test fast terminal <=10s
+OK tidemark-energy.test ready
+OK tidemark-energy.test researched_at clock
+OK tidemark-energy.test seven fields in order
+OK tidemark-energy.test/legal_name candidate coverage
+OK tidemark-energy.test/legal_name supported browser candidate
+OK tidemark-energy.test/legal_name metadata
+OK tidemark-energy.test/legal_name first supporting sentence
+OK tidemark-energy.test/legal_name initial learned/retrieved
+OK tidemark-energy.test/legal_name independent rank/status/times/citations
+OK tidemark-energy.test/hq_city candidate coverage
+OK tidemark-energy.test/hq_city supported browser candidate
+OK tidemark-energy.test/hq_city metadata
+OK tidemark-energy.test/hq_city first supporting sentence
+OK tidemark-energy.test/hq_city initial learned/retrieved
+OK tidemark-energy.test/hq_city independent rank/status/times/citations
+OK tidemark-energy.test/ceo candidate coverage
+OK tidemark-energy.test/ceo supported browser candidate
+OK tidemark-energy.test/ceo metadata
+OK tidemark-energy.test/ceo first supporting sentence
+OK tidemark-energy.test/ceo initial learned/retrieved
+OK tidemark-energy.test/ceo supported browser candidate
+OK tidemark-energy.test/ceo metadata
+OK tidemark-energy.test/ceo first supporting sentence
+OK tidemark-energy.test/ceo initial learned/retrieved
+OK tidemark-energy.test/ceo supported browser candidate
+OK tidemark-energy.test/ceo metadata
+OK tidemark-energy.test/ceo first supporting sentence
+OK tidemark-energy.test/ceo initial learned/retrieved
+OK tidemark-energy.test/ceo supported browser candidate
+OK tidemark-energy.test/ceo metadata
+OK tidemark-energy.test/ceo first supporting sentence
+OK tidemark-energy.test/ceo initial learned/retrieved
+OK tidemark-energy.test/ceo independent rank/status/times/citations
+OK tidemark-energy.test/founded_year candidate coverage
+OK tidemark-energy.test/founded_year supported browser candidate
+OK tidemark-energy.test/founded_year metadata
+OK tidemark-energy.test/founded_year first supporting sentence
+OK tidemark-energy.test/founded_year initial learned/retrieved
+OK tidemark-energy.test/founded_year independent rank/status/times/citations
+OK tidemark-energy.test/headcount_range candidate coverage
+OK tidemark-energy.test/headcount_range supported browser candidate
+OK tidemark-energy.test/headcount_range metadata
+OK tidemark-energy.test/headcount_range first supporting sentence
+OK tidemark-energy.test/headcount_range initial learned/retrieved
+OK tidemark-energy.test/headcount_range supported browser candidate
+OK tidemark-energy.test/headcount_range metadata
+OK tidemark-energy.test/headcount_range first supporting sentence
+OK tidemark-energy.test/headcount_range initial learned/retrieved
+OK tidemark-energy.test/headcount_range independent rank/status/times/citations
+OK tidemark-energy.test/funding_total candidate coverage
+OK tidemark-energy.test/funding_total supported browser candidate
+OK tidemark-energy.test/funding_total metadata
+OK tidemark-energy.test/funding_total first supporting sentence
+OK tidemark-energy.test/funding_total initial learned/retrieved
+OK tidemark-energy.test/funding_total independent rank/status/times/citations
+OK tidemark-energy.test/executives candidate coverage
+OK tidemark-energy.test/executives supported browser candidate
+OK tidemark-energy.test/executives metadata
+OK tidemark-energy.test/executives first supporting sentence
+OK tidemark-energy.test/executives initial learned/retrieved
+OK tidemark-energy.test/executives supported browser candidate
+OK tidemark-energy.test/executives metadata
+OK tidemark-energy.test/executives first supporting sentence
+OK tidemark-energy.test/executives initial learned/retrieved
+OK tidemark-energy.test/executives supported browser candidate
+OK tidemark-energy.test/executives metadata
+OK tidemark-energy.test/executives first supporting sentence
+OK tidemark-energy.test/executives initial learned/retrieved
+OK tidemark-energy.test/executives supported browser candidate
+OK tidemark-energy.test/executives metadata
+OK tidemark-energy.test/executives first supporting sentence
+OK tidemark-energy.test/executives initial learned/retrieved
+OK tidemark-energy.test/executives independent rank/status/times/citations
+OK tidemark-energy.test research asks only six
+OK tidemark-energy.test wire-derived prices equal external log
+OK tidemark-energy.test spend<=80
+OK tidemark-energy.test cumulative spent matches one-build external log
+OK tidemark-energy.test exactly one successful domain search
+OK POST /_test/reset status 204
+OK POST /_test/reset timeout
+OK POST /_mock/reset status 204
+OK POST /_mock/reset timeout
+OK POST /auth/login status 200
+OK POST /auth/login timeout
+OK POST /dossiers status 202
+OK POST /dossiers timeout
+OK windrush-bakery.test fast terminal <=10s
+OK windrush-bakery.test ready
+OK windrush-bakery.test researched_at clock
+OK windrush-bakery.test seven fields in order
+OK windrush-bakery.test/legal_name candidate coverage
+OK windrush-bakery.test/legal_name supported browser candidate
+OK windrush-bakery.test/legal_name metadata
+OK windrush-bakery.test/legal_name first supporting sentence
+OK windrush-bakery.test/legal_name initial learned/retrieved
+OK windrush-bakery.test/legal_name supported browser candidate
+OK windrush-bakery.test/legal_name metadata
+OK windrush-bakery.test/legal_name first supporting sentence
+OK windrush-bakery.test/legal_name initial learned/retrieved
+OK windrush-bakery.test/legal_name independent rank/status/times/citations
+OK windrush-bakery.test/hq_city candidate coverage
+OK windrush-bakery.test/hq_city supported browser candidate
+OK windrush-bakery.test/hq_city metadata
+OK windrush-bakery.test/hq_city first supporting sentence
+OK windrush-bakery.test/hq_city initial learned/retrieved
+OK windrush-bakery.test/hq_city supported browser candidate
+OK windrush-bakery.test/hq_city metadata
+OK windrush-bakery.test/hq_city first supporting sentence
+OK windrush-bakery.test/hq_city initial learned/retrieved
+OK windrush-bakery.test/hq_city independent rank/status/times/citations
+OK windrush-bakery.test/ceo candidate coverage
+OK windrush-bakery.test/ceo supported browser candidate
+OK windrush-bakery.test/ceo metadata
+OK windrush-bakery.test/ceo first supporting sentence
+OK windrush-bakery.test/ceo initial learned/retrieved
+OK windrush-bakery.test/ceo supported browser candidate
+OK windrush-bakery.test/ceo metadata
+OK windrush-bakery.test/ceo first supporting sentence
+OK windrush-bakery.test/ceo initial learned/retrieved
+OK windrush-bakery.test/ceo independent rank/status/times/citations
+OK windrush-bakery.test/founded_year candidate coverage
+OK windrush-bakery.test/founded_year supported browser candidate
+OK windrush-bakery.test/founded_year metadata
+OK windrush-bakery.test/founded_year first supporting sentence
+OK windrush-bakery.test/founded_year initial learned/retrieved
+OK windrush-bakery.test/founded_year independent rank/status/times/citations
+OK windrush-bakery.test/headcount_range candidate coverage
+OK windrush-bakery.test/headcount_range supported browser candidate
+OK windrush-bakery.test/headcount_range metadata
+OK windrush-bakery.test/headcount_range first supporting sentence
+OK windrush-bakery.test/headcount_range initial learned/retrieved
+OK windrush-bakery.test/headcount_range independent rank/status/times/citations
+OK windrush-bakery.test/funding_total candidate coverage
+OK windrush-bakery.test/funding_total supported browser candidate
+OK windrush-bakery.test/funding_total metadata
+OK windrush-bakery.test/funding_total first supporting sentence
+OK windrush-bakery.test/funding_total initial learned/retrieved
+OK windrush-bakery.test/funding_total independent rank/status/times/citations
+OK windrush-bakery.test/executives candidate coverage
+OK windrush-bakery.test/executives supported browser candidate
+OK windrush-bakery.test/executives metadata
+OK windrush-bakery.test/executives first supporting sentence
+OK windrush-bakery.test/executives initial learned/retrieved
+OK windrush-bakery.test/executives independent rank/status/times/citations
+OK windrush-bakery.test research asks only six
+OK windrush-bakery.test wire-derived prices equal external log
+OK windrush-bakery.test spend<=80
+OK windrush-bakery.test cumulative spent matches one-build external log
+OK windrush-bakery.test exactly one successful domain search
