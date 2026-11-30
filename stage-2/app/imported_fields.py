@@ -5,6 +5,8 @@ the selection rule makes of them. A stage-1 export recorded only the citations o
 page becomes one candidate of unrecorded kind and publication time.
 """
 
+import json
+
 from app.checks import an_array, an_object, count, filled, require, timestamp
 from app.clock import parse_timestamp
 from app.research.selection import select
@@ -46,11 +48,18 @@ def _candidate(name: str, value: object) -> dict:
     _value(name, item["value"])
     _source(item, _PROVIDERS)
     require(item["kind"] in _KINDS)
+    # Only a candidate upgraded from stage 1 has no kind.
+    require(item["kind"] is not None or item["provider"] in _STAGE1_PROVIDERS)
     if item["published_at"] is not None:
         _published(item["published_at"])
     timestamp(item["retrieved_at"])
     require(type(item["selected"]) is bool)
     return item
+
+
+def _as_json(value: object) -> str:
+    """Compares JSON values exactly: Python alone holds 1, 1.0 and true to be equal."""
+    return json.dumps(value, sort_keys=True)
 
 
 def stage2_field(name: str, value: object, researched_at: str | None) -> dict:
@@ -59,7 +68,7 @@ def stage2_field(name: str, value: object, researched_at: str | None) -> dict:
     # One candidate per value and page, all gathered by the last build that completed.
     require(len({(item["value"], item["url"]) for item in candidates}) == len(candidates))
     require(all(item["retrieved_at"] == researched_at for item in candidates))
-    require(result == select(candidates))
+    require(_as_json(result) == _as_json(select(candidates)))
     return result
 
 
