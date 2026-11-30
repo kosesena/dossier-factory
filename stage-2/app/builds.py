@@ -9,6 +9,15 @@ from app.state import Dossier, State, Store
 log = logging.getLogger(__name__)
 
 
+def _retrieved(fields: dict, build_time: str) -> dict:
+    """The engine's fields with each candidate stamped with the build's time."""
+    return {
+        name: {**result, "candidates": [{**candidate, "retrieved_at": build_time}
+                                        for candidate in result["candidates"]]}
+        for name, result in fields.items()
+    }
+
+
 class BuildRunner:
     def __init__(self, store: Store):
         self._store = store
@@ -37,7 +46,7 @@ class BuildRunner:
             if not replaced():
                 outcome = await run_build(dossier.domain, on_spend=on_spend, cancelled=replaced)
                 if outcome.ok:
-                    fields = outcome.fields
+                    fields = _retrieved(outcome.fields, build_time)
         except Exception:
             log.exception("build failed unexpectedly for %s", dossier.domain)
         finally:

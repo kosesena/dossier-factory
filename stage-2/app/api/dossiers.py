@@ -1,7 +1,9 @@
 """Dossier endpoints (spec §8)."""
 
 from starlette.requests import Request
+from starlette.responses import Response
 
+from app.api import pages
 from app.api.idempotency import idempotency_key, run_once
 from app.api.session import authenticate
 from app.domains import normalise_domain
@@ -52,11 +54,15 @@ async def refresh(request: Request) -> JsonResponse:
     return run_once(request, state, user, key, {}, operation)
 
 
-async def read(request: Request) -> JsonResponse:
+async def read(request: Request) -> Response:
+    """The dossier screen for a browser, otherwise the dossier as JSON (shared route)."""
+    if pages.wants_html(request):
+        return pages.shell()
     state, _ = authenticate(request)
     dossier = _find(state, request.path_params["domain"])
     return JsonResponse({**_handle(dossier), "researched_at": dossier.researched_at,
-                         "spent_units": dossier.spent_units, "fields": dossier.fields})
+                         "spent_units": dossier.spent_units, "fields": dossier.fields},
+                        headers={"Cache-Control": "no-store", "Vary": "Accept"})
 
 
 def _summary(dossier: Dossier) -> dict:
