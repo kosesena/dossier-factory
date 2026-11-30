@@ -2,7 +2,8 @@
 
 A key is claimed per user, method and path, and only by a 2xx outcome. The
 lookup, the operation and the record are made without awaiting, so concurrent
-identical requests take effect exactly once.
+identical requests take effect exactly once. The record is written to disk with
+the dossier it answers for before the response is sent.
 """
 
 import json
@@ -40,4 +41,6 @@ def run_once(request: Request, state: State, user: User, key: str, meaningful_bo
         return JsonResponse(record.response, status_code=200)
     status, response = operation()
     state.idempotency[claim] = IdempotencyRecord(fingerprint, response)
+    request.app.state.store.commit(
+        state, claims=[claim], dossiers=[state.dossiers[response["domain"]]])
     return JsonResponse(response, status_code=status)

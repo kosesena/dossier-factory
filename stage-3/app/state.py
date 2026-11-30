@@ -3,7 +3,7 @@
 All reads and writes happen on the event loop without awaiting in between, so
 each handler's read-modify-write is atomic. Reset and import swap in a whole new
 State; work that started against an old one can detect that and cannot affect
-the new one.
+the new one. `storage.Store` makes it durable.
 """
 
 import secrets
@@ -12,6 +12,10 @@ from dataclasses import dataclass, field
 FIELD_NAMES = ("legal_name", "hq_city", "ceo", "founded_year", "headcount_range", "funding_total")
 HEADCOUNT_RANGES = ("1-10", "11-50", "51-200", "201-500", "501-1000", "1001-5000", "5001-10000",
                     "10001+")
+EXECUTIVES = "executives"
+EXECUTIVE_TITLES = ("cfo", "coo", "cto")
+# Every field of a dossier, in the order the change feed numbers them.
+ALL_FIELDS = (*FIELD_NAMES, EXECUTIVES)
 ID_LIMIT = 64
 IDEMPOTENCY_KEY_LIMIT = 255
 
@@ -21,8 +25,13 @@ def new_id(prefix: str) -> str:
 
 
 def unknown_fields() -> dict:
-    return {name: {"value": None, "status": "unknown", "citations": [], "candidates": []}
-            for name in FIELD_NAMES}
+    return {name: {"value": None, "status": "unknown", "citations": [], "true_from": None,
+                   "learned_at": None, "candidates": []}
+            for name in ALL_FIELDS}
+
+
+def empty_history() -> dict:
+    return {name: [] for name in ALL_FIELDS}
 
 
 @dataclass(frozen=True)
@@ -33,22 +42,53 @@ class User:
     password_hash: str
 
 
+@dataclass(frozen=True)
+class Build:
+    """A finished build. A ready one keeps the fields as they stood when it completed
+    and the page versions it gathered; neither is changed afterwards."""
+
+    time: str
+    outcome: str  # "ready" or "failed"
+    spent_units: int
+    fields: dict | None = None
+    versions: list = field(default_factory=list)
+
+
 @dataclass
 class Dossier:
     dossier_id: str
     domain: str
     # Outcome of the last finished build: "ready", "failed", or None before one finishes.
     outcome: str | None = None
-    researched_at: str | None = None
-    spent_units: int = 0
-    fields: dict = field(default_factory=unknown_fields)
+    builds: list[Build] = field(default_factory=list)
+    history: dict = field(default_factory=empty_history)
+    # Spending an earlier stage's export reports for no build that is known.
+    untimed_units: int = 0
     building: bool = False
-    # spent_units as it stood when the running build started; used by export.
-    spent_before_build: int = 0
+    running_units: int = 0
 
     @property
     def state(self) -> str:
         return "building" if self.building else self.outcome or "failed"
+
+    @property
+    def last_ready(self) -> Build | None:
+        return next((b for b in reversed(self.builds) if b.outcome == "ready"), None)
+
+    @property
+    def fields(self) -> dict:
+        build = self.last_ready
+        return unknown_fields() if build is None else build.fields
+
+    @property
+    def researched_at(self) -> str | None:
+        build = self.last_ready
+        return None if build is None else build.time
+
+    @property
+    def spent_units(self) -> int:
+        return (self.untimed_units + sum(b.spent_units for b in self.builds)
+                + self.running_units)
 
     @property
     def legal_name(self) -> str | None:
@@ -76,6 +116,8 @@ class State:
         self.tokens: dict[str, str] = {}
         self.dossiers: dict[str, Dossier] = {}
         self.idempotency: dict[IdempotencyKey, IdempotencyRecord] = {}
+        # The change feed, in ascending seq.
+        self.changes: list[dict] = []
 
     def add_user(self, user: User) -> None:
         self.users[user.user_id] = user
@@ -89,10 +131,3 @@ class State:
         token = secrets.token_urlsafe(32)
         self.tokens[token] = user_id
         return token
-
-
-class Store:
-    """Holds the current State."""
-
-    def __init__(self):
-        self.state = State()

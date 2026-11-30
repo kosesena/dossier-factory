@@ -76,6 +76,12 @@ a { color: var(--info-ink); }
 .field.status-unknown { border: 1px dashed #bdb8ad; }
 .disagreement { margin-top: 10px; padding: 8px 12px; border-radius: 12px;
   background: var(--contested-bg); color: var(--contested-ink); font-weight: 600; font-size: 0.9rem; }
+.members { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 14px; margin: 0; }
+.member dt { font-size: 0.8rem; color: var(--muted); }
+.member dd { margin: 2px 0 0; font-size: 1.35rem; font-weight: 800; line-height: 1.2; }
+.member .disagreement { font-size: 0.9rem; font-weight: 600; }
+.dates { margin-top: 8px; }
 .citations { display: grid; gap: 12px; margin-top: 16px; }
 .citation { margin: 0; display: grid; gap: 4px; font-size: 0.88rem; }
 blockquote { margin: 0; padding-left: 12px; border-left: 3px solid var(--line); color: #3f3c36; }

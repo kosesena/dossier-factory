@@ -1,0 +1,159 @@
+"""History, the change feed, the two ways of asking about the past, and durability.
+
+Run from the stage folder with the requirements installed:
+    python -m unittest discover -s tests
+"""
+
+import copy
+import tempfile
+import unittest
+from pathlib import Path
+
+from app.clock import Clock, parse_timestamp
+from app.errors import ApiError
+from app.history import record_failure, record_ready, snapshot_at, versions_at
+from app.passwords import DECOY_HASH
+from app.research.versions import values_at
+from app.snapshot import export_document, import_document
+from app.state import Dossier, State, User
+from app.storage import Store
+
+DAY = "2026-03-{:02d}T09:00:00+00:00"
+
+
+def version(url, true_from, **found):
+    """A page version; each keyword is a field or executive title and the name it states."""
+    candidates = []
+    for name, value in found.items():
+        label = {"title": name} if name in ("cfo", "coo", "cto") else {}
+        candidates.append({
+            "field": "executives" if label else name, **label, "value": value, "url": url,
+            "excerpt": f"a sentence stating {value}", "provider": "nimble", "kind": "own",
+            "published_at": None, "true_from": true_from})
+    return {"url": url, "true_from": true_from, "candidates": candidates}
+
+
+def researched() -> State:
+    """Two ready builds around a failed one, the second changing two fields."""
+    state = State()
+    state.add_user(User("u_1", "a@x.com", "A", DECOY_HASH))
+    dossier = state.dossiers["a.test"] = Dossier("d_1", "a.test")
+    record_ready(state, dossier, DAY.format(1), 10, [
+        version("https://a.test/team", "2025-01-01", ceo="Dana Ruiz", cfo="Ana Silva")])
+    record_failure(dossier, DAY.format(2), 3)
+    record_ready(state, dossier, DAY.format(3), 20, [
+        version("https://a.test/team", "2026-02-01", ceo="Lee Park", cfo="Ana Silva",
+                founded_year=2014)])
+    return state
+
+
+class HistoryTest(unittest.TestCase):
+    def setUp(self):
+        self.state = researched()
+        self.dossier = self.state.dossiers["a.test"]
+
+    def test_history_and_feed_follow_field_order(self):
+        self.assertEqual([e["type"] for e in self.dossier.history["ceo"]], ["initial", "change"])
+        self.assertEqual([e["type"] for e in self.dossier.history["founded_year"]], ["change"])
+        self.assertEqual(len(self.dossier.history["executives"]), 1)
+        self.assertEqual([(c["seq"], c["field"], c["from"], c["to"]) for c in self.state.changes],
+                         [(1, "ceo", "Dana Ruiz", "Lee Park"),
+                          (2, "founded_year", None, 2014)])
+
+    def test_learned_at_is_kept_while_a_candidate_or_value_stays(self):
+        executives = self.dossier.fields["executives"]
+        self.assertEqual(executives["learned_at"], DAY.format(1))
+        self.assertEqual(executives["candidates"][0]["learned_at"], DAY.format(1))
+        self.assertEqual(executives["candidates"][0]["retrieved_at"], DAY.format(3))
+        self.assertEqual(self.dossier.fields["ceo"]["learned_at"], DAY.format(3))
+
+    def test_as_of_takes_the_latest_ready_build_and_all_spending_by_then(self):
+        self.assertIsNone(snapshot_at(self.dossier, parse_timestamp("2026-03-01T08:59:59+00:00")))
+        build, spent = snapshot_at(self.dossier, parse_timestamp("2026-03-02T11:00:00+02:00"))
+        self.assertEqual((build.time, spent), (DAY.format(1), 13))
+        record_ready(self.state, self.dossier, "2026-03-03T10:00:00+01:00", 1, [])
+        build, spent = snapshot_at(self.dossier, parse_timestamp(DAY.format(3)))
+        self.assertEqual((build.time, spent), ("2026-03-03T10:00:00+01:00", 34))
+
+    def test_values_hold_from_each_version_until_the_next(self):
+        versions = versions_at(self.dossier, parse_timestamp(DAY.format(3)))
+        self.assertEqual(values_at(versions, "2025-06-01")["ceo"]["value"], "Dana Ruiz")
+        self.assertEqual(values_at(versions, "2026-02-01")["ceo"]["value"], "Lee Park")
+        self.assertIsNone(values_at(versions, "2024-12-31")["ceo"]["value"])
+
+
+def first_candidate(state):
+    return state["dossiers"][0]["builds"][0]["fields"]["ceo"]["candidates"][0]
+
+
+INVALID = {
+    "change missing from the feed": lambda s: s["changes"].pop(),
+    "change twice in the feed": lambda s: s["changes"].append({**s["changes"][-1], "seq": 9}),
+    "seq not ascending": lambda s: s["changes"][1].update(seq=1),
+    "feed value of another type": lambda s: s["changes"][1].update(to=2014.0),
+    "feed without its history": lambda s: s["dossiers"][0]["history"]["ceo"].pop(),
+    "candidate no version gathered": lambda s: s["dossiers"][0]["builds"][0]["versions"].clear(),
+    "failed build with fields": lambda s: s["dossiers"][0]["builds"][1].update(fields={}),
+    "bad true_from": lambda s: first_candidate(s).update(true_from="2025-13-01"),
+    "no learned_at": lambda s: first_candidate(s).update(learned_at=None),
+    "retrieved by another build": lambda s: first_candidate(s).update(retrieved_at=DAY.format(9)),
+    "bad build time": lambda s: s["dossiers"][0]["builds"][1].update(time="soon"),
+}
+
+
+class SnapshotTest(unittest.TestCase):
+    def test_own_export_imports_unchanged(self):
+        exported = export_document(researched())
+        self.assertEqual(export_document(import_document(copy.deepcopy(exported))), exported)
+
+    def test_states_outside_the_model_are_rejected(self):
+        exported = export_document(researched())
+        for label, mutate in INVALID.items():
+            with self.subTest(label):
+                broken = copy.deepcopy(exported)
+                mutate(broken["state"])
+                with self.assertRaises(ApiError) as caught:
+                    import_document(broken)
+                self.assertEqual(caught.exception.status, 422)
+
+
+class StorageTest(unittest.TestCase):
+    def reopened(self, directory):
+        clock = Clock()
+        return Store(Path(directory), clock), clock
+
+    def test_what_was_committed_is_there_after_reopening(self):
+        with tempfile.TemporaryDirectory() as directory:
+            store, _ = self.reopened(directory)
+            store.replace(researched(), clock=DAY.format(4))
+            token = store.state.issue_token("u_1")
+            dossier = store.state.dossiers["a.test"]
+            changes = record_ready(store.state, dossier, DAY.format(4), 5, [
+                version("https://a.test/team", "2025-01-01", ceo="Dana Ruiz")])
+            store.commit(store.state, tokens=[token], dossiers=[dossier], changes=changes)
+            again, clock = self.reopened(directory)
+            self.assertEqual(export_document(again.state), export_document(store.state))
+            self.assertEqual(clock.timestamp(), DAY.format(4))
+
+    def test_running_build_is_stored_as_before_it(self):
+        with tempfile.TemporaryDirectory() as directory:
+            store, _ = self.reopened(directory)
+            state = State()
+            state.dossiers["new.test"] = Dossier("d_2", "new.test", building=True,
+                                                 running_units=25)
+            store.replace(state)
+            again, _ = self.reopened(directory)
+            dossier = again.state.dossiers["new.test"]
+            self.assertEqual((dossier.state, dossier.spent_units), ("failed", 0))
+
+    def test_replace_removes_the_previous_state(self):
+        with tempfile.TemporaryDirectory() as directory:
+            store, _ = self.reopened(directory)
+            store.replace(researched())
+            store.replace(State())
+            again, _ = self.reopened(directory)
+            self.assertEqual(export_document(again.state), export_document(State()))
+
+
+if __name__ == "__main__":
+    unittest.main()

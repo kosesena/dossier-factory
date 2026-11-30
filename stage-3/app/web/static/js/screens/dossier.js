@@ -2,8 +2,9 @@
 
 import { call } from "../api.js";
 import { dossierNotFound, el, loading, notice, sourceLink, testid } from "../dom.js";
-import { FIELDS, FIELD_LABELS, STATUS_LABELS, domainPath, formatTime, formatUnits, formatValue,
-         kindLabel, normaliseDomain, plural, providerLabel } from "../format.js";
+import { FIELDS, FIELD_LABELS, STATUS_LABELS, domainPath, formatDate, formatTime, formatUnits,
+         formatValue, kindLabel, normaliseDomain, plural, providerLabel,
+         titleLabel } from "../format.js";
 import { fieldIcon } from "../icons.js";
 import { monogram } from "../identity.js";
 import { latestReads } from "../reads.js";
@@ -15,8 +16,9 @@ const POLL_MS = 1500;
 // A stage-1 service, which a browser may still be reading while it is upgraded, sends none.
 const candidatesOf = (field) => field.candidates ?? [];
 
+// How many of the six company facts are supported, and by how many pages.
 function supportLine(fields) {
-  const all = Object.values(fields);
+  const all = FIELDS.map((name) => fields[name]);
   const supported = all.filter((field) => field.status !== "unknown").length;
   const sources = new Set(all.flatMap((field) =>
     [...candidatesOf(field), ...field.citations].map((entry) => entry.url))).size;
@@ -64,7 +66,7 @@ function stateNotice(dossier) {
 }
 
 // What each cited page is, taken from the candidate the citation comes from.
-function citation(field, entry, number, candidates) {
+function citation(entry, candidates, attributes = {}) {
   const candidate = candidates.find((c) => c.url === entry.url && c.excerpt === entry.excerpt);
   const about = [providerLabel(entry.provider)];
   if (candidate) {
@@ -72,10 +74,41 @@ function citation(field, entry, number, candidates) {
     about.push(candidate.published_at ? `published ${formatTime(candidate.published_at)}`
       : "no publication date");
   }
-  return testid(`citation-${field}-${number}`, "figure",
-    { class: "citation", "data-provider": entry.provider },
+  return el("figure", { class: "citation", ...attributes },
     el("blockquote", {}, entry.excerpt),
     el("figcaption", {}, sourceLink(entry.url), el("span", { class: "muted" }, about.join(" · "))));
+}
+
+// Since when the sources say the value holds, and when this service first had it.
+function dates(field) {
+  const parts = [];
+  if (field.true_from) parts.push(`Holds since ${formatDate(field.true_from)}`);
+  if (field.learned_at) parts.push(`first recorded ${formatTime(field.learned_at)}`);
+  return parts.length ? el("p", { class: "muted small dates" }, parts.join(" · ")) : null;
+}
+
+const statusChip = (status) =>
+  el("span", { class: `chip status-chip-${status}` }, STATUS_LABELS[status]);
+
+// The six test ids of the screen contract name company facts only, so this card has none.
+function executivesCard(field) {
+  const members = (field.value ?? []).map((member) => {
+    const others = [...new Set(field.candidates
+      .filter((c) => c.title === member.title && c.value !== member.name)
+      .map((c) => c.value))];
+    return el("div", { class: "member" },
+      el("dt", {}, titleLabel(member.title)),
+      el("dd", {}, member.name),
+      others.length
+        ? el("dd", { class: "disagreement" }, `Also reported: ${others.join("; ")}`) : null);
+  });
+  return el("section", { class: `card field full status-${field.status}` },
+    el("header", {}, el("h2", {}, fieldIcon("executives"), "Executives"), statusChip(field.status)),
+    members.length ? el("dl", { class: "members" }, ...members)
+      : el("p", { class: "no-value" }, "No source names a finance, operations or technology chief."),
+    dates(field),
+    el("div", { class: "citations" },
+      ...field.citations.map((entry) => citation(entry, field.candidates))));
 }
 
 function fieldCard(name, field) {
@@ -87,7 +120,7 @@ function fieldCard(name, field) {
       "data-status": field.status },
     el("header", {},
       el("h2", {}, fieldIcon(name), FIELD_LABELS[name]),
-      el("span", { class: `chip status-chip-${field.status}` }, STATUS_LABELS[field.status])),
+      statusChip(field.status)),
     field.value === null
       ? el("p", { class: "no-value" }, "No source states this.")
       : testid(`field-value-${name}`, "p", { class: "value", "data-value": String(field.value) },
@@ -96,9 +129,10 @@ function fieldCard(name, field) {
       ? testid(`field-contested-${name}`, "p", { class: "disagreement" },
         `Sources disagree. Also reported: ${others.join("; ")}`)
       : null,
+    dates(field),
     testid(`field-citations-${name}`, "div", { class: "citations" },
-      ...field.citations.map((entry, index) =>
-        citation(name, entry, index + 1, candidatesOf(field)))));
+      ...field.citations.map((entry, index) => citation(entry, candidatesOf(field),
+        { "data-testid": `citation-${name}-${index + 1}`, "data-provider": entry.provider }))));
 }
 
 export function dossierScreen(screen, requested) {
@@ -152,8 +186,10 @@ export function dossierScreen(screen, requested) {
     const snapshot = JSON.stringify(dossier);
     if (snapshot === shown) return;
     shown = snapshot;
+    const { executives } = dossier.fields; // absent while an older service answers
     content.replaceChildren(...[hero(dossier), stateNotice(dossier),
-      ...FIELDS.map((name) => fieldCard(name, dossier.fields[name]))].filter(Boolean));
+      ...FIELDS.map((name) => fieldCard(name, dossier.fields[name])),
+      executives ? executivesCard(executives) : null].filter(Boolean));
   }
 
   const reads = latestReads(() => call("GET", path), render, () => {

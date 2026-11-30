@@ -8,21 +8,37 @@ Docker: `pip install -r requirements.txt && PORT=8080 python -m app`.
 | Module | Responsibility |
 |---|---|
 | `__main__.py`, `application.py` | Server start; routes and error handlers |
-| `api/` | Endpoints: `auth`, `dossiers`, `control`; shared `session` (bearer) and `idempotency` |
+| `api/` | Endpoints: `auth`, `dossiers`, `changes`, `control`; shared `session` (bearer) and `idempotency` |
 | `requests.py`, `errors.py` | Bounded input parsing; the error envelope |
-| `state.py` | In-memory data model and the `Store` holding the current state |
+| `state.py` | In-memory data model |
+| `storage.py` | The `Store` holding the current state and its copy on disk |
+| `history.py` | What a ready build adds: fields, `learned_at`, history and feed; `as_of` and versions |
 | `builds.py` | Background builds, one per dossier |
 | `fixtures.py` | Reset fixtures |
-| `snapshot.py`, `imported_fields.py`, `checks.py` | Export and import, including the stage-1 upgrade |
+| `snapshot.py`, `imported_fields.py`, `checks.py` | Export and import of this stage's state |
+| `upgrade.py` | Dossiers from stage-1 and stage-2 exports |
 | `passwords.py`, `clock.py`, `domains.py` | scrypt hashing; service clock; domain rules |
 
 - **Atomicity:** state is only touched on the event loop, with no `await` inside a
   read-modify-write. Handlers that await (body read, hashing) look the state up again after.
 - **Reset and import** swap in a new `State`. A build started earlier sees `cancelled()`
   turn true, and whatever it still writes lands on the discarded objects.
-- **Research** is reached through `app.research.run_build(domain, on_spend=,
-  cancelled=)`; the service stamps each candidate with the build's time as
-  `retrieved_at`. Import uses the same `app.research.selection.select` as a build.
+- **Research** is reached through `app.research`: `run_build` returns the page versions
+  a build gathered. The service stamps their candidates with `retrieved_at` and
+  `learned_at` and makes the fields with the same selection rule that import checks.
+  `changes.entry_type` types history entries; `versions.values_at` answers `/values`.
+
+## History and durability
+
+Each build is kept: its time, outcome, spending and, when ready, its fields and page
+versions. `as_of` returns the stored fields of one build; `/values` replays the versions.
+A ready build's record, history entries and feed entries are added together.
+
+State is written to SQLite in `$DATA_DIR` (WAL, full sync) in one transaction before the
+request that changed it is answered, or before a finished build is visible to anyone. A
+killed process restarts with all of that and nothing of a build that was still running:
+its dossier shows its last completed build, or `failed` if none, and that build's
+spending is not recorded. The rows are export records, checked on load like an import.
 
 ## Screens (`app/web/`)
 
@@ -45,17 +61,20 @@ columns in a browser, run `tests/layout_check.py` (see its header).
 
 The contested screen reads the list and then each researched dossier, eight at a time.
 
-## Upgrade from stage 1
+## Upgrades
 
-A stage-1 export holds only the citations of each field's value. Each cited page becomes
-one candidate with no kind or publication time (so it ranks as an aggregator), retrieved
-at the dossier's `researched_at`. Values that stage 1 did not export cannot be recovered;
-the next build replaces the imported candidates.
+Stage-1 and stage-2 exports record no earlier builds, so a researched dossier arrives as
+one ready build at `researched_at` holding all its spending, with one page version per
+candidate URL and one `initial` history entry per field that has a value. `true_from` is
+the UTC date of `published_at`, else null (their exports record no `Effective` date).
+A stage-1 export holds only citations: each cited page becomes one candidate with no kind
+or publication time. Values an earlier export did not record cannot be recovered; the
+next build replaces the imported candidates. Executives start unknown.
 
 ## Tests
 
-`python -m unittest discover -s tests` checks which exported states import accepts and how
-a stage-1 export is upgraded.
+`python -m unittest discover -s tests` checks history, the feed, `as_of`, `/values`,
+durability, which exported states import accepts and how earlier exports are upgraded.
 
 ## Input limits
 

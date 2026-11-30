@@ -7,8 +7,9 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
+RUN mkdir data && chown nobody data
 
 USER nobody
-ENV PORT=8080
+ENV PORT=8080 DATA_DIR=/srv/data
 EXPOSE 8080
 CMD ["python", "-m", "app"]

@@ -8,6 +8,13 @@ export const FIELD_LABELS = {
   founded_year: "Founded", headcount_range: "Headcount", funding_total: "Total funding",
 };
 
+const TITLE_LABELS = {
+  cfo: "Chief financial officer", coo: "Chief operating officer",
+  cto: "Chief technology officer",
+};
+
+export const titleLabel = (title) => TITLE_LABELS[title] ?? title;
+
 export const STATUS_LABELS = { known: "Known", contested: "Contested", unknown: "Unknown" };
 
 const KIND_LABELS = {
@@ -30,6 +37,11 @@ export function formatValue(field, value) {
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov",
                 "Dec"];
+
+export function formatDate(date) {
+  const [year, month, day] = date.split("-");
+  return `${Number(day)} ${MONTHS[Number(month) - 1]} ${year}`;
+}
 
 // Keeps the timestamp's own offset, so every viewer reads the same wall-clock time.
 export function formatTime(timestamp) {

@@ -1,5 +1,5 @@
-"""Import accepts what the service exports, upgrades a stage-1 export, and rejects
-states outside the model.
+"""Import upgrades stage-1 and stage-2 exports and rejects states outside the model.
+(`test_history.py` covers this stage's own exports.)
 
 Run from the stage folder with the requirements installed:
     python -m unittest discover -s tests
@@ -24,8 +24,15 @@ def candidate(value) -> dict:
             "retrieved_at": RESEARCHED, "selected": True}
 
 
+def stage2_selection(candidates) -> dict:
+    """A field as stage 2 stored it: the selection without what stage 3 added."""
+    result = select(candidates)
+    del result["true_from"]
+    return result
+
+
 def document(domain="a.test") -> dict:
-    """A state with one researched dossier and both kinds of idempotency record."""
+    """A stage-2 export: one researched dossier and both kinds of idempotency record."""
     response = {"dossier_id": "d_1", "domain": domain, "state": "building"}
     return {"track": "dossier", "format_version": 1, "state": {
         "schema": 2,
@@ -34,7 +41,7 @@ def document(domain="a.test") -> dict:
         "tokens": {"token": "u_1"},
         "dossiers": [{"dossier_id": "d_1", "domain": domain, "outcome": "ready",
                       "researched_at": RESEARCHED, "spent_units": 7,
-                      "fields": {name: select([candidate(value)])
+                      "fields": {name: stage2_selection([candidate(value)])
                                  for name, value in VALUES.items()}}],
         "idempotency": [
             {"user_id": "u_1", "method": "POST", "path": "/dossiers", "key": "k",
@@ -77,7 +84,8 @@ def recandidate(state, name, **changes):
 def add_candidate(state, name, **changes):
     """Add a copy of a field's candidate, keeping the field as the rule would make it."""
     candidates = field(state, name)["candidates"]
-    dossier(state)["fields"][name] = select([*candidates, {**candidates[0], **changes}])
+    dossier(state)["fields"][name] = stage2_selection(
+        [*candidates, {**candidates[0], **changes}])
 
 
 def record(state):
@@ -113,7 +121,7 @@ INVALID = {
     "value the rule did not select": lambda s: field(s, "ceo").update(value="Sam Ortiz"),
     "status the rule does not give": lambda s: field(s, "ceo").update(status="contested"),
     "known without citation": lambda s: field(s, "ceo").update(citations=[]),
-    "other schema": lambda s: s.update(schema=3),
+    "other schema": lambda s: s.update(schema=4),
     "long dossier id": lambda s: dossier(s).update(dossier_id="d" * 65),
     "empty dossier id": lambda s: dossier(s).update(dossier_id=""),
     "long user id": lambda s: s["users"][0].update(user_id="u" * 65),
@@ -136,33 +144,57 @@ INVALID = {
 }
 
 
-class ImportTest(unittest.TestCase):
-    def test_valid_document_round_trips(self):
-        self.assertEqual(export_document(import_document(document())), document())
+def upgrade(exported: dict) -> dict:
+    return export_document(import_document(exported))
 
-    def test_domain_still_starting_with_www_round_trips(self):
-        # A request for `www.www.a.test` is stored as `www.a.test`.
-        exported = document("www.a.test")
-        self.assertEqual(export_document(import_document(exported)), exported)
+
+class ImportTest(unittest.TestCase):
+    def assert_upgrade_is_stable(self, upgraded):
+        self.assertEqual(upgraded["state"]["schema"], 3)
+        self.assertEqual(upgrade(upgraded), upgraded)
+
+    def test_stage2_export_becomes_one_ready_build(self):
+        upgraded = upgrade(document())
+        self.assert_upgrade_is_stable(upgraded)
+        record = dossier(upgraded["state"])
+        [build] = record["builds"]
+        self.assertEqual((build["time"], build["outcome"], build["spent_units"]),
+                         (RESEARCHED, "ready", 7))
+        self.assertEqual([v["url"] for v in build["versions"]], [CITATION["url"]])
+        self.assertEqual(build["fields"]["executives"]["status"], "unknown")
+        self.assertEqual([e["type"] for e in record["history"]["ceo"]], ["initial"])
+        self.assertEqual(record["history"]["executives"], [])
+        self.assertEqual(upgraded["state"]["changes"], [])
+
+    def test_publication_date_in_utc_gives_true_from(self):
+        exported = document()
+        recandidate(exported["state"], "ceo", published_at="2026-01-02T01:00:00+02:00")
+        record = dossier(upgrade(exported)["state"])
+        self.assertEqual(record["history"]["ceo"][0]["true_from"], "2026-01-01")
+        self.assertEqual(record["builds"][0]["fields"]["ceo"]["candidates"][0]["learned_at"],
+                         RESEARCHED)
+
+    def test_domain_still_starting_with_www_upgrades(self):
+        self.assert_upgrade_is_stable(upgrade(document("www.a.test")))
 
     def test_one_page_may_support_two_values(self):
         exported = document()
         add_candidate(exported["state"], "ceo", value="Sam Ortiz")
-        self.assertEqual(export_document(import_document(exported)), exported)
+        self.assert_upgrade_is_stable(upgrade(exported))
 
     def test_stage1_export_gains_one_candidate_per_cited_page(self):
-        upgraded = export_document(import_document(stage1_document()))
-        self.assertEqual(upgraded["state"]["schema"], 2)
-        ceo = field(upgraded["state"], "ceo")
-        self.assertEqual((ceo["value"], ceo["status"]), ("Dana Ruiz", "known"))
+        upgraded = upgrade(stage1_document())
+        self.assert_upgrade_is_stable(upgraded)
+        record = dossier(upgraded["state"])
+        ceo = record["builds"][0]["fields"]["ceo"]
+        self.assertEqual((ceo["value"], ceo["status"], ceo["true_from"]),
+                         ("Dana Ruiz", "known", None))
         self.assertEqual(
-            [(c["url"], c["excerpt"], c["kind"], c["published_at"], c["retrieved_at"])
+            [(c["url"], c["excerpt"], c["kind"], c["published_at"], c["learned_at"])
              for c in ceo["candidates"]],
             [(CITATION["url"], "e", None, None, RESEARCHED),
              ("https://b.test/profile", "e", None, None, RESEARCHED)])
         self.assertEqual([c["selected"] for c in ceo["candidates"]], [True, False])
-        self.assertEqual(len(ceo["citations"]), 2)
-        self.assertEqual(export_document(import_document(upgraded)), upgraded)
 
     def test_states_outside_the_model_are_rejected(self):
         import_document(document())  # control: only the mutation may cause a rejection

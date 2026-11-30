@@ -3,6 +3,7 @@
 import asyncio
 import json
 import re
+from urllib.parse import unquote
 
 from starlette.requests import Request
 
@@ -72,6 +73,16 @@ def string_field(body: dict, name: str) -> str:
     if not is_text(value):
         raise invalid(f"{name} is not valid text.")
     return value
+
+
+def raw_query_value(request: Request, name: str) -> str | None:
+    """A query value with `+` kept as written: a timestamp's offset has one, and a
+    client need not escape it."""
+    for pair in request.url.query.split("&"):
+        key, _, value = pair.partition("=")
+        if unquote(key) == name:
+            return unquote(value)
+    return None
 
 
 def query_integer(text: str, name: str) -> int:

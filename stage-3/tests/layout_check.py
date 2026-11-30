@@ -76,9 +76,11 @@ def dossier(number, domain, outcome):
 
 
 def seed(base, dossiers):
+    """Import the dossiers as a stage-2 export, which is the simplest one to write."""
     call(base, "POST", "/_test/reset", {"now": NOW, "users": [USER]})
     exported = call(base, "GET", "/_test/export")
-    exported["state"]["dossiers"] = dossiers
+    exported["state"] = {"schema": 2, "users": exported["state"]["users"], "tokens": {},
+                         "dossiers": dossiers, "idempotency": []}
     call(base, "POST", "/_test/import", exported)
 
 
