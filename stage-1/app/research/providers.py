@@ -7,13 +7,23 @@ returns.
 """
 
 import asyncio
+import contextlib
 import itertools
 import os
 import weakref
 from dataclasses import dataclass
 from urllib.parse import urlsplit
 
-from web_router import AsyncWebRouter, ExtractFailedError, ProviderError, WebRouterError
+# The SDK imports its resources on a client's first use of them: about 0.1 s that would
+# count as the provider's time.
+import nimble_python.resources  # noqa: F401
+from web_router import (
+    AsyncWebRouter,
+    ConfigurationError,
+    ExtractFailedError,
+    ProviderError,
+    WebRouterError,
+)
 
 from .support import FIELDS
 
@@ -65,17 +75,33 @@ _routers = weakref.WeakKeyDictionary()
 
 
 def _router():
-    """The next of an event loop's routers: their HTTP clients belong to that loop."""
+    """The next of the running event loop's routers."""
+    return next(_loop_routers())
+
+
+def _loop_routers():
+    """An endless round of routers, built once per event loop: their HTTP clients belong
+    to it."""
     loop = asyncio.get_running_loop()
     environment = (os.environ.get("NIMBLE_API_KEY"), os.environ.get("NIMBLE_BASE_URL"))
     cached = _routers.get(loop)
     if cached is None or cached[0] != environment:
-        # The SDK's own retries are off: every attempt must pass the budget check and be
-        # charged here.
-        routers = [AsyncWebRouter(PROVIDER, provider_config={
-            PROVIDER: {"max_retries": 0, "timeout": CALL_TIMEOUT}}) for _ in range(ROUTERS)]
+        routers = [_new_router() for _ in range(ROUTERS)]
         cached = _routers[loop] = (environment, itertools.cycle(routers))
-    return next(cached[1])
+    return cached[1]
+
+
+def _new_router():
+    # The SDK's own retries are off: every attempt must pass the budget check and be
+    # charged here.
+    router = AsyncWebRouter(PROVIDER, provider_config={
+        PROVIDER: {"max_retries": 0, "timeout": CALL_TIMEOUT}})
+    # Clients are otherwise built inside a router's first calls. That time would count as
+    # the provider's, and could make a prompt provider look slow.
+    router.warmup()
+    with contextlib.suppress(ConfigurationError):     # without a key, each call fails
+        router.get_research_provider(PROVIDER)
+    return router
 
 
 def _is_live():
@@ -104,6 +130,7 @@ class Gateway:
         self._cancelled = cancelled
         self._slots = asyncio.Semaphore(CONCURRENT_CALLS)
         self._started = asyncio.get_running_loop().time()
+        _loop_routers()                     # built here, outside any call's measured time
         self._reserved = RESEARCH_COST      # held for the research run until it is started
         self._live = _is_live()
         self._slowest = 0.0                 # seconds the slowest request took
