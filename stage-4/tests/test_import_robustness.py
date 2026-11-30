@@ -14,7 +14,7 @@ from app.snapshot import export_document, read_document
 from test_history import as_stage3, researched, with_a_batch
 from test_snapshot import document, stage1_document
 
-JUNK = (None, True, 0, -1, 1.5, 10**30, "", "bogus", "executives", "cfo", "ceo", "a.test",
+JUNK = (None, True, 0, -1, 1.5, 10**30, "", "bogus", "not/a/domain", "http://[", "executives", "cfo", "ceo", "a.test",
         "2026-13-01", "0001-01-01T00:00:00+01:00", "9999-12-31T23:59:59-01:00", "\ud800",
         [], [None], [{}], {}, {"bogus": 1}, {"field": "ceo"})
 _REMOVE = object()
