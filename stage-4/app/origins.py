@@ -1,37 +1,30 @@
 """What an origin may be (stage-4 spec, Origins).
 
-An origin is a domain: one a header names, normalised as a company's is, or the
-host of a URL, the page's own or the one it names as its original, in the form
-research gives it (`lineage.url_host`). A URL's host need not be a well-formed
-domain (`localhost`, an underscore, a backslash, an IPv6 address). A build stores
-what research derived, unchanged, and an import must accept all of it.
+An origin is a domain: one a header names, or the host of a URL, the page's own or
+the one it names as its original. Research alone decides what such a host looks
+like, so an import accepts what research can record (`lineage.is_emittable`) and
+has no rules of its own about characters. The one other origin the service stores
+is what an upgrade keeps for a candidate whose URL has no host research can use.
 """
 
-import ipaddress
-
-from app.domains import is_host_name
-from app.research.lineage import url_host
-
-# Characters that end or delimit a URL's host, so no host holds one.
-_NOT_IN_A_HOST = frozenset("/?#@[]")
+from app.research.lineage import is_emittable, url_host
+from app.research.pages import normalised_host
 
 
 def host_origin(url: str) -> str:
-    """The origin an earlier stage's candidate takes from its URL (D4-1)."""
-    return url_host(url) or url  # a URL with no usable host stands for itself
-
-
-def _is_url_host(text: str) -> bool:
-    if ":" in text:
-        try:
-            ipaddress.IPv6Address(text.partition("%")[0])
-        except ValueError:
-            return False
-        return True
-    return bool(text) and text == text.lower() and not text.endswith(".") and not any(
-        character.isspace() or character in _NOT_IN_A_HOST for character in text)
+    """The origin an earlier stage's candidate takes from its URL (D4-1, D4-12): the
+    one research would give that host. A URL research has no host for keeps what can
+    be read of it, so that its export still loads."""
+    host = url_host(url)
+    if host:
+        return host
+    try:
+        return normalised_host(url) or url
+    except ValueError:  # not a URL a host can be read from
+        return url
 
 
 def is_origin(origin: str, page_url: str) -> bool:
     """Whether a candidate of the page at `page_url` may have this origin."""
-    return origin == host_origin(page_url) or is_host_name(origin) or _is_url_host(origin)
+    return is_emittable(origin) or (
+        not url_host(page_url) and origin == host_origin(page_url))
