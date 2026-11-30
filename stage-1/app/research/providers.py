@@ -7,6 +7,7 @@ returns.
 """
 
 import asyncio
+import itertools
 import os
 import weakref
 from dataclasses import dataclass
@@ -29,12 +30,16 @@ CALL_TIMEOUT = 60.0
 RESEARCH_TIMEOUT = 90.0
 START_CUTOFF = 180.0
 CANCEL_POLL = 0.2
-# A build whose calls each answer within one second must end within 10 s. While every
-# answer so far has been that quick (PROMPT_ANSWER allows for our own overhead), nothing
-# starts that could not finish by PROMPT_END at the slowest pace seen. A slower answer
-# lifts this limit, and it never applies to the live providers.
+# A build whose calls each answer within one second must end within 10 s. Without a
+# refusal its few sequential requests do. Once a call has been refused, while every answer
+# so far has been that quick (PROMPT_ANSWER allows for our own overhead), nothing starts
+# that could not finish by PROMPT_END at the slowest pace seen. A slower answer lifts this
+# limit, and it never applies to the live providers.
 PROMPT_ANSWER = 1.1
 PROMPT_END = 9.5
+# From this pace on, refusals can leave too little time to run the stages one after another,
+# so the build falls behind: its remaining stages start at once.
+SLOW_PACE = 0.3
 LIVE_HOST = "sdk.nimbleway.com"
 RESEARCH_REQUESTS = 3    # create the run, read its status, fetch its result
 COLLECT_REQUESTS = 2
@@ -43,7 +48,10 @@ COLLECT_REQUESTS = 2
 RATE_LIMIT_WAITS = (1.05, 0.25, 0.25)
 SERVER_ERROR_WAITS = (0.3, 0.6)
 MAX_RETRY_AFTER = 10.0
-CONCURRENT_CALLS = 16
+CONCURRENT_CALLS = 16    # per build
+# A router's connection pool matches every waiting request against every connection, so one
+# pool shared by many builds spends a whole core on that. Attempts are spread over several.
+ROUTERS = 16
 
 RESEARCH_SCHEMA = {"type": "object", "properties": {
     field: {"type": "integer" if field in ("founded_year", "funding_total") else "string"}
@@ -53,17 +61,17 @@ _routers = weakref.WeakKeyDictionary()
 
 
 def _router():
-    """One router per event loop: its HTTP clients belong to the loop that made them."""
+    """The next of an event loop's routers: their HTTP clients belong to that loop."""
     loop = asyncio.get_running_loop()
     environment = (os.environ.get("NIMBLE_API_KEY"), os.environ.get("NIMBLE_BASE_URL"))
     cached = _routers.get(loop)
     if cached is None or cached[0] != environment:
         # The SDK's own retries are off: every attempt must pass the budget check and be
         # charged here.
-        router = AsyncWebRouter(PROVIDER, provider_config={
-            PROVIDER: {"max_retries": 0, "timeout": CALL_TIMEOUT}})
-        cached = _routers[loop] = (environment, router)
-    return cached[1]
+        routers = [AsyncWebRouter(PROVIDER, provider_config={
+            PROVIDER: {"max_retries": 0, "timeout": CALL_TIMEOUT}}) for _ in range(ROUTERS)]
+        cached = _routers[loop] = (environment, itertools.cycle(routers))
+    return next(cached[1])
 
 
 def _is_live():
@@ -90,38 +98,52 @@ class Gateway:
     def __init__(self, on_spend, cancelled):
         self._on_spend = on_spend
         self._cancelled = cancelled
-        self._router = _router()
         self._slots = asyncio.Semaphore(CONCURRENT_CALLS)
         self._started = asyncio.get_running_loop().time()
-        self._reserved = 0
+        self._reserved = RESEARCH_COST      # held for the research run until it is started
         self._live = _is_live()
         self._slowest = 0.0                 # seconds the slowest request took
+        self._refused = False
+        self._behind = asyncio.Event()
         self.spent = 0
         self.succeeded = False
+
+    async def wait_unless_behind(self, tasks):
+        """Wait until the tasks have finished, or only until the build falls behind."""
+        if tasks:
+            waits = {asyncio.ensure_future(asyncio.wait(tasks)),
+                     asyncio.ensure_future(self._behind.wait())}
+            try:
+                await asyncio.wait(waits, return_when=asyncio.FIRST_COMPLETED)
+            finally:
+                for wait in waits:
+                    wait.cancel()
 
     async def search(self, query, *, retry_unanswered=False):
         """The URLs a lite search returns, or None when no attempt was answered."""
         response = await self._call(
             SEARCH_COST, retry_unanswered=retry_unanswered,
-            attempt=lambda: self._router.search(
+            attempt=lambda: _router().search(
                 query, search_depth="lite", max_results=MAX_RESULTS, data_apis=False))
         return None if response is None else [r.url for r in response.results if r.url]
 
-    async def extract(self, url, *, keep=0):
-        """The served text of a page, or None. `keep` units must stay unspent."""
+    async def extract(self, url):
+        """The served text of a page, or None."""
         response = await self._call(
-            EXTRACT_COST, keep=keep,
-            attempt=lambda: self._router.extract(url, format="markdown", data_apis=False))
+            EXTRACT_COST,
+            attempt=lambda: _router().extract(url, format="markdown", data_apis=False))
         if response is None or not response.documents:
             return None
         return response.documents[0].content
 
     async def research(self, domain):
-        """The claims of one research run asking for all six fields."""
+        """The claims of one research run asking for all six fields. A build starts at
+        most one, paid for from the units held for it."""
         query = f"Research the company at the domain {domain} and report: {', '.join(FIELDS)}"
         job = await self._call(
-            RESEARCH_COST, requests=RESEARCH_REQUESTS, counts_as_success=False,
-            attempt=lambda: self._router.submit_research(query, output_schema=RESEARCH_SCHEMA))
+            RESEARCH_COST, held=True, requests=RESEARCH_REQUESTS, counts_as_success=False,
+            attempt=lambda: _router().submit_research(query, output_schema=RESEARCH_SCHEMA))
+        self._reserved -= RESEARCH_COST
         if job is None:
             return []
         # Collecting costs nothing, so only time and cancellation limit it.
@@ -130,7 +152,7 @@ class Gateway:
             attempt=lambda: job.aresult(timeout=RESEARCH_TIMEOUT))
         return [] if response is None else _claims(response)
 
-    async def _call(self, cost, *, attempt, keep=0, timeout=CALL_TIMEOUT,
+    async def _call(self, cost, *, attempt, held=False, timeout=CALL_TIMEOUT,
                     retry_unanswered=False, counts_as_success=True, requests=1,
                     collecting=False):
         """The answer to a call, retried while that is allowed, or None.
@@ -139,16 +161,17 @@ class Gateway:
         that is never answered is charged in full, and retried once only on request.
         `requests` is how many provider requests in a row the call takes. Collecting a
         run already paid for is not held back by the build's age, only its retries are
-        held to the 10 s bound.
+        held to the 10 s bound. A `held` cost is already reserved.
         """
+        unreserved = 0 if held else cost
         loop = asyncio.get_running_loop()
         refusals = 0
         ahead = 0 if collecting else requests
         while True:
             async with self._slots:
-                if not self._may_start(cost + keep, ahead, collecting=collecting):
+                if not self._may_start(unreserved, ahead, collecting=collecting):
                     return None
-                self._reserved += cost
+                self._reserved += unreserved
                 sent = loop.time()
                 try:
                     answer = await self._watched(attempt(), timeout)
@@ -157,6 +180,7 @@ class Gateway:
                     return None
                 except ProviderError as error:
                     if error.status_code is not None:
+                        self._refused = True
                         waits = (RATE_LIMIT_WAITS if error.status_code == 429
                                  else SERVER_ERROR_WAITS if error.retryable else ())
                         if refusals >= len(waits):
@@ -185,11 +209,13 @@ class Gateway:
                     self.succeeded = self.succeeded or counts_as_success
                     return answer
                 finally:
-                    self._reserved -= cost
+                    self._reserved -= unreserved
                     if not collecting:      # collecting is several requests, not one
                         self._slowest = max(self._slowest, loop.time() - sent)
+            if self._refused and self._bound_applies() and self._slowest >= SLOW_PACE:
+                self._behind.set()
             ahead = COLLECT_REQUESTS if collecting else requests
-            if not self._may_start(cost + keep, ahead, delay=wait, collecting=collecting):
+            if not self._may_start(unreserved, ahead, delay=wait, collecting=collecting):
                 return None                 # no use waiting for an attempt that cannot start
             await self._pause(wait)
 
@@ -202,8 +228,11 @@ class Gateway:
                 and self.spent + self._reserved + units <= BUDGET)
 
     def _overruns_prompt_bound(self, age, requests):
-        return (not self._live and self._slowest <= PROMPT_ANSWER
+        return (self._refused and self._bound_applies()
                 and age + requests * self._slowest > PROMPT_END)
+
+    def _bound_applies(self):
+        return not self._live and self._slowest <= PROMPT_ANSWER
 
     async def _pause(self, seconds):
         """Sleep, waking early on cancellation."""
