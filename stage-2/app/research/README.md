@@ -31,12 +31,10 @@ it. Every page a research answer cites is read, whether or not its citation supp
    wording, and the research run.
 2. Pages are then rendered in this order while units last: research-cited; on the company's
    own host; snippet names the company beside a statement phrase; snippet may hide text (300
-   characters or more, empty, or mentions JavaScript or loading). Against the mock, other
-   pages are not rendered: a shorter snippet is their whole served text and shows nothing
-   about a field. Against live providers every page is rendered, in the same order.
-
-**The trade-off this makes:** a page off the company's host whose served text is short and
-says nothing about any field, yet whose browser text does, would not be read.
+   characters or more, empty, or mentions JavaScript or loading); then all other pages. No
+   page is left out by choice, since a browser may show what no snippet does. The order only
+   decides which pages the units reach: 15 or 16 renders, fewer than a large company has
+   pages.
 
 ## What bounds a build
 
@@ -62,8 +60,13 @@ against every value the browser text of the evidence supports (101 candidates).
 | Strategy | Units | Mean | Correct candidates | Lost |
 |---|---|---|---|---|
 | Render every gathered URL, search order (baseline) | 942 | 78.5 | 88 | 13 |
-| Render every gathered URL, best first | 942 | 78.5 | 101 | 0 |
-| **Best first, skip pages that show nothing (chosen)** | **708** | **59.0** | **101** | **0** |
+| **Render every gathered URL, best first, while units last (chosen)** | **942** | **78.5** | **101** | **0** |
+| Best first, skip pages whose snippet shows nothing | 708 | 59.0 | 101 | 0 |
+
+The cheaper third strategy is not used: it loses nothing on the sample, but it would miss a
+value that only the browser text of a skipped page shows, with units left to read it. The
+three searches in profile and news wording were chosen against the sample corpus, so their
+reach on other corpora is not shown.
 
 Kernel sessions load a page for 1 unit instead of 3, but were not used: they need a CDP
 client (Playwright), a first session and load took about 6 s in a cold process, and the four

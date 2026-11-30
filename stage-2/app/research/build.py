@@ -5,17 +5,15 @@
 2. The pages they point to are read as a browser shows them (a rendered extract), best
    first, for as long as the 80 units last: pages a research claim cites, then the
    company's own, then pages whose snippet states something about a field, then pages
-   whose snippet may be hiding something.
+   whose snippet may be hiding something, then all the others.
 3. Every value a page's text supports is one candidate of its field. A research claim adds
    one where its citation supports the claimed value and the cited page shows it.
 
-A page whose snippet is its whole served text, shows nothing about a field and is not on
-the company's host is not read: rendering costs three times a search. A live provider's
-snippet is not the page's text, so against live providers every page is read.
+No page is left out by choice: a browser may show what no snippet does. The order decides
+only which pages the units reach when there are more than they pay for.
 """
 
 import asyncio
-import os
 import re
 from dataclasses import dataclass
 from itertools import chain, zip_longest
@@ -39,7 +37,6 @@ FIELD_QUERIES = {
 WORDING_QUERIES = ("headquartered in", "said CEO", "people work at")
 SNIPPET_CHARS = 300             # a lite snippet shorter than this is the whole served prose
 MAY_HIDE_TEXT = re.compile(r"javascript|loading", re.IGNORECASE)
-LIVE_HOST = "sdk.nimbleway.com"
 # The order pages are read in.
 CITED, OWN, STATES, MAY_HIDE, NOTHING = range(5)
 
@@ -113,8 +110,8 @@ def reading_class(url, snippets, domain, cited):
     return NOTHING
 
 
-def reading_order(searches, domain, cited, *, read_all):
-    """The URLs to read, best first; among equals, every search's best results first."""
+def reading_order(searches, domain, cited):
+    """Every URL to read, best first; among equals, every search's best results first."""
     snippets = {}
     for result in chain.from_iterable(zip_longest(*searches)):
         if result is not None:
@@ -122,18 +119,11 @@ def reading_order(searches, domain, cited, *, read_all):
     for url in cited:
         snippets.setdefault(url, [])
     classes = {url: reading_class(url, found, domain, cited) for url, found in snippets.items()}
-    return sorted((url for url in snippets
-                   if _fetchable(url) and (read_all or classes[url] != NOTHING)),
-                  key=classes.get)
+    return sorted(filter(_fetchable, snippets), key=classes.get)
 
 
 def _fetchable(url):
     return urlsplit(url).scheme in ("http", "https")
-
-
-def _is_live():
-    base = os.environ.get("NIMBLE_BASE_URL")
-    return base is None or urlsplit(base).hostname == LIVE_HOST
 
 
 async def run_build(domain, *, on_spend, cancelled):
@@ -147,8 +137,7 @@ async def run_build(domain, *, on_spend, cancelled):
         searches += [group.create_task(gateway.search(f"{domain} {terms}"))
                      for terms in (*FIELD_QUERIES.values(), *WORDING_QUERIES)]
     answer: Research = research.result()
-    urls = reading_order([task.result() for task in searches], domain, set(answer.cited),
-                         read_all=_is_live())
+    urls = reading_order([task.result() for task in searches], domain, set(answer.cited))
     texts = await asyncio.gather(*(gateway.render(url) for url in urls))
     candidates = Candidates(domain)
     pages = {url: candidates.add_page(url, text) for url, text in zip(urls, texts) if text}
