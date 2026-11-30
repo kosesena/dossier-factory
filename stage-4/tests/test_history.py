@@ -216,7 +216,9 @@ def as_stage3(exported):
 
 def with_a_batch():
     state = researched()
-    state.batches["b_1"] = Batch("b_1", "u_1", 100, ("a.test",), spent_units=33)
+    # The batch ran the dossier's first build, which spent 10.
+    state.batches["b_1"] = Batch("b_1", "u_1", 100, ("a.test",), spent_units=10,
+                                 researched={"a.test"})
     response = {"batch_id": "b_1", "state": "running", "budget_units": 100, "spent_units": 0,
                 "dossiers": [{"domain": "a.test", "state": "building"}]}
     state.idempotency[IdempotencyKey("u_1", "POST", "/batches", "k")] = IdempotencyRecord(
@@ -228,6 +230,26 @@ class SnapshotTest(unittest.TestCase):
     def test_batches_and_their_responses_round_trip(self):
         exported = export_document(with_a_batch())
         self.assertEqual(export_document(import_document(copy.deepcopy(exported))), exported)
+
+    def test_batch_spending_must_be_what_its_builds_spent(self):
+        exported = export_document(with_a_batch())
+
+        def twice(content):
+            content["batches"].append({**content["batches"][0], "batch_id": "b_2"})
+
+        for label, mutate in {
+            "one unit more": lambda c: c["batches"][0].update(spent_units=11),
+            "one unit less": lambda c: c["batches"][0].update(spent_units=9),
+            "build not claimed": lambda c: c["batches"][0].update(researched=[]),
+            "build claimed by two batches": twice,
+            "build of an unlisted domain": lambda c: c["batches"][0].update(
+                researched=["b.test"]),
+        }.items():
+            with self.subTest(label):
+                broken = copy.deepcopy(exported)
+                mutate(broken["state"])
+                with self.assertRaises(ApiError):
+                    import_document(broken)
 
     def test_stage3_export_keeps_its_builds_history_and_feed(self):
         exported = export_document(researched())

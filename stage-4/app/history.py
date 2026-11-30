@@ -7,6 +7,7 @@ the history entries and the feed entries are added together, without awaiting.
 from datetime import datetime
 
 from app.clock import parse_timestamp
+from app.origins import recorded_origin
 from app.research.changes import entry_type
 from app.research.selection import select, select_executives, select_investors
 from app.standing import corroborated_since
@@ -104,7 +105,9 @@ def record_ready(state: State, dossier: Dossier, time: str, spent_units: int,
                  gathered: list) -> list[dict]:
     """Add a completed build and return the feed entries it adds."""
     versions = [{"url": version["url"], "true_from": version["true_from"],
-                 "candidates": [version_candidate(c) for c in version["candidates"]]}
+                 "candidates": [version_candidate(
+                     {**c, "origin": recorded_origin(c["origin"], c["url"])})
+                     for c in version["candidates"]]}
                 for version in gathered]
     fields, entries = build_effects(dossier, versions, time)
     added = []

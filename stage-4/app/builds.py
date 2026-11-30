@@ -17,9 +17,10 @@ class BuildRunner:
         self._tasks: set[asyncio.Task] = set()
 
     def start(self, state: State, dossier: Dossier, build_time: str,
-              batch: Batch | None = None, **limits: int) -> list[tuple[str, str]]:
+              batch: Batch | None = None,
+              **limits: int) -> list[tuple[str, str, str | None]]:
         """Start a build unless one is already running for this dossier. Returns the
-        `(domain, time)` of a build started, for the caller to commit as running.
+        `(domain, time, batch id)` of a build started, for the caller to commit as running.
         `limits` may give the engine a `budget` below its own."""
         if dossier.building:
             return []
@@ -29,7 +30,7 @@ class BuildRunner:
         task = asyncio.create_task(self._run(state, dossier, build_time, batch, limits))
         self._tasks.add(task)
         task.add_done_callback(self._tasks.discard)
-        return [(dossier.domain, build_time)]
+        return [(dossier.domain, build_time, None if batch is None else batch.batch_id)]
 
     async def _run(self, state: State, dossier: Dossier, build_time: str,
                    batch: Batch | None, limits: dict[str, int]) -> None:
@@ -68,7 +69,7 @@ class BuildRunner:
         spent, dossier.running_units = dossier.running_units, 0
         dossier.building = False
         if batch is not None:
-            del batch.running[dossier.domain]
+            batch.end_build(dossier.domain)
         changes = []
         if versions is None:
             record_failure(dossier, build_time, spent)

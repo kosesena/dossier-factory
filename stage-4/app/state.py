@@ -111,6 +111,9 @@ class Batch:
     domains: tuple[str, ...]
     # Reserved or billed by its builds; never more than the budget.
     spent_units: int = 0
+    # The domains whose first build was this batch's and has been recorded: their
+    # spending is what a finished batch's spending consists of.
+    researched: set[str] = field(default_factory=set)
     # Set by the first call that did not fit the budget. Not kept on disk or in
     # exports: it matters only while builds run, and none survives either.
     closed: bool = False
@@ -133,9 +136,14 @@ class Batch:
             self.closed = True
         return not self.closed
 
+    def end_build(self, domain: str) -> None:
+        """Count the batch's build of `domain` among those that have been recorded."""
+        self.running.pop(domain, None)
+        self.researched.add(domain)
+
     @property
     def settled_units(self) -> int:
-        """What its finished builds spent."""
+        """What its recorded builds spent."""
         return self.spent_units - sum(d.running_units for d in self.running.values())
 
 

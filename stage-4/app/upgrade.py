@@ -17,7 +17,7 @@ from app.history import (VERSION_CANDIDATE_KEYS, build_effects, selection_for,
                          version_candidate)
 from app.imported_fields import (STAGE1_PROVIDERS, as_json, check_page, check_pages,
                                  check_source, check_value, version)
-from app.research.pages import normalised_host
+from app.origins import host_origin
 from app.research.versions import utc_date
 from app.state import EXECUTIVES, FIELD_NAMES, ID_LIMIT, Build, Dossier, empty_history
 
@@ -29,10 +29,6 @@ _STAGE3_VERSION_KEYS = tuple(k for k in VERSION_CANDIDATE_KEYS if k != "origin")
 _STAGE4_FIELD_KEYS = ("origins", "corroborated", "corroborated_since")
 _STAGE4_CANDIDATE_KEYS = ("origin",)
 _STAGE3_CANDIDATE_KEYS = ("true_from", "learned_at", *_STAGE4_CANDIDATE_KEYS)
-
-
-def _origin(url: str) -> str:
-    return normalised_host(url) or url
 
 
 def _as_stored(result: dict, field_keys: tuple, candidate_keys: tuple) -> dict:
@@ -49,7 +45,7 @@ def _upgraded(candidate: dict) -> dict:
     except OverflowError:  # UTC puts the date outside the years a date can name
         require(False)
     return {**candidate, "true_from": true_from, "learned_at": candidate["retrieved_at"],
-            "origin": _origin(candidate["url"])}
+            "origin": host_origin(candidate["url"])}
 
 
 def _stage2_candidates(name: str, value: object, researched_at: str | None) -> list[dict]:
@@ -128,7 +124,7 @@ def upgraded_dossier(value: object, from_stage1: bool) -> Dossier:
 def _stage3_versions(value: object) -> list[dict]:
     versions = [version(entry, _STAGE3_FIELDS, _STAGE3_VERSION_KEYS)
                 for entry in an_array(value)]
-    return [{**entry, "candidates": [{**c, "origin": _origin(c["url"])}
+    return [{**entry, "candidates": [{**c, "origin": host_origin(c["url"])}
                                      for c in entry["candidates"]]}
             for entry in versions]
 

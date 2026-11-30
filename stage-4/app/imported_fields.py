@@ -10,6 +10,7 @@ import json
 from app.checks import an_array, an_object, count, filled, require, text, timestamp
 from app.clock import is_date, parse_timestamp
 from app.history import VERSION_CANDIDATE_KEYS
+from app.origins import is_origin
 from app.state import (ALL_FIELDS, EXECUTIVE_TITLES, EXECUTIVES, HEADCOUNT_RANGES,
                        INVESTORS)
 
@@ -98,9 +99,9 @@ def version(value: object, names: tuple[str, ...] = ALL_FIELDS,
         an_object(candidate, _titled(name, keys))
         check_page(name, candidate)
         check_date(candidate["true_from"])
-        if "origin" in keys:
-            filled(candidate["origin"])
         require(candidate["url"] == item["url"])
+        if "origin" in keys:
+            require(is_origin(filled(candidate["origin"]), item["url"]))
     return item
 
 

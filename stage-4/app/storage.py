@@ -3,11 +3,11 @@
 The current State lives in memory. Each change to it is written to SQLite in one
 transaction before the request or build that made it is finished, so a process
 killed at any moment restarts with every acknowledged change and no half of one.
-Rows are the same records an export holds; a dossier with a running build is
-written as it stood before that build. Each running build has a row of its own,
-written when it starts, holding what it has reserved or been charged, in the same
-transaction as its batch's total. So a kill loses no spending and no budget: at
-the next start such a build is recorded as failed with those units.
+Rows are the same records an export holds; a dossier with a running build, and its
+batch, are written as they stood before that build. Each running build has a row of
+its own, written when it starts, holding its batch and what it has reserved or been
+charged. So a kill loses no spending and no budget: at the next start such a build
+is recorded as failed with those units, in its dossier and its batch.
 """
 
 import json
@@ -28,8 +28,10 @@ def _claim_id(claim: IdempotencyKey) -> str:
     return json.dumps([claim.user_id, claim.method, claim.path, claim.key])
 
 
-def _running_row(domain: str, build_time: str, spent_units: int) -> Row:
-    return "running", domain, {"time": build_time, "spent_units": spent_units}
+def _running_row(domain: str, build_time: str, spent_units: int,
+                 batch_id: str | None) -> Row:
+    return "running", domain, {"time": build_time, "spent_units": spent_units,
+                               "batch_id": batch_id}
 
 
 class Store:
@@ -66,22 +68,26 @@ class Store:
     def _settle_interrupted(self) -> None:
         """End, as failed, every build that was running when the process stopped."""
         found = self._db.execute("SELECT id, body FROM records WHERE kind = 'running'").fetchall()
-        ended = []
+        ended, batches = [], {}
         for domain, body in found:
             running, dossier = json.loads(body), self.state.dossiers[domain]
             record_failure(dossier, running["time"], running["spent_units"])
             ended.append(dossier)
+            if running["batch_id"] is not None:
+                batch = batches[running["batch_id"]] = self.state.batches[running["batch_id"]]
+                batch.spent_units += running["spent_units"]
+                batch.end_build(domain)
         if ended:
-            self._write([("dossier", d.domain, dossier_record(d)) for d in ended], ended=ended)
+            self._write([*(("dossier", d.domain, dossier_record(d)) for d in ended),
+                         *(("batch", b.batch_id, batch_record(b)) for b in batches.values())],
+                        ended=ended)
 
     def save_spending(self, state: State, dossier: Dossier, build_time: str,
                       batch: Batch | None) -> None:
-        """Keep what a running build, and its batch, have reserved or been charged."""
+        """Keep what a running build has reserved or been charged."""
         assert state is self.state
-        rows = [_running_row(dossier.domain, build_time, dossier.running_units)]
-        if batch is not None:
-            rows.append(("batch", batch.batch_id, batch_record(batch, batch.spent_units)))
-        self._write(rows)
+        self._write([_running_row(dossier.domain, build_time, dossier.running_units,
+                                  None if batch is None else batch.batch_id)])
 
     def _write(self, rows: Iterable[Row], *, clear: bool = False,
                ended: Iterable[Dossier] = ()) -> None:
@@ -110,8 +116,9 @@ class Store:
             *(("idempotency", _claim_id(c), idempotency_row(c, state.idempotency[c]))
               for c in claims),
             *(("change", str(c["seq"]), change_record(c)) for c in changes),
-            *(("batch", b.batch_id, batch_record(b, b.spent_units)) for b in batches),
-            *(_running_row(domain, build_time, 0) for domain, build_time in started),
+            *(("batch", b.batch_id, batch_record(b)) for b in batches),
+            *(_running_row(domain, build_time, 0, batch_id)
+              for domain, build_time, batch_id in started),
         ], ended=ended)
 
     def replace(self, state: State, clock: str | None = None) -> None:
