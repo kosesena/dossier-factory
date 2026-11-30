@@ -1,0 +1,309 @@
+{
+  "sha": "0b7f3e665f7ba2bca630f4ee041d6d751f3b7d95",
+  "checks": [
+    {
+      "clause": "§3.3",
+      "check": "POST /_test/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/reset timeout",
+      "ok": true,
+      "actual": 0.0805
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/reset status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/reset timeout",
+      "ok": true,
+      "actual": 0.0016
+    },
+    {
+      "clause": "§6",
+      "check": "POST /auth/login status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "POST /auth/login timeout",
+      "ok": true,
+      "actual": 0.0354
+    },
+    {
+      "clause": "§8",
+      "check": "POST /dossiers status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "§8",
+      "check": "quillmate.test fast terminal <=10s",
+      "ok": true,
+      "actual": 0.4859
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0011
+    },
+    {
+      "clause": "§10/§4/AppA",
+      "check": "invalid state headcount outside enum rejected atomically",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "unchanged": true
+      },
+      "expected": "422 and unchanged"
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§10/§4/AppA",
+      "check": "invalid state founded year below 1800 rejected atomically",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "unchanged": true
+      },
+      "expected": "422 and unchanged"
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.001
+    },
+    {
+      "clause": "§10/§4/AppA",
+      "check": "invalid state empty citation excerpt rejected atomically",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "unchanged": true
+      },
+      "expected": "422 and unchanged"
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§10/§4/AppA",
+      "check": "invalid state ID longer than 64 rejected atomically",
+      "ok": true,
+      "actual": {
+        "status": 422,
+        "unchanged": true
+      },
+      "expected": "422 and unchanged"
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0006
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/clock status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0006
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0006
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/clock status 422",
+      "ok": true,
+      "actual": 422,
+      "expected": 422
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/clock timeout",
+      "ok": true,
+      "actual": 0.0007
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0013
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_mock/faults status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_mock/faults timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§5",
+      "check": "POST /dossiers/quillmate.test/refresh status 202",
+      "ok": true,
+      "actual": 202,
+      "expected": 202
+    },
+    {
+      "clause": "§2",
+      "check": "POST /dossiers/quillmate.test/refresh timeout",
+      "ok": true,
+      "actual": 0.0008
+    },
+    {
+      "clause": "§5",
+      "check": "GET /_test/export status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /_test/export timeout",
+      "ok": true,
+      "actual": 0.0018
+    },
+    {
+      "clause": "§5",
+      "check": "POST /_test/import status 204",
+      "ok": true,
+      "actual": 204,
+      "expected": 204
+    },
+    {
+      "clause": "§2",
+      "check": "POST /_test/import timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§5",
+      "check": "GET /dossiers/quillmate.test status 200",
+      "ok": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "clause": "§2",
+      "check": "GET /dossiers/quillmate.test timeout",
+      "ok": true,
+      "actual": 0.0012
+    },
+    {
+      "clause": "§10",
+      "check": "mid-refresh import restores previous complete dossier",
+      "ok": true
+    },
+    {
+      "clause": "§10/G3",
+      "check": "mid-refresh stale completion cannot change imported dossier",
+      "ok": true
+    }
+  ],
+  "artifacts": {}
+}

@@ -1,0 +1,10 @@
+{
+  "fault_removed_preflight": true,
+  "external_attempt_units": 125,
+  "charged_units": 125,
+  "gateway_spent": 125,
+  "reservation_after": 0,
+  "expected_units": 80,
+  "passes": false,
+  "simulation": true
+}
