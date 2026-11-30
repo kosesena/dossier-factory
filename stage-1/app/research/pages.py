@@ -43,7 +43,7 @@ def snippet_excerpts(snippet):
     an ellipsis. Header lines are not prose."""
     found = sentences(snippet)
     cut = set()
-    if "\n" not in snippet[len(snippet.rstrip()):] and (
+    if not _ends_with_line_break(snippet) and (
             len(snippet) == LITE_CUT_CHARS or ENDS_WITH_ELLIPSIS.search(snippet)):
         cut.add(len(found) - 1)
     if STARTS_WITH_ELLIPSIS.match(snippet):
@@ -51,6 +51,12 @@ def snippet_excerpts(snippet):
     return [excerpt for index, sentence in enumerate(found)
             if index not in cut and not is_header_line(sentence)
             and (excerpt := as_excerpt(sentence))]
+
+
+def _ends_with_line_break(text):
+    """Whether a line break, as A.1 splits lines, follows the last words of the text."""
+    trailing = text[len(text.rstrip()):]
+    return len(f"{trailing}.".splitlines()) > 1
 
 
 def _leading_cut(snippet):
