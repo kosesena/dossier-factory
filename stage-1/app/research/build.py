@@ -8,8 +8,10 @@ because no further evidence could then change whether a field is known:
 3. one research run, whose claims count only where their citations support them.
 
 Searches are `lite` and each page is extracted once: whole pages for less than a `fast`
-search costs. When a page cannot be extracted, the whole sentences of the snippet its search
-served are still evidence. The price of the research run stays unspent until it is started.
+search costs. Every text a provider serves for a URL is evidence in its own right from the
+moment it arrives: each search result's snippet, each extracted page and each research
+citation. No later call has to confirm it or can remove it. The price of the research run
+stays unspent until it is started.
 
 A stage waits for the ones before it, so that it asks only for what is still unknown. When
 slow refusals put the build behind, the stages not yet started run alongside instead: that
@@ -47,14 +49,15 @@ class Evidence:
     def __init__(self, domain):
         self._domain = domain
         self._support = {field: {} for field in FIELDS}     # value -> {(url, excerpt): None}
-        self._prose = {}                                    # url -> collapsed prose
+        self._pages = {}                                    # url -> (collapsed text, prose)
 
     def add_page(self, url, text):
-        self._prose[url] = collapse(prose_of(text))
+        self._pages[url] = collapse(text), collapse(prose_of(text))
+        self._drop_header_only(url)
         self._add_excerpts(url, excerpts(text))
 
     def add_snippet(self, url, snippet):
-        """Evidence from the part of a page that a search served."""
+        """Evidence from the part of a page that a search result served."""
         self._add_excerpts(url, snippet_excerpts(snippet))
 
     def _add_excerpts(self, url, candidates):
@@ -69,7 +72,7 @@ class Evidence:
         excerpt = as_excerpt(claim.excerpt)
         if excerpt is None or is_header_line(excerpt):
             return
-        if claim.url in self._prose and excerpt not in self._prose[claim.url]:
+        if self._header_only(claim.url, excerpt):
             return
         value = supported_value(excerpt, self._domain, claim.field)
         if value is not None and _states(claim.value, claim.field, value):
@@ -77,6 +80,20 @@ class Evidence:
 
     def _add(self, field, value, url, excerpt):
         self._support[field].setdefault(value, {})[url, excerpt] = None
+
+    def _header_only(self, url, excerpt):
+        """Whether the page, as extracted, has the excerpt but not in its prose."""
+        text, prose = self._pages.get(url, ("", ""))
+        return excerpt in text and excerpt not in prose
+
+    def _drop_header_only(self, url):
+        """A research citation may arrive before the page that shows it is not prose."""
+        for by_value in self._support.values():
+            for value, citations in list(by_value.items()):
+                for cited in [c for c in citations if c[0] == url and self._header_only(*c)]:
+                    del citations[cited]
+                if not citations:
+                    del by_value[value]
 
     def unknown(self):
         return [field for field in FIELDS if not self._support[field]]
@@ -112,27 +129,30 @@ async def run_build(domain, *, on_spend, cancelled):
     evidence = Evidence(domain)
     gathered = set()
 
+    async def search(query, **options):
+        """The URLs a search finds, its snippets already added to the evidence."""
+        results = await gateway.search(query, **options) or []
+        for url, snippet in results:
+            evidence.add_snippet(url, snippet)
+        return [url for url, _ in results]
+
     async def gather(searches):
         # Every search's best results come first, so a tight budget starves no search.
-        snippets = {}
-        for result in chain.from_iterable(zip_longest(*(found or () for found in searches))):
-            if result is not None and result[0] not in gathered:
-                snippets.setdefault(*result)
-        gathered.update(snippets)
-        texts = await asyncio.gather(*(gateway.extract(url) for url in snippets))
-        for (url, snippet), text in zip(snippets.items(), texts):
-            if text:
+        ranked = chain.from_iterable(zip_longest(*searches))
+        urls = [url for url in dict.fromkeys(ranked)
+                if url is not None and url not in gathered]
+        gathered.update(urls)
+        texts = await asyncio.gather(*(gateway.extract(url) for url in urls))
+        for url, text in zip(urls, texts):
+            if text is not None:
                 evidence.add_page(url, text)
-            else:
-                evidence.add_snippet(url, snippet)
 
     async def search_domain():
-        await gather([await gateway.search(domain, retry_unanswered=True)])
+        await gather([await search(domain, retry_unanswered=True)])
 
     async def search_unknown_fields():
         await gather(await asyncio.gather(
-            *(gateway.search(f"{domain} {FIELD_QUERIES[field]}")
-              for field in evidence.unknown())))
+            *(search(f"{domain} {FIELD_QUERIES[field]}") for field in evidence.unknown())))
 
     async def research():
         for claim in await gateway.research(domain):

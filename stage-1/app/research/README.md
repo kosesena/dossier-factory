@@ -14,10 +14,16 @@ shape. `on_spend(units)` is called for each charge as it is made.
 Environment: `NIMBLE_API_KEY`, `NIMBLE_BASE_URL`. Only `nimble` is used; Tavily is not.
 Dependency: `webrouter[search,extract,research]>=0.12.0`.
 
-A page is read in full by extract. If that yields nothing (refused, unanswered, not made for
-lack of budget or time), the build still uses the snippet its search served, but only
-sentences that are certainly whole: not one touching an ellipsis, and not the last unless the
-snippet is under 300 characters and ends it.
+## What counts as evidence
+
+Every text a provider serves for a URL, as soon as it arrives: each result's snippet from
+every search (also for a URL seen before), each extracted page, and each research citation.
+Nothing later has to confirm it or removes it. Two exclusions keep citations honest:
+
+- From a snippet, only certainly-whole sentences: none joined to an ellipsis, and not the
+  last one when the snippet is exactly 300 characters (where `lite` cuts) and does not end
+  with its line. A provider that cut elsewhere without a mark would be trusted.
+- A research citation, or any excerpt, that the extracted page has only in its header.
 
 ## What bounds a build
 

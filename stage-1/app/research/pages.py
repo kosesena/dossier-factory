@@ -5,9 +5,9 @@ import re
 from .support import collapse, sentences
 
 MAX_EXCERPT_CHARS = 500
-SNIPPET_CHARS = 300      # a `lite` snippet this long may have been cut off
+LITE_CUT_CHARS = 300     # a `lite` snippet of exactly this length may have been cut off
 ELLIPSIS = re.compile(r"\.\.\.|…")
-ENDS_SENTENCE = re.compile(r"[.!?][\"”’)]*\s*\Z")
+ENDS_IN_ELLIPSIS = re.compile(r"(?:\.\.\.|…)[\"”’)]*\Z")
 HEADER_LINE = re.compile(r"(?P<name>[^\W\d_]+(?:-[^\W\d_]+)*): ")
 
 
@@ -35,15 +35,20 @@ def as_excerpt(sentence):
 
 
 def snippet_excerpts(snippet):
-    """The excerpts of a search snippet: only sentences that are certainly whole, because
-    the part cut off one could take back what it seems to state. The last counts only when
-    a short snippet ends it, and one touching an ellipsis never does."""
+    """The excerpts of a search snippet: every sentence that is certainly whole. The last may
+    be cut off, and the lost part could take back what it seems to state, when the snippet is
+    exactly as long as a cut one and does not end with its line. Text joined to an
+    ellipsis may lack words too. Header lines are not prose."""
     found = sentences(snippet)
-    if len(snippet) >= SNIPPET_CHARS or not ENDS_SENTENCE.search(snippet):
+    if len(snippet) == LITE_CUT_CHARS and not snippet.endswith("\n"):
         found = found[:-1]
-    return [excerpt for sentence in found
-            if not ELLIPSIS.search(sentence) and not is_header_line(sentence)
-            and (excerpt := as_excerpt(sentence))]
+    whole = []
+    follows_ellipsis = False
+    for sentence in found:
+        if not (follows_ellipsis or ELLIPSIS.search(sentence) or is_header_line(sentence)):
+            whole.append(as_excerpt(sentence))
+        follows_ellipsis = bool(ENDS_IN_ELLIPSIS.search(sentence))
+    return [excerpt for excerpt in whole if excerpt]
 
 
 def excerpts(text):
