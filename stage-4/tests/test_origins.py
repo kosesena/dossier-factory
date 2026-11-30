@@ -8,15 +8,20 @@ import copy
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
+from unittest import mock
 
 from app.clock import Clock
 from app.errors import ApiError
 from app.history import record_ready
-from app.origins import is_origin
+from app.passwords import DECOY_HASH
+from app.origins import host_origin, is_origin
+from app.research import providers, run_build
 from app.research.lineage import origin_of, url_host
 from app.snapshot import export_document, import_document
+from app.state import Dossier, State, User
 from app.storage import Store
-from test_history import DAY, researched, version, with_a_batch
+from test_history import DAY, as_stage3, researched, version, with_a_batch
 
 PAGE = "https://copy.test/story"
 
@@ -43,22 +48,65 @@ def restarted(state):
         return Store(Path(directory), Clock()).state
 
 
+def origins_by_url(state):
+    candidates = state.dossiers["a.test"].fields["ceo"]["candidates"]
+    return [(c["url"], c["origin"]) for c in candidates]
+
+
+async def build_over(urls):
+    """A build whose searches find these pages. Returns it and the URLs it asked for."""
+    text = "Acme Robotics was founded in 2015."
+    asked = []
+
+    async def search(query, **_):
+        return SimpleNamespace(
+            results=[SimpleNamespace(url=url, content=text) for url in urls])
+
+    async def extract(url, **_):
+        asked.append(url)
+        return SimpleNamespace(documents=[SimpleNamespace(content=text)])
+
+    async def submit_research(query, **_):
+        async def aresult(timeout):
+            return SimpleNamespace(structured={}, citations=[])
+        return SimpleNamespace(aresult=aresult)
+
+    router = SimpleNamespace(search=search, extract=extract,
+                             submit_research=submit_research)
+    with mock.patch.object(providers, "_router", lambda: router), \
+            mock.patch.object(providers, "_loop_routers", lambda: None):
+        outcome = await run_build("acme-robotics.test", on_spend=lambda _units: None,
+                                  cancelled=lambda: False)
+    return outcome, asked
+
+
 class EngineOriginsTest(unittest.IsolatedAsyncioTestCase):
+    async def test_a_build_never_reads_a_page_whose_url_has_no_usable_host(self):
+        unusable = [url for url in (f"https://{host}/p" for host in HOSTS)
+                    if not url_host(url)]
+        self.assertTrue(unusable)
+        usable = "https://news.test/a"
+        outcome, asked = await build_over([*unusable, usable])
+        self.assertEqual(asked, [usable])
+        self.assertEqual([v["url"] for v in outcome.versions], [usable])
+
     async def test_every_host_shape_the_engine_emits_is_stored_unchanged(self):
         news = "https://news.test/a"
         for host in HOSTS:
             for url, headers in ((news, f"Canonical: https://{host}/x"),
                                  (f"https://{host}/p", "Kind: news")):
-                if not url_host(url):  # research never reads such a page
+                if not url_host(url):  # never read: see the test above
                     continue
                 with self.subTest(host=host, url=url):
                     emitted = await origin_for(headers, url)
                     state = researched()
                     record_ready(state, state.dossiers["a.test"], DAY.format(4), 1,
                                  [version(url, None, origin=emitted, ceo="Lee Park")])
-                    dossier = restarted(state).dossiers["a.test"]
-                    stored = dossier.fields["ceo"]["candidates"]
-                    self.assertEqual([c["origin"] for c in stored], [emitted])
+                    self.assertEqual(origins_by_url(state), [(url, emitted)])
+                    exported = export_document(state)
+                    imported = import_document(copy.deepcopy(exported))
+                    self.assertEqual(export_document(imported), exported)
+                    self.assertEqual(export_document(restarted(imported)), exported)
 
     async def test_copies_of_one_unserved_original_stay_one_source(self):
         for original, host in (("https://a\\b.test/x", "a\\b.test"),
@@ -127,6 +175,32 @@ DERIVED = {
     "batch budget out of range": lambda c: c["batches"][0].update(budget_units=100001),
     "batch of an unknown user": lambda c: c["batches"][0].update(user_id="u_9"),
 }
+
+
+class UpgradedOriginTest(unittest.IsolatedAsyncioTestCase):
+    async def test_an_imported_and_a_new_candidate_of_one_host_share_its_origin(self):
+        old = State()
+        old.add_user(User("u_1", "a@x.com", "A", DECOY_HASH))
+        dossier = old.dossiers["a.test"] = Dossier("d_1", "a.test")
+        record_ready(old, dossier, DAY.format(1), 1, [
+            version("https://X.test./team", None, origin="x.test", ceo="Dana Ruiz")])
+        state = import_document(as_stage3(export_document(old)))
+        new_url = "https://x.test/news"
+        record_ready(state, state.dossiers["a.test"], DAY.format(2), 1, [
+            version(new_url, None, ceo="Dana Ruiz",
+                    origin=await origin_for("Kind: news", new_url)),
+            version("https://X.test./team", None, ceo="Dana Ruiz",
+                    origin=await origin_for("Kind: news", "https://X.test./team"))])
+        ceo = restarted(state).dossiers["a.test"].fields["ceo"]
+        self.assertEqual((ceo["origins"], ceo["corroborated"]), (["x.test"], False))
+
+    def test_a_url_research_has_no_host_for_keeps_what_can_be_read(self):
+        for url, expected in (("https://WWW.A b.test./p", "a b.test"),
+                              ("https://[/p", "https://[/p")):
+            with self.subTest(url):
+                self.assertEqual(url_host(url), "")
+                self.assertEqual(host_origin(url), expected)
+                self.assertTrue(is_origin(expected, url))
 
 
 class ImportDerivedTest(unittest.TestCase):

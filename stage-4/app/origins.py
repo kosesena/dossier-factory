@@ -11,14 +11,23 @@ import ipaddress
 
 from app.domains import is_host_name
 from app.research.lineage import url_host
+from app.research.pages import normalised_host
 
 # Characters that end or delimit a URL's host, so no host holds one.
 _NOT_IN_A_HOST = frozenset("/?#@[]")
 
 
 def host_origin(url: str) -> str:
-    """The origin an earlier stage's candidate takes from its URL (D4-1)."""
-    return url_host(url) or url  # a URL with no usable host stands for itself
+    """The origin an earlier stage's candidate takes from its URL (D4-1, D4-12): the
+    one research would give that host. A URL research has no host for keeps what can
+    be read of it, so that its export still loads."""
+    host = url_host(url)
+    if host:
+        return host
+    try:
+        return normalised_host(url) or url
+    except ValueError:  # not a URL a host can be read from
+        return url
 
 
 def _is_url_host(text: str) -> bool:

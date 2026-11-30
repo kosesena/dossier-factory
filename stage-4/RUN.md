@@ -1,6 +1,6 @@
 # Run
 
-From this folder (without Docker, state goes to `./data`):
+From this folder:
 
 ```sh
 docker build -t dossier . && docker run --rm -p 8080:8080 -e PORT=8080 \
@@ -9,6 +9,9 @@ docker build -t dossier . && docker run --rm -p 8080:8080 -e PORT=8080 \
 
 `GET http://localhost:8080/health` answers `{"status": "ok"}` once it is up. Open
 `http://localhost:8080/` in a browser and sign up to use the screens.
+
+Without Docker (Python 3.12): `pip install -r requirements.txt`, then `python -m app`
+with the variables below in the environment. State then goes to `./data`.
 
 | Variable | Meaning |
 |---|---|
