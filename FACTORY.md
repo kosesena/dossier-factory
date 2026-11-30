@@ -176,6 +176,21 @@ Each rule came from something that went wrong in a run.
 (22:50 → 23:43) no seat could work because the Claude plan's usage window was exhausted (§5).
 Without that outage the run took about 5 h 29 min.
 
+**Why 6 h 22 min, not run-1's 4 h 55 min (measured from `room.json` and `git log`).**
+
+| Stage | Run-1 | Run-4 | Difference | Where the time went in run-4 |
+|---|---|---|---|---|
+| 1 | 70 min | 124 min | +54 | 6 candidates. One fix took 47 min: after the S1-R4 BLOCK (20:02, evidence kept for served text, decision D10) `@core` needed five commits (20:03–20:48) to settle which snippet edges count as cut before S1-R5 (20:49) |
+| 2 | 67 min | 54 min | −13 | 5 candidates, reviews of 8–12 min including the design-brief screenshots |
+| 3 | 56 min | 113 min | +57 | **53 min with no agent activity at all** (22:50 → 23:43, the only gap over 6 min in the whole room): the Claude usage window ran out, see below. Without it: 60 min |
+| 4 | 100 min | 91 min | −9 | 4 candidates; reviews of 13–25 min each |
+| **Total** | **295 min** | **382 min** | **+87** | **53 min quota outage + 54 min more in stage 1 − 20 min saved in stages 2 and 4** |
+
+Without the outage run-4 took 329 min, 34 min more than run-1, all of it in stage 1. Reviews also
+got longer as the stages grew: `@verify` took 6–8 min per review in stage 1 and 13–25 min in
+stages 3 and 4, where it replayed earlier findings, ran tables of 30+ edge cases and the full
+`--all` upgrade chain on every candidate. Run-4 needed fewer candidates than run-1 (18 vs 24).
+
 **Model spend (run-4 room `160d0942`, `band usage rooms`, estimated at list prices — paid by
 subscriptions, not billed).** 466.9 M tokens, **$377.66**: `@verify` $294.51 (78 %), `@lead` $32.07,
 `@core` $30.95, `@product` $20.13. For comparison run-1: $476.68 (verify 80 %).
