@@ -26,18 +26,30 @@ def url_host(url):
     """The URL's host as a registrant or an origin: normalised as §4, then in lower case
     throughout and without any further trailing dot. "" when there is no usable host: the
     URL cannot be parsed, nothing but dots is left, it holds whitespace, or it has a `:` and
-    is not an IPv6 address."""
+    is not an IPv6 address without a zone (a zone names a local interface, never a source).
+    """
     try:
-        host = normalised_host(url).rstrip(".")
+        host = normalised_host(url).lower().rstrip(".")
     except ValueError:
         return ""
-    if ":" in host:
-        try:
-            ipaddress.IPv6Address(host.partition("%")[0])
-        except ValueError:
-            return ""
-        return host
-    return "" if any(map(str.isspace, host)) else host.lower().rstrip(".")
+    if any(map(str.isspace, host)) or (":" in host and not _is_ipv6(host)):
+        return ""
+    return host
+
+
+def _is_ipv6(host):
+    try:
+        return ipaddress.IPv6Address(host).scope_id is None
+    except ValueError:
+        return False
+
+
+def is_emittable(origin):
+    """Whether a build can record `origin`: `url_host` gives it back from a URL naming it.
+    Every origin a build derives, from a URL, a header or the company's domain, passes.
+    The `www.` is there because `url_host` removes exactly one."""
+    url = f"https://[{origin}]/" if ":" in origin else f"https://www.{origin}/"
+    return bool(origin) and url_host(url) == origin
 
 
 def registrant_of(text, url):

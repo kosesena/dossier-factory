@@ -48,10 +48,13 @@ a candidate only when its citation supports the claimed value and the rendered p
 it. Every page a research answer cites is read, whether or not its citation supports.
 A research claim is never a candidate of `investors`.
 A URL that is not `http` or `https`, or has no usable host (it cannot be parsed, only dots
-are left, it holds whitespace, or has a `:` outside an IPv6 address), is never read; a
+are left, it holds whitespace, or has a `:` outside an IPv6 address without a zone), is never
+read; a
 `Canonical` line naming such a URL is ignored. An origin taken from a URL is
 `lineage.url_host`'s: lower case, no trailing dot, otherwise as the URL writes it (a
-backslash stays). Callers store origins unchanged.
+backslash stays). Callers store origins unchanged. `lineage.is_emittable(origin)` is the one
+test of whether a build can have recorded an origin; whoever validates stored origins uses
+it and keeps no character rules of its own.
 
 ## One build
 
