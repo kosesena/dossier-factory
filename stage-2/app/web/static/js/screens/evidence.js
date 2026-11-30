@@ -33,7 +33,7 @@ function candidate(domain, legalName, field, entry, number) {
 function fieldSection(dossier, field) {
   const { status, candidates } = dossier.fields[field];
   const legalName = dossier.fields.legal_name.value;
-  return el("section", { class: "card full" },
+  return el("section", { class: "card half" },
     el("header", {},
       el("h2", {}, fieldIcon(field), FIELD_LABELS[field]),
       el("span", { class: "chips" },
