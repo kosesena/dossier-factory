@@ -39,8 +39,8 @@ A ready build's record, history entries and feed entries are added together.
 State is written to SQLite in `$DATA_DIR` (WAL, full sync) in one transaction before the
 request that changed it is answered, or before a finished build is visible to anyone. A
 build's own row is written when it starts. The engine asks to spend before sending each
-call (`on_spend`), and the reservation is written, together with its batch's total, before
-the call may leave; a refused call is released. A killed process restarts with all of
+call (`on_spend`), and the reservation is written to the build's row, which names its
+batch, before the call may leave; a refused call is released. A killed process restarts with all of
 that. Every build that was running is then ended at once as `failed`: the fields stay as
 they were, and everything reserved or billed stays in `spent_units`, also in the batch's.
 It is not resumed, so a build never spends more than 80 units across a restart. The rows
@@ -48,7 +48,8 @@ are export records, checked on load like an import.
 
 ## Batches
 
-A batch's builds reserve from one budget. The first call that would take the batch past
+A batch records which domains' first builds it ran; its spending is theirs, which import
+requires exactly. A batch's builds reserve from one budget. The first call that would take the batch past
 `budget_units` is refused before it is sent and closes the batch: none of its builds
 makes another provider call, even a cheaper one or after a release, and each completes
 with what it has. (A build's own 80-unit limit affects that build only.) The engine is

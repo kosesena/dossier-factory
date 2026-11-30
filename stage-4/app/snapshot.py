@@ -17,9 +17,9 @@ from app.errors import invalid
 from app.history import build_effects, feed_entry
 from app.imported_fields import as_json, check_pages, version
 from app.passwords import is_password_hash
-from app.state import (ALL_FIELDS, BATCH_BUDGET_LIMIT, BATCH_DOMAIN_LIMIT, ID_LIMIT,
-                       IDEMPOTENCY_KEY_LIMIT, Batch, Build, Dossier, IdempotencyKey,
-                       IdempotencyRecord, State, User)
+from app.state import (ALL_FIELDS, BATCH_BUDGET_LIMIT, BATCH_DOMAIN_LIMIT,
+                       BUILD_BUDGET_LIMIT, ID_LIMIT, IDEMPOTENCY_KEY_LIMIT, Batch, Build,
+                       Dossier, IdempotencyKey, IdempotencyRecord, State, User)
 from app.upgrade import upgraded_dossier, upgraded_stage3_dossier
 
 log = logging.getLogger(__name__)
@@ -34,7 +34,8 @@ _PARTS = ("users", "tokens", "dossiers", "idempotency")
 # The parts a schema holds beyond those.
 _MORE_PARTS = {_STAGE2_SCHEMA: ("schema",), _STAGE3_SCHEMA: ("schema", "changes"),
                SCHEMA: ("schema", "changes", "batches")}
-_BATCH_KEYS = ("batch_id", "user_id", "budget_units", "spent_units", "domains")
+_BATCH_KEYS = ("batch_id", "user_id", "budget_units", "spent_units", "domains",
+               "researched")
 _CHANGE_KEYS = ("seq", "domain", "field", "type", "from", "to", "true_from", "learned_at")
 
 
@@ -62,10 +63,12 @@ def change_record(change: dict) -> dict:
     return change
 
 
-def batch_record(batch: Batch, spent_units: int) -> dict:
+def batch_record(batch: Batch) -> dict:
+    """As its dossiers are written: without the builds still running."""
     return {"batch_id": batch.batch_id, "user_id": batch.user_id,
-            "budget_units": batch.budget_units, "spent_units": spent_units,
-            "domains": list(batch.domains)}
+            "budget_units": batch.budget_units, "spent_units": batch.settled_units,
+            "domains": list(batch.domains),
+            "researched": [d for d in batch.domains if d in batch.researched]}
 
 
 def export_parts(state: State) -> dict:
@@ -76,8 +79,7 @@ def export_parts(state: State) -> dict:
         "idempotency": [idempotency_row(claim, record)
                         for claim, record in state.idempotency.items()],
         "changes": list(state.changes),
-        # As its dossiers are: without what builds still running have spent.
-        "batches": [batch_record(b, b.settled_units) for b in state.batches.values()],
+        "batches": [batch_record(b) for b in state.batches.values()],
     }
 
 
@@ -194,7 +196,18 @@ def _add_changes(state: State, items: list, feeds: dict[str, list]) -> None:
     require(as_json(found) == as_json(feeds))
 
 
+def _batch_builds(state: State, researched: tuple, taken: set) -> int:
+    """What the builds a batch says it ran spent: each its dossier's first build, of no
+    other batch, and within a build's budget."""
+    require(len(set(researched)) == len(researched) and not taken.intersection(researched))
+    taken.update(researched)
+    builds = [state.dossiers[domain].builds[:1] for domain in researched]
+    require(all(first and first[0].spent_units <= BUILD_BUDGET_LIMIT for first in builds))
+    return sum(first[0].spent_units for first in builds)
+
+
 def _add_batches(state: State, items: list) -> None:
+    taken: set[str] = set()
     for value in items:
         item = an_object(value, _BATCH_KEYS)
         batch_id = filled(item["batch_id"], ID_LIMIT)
@@ -204,8 +217,12 @@ def _add_batches(state: State, items: list) -> None:
         domains = tuple(_domain(entry) for entry in an_array(item["domains"]))
         require(1 <= len(domains) <= BATCH_DOMAIN_LIMIT and len(set(domains)) == len(domains))
         require(all(domain in state.dossiers for domain in domains))
+        researched = tuple(_domain(entry) for entry in an_array(item["researched"]))
+        require(set(researched) <= set(domains))
+        require(item["spent_units"] == _batch_builds(state, researched, taken))
         state.batches[batch_id] = Batch(batch_id, item["user_id"], budget, domains,
-                                        spent_units=item["spent_units"])
+                                        spent_units=item["spent_units"],
+                                        researched=set(researched))
 
 
 def _claimed_body(claim: IdempotencyKey, fingerprint: str) -> object:

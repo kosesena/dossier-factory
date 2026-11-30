@@ -13,6 +13,7 @@ from unittest import mock
 
 from app.builds import BuildRunner
 from app.clock import Clock
+from app.history import record_failure
 from app.passwords import DECOY_HASH
 from app.snapshot import export_document, import_document
 from app.state import Batch, Dossier, State, User
@@ -70,6 +71,7 @@ class BatchTest(unittest.IsolatedAsyncioTestCase):
             self.release.set()
             await self.settle()
         self.assertEqual((batch.state, batch.spent_units), ("done", 12))
+        import_document(export_document(self.store.state))
         self.assertEqual({d.state for d in self.store.state.dossiers.values()}, {"ready"})
 
     def test_shares_add_up_to_the_budget(self):
@@ -95,10 +97,17 @@ class BatchTest(unittest.IsolatedAsyncioTestCase):
         self.assertEqual((batch.state, batch.spent_units), ("done", 27))
         self.assertEqual([(d.state, d.spent_units) for d in again.dossiers.values()],
                          [("failed", 9)] * 3)
+        self.assertEqual(batch.researched, set(DOMAINS))
+        # What was settled at the start is itself a valid state, also after a restart.
+        self.assertEqual(export_document(Store(self.directory, Clock()).state),
+                         export_document(again))
         # An export taken mid-batch holds none of what the running builds spent.
         restored = import_document(exported)
         self.assertEqual((restored.batches["b_1"].spent_units,
                           restored.dossiers["a.test"].spent_units), (0, 0))
+        # A later build of such a dossier is not the batch's, so it still exports validly.
+        record_failure(restored.dossiers["a.test"], NOW, 12)
+        import_document(export_document(restored))
 
     async def test_a_build_with_no_call_yet_also_ends_after_a_stop(self):
         with mock.patch("app.builds.run_build", self.engine):
