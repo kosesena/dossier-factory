@@ -1,7 +1,7 @@
 // Every contested field of every dossier.
 
 import { call, listDossiers } from "../api.js";
-import { el, loading, notice, testid } from "../dom.js";
+import { el, emptyState, loading, notice, testid } from "../dom.js";
 import { FIELDS, FIELD_LABELS, domainPath, formatValue, plural } from "../format.js";
 import { fieldIcon } from "../icons.js";
 import { monogram } from "../identity.js";
@@ -60,7 +60,9 @@ export async function contestedScreen(screen) {
       .map((field) => item(data, field)));
   body.replaceChildren(items.length
     ? testid("contested-list", "div", { class: "list" }, ...items)
-    : testid("empty-contested", "div", { class: "card empty" },
-      el("strong", {}, "Nothing is contested"),
-      el("span", { class: "muted" }, "Where dossiers have evidence, their sources agree.")));
+    : emptyState("empty-contested", "Nothing is contested",
+      "Where dossiers have evidence, their sources agree.",
+      el("strong", {}, "When does a field appear here?"),
+      el("span", {}, "When its sources report two or more different values."),
+      el("a", { class: "button", href: "/" }, "See all dossiers")));
 }
