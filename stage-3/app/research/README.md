@@ -1,16 +1,21 @@
 # Research engine (`app/research`)
 
 One build of a company's dossier: `await run_build(domain, on_spend=..., cancelled=...)`
-returns `BuildOutcome(ok, fields)`. `domain` is already normalised. Each of the six fields is
-`{value, status, citations, candidates}`; candidates carry `value, url, excerpt, provider,
-kind, published_at, selected`, ranked. The caller adds `retrieved_at`. `on_spend(units)` is
-called for each charge as it is made.
+returns `BuildOutcome(ok, fields, versions)`. `domain` is already normalised. Each of the
+seven fields is `{value, status, citations, candidates, true_from}`; candidates carry
+`value, url, excerpt, provider, kind, published_at, true_from, selected`, ranked, and an
+executive's also `title`. `versions` holds one `{url, true_from, candidates}` for each page
+whose browser text the build got, with or without candidates; each candidate names its
+`field`. The caller adds `retrieved_at` and `learned_at`. `on_spend(units)` is called for
+each charge as it is made.
 
 | Module | Responsibility |
 |---|---|
-| `support.py` | Appendix A. The only place that decides whether an excerpt supports a value |
-| `pages.py` | Header and prose of a served text, excerpts, page kind and publication time |
-| `selection.py` | The selection rule, status and citations from candidates. Pure; also used by import |
+| `support.py` | Appendix A, with the three executive titles. The only place that decides whether an excerpt supports a value |
+| `pages.py` | Header and prose of a served text, excerpts, page kind, publication time and `true_from` |
+| `selection.py` | The selection rule, status and citations from candidates, and the per-title rule for `executives`. Pure; also used by import |
+| `versions.py` | Which page versions hold on a date, and each field's value from them (`values_at`). Pure |
+| `changes.py` | Whether a build adds an `initial`, `change` or `correction` entry for a field. Pure |
 | `providers.py` | `Gateway`: every call through `web_router`, charging, the 80-unit guard, retries, time limits, cancellation |
 | `build.py` | Which searches to make, which pages to read, and the candidates their text gives |
 
@@ -28,7 +33,7 @@ it. Every page a research answer cites is read, whether or not its citation supp
 ## One build
 
 1. At once: the domain search, six field searches, three searches in profile and news
-   wording, and the research run.
+   wording, and the research run (which asks for the six fields only).
 2. Pages are then rendered in this order while units last: research-cited; on the company's
    own host; snippet names the company beside a statement phrase; snippet may hide text (300
    characters or more, empty, or mentions JavaScript or loading); then all other pages. No
@@ -52,22 +57,23 @@ it. Every page a research answer cites is read, whether or not its citation supp
 - **Load:** attempts are spread over 16 routers, because one connection pool shared by many
   builds costs a whole core. Their clients are built before the first call.
 
-## Why this reading strategy
+## Why this search set
 
-12 sample companies, epoch 0, spend from the mock's call log. Correct candidates are scored
-against every value the browser text of the evidence supports (101 candidates).
+12 sample companies, epochs 0 and 1, spend from the mock's call log. Correct candidates are
+scored against every value, executives included, that the browser text of the evidence
+supports (129 at epoch 0, 132 at epoch 1).
 
-| Strategy | Units | Mean | Correct candidates | Lost |
-|---|---|---|---|---|
-| Render every gathered URL, search order (baseline) | 942 | 78.5 | 88 | 13 |
-| **Render every gathered URL, best first, while units last (chosen)** | **942** | **78.5** | **101** | **0** |
-| Best first, skip pages whose snippet shows nothing | 708 | 59.0 | 101 | 0 |
+| Searches | Units (each epoch) | Correct, epoch 0 | Correct, epoch 1 |
+|---|---|---|---|
+| Stage 2's ten and three for the executive titles (baseline) | 951 | 129 | 131 |
+| **Stage 2's ten (chosen)** | **942** | **129** | **131** |
 
-The cheaper third strategy is not used: it loses nothing on the sample, but it would miss a
-value that only the browser text of a skipped page shows, with units left to read it. The
-three searches in profile and news wording were chosen against the sample corpus, so their
-reach on other corpora is not shown.
+Both miss the same epoch-1 candidate: no search returns its page. Pages are rendered best
+first while the 80 units last (see above): skipping pages that show nothing would cost less
+and lost nothing in stage 2, but could miss a value only a browser shows. The three searches
+in profile and news wording were chosen against the sample corpus, so their reach on other
+corpora is not shown.
 
-Kernel sessions load a page for 1 unit instead of 3, but were not used: they need a CDP
+Kernel sessions load a page for 1 unit instead of 3, but are not used: they need a CDP
 client (Playwright), a first session and load took about 6 s in a cold process, and the four
 sessions a provider allows would be shared by every build running at once.
