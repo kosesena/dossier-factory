@@ -1,5 +1,6 @@
 """No import document makes the service fail: whatever one part of a valid export is
-replaced by, import either accepts it or answers with a client error.
+replaced by, the checks either accept it or answer with a client error, without
+needing `import_document`'s backstop.
 
 Run from the stage folder with the requirements installed:
     python -m unittest discover -s tests
@@ -9,7 +10,7 @@ import copy
 import unittest
 
 from app.errors import ApiError
-from app.snapshot import export_document, import_document
+from app.snapshot import export_document, read_document
 from test_history import researched
 from test_snapshot import document, stage1_document
 
@@ -46,12 +47,12 @@ class RobustnessTest(unittest.TestCase):
                   "stage 1": stage1_document()}
         crashes = {}
         for shape, original in shapes.items():
-            import_document(copy.deepcopy(original))  # control
+            read_document(copy.deepcopy(original))  # control
             for path in places(original):
                 for value in (*JUNK, _REMOVE):
                     try:
                         # What is accepted must also export.
-                        export_document(import_document(changed(original, path, value)))
+                        export_document(read_document(changed(original, path, value)))
                     except ApiError as error:
                         if error.status >= 500:
                             crashes.setdefault((shape, type(error).__name__), (path, value))
