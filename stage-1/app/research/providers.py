@@ -124,12 +124,15 @@ class Gateway:
                     wait.cancel()
 
     async def search(self, query, *, retry_unanswered=False):
-        """The URLs a lite search returns, or None when no attempt was answered."""
+        """The (URL, snippet) of each result of a lite search, or None when no attempt
+        was answered."""
         response = await self._call(
             SEARCH_COST, retry_unanswered=retry_unanswered,
             attempt=lambda: _router().search(
                 query, search_depth="lite", max_results=MAX_RESULTS, data_apis=False))
-        return None if response is None else [r.url for r in response.results if r.url]
+        if response is None:
+            return None
+        return [(result.url, result.content or "") for result in response.results if result.url]
 
     async def extract(self, url):
         """The served text of a page, or None."""

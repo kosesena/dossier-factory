@@ -7,12 +7,17 @@ shape. `on_spend(units)` is called for each charge as it is made.
 | Module | Responsibility |
 |---|---|
 | `support.py` | Appendix A. The only place that decides whether an excerpt supports a value |
-| `pages.py` | Header and prose of a served text, and candidate excerpts |
+| `pages.py` | Header and prose of a served text, and candidate excerpts from pages and snippets |
 | `providers.py` | `Gateway`: every call through `web_router`, §9 charging, the 80-unit guard, retries, time limits, cancellation |
 | `build.py` | What to ask, which research claims to keep, and each field's value and citations |
 
 Environment: `NIMBLE_API_KEY`, `NIMBLE_BASE_URL`. Only `nimble` is used; Tavily is not.
 Dependency: `webrouter[search,extract,research]>=0.12.0`.
+
+A page is read in full by extract. If that yields nothing (refused, unanswered, not made for
+lack of budget or time), the build still uses the snippet its search served, but only
+sentences that are certainly whole: not one touching an ellipsis, and not the last unless the
+snippet is under 300 characters and ends it.
 
 ## What bounds a build
 

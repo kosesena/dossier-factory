@@ -8,7 +8,8 @@ because no further evidence could then change whether a field is known:
 3. one research run, whose claims count only where their citations support them.
 
 Searches are `lite` and each page is extracted once: whole pages for less than a `fast`
-search costs. The price of the research run stays unspent until it is started.
+search costs. When a page cannot be extracted, the whole sentences of the snippet its search
+served are still evidence. The price of the research run stays unspent until it is started.
 
 A stage waits for the ones before it, so that it asks only for what is still unknown. When
 slow refusals put the build behind, the stages not yet started run alongside instead: that
@@ -19,7 +20,7 @@ import asyncio
 from dataclasses import dataclass
 from itertools import chain, zip_longest
 
-from .pages import as_excerpt, excerpts, is_header_line, prose_of
+from .pages import as_excerpt, excerpts, is_header_line, prose_of, snippet_excerpts
 from .providers import PROVIDER, Gateway
 from .support import FIELDS, collapse, headcount_range, supported_value
 
@@ -50,7 +51,14 @@ class Evidence:
 
     def add_page(self, url, text):
         self._prose[url] = collapse(prose_of(text))
-        for excerpt in excerpts(text):
+        self._add_excerpts(url, excerpts(text))
+
+    def add_snippet(self, url, snippet):
+        """Evidence from the part of a page that a search served."""
+        self._add_excerpts(url, snippet_excerpts(snippet))
+
+    def _add_excerpts(self, url, candidates):
+        for excerpt in candidates:
             for field in FIELDS:
                 value = supported_value(excerpt, self._domain, field)
                 if value is not None:
@@ -104,16 +112,19 @@ async def run_build(domain, *, on_spend, cancelled):
     evidence = Evidence(domain)
     gathered = set()
 
-    async def gather(results):
+    async def gather(searches):
         # Every search's best results come first, so a tight budget starves no search.
-        ranked = zip_longest(*(urls or () for urls in results))
-        urls = [url for url in dict.fromkeys(chain.from_iterable(ranked))
-                if url is not None and url not in gathered]
-        gathered.update(urls)
-        texts = await asyncio.gather(*(gateway.extract(url) for url in urls))
-        for url, text in zip(urls, texts):
-            if text is not None:
+        snippets = {}
+        for result in chain.from_iterable(zip_longest(*(found or () for found in searches))):
+            if result is not None and result[0] not in gathered:
+                snippets.setdefault(*result)
+        gathered.update(snippets)
+        texts = await asyncio.gather(*(gateway.extract(url) for url in snippets))
+        for (url, snippet), text in zip(snippets.items(), texts):
+            if text:
                 evidence.add_page(url, text)
+            else:
+                evidence.add_snippet(url, snippet)
 
     async def search_domain():
         await gather([await gateway.search(domain, retry_unanswered=True)])
