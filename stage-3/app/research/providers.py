@@ -2,8 +2,10 @@
 
 A `Gateway` belongs to one build. A call reserves its price before its first attempt and
 keeps it until it resolves, so calls started in order of priority are paid for in that
-order. Each attempt is bounded in time and the number of attempts is bounded, so every
-method returns.
+order. Each attempt is reported to `on_spend` as spent before it is sent, because one that
+is never answered (the process may be killed while it waits) costs its price. A negative
+report takes it back when the attempt is refused with an error status, or never sent. Each
+attempt is bounded in time and the number of attempts is bounded, so every method returns.
 """
 
 import asyncio
@@ -115,8 +117,8 @@ class Gateway:
         self._slots = asyncio.Semaphore(CONCURRENT_CALLS)
         self._started = asyncio.get_running_loop().time()
         _loop_routers()                     # built before the first call, not inside it
-        self._reserved = 0
-        self.spent = 0
+        self._reserved = 0                  # held for calls, not yet reported as spent
+        self.spent = 0                      # the sum of what `on_spend` has been told
         self.succeeded = False
 
     async def search(self, query, *, retry_unanswered=False):
@@ -158,10 +160,7 @@ class Gateway:
         if not self._affordable(cost):
             return None
         self._reserved += cost
-        try:
-            return await self._call(cost, **options)
-        finally:
-            self._reserved -= cost
+        return await self._call(cost, **options)
 
     def _affordable(self, units):
         return self.spent + self._reserved + units <= BUDGET
@@ -169,7 +168,7 @@ class Gateway:
     async def _call(self, cost, *, attempt, timeout=CALL_TIMEOUT, retry_unanswered=False,
                     counts_as_success=True, may_start_late=False):
         """The answer to a call, retried while that is allowed, or None. The caller has
-        reserved `cost`.
+        reserved `cost`, and the reservation ends here.
 
         An attempt refused with an error status is free. One that is never answered is
         charged in full, and retried once only on request and only if the budget has the
@@ -177,43 +176,52 @@ class Gateway:
         """
         rate_limited = 0
         server_errors = 0
-        while True:
-            async with self._slots:
-                if not self._may_start(may_start_late):
-                    return None
-                try:
-                    answer = await self._watched(attempt(), timeout)
-                except ExtractFailedError:
-                    self._charge(cost)      # answered with no page: not refused
-                    return None
-                except ProviderError as error:
-                    if error.status_code == 429 and rate_limited < RATE_LIMIT_RETRIES:
-                        rate_limited += 1
-                        wait = max(RATE_LIMIT_WAIT,
-                                   min(error.retry_after or 0, MAX_RETRY_AFTER))
-                    elif (error.status_code not in (None, 429) and error.retryable
-                          and not server_errors):
-                        server_errors, wait = 1, SERVER_ERROR_WAIT
-                    elif error.status_code is not None:
+        held = cost                         # what of `cost` is still only reserved
+        try:
+            while True:
+                async with self._slots:
+                    if not self._may_start(may_start_late):
+                        return None
+                    self._spend(cost)       # before the request leaves
+                    held = 0
+                    try:
+                        answer = await self._watched(attempt(), timeout)
+                    except ExtractFailedError:
+                        return None         # answered with no page: not refused
+                    except ProviderError as error:
+                        if error.status_code is not None:
+                            self._spend(-cost)
+                            held = cost
+                        if error.status_code == 429 and rate_limited < RATE_LIMIT_RETRIES:
+                            rate_limited += 1
+                            wait = max(RATE_LIMIT_WAIT,
+                                       min(error.retry_after or 0, MAX_RETRY_AFTER))
+                        elif (error.status_code not in (None, 429) and error.retryable
+                              and not server_errors):
+                            server_errors, wait = 1, SERVER_ERROR_WAIT
+                        elif error.status_code is not None:
+                            return None
+                        else:               # timed out, or the connection failed
+                            if not (retry_unanswered and self._affordable(cost)):
+                                return None
+                            self._reserved += cost
+                            held = cost
+                            retry_unanswered, wait = False, 0
+                    except (_Cancelled, TimeoutError):
+                        return None
+                    except WebRouterError:
+                        # A request never sent (or, free anyway, a run not finished in time).
+                        self._spend(-cost)
+                        held = cost
+                        return None
+                    except Exception:  # noqa: BLE001  an answer the SDK could not read
                         return None
                     else:
-                        self._charge(cost)  # timed out, or the connection failed
-                        if not (retry_unanswered and self._affordable(0)):
-                            return None
-                        retry_unanswered, wait = False, 0
-                except (_Cancelled, TimeoutError):
-                    self._charge(cost)
-                    return None
-                except WebRouterError:
-                    return None             # a request never sent, or a run not finished in time
-                except Exception:  # noqa: BLE001  an answer the SDK could not read
-                    self._charge(cost)
-                    return None
-                else:
-                    self._charge(cost)
-                    self.succeeded = self.succeeded or counts_as_success
-                    return answer
-            await self._pause(wait)
+                        self.succeeded = self.succeeded or counts_as_success
+                        return answer
+                await self._pause(wait)
+        finally:
+            self._reserved -= held
 
     def _may_start(self, may_start_late):
         age = asyncio.get_running_loop().time() - self._started
@@ -241,10 +249,12 @@ class Gateway:
         finally:
             task.cancel()
 
-    def _charge(self, cost):
-        if cost:
-            self.spent += cost
-            self._on_spend(cost)
+    def _spend(self, units):
+        """Report units as spent, from the reservation; negative units go back into it."""
+        if units:
+            self._reserved -= units
+            self.spent += units
+            self._on_spend(units)
 
 
 def _research(response):

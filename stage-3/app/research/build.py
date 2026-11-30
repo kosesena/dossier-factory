@@ -165,8 +165,9 @@ def _fetchable(url):
 
 
 async def run_build(domain, *, on_spend, cancelled):
-    """Research a normalised domain. Reports each charge to `on_spend` as it is made, and
-    returns promptly once `cancelled()` is true."""
+    """Research a normalised domain, and return promptly once `cancelled()` is true. Every
+    call's price goes to `on_spend` before the call is sent; a negative amount takes it
+    back when the provider refuses the call. The amounts' sum is what the build spent."""
     gateway = Gateway(on_spend, cancelled)
     async with asyncio.TaskGroup() as group:
         # Started first, so that its price is the first reserved.
