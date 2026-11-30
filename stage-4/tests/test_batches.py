@@ -34,11 +34,12 @@ class BatchTest(unittest.IsolatedAsyncioTestCase):
         self.release = asyncio.Event()
         self.sent = []
 
-    async def engine(self, domain, *, on_spend, cancelled):
+    async def engine(self, domain, *, on_spend, cancelled, may_spend):
         """Reserves four calls of 3 units, has the second refused by the provider, and
         waits before ending."""
         for number in range(4):
-            if on_spend(3):
+            if may_spend(3):
+                on_spend(3)
                 self.sent.append(domain)
                 if number == 1:
                     on_spend(-3)

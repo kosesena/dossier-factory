@@ -35,24 +35,26 @@ class BuildRunner:
         def replaced() -> bool:
             return self._store.state is not state
 
-        def on_spend(units: int) -> bool:
-            """Reserve units before a call, or release them (negative) when it was
-            refused. False: the call must not be made."""
-            if units > 0 and (replaced() or batch is not None
-                              and batch.spent_units + units > batch.budget_units):
-                return False
+        def may_spend(units: int) -> bool:
+            """Whether a call costing `units` may be sent. The engine reserves it with
+            `on_spend` at once, without awaiting, so the budget cannot be taken twice."""
+            return not replaced() and (
+                batch is None or batch.spent_units + units <= batch.budget_units)
+
+        def on_spend(units: int) -> None:
+            """Reserve units before a call, or release them (negative) when refused."""
             dossier.running_units += units
             if batch is not None:
                 batch.spent_units += units
             if not replaced():
                 self._store.save_spending(state, dossier, build_time, batch)
-            return True
 
         versions = None
         try:
             # The task may first run after a reset already replaced the state.
             if not replaced():
-                outcome = await run_build(dossier.domain, on_spend=on_spend, cancelled=replaced)
+                outcome = await run_build(dossier.domain, on_spend=on_spend, cancelled=replaced,
+                                          may_spend=may_spend)
                 if outcome.ok:
                     versions = outcome.versions
         except Exception:

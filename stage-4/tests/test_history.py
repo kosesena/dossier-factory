@@ -175,6 +175,15 @@ class CorroborationTest(unittest.TestCase):
         back = self.build(3, version("https://b.test/", "2027-01-01", ceo="Dana Ruiz"))
         self.assertIsNone(back["ceo"]["corroborated_since"])
 
+    def test_a_member_that_left_does_not_delay_the_others(self):
+        ana = (version("https://a.test/", None, cfo="Ana Silva"),
+               version("https://b.test/", None, cfo="Ana Silva"))
+        self.build(1, *ana)
+        joined = self.build(2, *ana, version("https://a.test/t", None, cto="Ben Okafor"))
+        self.assertIsNone(joined["executives"]["corroborated_since"])
+        left = self.build(3, *ana)
+        self.assertEqual(left["executives"]["corroborated_since"], DAY.format(1))
+
     def test_every_executive_needs_two_origins(self):
         pages = (version("https://a.test/", None, cfo="Ana Silva", cto="Ben Okafor"),
                  version("https://b.test/", None, cfo="Ana Silva"))
