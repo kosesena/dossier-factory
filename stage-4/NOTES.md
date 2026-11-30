@@ -1,0 +1,95 @@
+# Organisation
+
+One Python process (Starlette on uvicorn). Run it as described in `RUN.md`; without
+Docker: `pip install -r requirements.txt && PORT=8080 python -m app`.
+
+## HTTP service (`app/`, outside `app/research/`)
+
+| Module | Responsibility |
+|---|---|
+| `__main__.py`, `application.py` | Server start; routes and error handlers |
+| `api/` | Endpoints: `auth`, `dossiers`, `changes`, `control`; shared `session` (bearer) and `idempotency` |
+| `requests.py`, `errors.py` | Bounded input parsing; the error envelope |
+| `state.py` | In-memory data model |
+| `storage.py` | The `Store` holding the current state and its copy on disk |
+| `history.py` | What a ready build adds: fields, `learned_at`, history and feed; `as_of` and versions |
+| `builds.py` | Background builds, one per dossier |
+| `fixtures.py` | Reset fixtures |
+| `snapshot.py`, `imported_fields.py`, `checks.py` | Export and import of this stage's state |
+| `upgrade.py` | Dossiers from stage-1 and stage-2 exports |
+| `passwords.py`, `clock.py`, `domains.py` | scrypt hashing; service clock; domain rules |
+
+- **Atomicity:** state is only touched on the event loop, with no `await` inside a
+  read-modify-write. Handlers that await (body read, hashing) look the state up again after.
+- **Reset and import** swap in a new `State`. A build started earlier sees `cancelled()`
+  turn true, and whatever it still writes lands on the discarded objects.
+- **Research** is reached through `app.research`: `run_build` returns the page versions
+  a build gathered. The service stamps their candidates with `retrieved_at` and
+  `learned_at` and makes the fields with the same selection rule that import checks.
+  `changes.entry_type` types history entries; `versions.values_at` answers `/values`.
+
+## History and durability
+
+Each build is kept: its time, outcome, spending and, when ready, its fields and page
+versions. `as_of` returns the stored fields of one build; `/values` replays the versions.
+A ready build's record, history entries and feed entries are added together.
+
+State is written to SQLite in `$DATA_DIR` (WAL, full sync) in one transaction before the
+request that changed it is answered, or before a finished build is visible to anyone. A
+killed process restarts with all of that and none of the results of a build that was
+still running: its dossier shows its last completed build, or `failed` if none. Each
+charge is also written as it is made, and at the next start the interrupted build is
+recorded as a failed one with its time and what it had been charged, so `spent_units`
+(also with `as_of`) keeps it. The engine reports a call's price before sending it and
+takes it back only when the provider refuses the call with an error status, so calls
+still unanswered at the kill are counted too. The rows are export records, checked on
+load like an import.
+
+## Screens (`app/web/`)
+
+One HTML shell (`api/pages.py`) and plain ES modules; nothing is built or fetched from
+elsewhere, and a content security policy allows only this service's files. Provider text
+is only ever inserted as text. `GET /dossiers/{domain}` returns the shell for
+`Accept: text/html` and JSON otherwise.
+
+| File (`static/js/`) | Responsibility |
+|---|---|
+| `main.js` | Navigation and which screen a URL shows |
+| `screens/` | `auth`, `list`, `dossier`, `evidence`, `contested` |
+| `api.js` | Session (kept in `localStorage`) and calls, classed ok / refused / unknown |
+| `writes.js` | Retry of a research or refresh with the same key while its outcome is unknown |
+| `reads.js` | Latest read wins |
+| `dom.js`, `format.js`, `identity.js`, `icons.js` | Elements, wording, monograms, field icons |
+
+The grid has two columns from 600 to 1023 px and one below. To check every screen's
+columns in a browser, run `tests/layout_check.py` (see its header).
+
+The contested screen reads the list and then each researched dossier, eight at a time.
+
+Import trusts nothing derived: from each build's time and page versions it makes the
+fields, `learned_at`s, history and feed again with the code a build uses, and requires
+the stored ones to be exactly those. A candidate's `learned_at` is therefore the time of
+the first build, in build order, that gathered it.
+
+## Upgrades
+
+Stage-1 and stage-2 exports record no earlier builds, so a researched dossier arrives as
+one ready build at `researched_at` holding all its spending, with one page version per
+candidate URL and one `initial` history entry per field that has a value. `true_from` is
+the UTC date of `published_at`, else null (their exports record no `Effective` date).
+A stage-1 export holds only citations: each cited page becomes one candidate with no kind
+or publication time. Values an earlier export did not record cannot be recovered; the
+next build replaces the imported candidates. Executives start unknown.
+
+## Tests
+
+`python -m unittest discover -s tests` checks history, the feed, `as_of`, `/values`,
+durability, that no replaced part of an export can crash an import, which exported states import accepts and how earlier exports are upgraded.
+
+## Input limits
+
+Bodies: 1 MiB, or 64 MiB for reset and import (exports grow with the number of dossiers),
+with at most two such control bodies in memory at once; above the limit is 413
+`payload_too_large`. A body not received within 4 s (8 s for reset and import) is 400
+`malformed_request`. A reset fixture holds at most 1000 users. Refresh bodies are not read.
+Authenticated routes check the token before reading a body.

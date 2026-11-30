@@ -1,0 +1,63 @@
+"""Runs dossier builds in the background, at most one per dossier."""
+
+import asyncio
+import logging
+
+from app.history import record_failure, record_ready
+from app.research import run_build
+from app.state import Dossier, State
+from app.storage import Store
+
+log = logging.getLogger(__name__)
+
+
+class BuildRunner:
+    def __init__(self, store: Store):
+        self._store = store
+        self._tasks: set[asyncio.Task] = set()
+
+    def start(self, state: State, dossier: Dossier, build_time: str) -> None:
+        """Start a build unless one is already running for this dossier."""
+        if dossier.building:
+            return
+        dossier.building = True
+        task = asyncio.create_task(self._run(state, dossier, build_time))
+        self._tasks.add(task)
+        task.add_done_callback(self._tasks.discard)
+
+    async def _run(self, state: State, dossier: Dossier, build_time: str) -> None:
+        def replaced() -> bool:
+            return self._store.state is not state
+
+        def on_spend(units: int) -> None:
+            dossier.running_units += units
+            if not replaced():
+                self._store.save_spending(state, dossier, build_time)
+
+        versions = None
+        try:
+            # The task may first run after a reset already replaced the state.
+            if not replaced():
+                outcome = await run_build(dossier.domain, on_spend=on_spend, cancelled=replaced)
+                if outcome.ok:
+                    versions = outcome.versions
+        except Exception:
+            log.exception("build failed unexpectedly for %s", dossier.domain)
+        # A build cancelled by reset or import leaves nothing behind.
+        if not replaced():
+            self._finish(state, dossier, build_time, versions)
+
+    def _finish(self, state: State, dossier: Dossier, build_time: str,
+                versions: list | None) -> None:
+        spent, dossier.running_units = dossier.running_units, 0
+        dossier.building = False
+        changes = []
+        if versions is None:
+            record_failure(dossier, build_time, spent)
+        else:
+            try:
+                changes = record_ready(state, dossier, build_time, spent, versions)
+            except Exception:
+                log.exception("build result could not be recorded for %s", dossier.domain)
+                record_failure(dossier, build_time, spent)
+        self._store.commit(state, dossiers=[dossier], changes=changes, ended=[dossier])
