@@ -76,12 +76,6 @@ def _titled(name: str, keys: tuple[str, ...]) -> tuple[str, ...]:
     return (*keys, "title") if name == EXECUTIVES else keys
 
 
-def check_unique(candidates: list[dict]) -> None:
-    """One candidate per title, value and page."""
-    keys = {(c.get("title"), c["value"], c["url"]) for c in candidates}
-    require(len(keys) == len(candidates))
-
-
 def version(value: object) -> dict:
     item = an_object(value, ("url", "true_from", "candidates"))
     filled(item["url"])
