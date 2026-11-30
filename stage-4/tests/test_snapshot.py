@@ -26,9 +26,11 @@ def candidate(value) -> dict:
 
 def stage2_selection(candidates) -> dict:
     """A field as stage 2 stored it: the selection without what stage 3 added."""
-    result = select(candidates)
+    result = select([{**c, "origin": "a.test"} for c in candidates])
     for added_later in ("true_from", "origins", "corroborated"):
         del result[added_later]
+    for entry in result["candidates"]:
+        del entry["origin"]
     return result
 
 
