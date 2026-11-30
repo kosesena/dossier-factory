@@ -1,32 +1,29 @@
-"""The build strategy: what to ask the providers, and each field's value from the evidence.
+"""The build strategy: which pages to read, and each field's candidates from their text.
 
-A build gathers in three stages and stops as soon as every field has a supported value,
-because no further evidence could then change whether a field is known:
+1. At once: the search for the domain itself, one search per field, a few more in the
+   wording pages use to state a fact, and one research run.
+2. The pages they point to are read as a browser shows them (a rendered extract), best
+   first, for as long as the 80 units last: pages a research claim cites, then the
+   company's own, then pages whose snippet states something about a field, then pages
+   whose snippet may be hiding something, then all the others.
+3. Every value a page's text supports is one candidate of its field. A research claim adds
+   one where its citation supports the claimed value and the cited page shows it.
 
-1. the search for the domain itself, and every page it returns, in full;
-2. one search for each field still unknown, and every new page those return;
-3. one research run, whose claims count only where their citations support them.
-
-Searches are `lite` and each page is extracted once: whole pages for less than a `fast`
-search costs. Every text a provider serves for a URL is evidence in its own right from the
-moment it arrives: each search result's snippet, each extracted page and each research
-citation. No later call has to confirm it or can remove it. The price of the research run
-stays unspent until it is started.
-
-A stage waits for the ones before it, so that it asks only for what is still unknown. When
-slow refusals put the build behind, the stages not yet started run alongside instead: that
-can cost more units, and loses no evidence to the time they would have waited.
+No page is left out by choice: a browser may show what no snippet does. The order decides
+only which pages the units reach when there are more than they pay for.
 """
 
 import asyncio
+import re
 from dataclasses import dataclass
 from itertools import chain, zip_longest
+from urllib.parse import urlsplit
 
-from .pages import as_excerpt, excerpts, is_header_line, prose_of, snippet_excerpts
-from .providers import PROVIDER, Gateway
-from .support import FIELDS, collapse, headcount_range, supported_value
+from .pages import as_excerpt, excerpts, kind_of, normalised_host, prose_of, published_at
+from .providers import PROVIDER, Gateway, Research
+from .selection import select
+from .support import FIELDS, STATEMENTS, collapse, company_name, headcount_range, supported_value
 
-MAX_CITATIONS = 10
 FIELD_QUERIES = {
     "legal_name": "legal name registered name company register",
     "hq_city": "headquarters head office based in",
@@ -35,6 +32,13 @@ FIELD_QUERIES = {
     "headcount_range": "employees staff headcount people",
     "funding_total": "total funding raised investment",
 }
+# A search returns ten results, ranked by its words. These reach pages that word a fact the
+# way a profile or a news report does.
+WORDING_QUERIES = ("headquartered in", "said CEO", "people work at")
+SNIPPET_CHARS = 300             # a lite snippet shorter than this is the whole served prose
+MAY_HIDE_TEXT = re.compile(r"javascript|loading", re.IGNORECASE)
+# The order pages are read in.
+CITED, OWN, STATES, MAY_HIDE, NOTHING = range(5)
 
 
 @dataclass(frozen=True)
@@ -43,78 +47,40 @@ class BuildOutcome:
     fields: dict[str, dict]     # all six fields in the API's shape
 
 
-class Evidence:
-    """The supporting excerpts gathered so far, per field and value, in gathering order."""
+class Candidates:
+    """One candidate per field, value and page, with the page's first supporting sentence."""
 
     def __init__(self, domain):
         self._domain = domain
-        self._support = {field: {} for field in FIELDS}     # value -> {(url, excerpt): None}
-        self._pages = {}                                    # url -> (collapsed text, prose)
-        self._read = set()                                  # (url, excerpt) already judged
+        self._pages = {}                                    # url -> collapsed prose
+        self._found = {field: {} for field in FIELDS}       # (value, url) -> candidate
 
     def add_page(self, url, text):
-        self._pages[url] = collapse(text), collapse(prose_of(text))
-        self._drop_header_only(url)
-        self._add_excerpts(url, excerpts(text))
-
-    def add_snippet(self, url, snippet):
-        """Evidence from the part of a page that a search result served."""
-        self._add_excerpts(url, snippet_excerpts(snippet))
-
-    def _add_excerpts(self, url, candidates):
-        # Snippets repeat each other and their pages: each sentence is judged once.
-        for excerpt in candidates:
-            if (url, excerpt) in self._read:
-                continue
-            self._read.add((url, excerpt))
+        self._pages[url] = collapse(prose_of(text))
+        page = {"url": url, "provider": PROVIDER,
+                "kind": kind_of(text, url, self._domain), "published_at": published_at(text)}
+        for excerpt in excerpts(text):
             for field in FIELDS:
                 value = supported_value(excerpt, self._domain, field)
                 if value is not None:
-                    self._add(field, value, url, excerpt)
+                    self._add(field, value, excerpt, page)
+        return page
 
-    def add_claim(self, claim):
-        """Keep a research claim only when its citation supports the claimed value."""
+    def add_claim(self, claim, page):
+        """A research claim's candidate, on a page already added."""
         excerpt = as_excerpt(claim.excerpt)
-        if excerpt is None or is_header_line(excerpt):
-            return
-        if self._header_only(claim.url, excerpt):
+        if excerpt is None or excerpt not in self._pages[page["url"]]:
             return
         value = supported_value(excerpt, self._domain, claim.field)
         if value is not None and _states(claim.value, claim.field, value):
-            self._add(claim.field, value, claim.url, excerpt)
+            self._add(claim.field, value, excerpt, page)
 
-    def _add(self, field, value, url, excerpt):
-        self._support[field].setdefault(value, {})[url, excerpt] = None
-
-    def _header_only(self, url, excerpt):
-        """Whether the page, as extracted, has the excerpt but not in its prose."""
-        text, prose = self._pages.get(url, ("", ""))
-        return excerpt in text and excerpt not in prose
-
-    def _drop_header_only(self, url):
-        """A research citation may arrive before the page that shows it is not prose."""
-        for by_value in self._support.values():
-            for value, citations in list(by_value.items()):
-                for cited in [c for c in citations if c[0] == url and self._header_only(*c)]:
-                    del citations[cited]
-                if not citations:
-                    del by_value[value]
-
-    def unknown(self):
-        return [field for field in FIELDS if not self._support[field]]
+    def _add(self, field, value, excerpt, page):
+        self._found[field].setdefault(
+            (value, page["url"]), {"value": value, "excerpt": excerpt, **page})
 
     def fields(self):
-        """Each field's value with the most supporting excerpts, the earliest on a tie."""
-        return {field: self._field(self._support[field]) for field in FIELDS}
-
-    @staticmethod
-    def _field(by_value):
-        if not by_value:
-            return {"value": None, "status": "unknown", "citations": []}
-        value = max(by_value, key=lambda v: len(by_value[v]))
-        citations = [{"url": url, "excerpt": excerpt, "provider": PROVIDER}
-                     for url, excerpt in list(by_value[value])[:MAX_CITATIONS]]
-        return {"value": value, "status": "known", "citations": citations}
+        return {field: select(list(self._found[field].values())) for field in FIELDS}
 
 
 def _states(claimed, field, value):
@@ -127,46 +93,55 @@ def _states(claimed, field, value):
     return written == value
 
 
+def reading_class(url, snippets, domain, cited):
+    """How soon a page is worth reading, from where it is and what its snippets show."""
+    if url in cited:
+        return CITED
+    if normalised_host(url) == domain:
+        return OWN
+    names = (domain, company_name(domain))
+    if any(any(name in snippet.lower() for name in names)
+           and any(phrase.search(snippet) for phrases in STATEMENTS.values() for phrase in phrases)
+           for snippet in snippets):
+        return STATES
+    if any(len(snippet) >= SNIPPET_CHARS or MAY_HIDE_TEXT.search(snippet) or not snippet
+           for snippet in snippets):
+        return MAY_HIDE
+    return NOTHING
+
+
+def reading_order(searches, domain, cited):
+    """Every URL to read, best first; among equals, every search's best results first."""
+    snippets = {}
+    for result in chain.from_iterable(zip_longest(*searches)):
+        if result is not None:
+            snippets.setdefault(result[0], []).append(result[1])
+    for url in cited:
+        snippets.setdefault(url, [])
+    classes = {url: reading_class(url, found, domain, cited) for url, found in snippets.items()}
+    return sorted(filter(_fetchable, snippets), key=classes.get)
+
+
+def _fetchable(url):
+    return urlsplit(url).scheme in ("http", "https")
+
+
 async def run_build(domain, *, on_spend, cancelled):
     """Research a normalised domain. Reports each charge to `on_spend` as it is made, and
     returns promptly once `cancelled()` is true."""
     gateway = Gateway(on_spend, cancelled)
-    evidence = Evidence(domain)
-    gathered = set()
-
-    async def search(query, **options):
-        """The URLs a search finds, its snippets already added to the evidence."""
-        results = await gateway.search(query, **options) or []
-        for url, snippet in results:
-            evidence.add_snippet(url, snippet)
-        return [url for url, _ in results]
-
-    async def gather(searches):
-        # Every search's best results come first, so a tight budget starves no search.
-        ranked = chain.from_iterable(zip_longest(*searches))
-        urls = [url for url in dict.fromkeys(ranked)
-                if url is not None and url not in gathered]
-        gathered.update(urls)
-        texts = await asyncio.gather(*(gateway.extract(url) for url in urls))
-        for url, text in zip(urls, texts):
-            if text is not None:
-                evidence.add_page(url, text)
-
-    async def search_domain():
-        await gather([await search(domain, retry_unanswered=True)])
-
-    async def search_unknown_fields():
-        await gather(await asyncio.gather(
-            *(search(f"{domain} {FIELD_QUERIES[field]}") for field in evidence.unknown())))
-
-    async def research():
-        for claim in await gateway.research(domain):
-            evidence.add_claim(claim)
-
     async with asyncio.TaskGroup() as group:
-        started = []
-        for stage in (search_domain, search_unknown_fields, research):
-            await gateway.wait_unless_behind(started)
-            if evidence.unknown():
-                started.append(group.create_task(stage()))
-    return BuildOutcome(ok=gateway.succeeded and not cancelled(), fields=evidence.fields())
+        # Started first, so that its price is the first reserved.
+        research = group.create_task(gateway.research(domain))
+        searches = [group.create_task(gateway.search(domain, retry_unanswered=True))]
+        searches += [group.create_task(gateway.search(f"{domain} {terms}"))
+                     for terms in (*FIELD_QUERIES.values(), *WORDING_QUERIES)]
+    answer: Research = research.result()
+    urls = reading_order([task.result() for task in searches], domain, set(answer.cited))
+    texts = await asyncio.gather(*(gateway.render(url) for url in urls))
+    candidates = Candidates(domain)
+    pages = {url: candidates.add_page(url, text) for url, text in zip(urls, texts) if text}
+    for claim in answer.claims:
+        if claim.url in pages:
+            candidates.add_claim(claim, pages[claim.url])
+    return BuildOutcome(ok=gateway.succeeded and not cancelled(), fields=candidates.fields())
