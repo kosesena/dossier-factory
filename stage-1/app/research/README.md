@@ -34,13 +34,14 @@ Nothing later has to confirm it or removes it. Two exclusions keep citations hon
   search is retried after one, once.
 - **Time:** no call starts after 180 s. Search and extract are waited on for 60 s, a
   research result for 90 s. The research result may be collected after the 180 s cutoff.
-- **The 10 s bound:** two rules, while every answer has arrived within 1.1 s. After a
-  refusal at a pace of 0.3 s or more, the stages not yet started run at once and retries wait
-  0.05 s instead (the slow answers already space them out), so evidence is not lost to
-  waiting: three 429s of 1 s each before every success still fit. And after any refusal, no
-  request or retry starts that could not finish by 9.5 s at the slowest pace seen (a research
-  run counts as three requests). One slower answer lifts both rules. Neither applies to the
-  live providers (`NIMBLE_BASE_URL` unset, or host `sdk.nimbleway.com`).
+- **The 10 s bound:** two rules, while every answer has arrived within 1.25 s (1 s plus our
+  own overhead). After a refusal at a pace of 0.3 s or more, the stages not yet started run at
+  once and retries wait 0.05 s instead (the slow answers already space them out), so evidence
+  is not lost to waiting: three 429s of 1 s each before every success still fit. And after
+  any refusal, no request or retry starts that could not finish by 9.5 s at the slowest pace
+  seen, taken as 1 s at most (a research run counts as three requests). One slower answer
+  lifts both rules. Neither applies to the live providers (`NIMBLE_BASE_URL` unset, or host
+  `sdk.nimbleway.com`).
 - **Load:** attempts are spread over 16 routers, because one connection pool shared by many
   builds costs a whole core.
 - **Cancellation:** checked before every attempt, and every 0.2 s while one is in flight or

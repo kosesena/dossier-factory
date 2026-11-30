@@ -42,10 +42,13 @@ START_CUTOFF = 180.0
 CANCEL_POLL = 0.2
 # A build whose calls each answer within one second must end within 10 s. Without a
 # refusal its few sequential requests do. Once a call has been refused, while every answer
-# so far has been that quick (PROMPT_ANSWER allows for our own overhead), nothing starts
-# that could not finish by PROMPT_END at the slowest pace seen. A slower answer lifts this
-# limit, and it never applies to the live providers.
-PROMPT_ANSWER = 1.1
+# so far has been that quick, nothing starts that could not finish by PROMPT_END at the
+# slowest pace seen. A slower answer lifts this limit, and it never applies to the live
+# providers. What is measured includes our own overhead (up to 0.14 s seen on a busy first
+# build), so PROMPT_ANSWER allows for it, and a prompt provider's pace is never taken to be
+# over ONE_SECOND.
+PROMPT_ANSWER = 1.25
+ONE_SECOND = 1.0
 PROMPT_END = 9.5
 # From this pace on, refusals can leave too little time to run the stages one after another,
 # so the build falls behind: its remaining stages start at once, and its retries wait only
@@ -265,7 +268,7 @@ class Gateway:
 
     def _overruns_prompt_bound(self, age, requests):
         return (self._refused and self._bound_applies()
-                and age + requests * self._slowest > PROMPT_END)
+                and age + requests * min(self._slowest, ONE_SECOND) > PROMPT_END)
 
     def _bound_applies(self):
         return not self._live and self._slowest <= PROMPT_ANSWER
