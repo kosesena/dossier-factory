@@ -38,13 +38,17 @@ CANCEL_POLL = 0.2
 PROMPT_ANSWER = 1.1
 PROMPT_END = 9.5
 # From this pace on, refusals can leave too little time to run the stages one after another,
-# so the build falls behind: its remaining stages start at once.
+# so the build falls behind: its remaining stages start at once, and its retries wait only
+# QUICK_WAIT. The slow answers already space the attempts out, and even a search followed
+# by its extract, each refused three times at one second, then fits in the bound.
 SLOW_PACE = 0.3
+QUICK_WAIT = 0.05
 LIVE_HOST = "sdk.nimbleway.com"
 RESEARCH_REQUESTS = 3    # create the run, read its status, fetch its result
 COLLECT_REQUESTS = 2
-# The wait before each retry of a refused (free) attempt. A 429 usually clears after one
-# second; the later waits are short.
+# The wait before each retry of a refused (free) attempt, unless the build is behind. A 429
+# usually clears after one second; the later waits are short. A provider's Retry-After is
+# honoured either way.
 RATE_LIMIT_WAITS = (1.05, 0.25, 0.25)
 SERVER_ERROR_WAITS = (0.3, 0.6)
 MAX_RETRY_AFTER = 10.0
@@ -185,14 +189,14 @@ class Gateway:
                                  else SERVER_ERROR_WAITS if error.retryable else ())
                         if refusals >= len(waits):
                             return None
-                        wait = max(waits[refusals],
-                                   min(error.retry_after or 0, MAX_RETRY_AFTER))
+                        wait = waits[refusals]
+                        asked = min(error.retry_after or 0, MAX_RETRY_AFTER)
                         refusals += 1
                     else:
                         self._charge(cost)  # timed out, or the connection failed
                         if not retry_unanswered:
                             return None
-                        retry_unanswered, wait = False, 0
+                        retry_unanswered, wait, asked = False, 0, 0
                 except _Cancelled:
                     self._charge(cost)
                     return None
@@ -214,6 +218,8 @@ class Gateway:
                         self._slowest = max(self._slowest, loop.time() - sent)
             if self._refused and self._bound_applies() and self._slowest >= SLOW_PACE:
                 self._behind.set()
+                wait = min(wait, QUICK_WAIT)
+            wait = max(wait, asked)
             ahead = COLLECT_REQUESTS if collecting else requests
             if not self._may_start(unreserved, ahead, delay=wait, collecting=collecting):
                 return None                 # no use waiting for an attempt that cannot start
