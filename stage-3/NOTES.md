@@ -64,6 +64,11 @@ columns in a browser, run `tests/layout_check.py` (see its header).
 
 The contested screen reads the list and then each researched dossier, eight at a time.
 
+Import trusts nothing derived: from each build's time and page versions it makes the
+fields, `learned_at`s, history and feed again with the code a build uses, and requires
+the stored ones to be exactly those. A candidate's `learned_at` is therefore the time of
+the first build, in build order, that gathered it.
+
 ## Upgrades
 
 Stage-1 and stage-2 exports record no earlier builds, so a researched dossier arrives as

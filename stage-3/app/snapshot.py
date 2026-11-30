@@ -8,13 +8,12 @@ on disk.
 """
 
 import json
-from collections import Counter
 from dataclasses import asdict
 
 from app.checks import an_array, an_object, count, filled, require, text, timestamp
 from app.domains import is_host_name, normalise_domain
-from app.imported_fields import (as_json, check_date, check_source, check_value,
-                                 field_of_build, version)
+from app.history import build_effects, feed_entry
+from app.imported_fields import as_json, version
 from app.passwords import is_password_hash
 from app.state import (ALL_FIELDS, ID_LIMIT, IDEMPOTENCY_KEY_LIMIT, Build, Dossier,
                        IdempotencyKey, IdempotencyRecord, State, User)
@@ -79,18 +78,8 @@ def _domain(value: object) -> str:
     return domain
 
 
-def _version_candidates(versions: list) -> Counter:
-    return Counter(as_json(candidate) for item in versions for candidate in item["candidates"])
-
-
-def _field_candidates(fields: dict) -> Counter:
-    return Counter(
-        as_json({"field": name, **{k: v for k, v in candidate.items()
-                                   if k not in ("retrieved_at", "learned_at", "selected")}})
-        for name, result in fields.items() for candidate in result["candidates"])
-
-
 def _build(value: object) -> Build:
+    """A build record's own parts; `_replay` checks its fields."""
     item = an_object(value, ("time", "outcome", "spent_units", "fields", "versions"))
     time, spent_units = timestamp(item["time"]), count(item["spent_units"])
     versions = [version(entry) for entry in an_array(item["versions"])]
@@ -98,43 +87,52 @@ def _build(value: object) -> Build:
         require(item["fields"] is None and not versions)
         return Build(time, "failed", spent_units)
     require(item["outcome"] == "ready")
-    stored = an_object(item["fields"], ALL_FIELDS)
-    fields = {name: field_of_build(name, stored[name], time) for name in ALL_FIELDS}
+    return Build(time, "ready", spent_units, an_object(item["fields"], ALL_FIELDS), versions)
+
+
+def _check_pages(versions: list) -> None:
+    """One version for each page a build gathered, its candidates dated as the page is
+    and each stated once."""
     require(len({entry["url"] for entry in versions}) == len(versions))
-    # A build's fields hold exactly the candidates of the pages it gathered.
-    require(_field_candidates(fields) == _version_candidates(versions))
-    return Build(time, "ready", spent_units, fields, versions)
+    found = [(c["field"], c.get("title"), c["value"], c["url"], c)
+             for entry in versions for c in entry["candidates"]]
+    require(len({item[:4] for item in found}) == len(found))
+    require(all(c["true_from"] == entry["true_from"]
+                for entry in versions for c in entry["candidates"]))
 
 
-def _history_entry(name: str, value: object) -> None:
-    entry = an_object(value, ("type", "value", "true_from", "learned_at", "citations"))
-    require(entry["type"] in ("initial", "change", "correction"))
-    citations = an_array(entry["citations"])
-    if entry["value"] is None:
-        require(entry["true_from"] is None and not citations)
-    else:
-        check_value(name, entry["value"])
-        require(bool(citations))
-    check_date(entry["true_from"])
-    timestamp(entry["learned_at"])
-    for citation in citations:
-        check_source(an_object(citation, ("url", "excerpt", "provider")))
+def _replay(dossier: Dossier) -> list[dict]:
+    """Make the dossier again from its builds' times and page versions. Every stored
+    field (with its selection and `learned_at`s) and the history must be exactly what
+    that gives. Returns the feed entries it gives, in order."""
+    again = Dossier(dossier.dossier_id, dossier.domain)
+    feed = []
+    for build in dossier.builds:
+        if build.outcome == "ready":
+            _check_pages(build.versions)
+            fields, entries = build_effects(again, build.versions, build.time)
+            require(as_json(fields) == as_json(build.fields))
+            for name, entry, before in entries:
+                again.history[name].append(entry)
+                change = feed_entry(dossier.domain, name, entry, before)
+                if change is not None:
+                    feed.append(change)
+        again.builds.append(build)
+    require(as_json(again.history) == as_json(dossier.history))
+    return feed
 
 
 def _current_dossier(value: object) -> Dossier:
     item = an_object(value, ("dossier_id", "domain", "outcome", "untimed_units", "builds",
                              "history"))
     require(item["outcome"] in ("ready", "failed"))
-    history = an_object(item["history"], ALL_FIELDS)
-    for name in ALL_FIELDS:
-        for entry in an_array(history[name]):
-            _history_entry(name, entry)
     dossier = Dossier(
         dossier_id=filled(item["dossier_id"], ID_LIMIT), domain=item["domain"],
         outcome=item["outcome"], builds=[_build(b) for b in an_array(item["builds"])],
-        history=history, untimed_units=count(item["untimed_units"]))
+        history=an_object(item["history"], ALL_FIELDS),
+        untimed_units=count(item["untimed_units"]))
     if dossier.last_ready is None:
-        require(dossier.outcome == "failed" and not any(history.values()))
+        require(dossier.outcome == "failed")
     return dossier
 
 
@@ -155,8 +153,9 @@ def _add_tokens(state: State, tokens: object) -> None:
         state.tokens[filled(token)] = user_id
 
 
-def _add_dossiers(state: State, items: list, schema: int | None) -> None:
-    ids = set()
+def _add_dossiers(state: State, items: list, schema: int | None) -> dict[str, list]:
+    """Add the dossiers and return the feed entries each one's builds give."""
+    ids, feeds = set(), {}
     for value in items:
         if schema == SCHEMA:
             dossier = _current_dossier(value)
@@ -166,36 +165,24 @@ def _add_dossiers(state: State, items: list, schema: int | None) -> None:
         require(dossier.domain not in state.dossiers and dossier.dossier_id not in ids)
         ids.add(dossier.dossier_id)
         state.dossiers[dossier.domain] = dossier
+        # Upgraded dossiers too: whatever is accepted must be exportable again.
+        feeds[dossier.domain] = _replay(dossier)
+    return feeds
 
 
-def _feed_identity(domain: str, name: str, kind: str, learned_at: str, value: object,
-                   true_from: str | None) -> str:
-    return as_json([domain, name, kind, learned_at, value, true_from])
-
-
-def _add_changes(state: State, items: list) -> None:
-    """The feed must hold each change and correction of the histories exactly once."""
+def _add_changes(state: State, items: list, feeds: dict[str, list]) -> None:
+    """The feed holds each dossier's changes exactly once, numbered in the order its
+    builds made them."""
     last = 0
+    found = {domain: [] for domain in feeds}
     for value in items:
         item = an_object(value, _CHANGE_KEYS)
         require(count(item["seq"]) > last)
         last = item["seq"]
-        require(item["domain"] in state.dossiers and item["field"] in ALL_FIELDS)
-        require(item["type"] in ("change", "correction"))
-        for side in ("from", "to"):
-            if item[side] is not None:
-                check_value(item["field"], item[side])
-        check_date(item["true_from"])
-        timestamp(item["learned_at"])
+        require(text(item["domain"]) in found)
+        found[item["domain"]].append({k: v for k, v in item.items() if k != "seq"})
         state.changes.append(item)
-    recorded = Counter(
-        _feed_identity(domain, name, e["type"], e["learned_at"], e["value"], e["true_from"])
-        for domain, dossier in state.dossiers.items()
-        for name, entries in dossier.history.items()
-        for e in entries if e["type"] != "initial")
-    require(recorded == Counter(
-        _feed_identity(c["domain"], c["field"], c["type"], c["learned_at"], c["to"],
-                       c["true_from"]) for c in state.changes))
+    require(as_json(found) == as_json(feeds))
 
 
 def _check_request(claim: IdempotencyKey, fingerprint: str, domain: str) -> None:
@@ -247,7 +234,7 @@ def import_document(document: dict) -> State:
     state = State()
     _add_users(state, an_array(content["users"]))
     _add_tokens(state, content["tokens"])
-    _add_dossiers(state, an_array(content["dossiers"]), schema)
+    feeds = _add_dossiers(state, an_array(content["dossiers"]), schema)
     _add_idempotency(state, an_array(content["idempotency"]))
-    _add_changes(state, an_array(content.get("changes", [])))
+    _add_changes(state, an_array(content.get("changes", [])), feeds)
     return state

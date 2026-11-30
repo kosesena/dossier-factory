@@ -67,16 +67,16 @@ def record_interrupted(dossier: Dossier, time: str, spent_units: int) -> None:
     dossier.builds.append(Build(time, "failed", spent_units))
 
 
-def record_ready(state: State, dossier: Dossier, time: str, spent_units: int,
-                 gathered: list) -> list[dict]:
-    """Add a completed build and return the feed entries it adds."""
-    versions = [{"url": version["url"], "true_from": version["true_from"],
-                 "candidates": [_kept(candidate) for candidate in version["candidates"]]}
-                for version in gathered]
+def build_effects(dossier: Dossier, versions: list, time: str) -> tuple[dict, list]:
+    """What a ready build at `time` makes of the page versions it gathered, after the
+    dossier's earlier builds: its fields, and for each field that gets a history entry,
+    `(name, entry, value before)` in the order the feed numbers them. Changes nothing;
+    a build records this, and import replays it to check what an export claims.
+    """
     fields = _fields(dossier, versions, time)
     previous = None if dossier.last_ready is None else dossier.fields
-    added = []
-    for name in ALL_FIELDS:  # the order the feed numbers one build's entries in
+    entries = []
+    for name in ALL_FIELDS:
         result = fields[name]
         kind = entry_type(name, None if previous is None else previous[name], result,
                           first_ready=previous is None)
@@ -86,15 +86,35 @@ def record_ready(state: State, dossier: Dossier, time: str, spent_units: int,
             result["learned_at"] = previous[name]["learned_at"]
         else:
             result["learned_at"] = time
-        if kind is None:
-            continue
-        dossier.history[name].append(history_entry(kind, result, time))
-        if kind != "initial":
-            added.append({
-                "seq": (state.changes[-1]["seq"] if state.changes else 0) + 1,
-                "domain": dossier.domain, "field": name, "type": kind,
-                "from": previous[name]["value"], "to": result["value"],
-                "true_from": result["true_from"], "learned_at": time})
+        if kind is not None:
+            before = None if previous is None else previous[name]["value"]
+            entries.append((name, history_entry(kind, result, time), before))
+    return fields, entries
+
+
+def feed_entry(domain: str, name: str, entry: dict, before: object) -> dict | None:
+    """The feed's entry, still unnumbered, for a history entry; none for an initial one."""
+    if entry["type"] == "initial":
+        return None
+    return {"domain": domain, "field": name, "type": entry["type"], "from": before,
+            "to": entry["value"], "true_from": entry["true_from"],
+            "learned_at": entry["learned_at"]}
+
+
+def record_ready(state: State, dossier: Dossier, time: str, spent_units: int,
+                 gathered: list) -> list[dict]:
+    """Add a completed build and return the feed entries it adds."""
+    versions = [{"url": version["url"], "true_from": version["true_from"],
+                 "candidates": [_kept(candidate) for candidate in version["candidates"]]}
+                for version in gathered]
+    fields, entries = build_effects(dossier, versions, time)
+    added = []
+    for name, entry, before in entries:
+        dossier.history[name].append(entry)
+        change = feed_entry(dossier.domain, name, entry, before)
+        if change is not None:
+            seq = (state.changes[-1]["seq"] if state.changes else 0) + 1
+            added.append({"seq": seq, **change})
             state.changes.append(added[-1])
     dossier.builds.append(Build(time, "ready", spent_units, fields, versions))
     dossier.outcome = "ready"
