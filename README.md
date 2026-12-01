@@ -2,6 +2,8 @@
 
 **Band Dark Factory Buildathon 2026 · track: Dossier · team: Sena Köse (solo)**
 
+**Video (2 min):** https://youtu.be/DPDxufutGKg · **Presentation:** https://claude.ai/artifact/WmKV8t6zyRiHLZNPSRToZ7
+
 This repository was written by four AI seats working together in one Band room. A human wrote the
 four mandates in `mandates/` and sent one dispatch; no human wrote service code and nothing else
 was said in the room. The seats built the Dossier service through all four stages: a web research
