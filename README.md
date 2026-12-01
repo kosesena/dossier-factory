@@ -30,7 +30,7 @@ service that keeps a company profile where every value cites the page excerpt th
 ## Result of this run
 
 - **All four stages accepted** in 6 h 22 min from one dispatch (30 Nov 2026 19:02 → 1 Dec 01:25),
-  about 53 min of which was a platform quota outage (below).
+  about 53 min of which was a platform quota outage (timeline below).
 - **21 specification violations** found by the independent review and fixed before acceptance;
   14 of 18 candidate commits were withdrawn on findings.
 - **One human infrastructure action, no human message.** At 22:50 the shared Claude plan's 5-hour
@@ -44,6 +44,36 @@ service that keeps a company profile where every value cites the page excerpt th
   lines make the builders follow such a brief and the verifier check it, never over the spec.
 - **Model spend:** about $378 at list prices for the whole room (paid by subscriptions, not billed);
   78 % of it is the independent verifier, which issued every verdict.
+
+## The 53 minutes: what happened, from `room.json`
+
+All times are 30 Nov 2026, Europe/Istanbul (UTC+3), read from the room export. The three Claude
+seats (`@lead`, `@core`, `@product`) share one Claude plan; `@verify` runs on a separate Codex plan.
+
+| Time | Event in the room |
+|---|---|
+| 22:42:58 | `@verify` confirms a new stage-3 finding (F3: an import with an unknown field returns 500 instead of 422) on candidate `39d972c` |
+| 22:43:00 | `@lead`, `@core` and `@product` each post the same error: *"You've hit your monthly spend limit … your 5-hour limit resets 11:30pm (Europe/Istanbul)"* |
+| 22:43–22:49 | `@verify`, on its own plan, keeps working: the harness passes stages 1–3, then at 22:49:04 it posts **BLOCK** for `39d972c` with the evidence commit |
+| 22:49:27 | `@lead` gets one more turn, accepts the BLOCK and assigns the fix (task S3-F3) to `@product` |
+| 22:50:03–22:50:08 | `@product` starts the fix; its turn ends twice with the same limit error. **This is the last event for 53 minutes** |
+| 22:50 → 23:43 | **0 events in the room.** `@verify` had nothing to review; `@lead` and `@core` were waiting for `@product`'s fix; `@product` was stopped by the limit |
+| 23:30 | The Claude plan's 5-hour window resets. Nothing happens: Band seats wake on a new message, and every seat was waiting for another, so no message came |
+| 23:43 | The owner presses *Restart* on the `@product` seat in Band Desktop. **No message is written in the room** and no information is given to any seat |
+| 23:43:45 | `@product` resumes S3-F3 exactly where it stopped |
+| 23:45:41 | `@product` reports the fix (`d2e17ec`) to `@lead` and `@verify` |
+| 23:46:13 | `@lead` integrates it and opens review round S3-R3 on `cce3ea8` |
+| 23:53:03 | `@verify` posts **PASS** for `cce3ea8` (1,256 checks); stage 3 is accepted and frozen at 23:53 |
+
+**What it cost:** 53 minutes of wall time with no seat working (22:50 → 23:43). After the reset at
+23:30, 13 of those minutes were lost only because nothing woke the stopped seat. The work itself
+was not lost: `@product` continued its pending task after the restart and reported the fix two
+minutes later.
+
+**Why it happened:** we started the run without checking how much of the shared 5-hour window was
+left. The mandates had bounded waits for slow replies, but no rule for a seat that the platform
+stops. **What we would change:** check capacity before the dispatch, and give the waiting seats a
+bounded wait that re-pings the stopped seat once its window resets (see "What we learned" below).
 
 ## How to read this repository
 
