@@ -16,11 +16,41 @@ service that keeps a company profile where every value cites the page excerpt th
 | `@product` | Claude Sonnet | API, browser screens, container |
 | `@verify` | Codex (a different model family, to lower the risk of a blind spot shared with the builders) | writes its own checks from the spec before reading code; PASS or BLOCK on an exact commit |
 
+## What sets this factory apart
+
+One dispatch and no steering is the rule of the event, so it is our baseline, not our claim. What
+this factory adds on top of it, each point with the file that proves it:
+
+1. **The reviewer is a different model family from the builders.** Three Claude seats build;
+   `@verify` runs on Codex. An agent checking work from its own model family tends to share its
+   blind spots, so the seat that decides PASS or BLOCK never shares a model with the seats that
+   wrote the code. → seat table above; `mandates/verify.md`.
+2. **The checks exist before the code does.** In every stage `@verify` posted its check plan,
+   written from the spec alone, before the first candidate commit existed: 19:06 before 19:15,
+   21:25 before 21:30, 22:08 before 22:14, 00:08 before 00:16. The builders could not shape the
+   code to the checks. → `room.json` timestamps; `FACTORY.md` §7.
+3. **Green tests were not enough to pass.** The very first candidate passed all 122 checks shipped
+   with the track and was still blocked, because it imported a founding year of 1700. Over the run
+   the review found **21 specification violations**; **14 of 18 candidates** were withdrawn on a
+   finding and fixed before any stage was accepted. Every candidate has its own folder:
+   `VERDICT.md` for the 15 that were reviewed to a verdict, `WITHDRAWN.md` for the 3 the builders
+   pulled first. → `verification/<sha>/`.
+4. **The screens were checked like the API.** The app follows a written design brief, and the
+   verifier checked it as strictly as the service: 333 layout checks over 110 screen, state and
+   width combinations in one stage-3 review. → `verification/b6aafe5…/VERDICT.md`; `docs/screens/`.
+5. **Every rule comes from a measured failure, and the failures are published.** Six runs of the
+   same factory, from a 33-minute toy run to the submitted run, each turned a measured failure
+   into a mandate rule (full spec in every handoff, budgets as ceilings, every loop needs an end,
+   every wait needs an end). The raw room exports of the earlier runs are in the repository, so
+   each comparison can be checked. → `history/README.md`; `FACTORY.md` §5.
+6. **The failures of this run are written down, not hidden.** The 53-minute quota outage, the one
+   seat restart, the weak live-web dossier and the cost are all reported with their evidence below.
+
 ## For judges: each rubric line, the measured value, and where to check it
 
 | Rubric line | Measured | Where to check |
 |---|---|---|
-| **Factory (40 %)** | 4 of 4 stages accepted by the factory's own verifier; the kickoff harness `--all --mode isolated` claims stage 4 (`docs/checks/harness-all-summary.json`). Mandates are generic: no endpoint, field or test of this track. 21 spec violations found and fixed before acceptance. 6 h 22 min, $378 at list prices | `FACTORY.md` §0, §4, §6; `mandates/`; `verification/<sha>/VERDICT.md` for all 18 candidates; tags `s1-accepted` … `s4-accepted` |
+| **Factory (40 %)** | 4 of 4 stages accepted by the factory's own verifier; the kickoff harness `--all --mode isolated` claims stage 4 (`docs/checks/harness-all-summary.json`). Mandates are generic: no endpoint, field or test of this track. 21 spec violations found and fixed before acceptance. 6 h 22 min, $378 at list prices | `FACTORY.md` §0, §4, §6; `mandates/`; `verification/<sha>/` for all 18 candidates (15 `VERDICT.md`, 3 `WITHDRAWN.md`); tags `s1-accepted` … `s4-accepted` |
 | **Agent teamwork (20 %)** | **1** human message (the dispatch) among 7,116 room events. 4 seats on 2 model families. Commits: lead 30 (merges), product 31, core 25, verify 17. 18 candidates, 14 withdrawn on a finding | `room.json`; `git log --format=%an \| sort \| uniq -c`; `FACTORY.md` §0 (the one infrastructure action, a seat restart after a quota outage, no message) |
 | **Independent review** | In every stage `@verify` posted its check plan **before** the first candidate existed: 19:06 → 19:15, 21:25 → 21:30, 22:08 → 22:14, 00:08 → 00:16. On the first candidate all 122 shipped checks were green and it was still blocked (a founding year of 1700 was imported) | `room.json` timestamps; `FACTORY.md` §7 |
 | **Research economy (20 %)** | 9.90 units per correct field on the stage-4 sample workload (12 companies × 2 epochs, 1,832 units, 185 correct fields); a cheaper variant (1,490 units) was rejected because it could not show nothing correct was lost | `evidence/s4-core-efficiency/`; `FACTORY.md` §6. A local proxy, not the official score |
