@@ -85,6 +85,7 @@ bounded wait that re-pings the stopped seat once its window resets (see "What we
 | `stage-1/` … `stage-4/` | one complete, buildable service per stage; each later stage started as a copy of the accepted earlier one |
 | `verification/<sha>/` | `@verify`'s plan, evidence and `REPORT.md` for every reviewed candidate; tags `stage-N-accepted` point at the PASS |
 | `docs/` | screenshots of the stage-4 app taken by `@product` during the run, and the harness summary; copied here by the human after the run |
+| `history/` | raw records of the earlier runs (toy, rehearsal, run-1 room exports; run-2 daemon-log excerpt) and a side-by-side table, so the run comparisons in `FACTORY.md` can be checked |
 | `dossier-runway.com.json` | `GET /dossiers/runway.com` from the highest accepted stage, built once against the live web on 1 Dec 2026 (see `FACTORY.md` §8) |
 
 Every commit's author is the seat that wrote it (`git log --format='%an' | sort | uniq -c`).

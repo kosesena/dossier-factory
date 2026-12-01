@@ -159,6 +159,9 @@ Each rule came from something that went wrong in a run.
 
 ## 5. Tried and failed
 
+The raw records of the earlier runs (room exports for the toy run, the rehearsal and run-1, and
+the daemon-log excerpt for run-2) are in [`history/`](history/README.md), with a side-by-side table.
+
 | Tried | What happened | What we did instead |
 |---|---|---|
 | Six seats (October factory, different challenge) | in our reading, more coordination rather than more accepted work (not re-measured here) | four seats |

@@ -1,0 +1,29 @@
+2026-11-21T13:22:11.272999Z  INFO jam_manager::worker: re-delivering un-acked queue to host peer=kosesena/lead count=1
+2026-11-21T13:22:11.459339Z  INFO jam_manager::manager: woke dormant owned runtime (resumed) scope=ds-lead room=72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T13:24:41.773997Z  INFO jam_manager::worker: re-delivering un-acked queue to host peer=kosesena/core count=4
+2026-11-21T13:24:42.573592Z  INFO jam_manager::manager: woke dormant owned runtime (resumed) scope=ds-core room=72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T13:24:43.981185Z  INFO jam_manager::worker: re-delivering un-acked queue to host peer=kosesena/product count=7
+2026-11-21T13:24:45.453958Z  INFO jam_manager::manager: woke dormant owned runtime (resumed) scope=ds-product room=72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T13:24:49.689373Z  INFO jam_manager::worker: re-delivering un-acked queue to host peer=kosesena/verify count=7
+2026-11-21T13:24:51.057333Z  INFO jam_manager::manager: woke dormant owned runtime (resumed) scope=ds-verify room=72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T13:40:00.668604Z  INFO jam_manager::manager: reaper: idle owned runtime stopped (now dormant) peer=ds-verify session=default-72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T13:44:12.821478Z  INFO jam_manager::worker: re-delivering un-acked queue to host peer=kosesena/verify count=1
+2026-11-21T13:44:13.039838Z  INFO jam_manager::manager: woke dormant owned runtime (resumed) scope=ds-verify room=72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T15:41:32.620470Z  INFO jam_manager::manager: reaper: idle owned runtime stopped (now dormant) peer=ds-verify session=default-72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T15:46:50.396886Z  INFO jam_manager::worker: re-delivering un-acked queue to host peer=kosesena/verify count=2
+2026-11-21T15:46:50.819856Z  INFO jam_manager::manager: woke dormant owned runtime (resumed) scope=ds-verify room=72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T16:31:45.549687Z  INFO jam_manager::manager: reaper: idle owned runtime stopped (now dormant) peer=ds-verify session=default-72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T17:07:30.523568Z  INFO jam_manager::manager: reaper: idle owned runtime stopped (now dormant) peer=ds-verify session=default-72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T17:28:00.411437Z  INFO jamd: jamd shutdown cleanup started
+2026-11-21T17:28:09.488082Z  INFO jamd: jamd shutdown cleanup completed
+2026-11-21T17:28:10.201905Z  INFO jamd: jamd starting version=0.5.0 pid=49550 launcher=desktop
+2026-11-21T17:28:12.415883Z  INFO jam_core::engine: re-delivering un-acked queue to host peer=default/ds-core count=1
+2026-11-21T17:28:14.343440Z  INFO jam_core::engine: re-delivering un-acked queue to host peer=default/ds-core count=1
+2026-11-21T17:28:16.834359Z  INFO jam_core::engine: re-delivering un-acked queue to host peer=default/ds-core count=3
+2026-11-21T17:28:18.663074Z  INFO jam_core::engine: re-delivering un-acked queue to host peer=default/ds-product count=1
+2026-11-21T17:28:20.146584Z  INFO jam_core::engine: re-delivering un-acked queue to host peer=default/ds-product count=1
+2026-11-21T17:28:21.547046Z  INFO jam_core::engine: re-delivering un-acked queue to host peer=default/ds-product count=2
+2026-11-21T17:28:25.026406Z  INFO jam_core::engine: re-delivering un-acked queue to host peer=default/ds-verify count=8
+2026-11-21T17:28:27.704258Z  INFO jam_manager::manager: woke dormant owned runtime (resumed) scope=ds-verify room=72227587-1fb1-4745-a05c-03d64a8d13f7
+2026-11-21T17:29:48.883418Z  INFO jam_core::engine: re-delivering un-acked queue to host peer=default/ds-lead count=1
+2026-11-21T17:29:49.079514Z  INFO jam_manager::manager: woke dormant owned runtime (resumed) scope=ds-lead room=72227587-1fb1-4745-a05c-03d64a8d13f7
